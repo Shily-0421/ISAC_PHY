@@ -1,0 +1,93 @@
+
+
+================================================================
+== Synthesis Summary Report of 'Frame_Demux'
+================================================================
++ General Information: 
+    * Date:           Wed Jan 14 23:07:58 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        Cx_Mul
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: zynquplusRFSOC
+    * Target device:  xczu47dr-ffve1156-2-i
+    
+
+* Performance & Resource Estimates: 
++---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---------+----------+-----+
+|    Modules    | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |         |          |     |
+|    & Loops    | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP|    FF   |    LUT   | URAM|
++---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---------+----------+-----+
+|+ Frame_Demux  |     -|              -|         -|        1|     -|       yes|        1|  2.035|  0.99|     -|   -|  3 (~0%)|  45 (~0%)|    -|
++---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---------+----------+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* AXIS
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| Interface | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TVALID |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| M_AXIS    | out       | both          | 32    | 4     | 1     | 1      | 4     | 1      |
+| S_AXIS_A  | out       | both          | 32    | 4     | 1     | 1      | 4     | 1      |
+| S_AXIS_B  | out       | both          | 32    | 4     | 1     | 1      | 4     | 1      |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+----------+
+| Interface | Type         | Ports    |
++-----------+--------------+----------+
+| ap_clk    | clock        | ap_clk   |
+| ap_rst_n  | reset        | ap_rst_n |
+| ap_ctrl   | ap_ctrl_none |          |
++-----------+--------------+----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+------------------------------------------------------------------------------+
+| Argument | Direction | Datatype                                                                     |
++----------+-----------+------------------------------------------------------------------------------+
+| S_AXIS_A | out       | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
+| S_AXIS_B | out       | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
+| M_AXIS   | out       | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
++----------+-----------+------------------------------------------------------------------------------+
+
+* SW-to-HW Mapping
++----------+--------------+-----------+
+| Argument | HW Interface | HW Type   |
++----------+--------------+-----------+
+| S_AXIS_A | S_AXIS_A     | interface |
+| S_AXIS_B | S_AXIS_B     | interface |
+| M_AXIS   | M_AXIS       | interface |
++----------+--------------+-----------+
+
+
+================================================================
+== Bind Op Report
+================================================================
+  No bind op info in design
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+-----------------------------------------------------+--------------------------------+
+| Type      | Options                                             | Location                       |
++-----------+-----------------------------------------------------+--------------------------------+
+| INTERFACE | mode=ap_ctrl_none port=return                       | in frame_demux (Cx_Mul.cpp:18) |
+| INTERFACE | mode=axis register_mode=both port=S_AXIS_A register | in frame_demux (Cx_Mul.cpp:19) |
+| INTERFACE | mode=axis register_mode=both port=S_AXIS_B register | in frame_demux (Cx_Mul.cpp:20) |
+| INTERFACE | mode=axis register_mode=both port=M_AXIS register   | in frame_demux (Cx_Mul.cpp:21) |
+| PIPELINE  | style=flp ii=1                                      | in frame_demux (Cx_Mul.cpp:22) |
++-----------+-----------------------------------------------------+--------------------------------+
+
+

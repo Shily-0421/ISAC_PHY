@@ -1,0 +1,141 @@
+
+
+================================================================
+== Vitis HLS Report for 'Frame_Demux'
+================================================================
+* Date:           Wed Jan 14 23:07:58 2026
+
+* Version:        2025.2 (Build 6295257 on Nov 14 2025)
+* Project:        Cx_Mul
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu47dr-ffve1156-2-i
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  2.04 ns|  0.497 ns|     0.55 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+----------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline |
+    |   min   |   max   |    min   |    max   | min | max |   Type   |
+    +---------+---------+----------+----------+-----+-----+----------+
+    |        1|        1|  2.035 ns|  2.035 ns|    1|    1|  yes(flp)|
+    +---------+---------+----------+----------+-----+-----+----------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|       4|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|     -|       -|       -|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|      41|    -|
+|Register         |        -|     -|       3|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|     0|       3|      45|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     0|      ~0|      ~0|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |ap_block_state1_pp0_stage0_iter0  |        or|   0|  0|   2|           1|           1|
+    |ap_block_state2_pp0_stage0_iter1  |        or|   0|  0|   2|           1|           1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |Total                             |          |   0|  0|   4|           2|           2|
+    +----------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------+----+-----------+-----+-----------+
+    |         Name         | LUT| Input Size| Bits| Total Bits|
+    +----------------------+----+-----------+-----+-----------+
+    |M_AXIS_TDATA_blk_n    |   9|          2|    1|          2|
+    |S_AXIS_A_TDATA_blk_n  |   9|          2|    1|          2|
+    |S_AXIS_B_TDATA_blk_n  |   9|          2|    1|          2|
+    |ap_NS_iter1_fsm       |  14|          3|    2|          6|
+    +----------------------+----+-----------+-----+-----------+
+    |Total                 |  41|          9|    5|         12|
+    +----------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-----------------+---+----+-----+-----------+
+    |       Name      | FF| LUT| Bits| Const Bits|
+    +-----------------+---+----+-----+-----------+
+    |ap_CS_iter0_fsm  |  1|   0|    1|          0|
+    |ap_CS_iter1_fsm  |  2|   0|    2|          0|
+    +-----------------+---+----+-----+-----------+
+    |Total            |  3|   0|    3|          0|
+    +-----------------+---+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------+-----+-----+--------------+-------------------+--------------+
+|    RTL Ports    | Dir | Bits|   Protocol   |   Source Object   |    C Type    |
++-----------------+-----+-----+--------------+-------------------+--------------+
+|ap_clk           |   in|    1|  ap_ctrl_none|        Frame_Demux|  return value|
+|ap_rst_n         |   in|    1|  ap_ctrl_none|        Frame_Demux|  return value|
+|S_AXIS_A_TDATA   |  out|   32|          axis|  S_AXIS_A_V_data_V|       pointer|
+|S_AXIS_A_TVALID  |  out|    1|          axis|  S_AXIS_A_V_last_V|       pointer|
+|S_AXIS_A_TREADY  |   in|    1|          axis|  S_AXIS_A_V_last_V|       pointer|
+|S_AXIS_A_TLAST   |  out|    1|          axis|  S_AXIS_A_V_last_V|       pointer|
+|S_AXIS_A_TKEEP   |  out|    4|          axis|  S_AXIS_A_V_keep_V|       pointer|
+|S_AXIS_A_TSTRB   |  out|    4|          axis|  S_AXIS_A_V_strb_V|       pointer|
+|S_AXIS_B_TDATA   |  out|   32|          axis|  S_AXIS_B_V_data_V|       pointer|
+|S_AXIS_B_TVALID  |  out|    1|          axis|  S_AXIS_B_V_last_V|       pointer|
+|S_AXIS_B_TREADY  |   in|    1|          axis|  S_AXIS_B_V_last_V|       pointer|
+|S_AXIS_B_TLAST   |  out|    1|          axis|  S_AXIS_B_V_last_V|       pointer|
+|S_AXIS_B_TKEEP   |  out|    4|          axis|  S_AXIS_B_V_keep_V|       pointer|
+|S_AXIS_B_TSTRB   |  out|    4|          axis|  S_AXIS_B_V_strb_V|       pointer|
+|M_AXIS_TDATA     |  out|   32|          axis|    M_AXIS_V_data_V|       pointer|
+|M_AXIS_TVALID    |  out|    1|          axis|    M_AXIS_V_last_V|       pointer|
+|M_AXIS_TREADY    |   in|    1|          axis|    M_AXIS_V_last_V|       pointer|
+|M_AXIS_TLAST     |  out|    1|          axis|    M_AXIS_V_last_V|       pointer|
+|M_AXIS_TKEEP     |  out|    4|          axis|    M_AXIS_V_keep_V|       pointer|
+|M_AXIS_TSTRB     |  out|    4|          axis|    M_AXIS_V_strb_V|       pointer|
++-----------------+-----+-----+--------------+-------------------+--------------+
+

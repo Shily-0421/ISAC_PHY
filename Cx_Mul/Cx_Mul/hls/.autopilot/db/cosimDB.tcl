@@ -1,0 +1,48 @@
+
+
+set RtlHierarchyInfo {[
+	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "", "Child" : ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"],
+		"CDFG" : "Frame_Demux",
+		"Protocol" : "ap_ctrl_none",
+		"ControlExist" : "0", "ap_start" : "0", "ap_ready" : "0", "ap_done" : "0", "ap_continue" : "0", "ap_idle" : "0", "real_start" : "0",
+		"Pipeline" : "Unaligned", "UnalignedPipeline" : "1", "RewindPipeline" : "0", "ProcessNetwork" : "0",
+		"II" : "1",
+		"VariableLatency" : "0", "ExactLatency" : "1", "EstimateLatencyMin" : "1", "EstimateLatencyMax" : "1",
+		"Combinational" : "0",
+		"Datapath" : "0",
+		"ClockEnable" : "0",
+		"HasSubDataflow" : "0",
+		"InDataflowNetwork" : "0",
+		"HasNonBlockingOperation" : "0",
+		"IsBlackBox" : "0",
+		"Port" : [
+			{"Name" : "S_AXIS_A_V_data_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "S_AXIS_A",
+				"BlockSignal" : [
+					{"Name" : "S_AXIS_A_TDATA_blk_n", "Type" : "RtlSignal"}]},
+			{"Name" : "S_AXIS_A_V_keep_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "S_AXIS_A"},
+			{"Name" : "S_AXIS_A_V_strb_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "S_AXIS_A"},
+			{"Name" : "S_AXIS_A_V_last_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "S_AXIS_A"},
+			{"Name" : "S_AXIS_B_V_data_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "S_AXIS_B",
+				"BlockSignal" : [
+					{"Name" : "S_AXIS_B_TDATA_blk_n", "Type" : "RtlSignal"}]},
+			{"Name" : "S_AXIS_B_V_keep_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "S_AXIS_B"},
+			{"Name" : "S_AXIS_B_V_strb_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "S_AXIS_B"},
+			{"Name" : "S_AXIS_B_V_last_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "S_AXIS_B"},
+			{"Name" : "M_AXIS_V_data_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS",
+				"BlockSignal" : [
+					{"Name" : "M_AXIS_TDATA_blk_n", "Type" : "RtlSignal"}]},
+			{"Name" : "M_AXIS_V_keep_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS"},
+			{"Name" : "M_AXIS_V_strb_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS"},
+			{"Name" : "M_AXIS_V_last_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS"}]},
+	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_S_AXIS_A_V_data_V_U", "Parent" : "0"},
+	{"ID" : "2", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_S_AXIS_A_V_keep_V_U", "Parent" : "0"},
+	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_S_AXIS_A_V_strb_V_U", "Parent" : "0"},
+	{"ID" : "4", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_S_AXIS_A_V_last_V_U", "Parent" : "0"},
+	{"ID" : "5", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_S_AXIS_B_V_data_V_U", "Parent" : "0"},
+	{"ID" : "6", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_S_AXIS_B_V_keep_V_U", "Parent" : "0"},
+	{"ID" : "7", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_S_AXIS_B_V_strb_V_U", "Parent" : "0"},
+	{"ID" : "8", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_S_AXIS_B_V_last_V_U", "Parent" : "0"},
+	{"ID" : "9", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_M_AXIS_V_data_V_U", "Parent" : "0"},
+	{"ID" : "10", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_M_AXIS_V_keep_V_U", "Parent" : "0"},
+	{"ID" : "11", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_M_AXIS_V_strb_V_U", "Parent" : "0"},
+	{"ID" : "12", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_M_AXIS_V_last_V_U", "Parent" : "0"}]}

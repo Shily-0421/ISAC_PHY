@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"Pilot_Extraction": {
+			"proto_instances": {
+			}
+		}
+	}
+}

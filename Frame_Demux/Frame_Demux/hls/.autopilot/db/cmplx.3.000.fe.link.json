@@ -1,0 +1,20 @@
+{
+  "0": {
+    "basicblocks": 14,
+    "calls": "",
+    "control_depth": 3,
+    "def_use_depth": 2,
+    "file": "Frame_Demux.cpp",
+    "fileloc": 13,
+    "instructions": 63,
+    "loads": {
+      "G": 7
+    },
+    "memory_accesses": 23,
+    "name": "Frame_Demux",
+    "stores": {
+      "G": 12
+    },
+    "total_instructions": 431
+  }
+}

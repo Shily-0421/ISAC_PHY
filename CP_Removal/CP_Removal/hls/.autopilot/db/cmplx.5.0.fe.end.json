@@ -1,0 +1,20 @@
+{
+    "0": {
+        "name": "CP_Removal",
+        "file": "CP_Removal.cpp",
+        "fileloc": "13",
+        "instructions": "36",
+        "total_instructions": "36",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "8",
+        "control_depth": "1",
+        "def_use_depth": "3",
+        "loads": {
+            "G": "3"
+        },
+        "stores": {
+            "G": "3"
+        }
+    }
+}

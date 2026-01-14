@@ -1,0 +1,27 @@
+[
+  {
+    "directory": "C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator",
+    "arguments": [
+      "C:\\Xilinx\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=Channel_Interpolator",
+      "-c",
+      "C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator\\Channel_Interpolator.cpp"
+    ],
+    "file": "C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator\\Channel_Interpolator.cpp"
+  },
+  {
+    "directory": "C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator",
+    "arguments": [
+      "C:\\Xilinx\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\Xilinx\\2025.2\\Vitis\\include",
+      "-c",
+      "C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator\\tb.cpp"
+    ],
+    "file": "C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator\\tb.cpp"
+  }
+]

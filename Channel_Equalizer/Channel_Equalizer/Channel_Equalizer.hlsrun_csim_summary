@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Channel_Equalizer\\Channel_Equalizer\\Channel_Equalizer.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "01/11/26 23:34:19",
+ "timestampMillis": "1768145659666",
+ "buildStep": {
+  "cmdId": "06a25b02-053e-408a-935d-ea046a150bf9",
+  "name": "vitis-run",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Channel_Equalizer\\Channel_Equalizer\\logs\\Channel_Equalizer.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Equalizer\\hls_config.cfg --work_dir Channel_Equalizer ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Equalizer\\hls_config.cfg",
+   "--work_dir",
+   "Channel_Equalizer"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Equalizer"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/11/26 23:34:19",
+ "timestampMillis": "1768145659666",
+ "status": {
+  "cmdId": "06a25b02-053e-408a-935d-ea046a150bf9",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "01/11/26 23:34:21",
+ "timestampMillis": "1768145661556",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "Channel_Equalizer",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Channel_Equalizer\\Channel_Equalizer.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "01/11/26 23:34:21",
+ "timestampMillis": "1768145661557",
+ "buildStep": {
+  "cmdId": "185a1e20-ca94-4a0b-aa84-c97aaf4ead75",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Channel_Equalizer\\Channel_Equalizer\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Equalizer"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/11/26 23:34:21",
+ "timestampMillis": "1768145661557",
+ "status": {
+  "cmdId": "185a1e20-ca94-4a0b-aa84-c97aaf4ead75",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/11/26 23:34:26",
+ "timestampMillis": "1768145666558",
+ "status": {
+  "cmdId": "185a1e20-ca94-4a0b-aa84-c97aaf4ead75",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/11/26 23:34:26",
+ "timestampMillis": "1768145666622",
+ "status": {
+  "cmdId": "06a25b02-053e-408a-935d-ea046a150bf9",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/11/26 23:34:26",
+ "timestampMillis": "1768145666622",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/11/26 23:34:26",
+ "timestampMillis": "1768145666622",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

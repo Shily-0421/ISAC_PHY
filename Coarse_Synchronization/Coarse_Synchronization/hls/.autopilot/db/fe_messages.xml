@@ -1,0 +1,224 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h:149:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="get_data" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h:154:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="set_data" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h:255:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="keep_all" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h:372:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="empty" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h:380:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="full" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h:389:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="read" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h:400:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="read" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h:412:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="write" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h:423:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="read_nb" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h:440:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="write_nb" ARG_PragmaIsValid="1" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="directive:1:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=Coarse_Synchronization" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:15:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=ap_ctrl_none port=return" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:16:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=axis register_mode=both port=S_AXIS register" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:17:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode=axis register_mode=both port=M_AXIS register" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:18:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaOptions="style=flp II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:38:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:44:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:58:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:94:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:108:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:122:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:136:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:150:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:164:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:178:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-6999" msg_severity="WARNING" msg_loc="Coarse_Synchronization.cpp:192:1" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="hls" ARG_PragmaFunction="Coarse_Synchronization" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:191:24" msg_body="Loop 'VITIS_LOOP_191_11' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_191_11"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:177:24" msg_body="Loop 'VITIS_LOOP_177_10' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_177_10"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:163:23" msg_body="Loop 'VITIS_LOOP_163_9' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_163_9"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:149:23" msg_body="Loop 'VITIS_LOOP_149_8' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_149_8"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:135:23" msg_body="Loop 'VITIS_LOOP_135_7' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_135_7"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:121:23" msg_body="Loop 'VITIS_LOOP_121_6' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_121_6"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:107:23" msg_body="Loop 'VITIS_LOOP_107_5' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_107_5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:93:22" msg_body="Loop 'VITIS_LOOP_93_4' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_93_4"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:57:22" msg_body="Loop 'VITIS_LOOP_57_3' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_57_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:43:22" msg_body="Loop 'VITIS_LOOP_43_2' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_43_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:37:22" msg_body="Loop 'VITIS_LOOP_37_1' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_37_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Unrolling loop 'VITIS_LOOP_191_11' (Coarse_Synchronization.cpp:191:24) in function 'Coarse_Synchronization' completely with a factor of 2">
+        <args Factor="2" LoopLoc="Coarse_Synchronization.cpp:191:24" LoopName="VITIS_LOOP_191_11"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Unrolling loop 'VITIS_LOOP_177_10' (Coarse_Synchronization.cpp:177:24) in function 'Coarse_Synchronization' completely with a factor of 4">
+        <args Factor="4" LoopLoc="Coarse_Synchronization.cpp:177:24" LoopName="VITIS_LOOP_177_10"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Unrolling loop 'VITIS_LOOP_163_9' (Coarse_Synchronization.cpp:163:23) in function 'Coarse_Synchronization' completely with a factor of 8">
+        <args Factor="8" LoopLoc="Coarse_Synchronization.cpp:163:23" LoopName="VITIS_LOOP_163_9"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Unrolling loop 'VITIS_LOOP_149_8' (Coarse_Synchronization.cpp:149:23) in function 'Coarse_Synchronization' completely with a factor of 16">
+        <args Factor="16" LoopLoc="Coarse_Synchronization.cpp:149:23" LoopName="VITIS_LOOP_149_8"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Unrolling loop 'VITIS_LOOP_135_7' (Coarse_Synchronization.cpp:135:23) in function 'Coarse_Synchronization' completely with a factor of 32">
+        <args Factor="32" LoopLoc="Coarse_Synchronization.cpp:135:23" LoopName="VITIS_LOOP_135_7"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Unrolling loop 'VITIS_LOOP_121_6' (Coarse_Synchronization.cpp:121:23) in function 'Coarse_Synchronization' completely with a factor of 64">
+        <args Factor="64" LoopLoc="Coarse_Synchronization.cpp:121:23" LoopName="VITIS_LOOP_121_6"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Unrolling loop 'VITIS_LOOP_107_5' (Coarse_Synchronization.cpp:107:23) in function 'Coarse_Synchronization' completely with a factor of 128">
+        <args Factor="128" LoopLoc="Coarse_Synchronization.cpp:107:23" LoopName="VITIS_LOOP_107_5"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Unrolling loop 'VITIS_LOOP_93_4' (Coarse_Synchronization.cpp:93:22) in function 'Coarse_Synchronization' completely with a factor of 256">
+        <args Factor="256" LoopLoc="Coarse_Synchronization.cpp:93:22" LoopName="VITIS_LOOP_93_4"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Unrolling loop 'VITIS_LOOP_57_3' (Coarse_Synchronization.cpp:57:22) in function 'Coarse_Synchronization' completely with a factor of 512">
+        <args Factor="512" LoopLoc="Coarse_Synchronization.cpp:57:22" LoopName="VITIS_LOOP_57_3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Unrolling loop 'VITIS_LOOP_43_2' (Coarse_Synchronization.cpp:43:22) in function 'Coarse_Synchronization' completely with a factor of 511">
+        <args Factor="511" LoopLoc="Coarse_Synchronization.cpp:43:22" LoopName="VITIS_LOOP_43_2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Unrolling loop 'VITIS_LOOP_37_1' (Coarse_Synchronization.cpp:37:22) in function 'Coarse_Synchronization' completely with a factor of 511">
+        <args Factor="511" LoopLoc="Coarse_Synchronization.cpp:37:22" LoopName="VITIS_LOOP_37_1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Inlining function 'hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;::axis()' into 'Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)'">
+        <args Callee="hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;::axis()" Callee-DebugLoc="File {C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h} Line 217 Column 0" Caller="Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)" Caller-DebugLoc="File Coarse_Synchronization.cpp Line 14 Column 0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INLINE" msg_id="214-178" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:14:0" msg_body="Inlining function 'hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;::axis()' into 'Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)'">
+        <args Callee="hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;::axis()" Callee-DebugLoc="File {C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h} Line 217 Column 0" Caller="Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)" Caller-DebugLoc="File Coarse_Synchronization.cpp Line 14 Column 0"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:28:0" msg_body="array_partition dim=1 type=complete  variable=Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)::in_imag_sign 1 Coarse_Synchronization Coarse_Synchronization.cpp:28:0 Coarse_Synchronization.cpp:18:1Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)::in_imag_sign">
+        <args PragmaFunction="Coarse_Synchronization" PragmaIsAuto="1" PragmaOptions="dim=1 type=complete  variable=Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)::in_imag_sign" PragmaSrcLoc="Coarse_Synchronization.cpp:18:1" PragmaSrcLoc-DebugLoc="File Coarse_Synchronization.cpp Line 18 Column 1" PragmaType="array_partition" VarLoc="Coarse_Synchronization.cpp:28:0" VarName="Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)::in_imag_sign"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:18:1" msg_body="Inferring pragma 'array_partition type=complete dim=1' for array 'Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)::in_imag_sign' due to pipeline pragma">
+        <args Dim="1" Mode="complete" Name="Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)::in_imag_sign" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:27:0" msg_body="array_partition dim=1 type=complete  variable=Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)::in_real_sign 1 Coarse_Synchronization Coarse_Synchronization.cpp:27:0 Coarse_Synchronization.cpp:18:1Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)::in_real_sign">
+        <args PragmaFunction="Coarse_Synchronization" PragmaIsAuto="1" PragmaOptions="dim=1 type=complete  variable=Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)::in_real_sign" PragmaSrcLoc="Coarse_Synchronization.cpp:18:1" PragmaSrcLoc-DebugLoc="File Coarse_Synchronization.cpp Line 18 Column 1" PragmaType="array_partition" VarLoc="Coarse_Synchronization.cpp:27:0" VarName="Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)::in_real_sign"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:18:1" msg_body="Inferring pragma 'array_partition type=complete dim=1' for array 'Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)::in_real_sign' due to pipeline pragma">
+        <args Dim="1" Mode="complete" Name="Coarse_Synchronization(hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 1ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)::in_real_sign" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:49:38" msg_body="array_partition dim=1 type=complete  variable=add_tree_0_imag 1 Coarse_Synchronization Coarse_Synchronization.cpp:49:38 Coarse_Synchronization.cpp:18:1add_tree_0_imag">
+        <args PragmaFunction="Coarse_Synchronization" PragmaIsAuto="1" PragmaOptions="dim=1 type=complete  variable=add_tree_0_imag" PragmaSrcLoc="Coarse_Synchronization.cpp:18:1" PragmaSrcLoc-DebugLoc="File Coarse_Synchronization.cpp Line 18 Column 1" PragmaType="array_partition" VarLoc="Coarse_Synchronization.cpp:49:38" VarName="add_tree_0_imag"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:18:1" msg_body="Inferring pragma 'array_partition type=complete dim=1' for array 'add_tree_0_imag' due to pipeline pragma">
+        <args Dim="1" Mode="complete" Name="add_tree_0_imag" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:49:16" msg_body="array_partition dim=1 type=complete  variable=add_tree_0_real 1 Coarse_Synchronization Coarse_Synchronization.cpp:49:16 Coarse_Synchronization.cpp:18:1add_tree_0_real">
+        <args PragmaFunction="Coarse_Synchronization" PragmaIsAuto="1" PragmaOptions="dim=1 type=complete  variable=add_tree_0_real" PragmaSrcLoc="Coarse_Synchronization.cpp:18:1" PragmaSrcLoc-DebugLoc="File Coarse_Synchronization.cpp Line 18 Column 1" PragmaType="array_partition" VarLoc="Coarse_Synchronization.cpp:49:16" VarName="add_tree_0_real"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:18:1" msg_body="Inferring pragma 'array_partition type=complete dim=1' for array 'add_tree_0_real' due to pipeline pragma">
+        <args Dim="1" Mode="complete" Name="add_tree_0_real" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:83:37" msg_body="array_partition dim=1 type=complete  variable=add_tree_1_imag 1 Coarse_Synchronization Coarse_Synchronization.cpp:83:37 Coarse_Synchronization.cpp:18:1add_tree_1_imag">
+        <args PragmaFunction="Coarse_Synchronization" PragmaIsAuto="1" PragmaOptions="dim=1 type=complete  variable=add_tree_1_imag" PragmaSrcLoc="Coarse_Synchronization.cpp:18:1" PragmaSrcLoc-DebugLoc="File Coarse_Synchronization.cpp Line 18 Column 1" PragmaType="array_partition" VarLoc="Coarse_Synchronization.cpp:83:37" VarName="add_tree_1_imag"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:18:1" msg_body="Inferring pragma 'array_partition type=complete dim=1' for array 'add_tree_1_imag' due to pipeline pragma">
+        <args Dim="1" Mode="complete" Name="add_tree_1_imag" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:83:13" msg_body="array_partition dim=1 type=complete  variable=add_tree_1_real 1 Coarse_Synchronization Coarse_Synchronization.cpp:83:13 Coarse_Synchronization.cpp:18:1add_tree_1_real">
+        <args PragmaFunction="Coarse_Synchronization" PragmaIsAuto="1" PragmaOptions="dim=1 type=complete  variable=add_tree_1_real" PragmaSrcLoc="Coarse_Synchronization.cpp:18:1" PragmaSrcLoc-DebugLoc="File Coarse_Synchronization.cpp Line 18 Column 1" PragmaType="array_partition" VarLoc="Coarse_Synchronization.cpp:83:13" VarName="add_tree_1_real"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:18:1" msg_body="Inferring pragma 'array_partition type=complete dim=1' for array 'add_tree_1_real' due to pipeline pragma">
+        <args Dim="1" Mode="complete" Name="add_tree_1_real" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:84:37" msg_body="array_partition dim=1 type=complete  variable=add_tree_2_imag 1 Coarse_Synchronization Coarse_Synchronization.cpp:84:37 Coarse_Synchronization.cpp:18:1add_tree_2_imag">
+        <args PragmaFunction="Coarse_Synchronization" PragmaIsAuto="1" PragmaOptions="dim=1 type=complete  variable=add_tree_2_imag" PragmaSrcLoc="Coarse_Synchronization.cpp:18:1" PragmaSrcLoc-DebugLoc="File Coarse_Synchronization.cpp Line 18 Column 1" PragmaType="array_partition" VarLoc="Coarse_Synchronization.cpp:84:37" VarName="add_tree_2_imag"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:18:1" msg_body="Inferring pragma 'array_partition type=complete dim=1' for array 'add_tree_2_imag' due to pipeline pragma">
+        <args Dim="1" Mode="complete" Name="add_tree_2_imag" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:84:13" msg_body="array_partition dim=1 type=complete  variable=add_tree_2_real 1 Coarse_Synchronization Coarse_Synchronization.cpp:84:13 Coarse_Synchronization.cpp:18:1add_tree_2_real">
+        <args PragmaFunction="Coarse_Synchronization" PragmaIsAuto="1" PragmaOptions="dim=1 type=complete  variable=add_tree_2_real" PragmaSrcLoc="Coarse_Synchronization.cpp:18:1" PragmaSrcLoc-DebugLoc="File Coarse_Synchronization.cpp Line 18 Column 1" PragmaType="array_partition" VarLoc="Coarse_Synchronization.cpp:84:13" VarName="add_tree_2_real"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:18:1" msg_body="Inferring pragma 'array_partition type=complete dim=1' for array 'add_tree_2_real' due to pipeline pragma">
+        <args Dim="1" Mode="complete" Name="add_tree_2_real" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:27:0" msg_body="Applying array_partition to '_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEEE12in_real_sign': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEEE12in_real_sign"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:28:0" msg_body="Applying array_partition to '_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEEE12in_imag_sign': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEEE12in_imag_sign"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:49:16" msg_body="Applying array_partition to 'add_tree_0_real': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="add_tree_0_real"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:49:38" msg_body="Applying array_partition to 'add_tree_0_imag': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="add_tree_0_imag"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:83:13" msg_body="Applying array_partition to 'add_tree_1_real': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="add_tree_1_real"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:83:37" msg_body="Applying array_partition to 'add_tree_1_imag': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="add_tree_1_imag"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:84:13" msg_body="Applying array_partition to 'add_tree_2_real': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="add_tree_2_real"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="Coarse_Synchronization.cpp:84:37" msg_body="Applying array_partition to 'add_tree_2_imag': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="add_tree_2_imag"/>
+    </msg>
+</xilinx:hls_fe_msgs>

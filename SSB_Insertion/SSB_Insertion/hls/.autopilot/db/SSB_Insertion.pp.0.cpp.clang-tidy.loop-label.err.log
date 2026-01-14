@@ -1,0 +1,5 @@
+1 error generated.
+Error while processing C:\Project\2025_ISAC\HLS_Repository\SSB_Insertion\SSB_Insertion\hls\.autopilot\db\SSB_Insertion.pp.0.cpp.
+clang-tidy applied 4 of 4 suggested fixes.
+Suppressed 338 warnings (338 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.

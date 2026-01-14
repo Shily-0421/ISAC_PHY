@@ -1,0 +1,21 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 8,
+    "file": "Symbol_Mapping.cpp",
+    "fileloc": 28,
+    "instructions": 80,
+    "loads": {
+      "G": 8,
+      "L": 1
+    },
+    "memory_accesses": 15,
+    "name": "Symbol_Mapping",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 87
+  }
+}

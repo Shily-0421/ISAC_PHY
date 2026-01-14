@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xd:acceleratorMap xmlns:xd="http://www.xilinx.com/xidane" xd:functionName="ReCP" xd:componentRef="ReCP" xd:initiationInterval="x" xd:clockPeriod="2.5" xd:sequential="true" xd:hostMachine="64" xd:reset="control">
+  <xd:arg xd:name="S_AXI" xd:originalName="S_AXI" xd:direction="in" xd:interfaceRef="S_AXI" xd:busTypeRef="axis" xd:dataWidth="128"/>
+  <xd:arg xd:name="M_AXI" xd:originalName="M_AXI" xd:direction="out" xd:interfaceRef="M_AXI" xd:busTypeRef="axis" xd:dataWidth="128"/>
+  <xd:latencyEstimates xd:best-case="7" xd:worst-case="1224358" xd:average-case="612182"/>
+  <xd:resourceEstimates xd:LUT="791" xd:FF="281" xd:BRAM="0" xd:DSP="0"/>
+</xd:acceleratorMap>

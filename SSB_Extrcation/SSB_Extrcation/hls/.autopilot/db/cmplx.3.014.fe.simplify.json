@@ -1,0 +1,22 @@
+{
+  "0": {
+    "basicblocks": 6,
+    "calls": "",
+    "control_depth": 1,
+    "def_use_depth": 5,
+    "file": "SSB_Extrcation.cpp",
+    "fileloc": 15,
+    "instructions": 138,
+    "loads": {
+      "G": 3,
+      "L": 5
+    },
+    "memory_accesses": 22,
+    "name": "SSB_Extrcation",
+    "stores": {
+      "G": 6,
+      "L": 4
+    },
+    "total_instructions": 159
+  }
+}

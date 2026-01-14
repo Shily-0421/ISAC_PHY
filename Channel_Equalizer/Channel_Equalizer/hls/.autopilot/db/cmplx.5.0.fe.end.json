@@ -1,0 +1,17 @@
+{
+    "0": {
+        "name": "Channel_Equalizer",
+        "file": "Channel_Equalizer.cpp",
+        "fileloc": "13",
+        "instructions": "342",
+        "total_instructions": "342",
+        "calls": "",
+        "basicblocks": "1",
+        "memory_accesses": "4",
+        "control_depth": "0",
+        "def_use_depth": "77",
+        "loads": {
+            "G": "1"
+        }
+    }
+}

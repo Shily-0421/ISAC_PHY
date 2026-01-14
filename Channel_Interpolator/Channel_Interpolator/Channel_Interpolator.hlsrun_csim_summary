@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator\\Channel_Interpolator\\Channel_Interpolator.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "01/11/26 20:42:51",
+ "timestampMillis": "1768135371305",
+ "buildStep": {
+  "cmdId": "fd722d19-5587-4144-bf1e-2dc77e6aff15",
+  "name": "vitis-run",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator\\Channel_Interpolator\\logs\\Channel_Interpolator.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator\\hls_config.cfg --work_dir Channel_Interpolator ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator\\hls_config.cfg",
+   "--work_dir",
+   "Channel_Interpolator"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/11/26 20:42:51",
+ "timestampMillis": "1768135371306",
+ "status": {
+  "cmdId": "fd722d19-5587-4144-bf1e-2dc77e6aff15",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "01/11/26 20:42:53",
+ "timestampMillis": "1768135373542",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "Channel_Interpolator",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator\\Channel_Interpolator.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "01/11/26 20:42:53",
+ "timestampMillis": "1768135373543",
+ "buildStep": {
+  "cmdId": "b30d3b65-dfbc-402c-a039-876a5de997af",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator\\Channel_Interpolator\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Channel_Interpolator"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/11/26 20:42:53",
+ "timestampMillis": "1768135373544",
+ "status": {
+  "cmdId": "b30d3b65-dfbc-402c-a039-876a5de997af",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/11/26 20:42:58",
+ "timestampMillis": "1768135378055",
+ "status": {
+  "cmdId": "b30d3b65-dfbc-402c-a039-876a5de997af",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/11/26 20:42:58",
+ "timestampMillis": "1768135378133",
+ "status": {
+  "cmdId": "fd722d19-5587-4144-bf1e-2dc77e6aff15",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/11/26 20:42:58",
+ "timestampMillis": "1768135378134",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/11/26 20:42:58",
+ "timestampMillis": "1768135378134",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

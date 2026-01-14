@@ -1,0 +1,200 @@
+
+
+================================================================
+== Vitis HLS Report for 'Pilot_Extraction'
+================================================================
+* Date:           Thu Jan  8 23:50:42 2026
+
+* Version:        2025.2 (Build 6295257 on Nov 14 2025)
+* Project:        Pilot_Extrcation
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu47dr-ffve1156-2-i
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  2.04 ns|  1.804 ns|     0.55 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+----------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline |
+    |   min   |   max   |    min   |    max   | min | max |   Type   |
+    +---------+---------+----------+----------+-----+-----+----------+
+    |        2|        2|  4.070 ns|  4.070 ns|    1|    1|  yes(flp)|
+    +---------+---------+----------+----------+-----+-----+----------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 1
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 1
+HasVarLatency: 0
+IsPipeline: 1
+IsRtlPipelined: 1
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 3
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 3
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 3, States = { 1 2 3 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 1.80>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%specpipeline_ln21 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 2, i32 0, i32 0, i32 4294967295, void @empty_1" [Pilot_Extraction.cpp:21]   --->   Operation 4 'specpipeline' 'specpipeline_ln21' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%spectopmodule_ln14 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_4" [Pilot_Extraction.cpp:14]   --->   Operation 5 'spectopmodule' 'spectopmodule_ln14' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln14 = specinterface void @_ssdm_op_SpecInterface, i32 0, void @empty_5, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0" [Pilot_Extraction.cpp:14]   --->   Operation 6 'specinterface' 'specinterface_ln14' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %S_AXIS_V_data_V, i4 %S_AXIS_V_keep_V, i4 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V, void @empty, i32 1, i32 1, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0"   --->   Operation 7 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %S_AXIS_V_data_V"   --->   Operation 8 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i4 %S_AXIS_V_keep_V"   --->   Operation 9 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i4 %S_AXIS_V_strb_V"   --->   Operation 10 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %S_AXIS_V_last_V"   --->   Operation 11 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %M_AXIS_V_data_V, i4 %M_AXIS_V_keep_V, i4 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, void @empty, i32 1, i32 1, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0"   --->   Operation 12 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %M_AXIS_V_data_V"   --->   Operation 13 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i4 %M_AXIS_V_keep_V"   --->   Operation 14 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i4 %M_AXIS_V_strb_V"   --->   Operation 15 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %M_AXIS_V_last_V"   --->   Operation 16 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] ( I:0.49ns O:0.49ns )   --->   "%tmp = nbreadreq i1 @_ssdm_op_NbReadReq.axis.i32P0A.i4P0A.i4P0A.i1P0A, i32 %S_AXIS_V_data_V, i4 %S_AXIS_V_keep_V, i4 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V, i32 1" [Pilot_Extraction.cpp:31]   --->   Operation 17 'nbreadreq' 'tmp' <Predicate = true> <Delay = 0.49> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.65> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln31 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i32 %M_AXIS_V_data_V, i4 %M_AXIS_V_keep_V, i4 %M_AXIS_V_strb_V, i1 0, i1 %M_AXIS_V_last_V, i1 0, i1 0, void @empty_2" [Pilot_Extraction.cpp:31]   --->   Operation 18 'specaxissidechannel' 'specaxissidechannel_ln31' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln31 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i32 %S_AXIS_V_data_V, i4 %S_AXIS_V_keep_V, i4 %S_AXIS_V_strb_V, i1 0, i1 %S_AXIS_V_last_V, i1 0, i1 0, void @empty_3" [Pilot_Extraction.cpp:31]   --->   Operation 19 'specaxissidechannel' 'specaxissidechannel_ln31' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%br_ln31 = br i1 %tmp, void %if.end42, void %if.then" [Pilot_Extraction.cpp:31]   --->   Operation 20 'br' 'br_ln31' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%state_load = load i2 %state" [Pilot_Extraction.cpp:32]   --->   Operation 21 'load' 'state_load' <Predicate = (tmp)> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.54ns)   --->   "%switch_ln32 = switch i2 %state_load, void %sw.bb, i2 3, void %sw.bb31, i2 1, void %sw.bb4, i2 2, void %sw.bb21" [Pilot_Extraction.cpp:32]   --->   Operation 22 'switch' 'switch_ln32' <Predicate = (tmp)> <Delay = 0.54>
+ST_1 : Operation 23 [1/1] ( I:0.07ns O:0.07ns )   --->   "%empty_12 = read i41 @_ssdm_op_Read.axis.volatile.i32P0A.i4P0A.i4P0A.i1P0A, i32 %S_AXIS_V_data_V, i4 %S_AXIS_V_keep_V, i4 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V" [Pilot_Extraction.cpp:69]   --->   Operation 23 'read' 'empty_12' <Predicate = (tmp & state_load == 2)> <Delay = 0.07> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.65> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%cnt_s2_load = load i13 %cnt_s2" [Pilot_Extraction.cpp:70]   --->   Operation 24 'load' 'cnt_s2_load' <Predicate = (tmp & state_load == 2)> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.82ns)   --->   "%icmp_ln70 = icmp_ugt  i13 %cnt_s2_load, i13 4350" [Pilot_Extraction.cpp:70]   --->   Operation 25 'icmp' 'icmp_ln70' <Predicate = (tmp & state_load == 2)> <Delay = 0.82> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.82> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 26 [1/1] (0.82ns)   --->   "%add_ln75 = add i13 %cnt_s2_load, i13 1" [Pilot_Extraction.cpp:75]   --->   Operation 26 'add' 'add_ln75' <Predicate = (tmp & state_load == 2)> <Delay = 0.82> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.82> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 27 [1/1] (0.30ns)   --->   "%select_ln70 = select i1 %icmp_ln70, i13 0, i13 %add_ln75" [Pilot_Extraction.cpp:70]   --->   Operation 27 'select' 'select_ln70' <Predicate = (tmp & state_load == 2)> <Delay = 0.30> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.30> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 28 [1/1] (0.17ns)   --->   "%select_ln70_1 = select i1 %icmp_ln70, i2 1, i2 2" [Pilot_Extraction.cpp:70]   --->   Operation 28 'select' 'select_ln70_1' <Predicate = (tmp & state_load == 2)> <Delay = 0.17> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.17> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%store_ln70 = store i13 %select_ln70, i13 %cnt_s2" [Pilot_Extraction.cpp:70]   --->   Operation 29 'store' 'store_ln70' <Predicate = (tmp & state_load == 2)> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.52ns)   --->   "%store_ln70 = store i2 %select_ln70_1, i2 %state" [Pilot_Extraction.cpp:70]   --->   Operation 30 'store' 'store_ln70' <Predicate = (tmp & state_load == 2)> <Delay = 0.52>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%br_ln78 = br void %sw.epilog" [Pilot_Extraction.cpp:78]   --->   Operation 31 'br' 'br_ln78' <Predicate = (tmp & state_load == 2)> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] ( I:0.07ns O:0.07ns )   --->   "%empty_11 = read i41 @_ssdm_op_Read.axis.volatile.i32P0A.i4P0A.i4P0A.i1P0A, i32 %S_AXIS_V_data_V, i4 %S_AXIS_V_keep_V, i4 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V" [Pilot_Extraction.cpp:49]   --->   Operation 32 'read' 'empty_11' <Predicate = (tmp & state_load == 1)> <Delay = 0.07> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.65> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%p_s = extractvalue i41 %empty_11" [Pilot_Extraction.cpp:49]   --->   Operation 33 'extractvalue' 'p_s' <Predicate = (tmp & state_load == 1)> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%p_1 = extractvalue i41 %empty_11" [Pilot_Extraction.cpp:49]   --->   Operation 34 'extractvalue' 'p_1' <Predicate = (tmp & state_load == 1)> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%p_2 = extractvalue i41 %empty_11" [Pilot_Extraction.cpp:49]   --->   Operation 35 'extractvalue' 'p_2' <Predicate = (tmp & state_load == 1)> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%p_3 = extractvalue i41 %empty_11" [Pilot_Extraction.cpp:49]   --->   Operation 36 'extractvalue' 'p_3' <Predicate = (tmp & state_load == 1)> <Delay = 0.00>
+ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%cnt_s1_load = load i13 %cnt_s1" [Pilot_Extraction.cpp:50]   --->   Operation 37 'load' 'cnt_s1_load' <Predicate = (tmp & state_load == 1)> <Delay = 0.00>
+ST_1 : Operation 38 [1/1] (0.82ns)   --->   "%icmp_ln50 = icmp_ugt  i13 %cnt_s1_load, i13 4350" [Pilot_Extraction.cpp:50]   --->   Operation 38 'icmp' 'icmp_ln50' <Predicate = (tmp & state_load == 1)> <Delay = 0.82> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.82> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%br_ln50 = br i1 %icmp_ln50, void %if.else17, void %if.then8" [Pilot_Extraction.cpp:50]   --->   Operation 39 'br' 'br_ln50' <Predicate = (tmp & state_load == 1)> <Delay = 0.00>
+ST_1 : Operation 40 [1/1] (0.82ns)   --->   "%add_ln62 = add i13 %cnt_s1_load, i13 1" [Pilot_Extraction.cpp:62]   --->   Operation 40 'add' 'add_ln62' <Predicate = (tmp & state_load == 1 & !icmp_ln50)> <Delay = 0.82> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.82> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 41 [1/1] (0.42ns)   --->   "%store_ln62 = store i13 %add_ln62, i13 %cnt_s1" [Pilot_Extraction.cpp:62]   --->   Operation 41 'store' 'store_ln62' <Predicate = (tmp & state_load == 1 & !icmp_ln50)> <Delay = 0.42>
+ST_1 : Operation 42 [1/1] (0.42ns)   --->   "%br_ln0 = br void %if.end20"   --->   Operation 42 'br' 'br_ln0' <Predicate = (tmp & state_load == 1 & !icmp_ln50)> <Delay = 0.42>
+ST_1 : Operation 43 [1/1] (0.42ns)   --->   "%store_ln51 = store i13 0, i13 %cnt_s1" [Pilot_Extraction.cpp:51]   --->   Operation 43 'store' 'store_ln51' <Predicate = (tmp & state_load == 1 & icmp_ln50)> <Delay = 0.42>
+ST_1 : Operation 44 [1/1] (0.00ns)   --->   "%cnt_loop_load = load i3 %cnt_loop" [Pilot_Extraction.cpp:52]   --->   Operation 44 'load' 'cnt_loop_load' <Predicate = (tmp & state_load == 1 & icmp_ln50)> <Delay = 0.00>
+ST_1 : Operation 45 [1/1] (0.67ns)   --->   "%icmp_ln52 = icmp_eq  i3 %cnt_loop_load, i3 7" [Pilot_Extraction.cpp:52]   --->   Operation 45 'icmp' 'icmp_ln52' <Predicate = (tmp & state_load == 1 & icmp_ln50)> <Delay = 0.67> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 46 [1/1] (0.67ns)   --->   "%add_ln57 = add i3 %cnt_loop_load, i3 1" [Pilot_Extraction.cpp:57]   --->   Operation 46 'add' 'add_ln57' <Predicate = (tmp & state_load == 1 & icmp_ln50)> <Delay = 0.67> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 47 [1/1] (0.17ns)   --->   "%select_ln52 = select i1 %icmp_ln52, i2 3, i2 2" [Pilot_Extraction.cpp:52]   --->   Operation 47 'select' 'select_ln52' <Predicate = (tmp & state_load == 1 & icmp_ln50)> <Delay = 0.17> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.17> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 48 [1/1] (0.00ns)   --->   "%store_ln57 = store i3 %add_ln57, i3 %cnt_loop" [Pilot_Extraction.cpp:57]   --->   Operation 48 'store' 'store_ln57' <Predicate = (tmp & state_load == 1 & icmp_ln50)> <Delay = 0.00>
+ST_1 : Operation 49 [1/1] (0.42ns)   --->   "%br_ln60 = br void %if.end20" [Pilot_Extraction.cpp:60]   --->   Operation 49 'br' 'br_ln60' <Predicate = (tmp & state_load == 1 & icmp_ln50)> <Delay = 0.42>
+ST_1 : Operation 50 [1/1] (0.00ns)   --->   "%storemerge5 = phi i2 %select_ln52, void %if.then8, i2 1, void %if.else17" [Pilot_Extraction.cpp:52]   --->   Operation 50 'phi' 'storemerge5' <Predicate = (tmp & state_load == 1)> <Delay = 0.00>
+ST_1 : Operation 51 [1/1] (0.52ns)   --->   "%store_ln52 = store i2 %storemerge5, i2 %state" [Pilot_Extraction.cpp:52]   --->   Operation 51 'store' 'store_ln52' <Predicate = (tmp & state_load == 1)> <Delay = 0.52>
+ST_1 : Operation 52 [1/1] (0.00ns)   --->   "%br_ln65 = br void %sw.epilog" [Pilot_Extraction.cpp:65]   --->   Operation 52 'br' 'br_ln65' <Predicate = (tmp & state_load == 1)> <Delay = 0.00>
+ST_1 : Operation 53 [1/1] ( I:0.07ns O:0.07ns )   --->   "%empty_13 = read i41 @_ssdm_op_Read.axis.volatile.i32P0A.i4P0A.i4P0A.i1P0A, i32 %S_AXIS_V_data_V, i4 %S_AXIS_V_keep_V, i4 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V" [Pilot_Extraction.cpp:83]   --->   Operation 53 'read' 'empty_13' <Predicate = (tmp & state_load == 3)> <Delay = 0.07> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.65> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 54 [1/1] (0.00ns)   --->   "%cnt_s3_load = load i9 %cnt_s3" [Pilot_Extraction.cpp:84]   --->   Operation 54 'load' 'cnt_s3_load' <Predicate = (tmp & state_load == 3)> <Delay = 0.00>
+ST_1 : Operation 55 [1/1] (0.77ns)   --->   "%icmp_ln84 = icmp_ugt  i9 %cnt_s3_load, i9 349" [Pilot_Extraction.cpp:84]   --->   Operation 55 'icmp' 'icmp_ln84' <Predicate = (tmp & state_load == 3)> <Delay = 0.77> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.77> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 56 [1/1] (0.77ns)   --->   "%add_ln89 = add i9 %cnt_s3_load, i9 1" [Pilot_Extraction.cpp:89]   --->   Operation 56 'add' 'add_ln89' <Predicate = (tmp & state_load == 3)> <Delay = 0.77> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.77> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 57 [1/1] (0.39ns)   --->   "%select_ln84 = select i1 %icmp_ln84, i9 0, i9 %add_ln89" [Pilot_Extraction.cpp:84]   --->   Operation 57 'select' 'select_ln84' <Predicate = (tmp & state_load == 3)> <Delay = 0.39> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.39> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 58 [1/1] (0.00ns) (grouped into LUT with out node select_ln84_1_cast)   --->   "%xor_ln84 = xor i1 %icmp_ln84, i1 1" [Pilot_Extraction.cpp:84]   --->   Operation 58 'xor' 'xor_ln84' <Predicate = (tmp & state_load == 3)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 59 [1/1] (0.28ns) (out node of the LUT)   --->   "%select_ln84_1_cast = select i1 %xor_ln84, i2 3, i2 0" [Pilot_Extraction.cpp:84]   --->   Operation 59 'select' 'select_ln84_1_cast' <Predicate = (tmp & state_load == 3)> <Delay = 0.28> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.17> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 60 [1/1] (0.00ns)   --->   "%store_ln84 = store i9 %select_ln84, i9 %cnt_s3" [Pilot_Extraction.cpp:84]   --->   Operation 60 'store' 'store_ln84' <Predicate = (tmp & state_load == 3)> <Delay = 0.00>
+ST_1 : Operation 61 [1/1] (0.52ns)   --->   "%store_ln84 = store i2 %select_ln84_1_cast, i2 %state" [Pilot_Extraction.cpp:84]   --->   Operation 61 'store' 'store_ln84' <Predicate = (tmp & state_load == 3)> <Delay = 0.52>
+ST_1 : Operation 62 [1/1] (0.00ns)   --->   "%br_ln92 = br void %sw.epilog" [Pilot_Extraction.cpp:92]   --->   Operation 62 'br' 'br_ln92' <Predicate = (tmp & state_load == 3)> <Delay = 0.00>
+ST_1 : Operation 63 [1/1] ( I:0.07ns O:0.07ns )   --->   "%empty = read i41 @_ssdm_op_Read.axis.volatile.i32P0A.i4P0A.i4P0A.i1P0A, i32 %S_AXIS_V_data_V, i4 %S_AXIS_V_keep_V, i4 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V" [Pilot_Extraction.cpp:35]   --->   Operation 63 'read' 'empty' <Predicate = (tmp & state_load == 0)> <Delay = 0.07> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.65> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 64 [1/1] (0.00ns)   --->   "%cnt_s0_load = load i13 %cnt_s0" [Pilot_Extraction.cpp:36]   --->   Operation 64 'load' 'cnt_s0_load' <Predicate = (tmp & state_load == 0)> <Delay = 0.00>
+ST_1 : Operation 65 [1/1] (0.82ns)   --->   "%icmp_ln36 = icmp_ugt  i13 %cnt_s0_load, i13 4350" [Pilot_Extraction.cpp:36]   --->   Operation 65 'icmp' 'icmp_ln36' <Predicate = (tmp & state_load == 0)> <Delay = 0.82> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.82> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 66 [1/1] (0.82ns)   --->   "%add_ln41 = add i13 %cnt_s0_load, i13 1" [Pilot_Extraction.cpp:41]   --->   Operation 66 'add' 'add_ln41' <Predicate = (tmp & state_load == 0)> <Delay = 0.82> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.82> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 67 [1/1] (0.30ns)   --->   "%select_ln36 = select i1 %icmp_ln36, i13 0, i13 %add_ln41" [Pilot_Extraction.cpp:36]   --->   Operation 67 'select' 'select_ln36' <Predicate = (tmp & state_load == 0)> <Delay = 0.30> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.30> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_1 : Operation 68 [1/1] (0.00ns)   --->   "%icmp_ln36_cast = zext i1 %icmp_ln36" [Pilot_Extraction.cpp:36]   --->   Operation 68 'zext' 'icmp_ln36_cast' <Predicate = (tmp & state_load == 0)> <Delay = 0.00>
+ST_1 : Operation 69 [1/1] (0.00ns)   --->   "%store_ln36 = store i13 %select_ln36, i13 %cnt_s0" [Pilot_Extraction.cpp:36]   --->   Operation 69 'store' 'store_ln36' <Predicate = (tmp & state_load == 0)> <Delay = 0.00>
+ST_1 : Operation 70 [1/1] (0.52ns)   --->   "%store_ln36 = store i2 %icmp_ln36_cast, i2 %state" [Pilot_Extraction.cpp:36]   --->   Operation 70 'store' 'store_ln36' <Predicate = (tmp & state_load == 0)> <Delay = 0.52>
+ST_1 : Operation 71 [1/1] (0.00ns)   --->   "%br_ln44 = br void %sw.epilog" [Pilot_Extraction.cpp:44]   --->   Operation 71 'br' 'br_ln44' <Predicate = (tmp & state_load == 0)> <Delay = 0.00>
+ST_1 : Operation 72 [1/1] (0.00ns)   --->   "%br_ln98 = br void %if.end42" [Pilot_Extraction.cpp:98]   --->   Operation 72 'br' 'br_ln98' <Predicate = (tmp)> <Delay = 0.00>
+
+State 2 <SV = 1> <Delay = 0.00>
+ST_2 : Operation 73 [2/2] (0.49ns)   --->   "%write_ln49 = write void @_ssdm_op_Write.axis.volatile.i32P0A.i4P0A.i4P0A.i1P0A, i32 %M_AXIS_V_data_V, i4 %M_AXIS_V_keep_V, i4 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i32 %p_s, i4 %p_1, i4 %p_2, i1 %p_3" [Pilot_Extraction.cpp:49]   --->   Operation 73 'write' 'write_ln49' <Predicate = (tmp & state_load == 1)> <Delay = 0.49> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.65> <Adapter> <Opcode : 'read' 'write'>
+
+State 3 <SV = 2> <Delay = 0.49>
+ST_3 : Operation 74 [1/2] ( I:0.49ns O:0.49ns )   --->   "%write_ln49 = write void @_ssdm_op_Write.axis.volatile.i32P0A.i4P0A.i4P0A.i1P0A, i32 %M_AXIS_V_data_V, i4 %M_AXIS_V_keep_V, i4 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i32 %p_s, i4 %p_1, i4 %p_2, i1 %p_3" [Pilot_Extraction.cpp:49]   --->   Operation 74 'write' 'write_ln49' <Predicate = (tmp & state_load == 1)> <Delay = 0.49> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.65> <Adapter> <Opcode : 'read' 'write'>
+ST_3 : Operation 75 [1/1] (0.00ns)   --->   "%ret_ln100 = ret" [Pilot_Extraction.cpp:100]   --->   Operation 75 'ret' 'ret_ln100' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 2.035ns, clock uncertainty: 0.549ns.
+
+ <State 1>: 1.804ns
+The critical path consists of the following:
+	'load' operation 3 bit ('cnt_loop_load', Pilot_Extraction.cpp:52) on static variable 'cnt_loop' [61]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln52', Pilot_Extraction.cpp:52) [62]  (0.673 ns)
+	'select' operation 2 bit ('select_ln52', Pilot_Extraction.cpp:52) [64]  (0.179 ns)
+	multiplexor before 'phi' operation 2 bit ('storemerge5', Pilot_Extraction.cpp:52) with incoming values : ('select_ln52', Pilot_Extraction.cpp:52) [68]  (0.427 ns)
+	'phi' operation 2 bit ('storemerge5', Pilot_Extraction.cpp:52) with incoming values : ('select_ln52', Pilot_Extraction.cpp:52) [68]  (0.000 ns)
+	'store' operation ('store_ln52', Pilot_Extraction.cpp:52) of variable 'storemerge5', Pilot_Extraction.cpp:52 2 bit on static variable 'state' [69]  (0.525 ns)
+
+ <State 2>: 0.000ns
+The critical path consists of the following:
+
+ <State 3>: 0.497ns
+The critical path consists of the following:
+	axis write operation ('write_ln49', Pilot_Extraction.cpp:49) on port 'M_AXIS_V_data_V' (Pilot_Extraction.cpp:49) [51]  (0.497 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

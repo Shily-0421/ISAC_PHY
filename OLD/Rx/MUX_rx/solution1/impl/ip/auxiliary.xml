@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xd:acceleratorMap xmlns:xd="http://www.xilinx.com/xidane" xd:functionName="MUX_rx" xd:componentRef="MUX_rx" xd:initiationInterval="x" xd:clockPeriod="2.5" xd:sequential="true" xd:hostMachine="64" xd:reset="control">
+  <xd:arg xd:name="S_AXI_1" xd:originalName="S_AXI_1" xd:direction="in" xd:interfaceRef="S_AXI_1" xd:busTypeRef="axis" xd:dataWidth="128"/>
+  <xd:arg xd:name="S_AXI_2" xd:originalName="S_AXI_2" xd:direction="in" xd:interfaceRef="S_AXI_2" xd:busTypeRef="axis" xd:dataWidth="128"/>
+  <xd:arg xd:name="S_AXI_3" xd:originalName="S_AXI_3" xd:direction="in" xd:interfaceRef="S_AXI_3" xd:busTypeRef="axis" xd:dataWidth="128"/>
+  <xd:arg xd:name="S_AXI_4" xd:originalName="S_AXI_4" xd:direction="in" xd:interfaceRef="S_AXI_4" xd:busTypeRef="axis" xd:dataWidth="128"/>
+  <xd:arg xd:name="S_AXI_5" xd:originalName="S_AXI_5" xd:direction="in" xd:interfaceRef="S_AXI_5" xd:busTypeRef="axis" xd:dataWidth="128"/>
+  <xd:arg xd:name="S_AXI_6" xd:originalName="S_AXI_6" xd:direction="in" xd:interfaceRef="S_AXI_6" xd:busTypeRef="axis" xd:dataWidth="128"/>
+  <xd:arg xd:name="M_AXI" xd:originalName="M_AXI" xd:direction="out" xd:interfaceRef="M_AXI" xd:busTypeRef="axis" xd:dataWidth="128"/>
+  <xd:latencyEstimates xd:best-case="1593" xd:worst-case="4781" xd:average-case="3187"/>
+  <xd:resourceEstimates xd:LUT="1206" xd:FF="1440" xd:BRAM="0" xd:DSP="0"/>
+</xd:acceleratorMap>

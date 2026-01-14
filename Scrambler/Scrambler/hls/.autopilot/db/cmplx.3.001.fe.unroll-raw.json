@@ -1,0 +1,20 @@
+{
+  "0": {
+    "basicblocks": 10,
+    "calls": "",
+    "control_depth": 3,
+    "def_use_depth": 20,
+    "file": "Scrambler.cpp",
+    "fileloc": 16,
+    "instructions": 876,
+    "loads": {
+      "L": 183
+    },
+    "memory_accesses": 299,
+    "name": "Scrambler",
+    "stores": {
+      "L": 111
+    },
+    "total_instructions": 888
+  }
+}

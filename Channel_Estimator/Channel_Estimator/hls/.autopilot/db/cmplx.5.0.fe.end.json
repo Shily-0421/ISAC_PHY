@@ -1,0 +1,24 @@
+{
+    "0": {
+        "name": "Channel_Estimator",
+        "file": "Channel_Estimator.cpp",
+        "fileloc": "40",
+        "instructions": "51",
+        "total_instructions": "51",
+        "calls": "",
+        "basicblocks": "3",
+        "memory_accesses": "6",
+        "control_depth": "0",
+        "def_use_depth": "1",
+        "loads": {
+            "G": "2",
+            "L": "1"
+        },
+        "stores": {
+            "L": "2"
+        },
+        "loops": {
+            "L": "1"
+        }
+    }
+}

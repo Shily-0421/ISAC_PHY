@@ -1,0 +1,245 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\Frame_Demux\\Frame_Demux.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "01/10/26 21:30:58",
+ "timestampMillis": "1768051858858",
+ "buildStep": {
+  "cmdId": "53d1bf6d-7155-4503-a29e-9250ce159214",
+  "name": "v++",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\Frame_Demux\\logs\\Frame_Demux.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\\Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\hls_config.cfg --work_dir Frame_Demux ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\hls_config.cfg",
+   "--work_dir",
+   "Frame_Demux"
+  ],
+  "iniFiles": [
+   {
+    "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\hls_config.cfg",
+    "content": "part=xczu47dr-ffve1156-2-i\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nclock=491.52MHz\nsyn.file=Frame_Demux.cpp\nsyn.top=Frame_Demux"
+   }
+  ],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Frame_Demux"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/10/26 21:30:58",
+ "timestampMillis": "1768051858858",
+ "status": {
+  "cmdId": "53d1bf6d-7155-4503-a29e-9250ce159214",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "01/10/26 21:31:01",
+ "timestampMillis": "1768051861387",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "Frame_Demux",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\Frame_Demux.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "01/10/26 21:31:01",
+ "timestampMillis": "1768051861388",
+ "buildStep": {
+  "cmdId": "ea66c014-b8c8-4d22-81f7-c47db8ca9aa0",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\Frame_Demux\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Frame_Demux"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/10/26 21:31:01",
+ "timestampMillis": "1768051861388",
+ "status": {
+  "cmdId": "ea66c014-b8c8-4d22-81f7-c47db8ca9aa0",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/10/26 21:31:01",
+ "timestampMillis": "1768051861388",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\Frame_Demux\\hls\\hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/10/26 21:31:01",
+ "timestampMillis": "1768051861389",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\Frame_Demux\\hls\\syn\\report\\csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/10/26 21:31:01",
+ "timestampMillis": "1768051861389",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\Frame_Demux\\hls\\syn\\report\\csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/10/26 21:31:18",
+ "timestampMillis": "1768051878752",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\Frame_Demux\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/10/26 21:31:18",
+ "timestampMillis": "1768051878752",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\Frame_Demux\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/10/26 21:31:18",
+ "timestampMillis": "1768051878753",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\Frame_Demux\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/10/26 21:31:18",
+ "timestampMillis": "1768051878753",
+ "status": {
+  "cmdId": "ea66c014-b8c8-4d22-81f7-c47db8ca9aa0",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/10/26 21:31:18",
+ "timestampMillis": "1768051878839",
+ "status": {
+  "cmdId": "53d1bf6d-7155-4503-a29e-9250ce159214",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/10/26 21:31:18",
+ "timestampMillis": "1768051878854",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\Frame_Demux\\reports\\v++_compile_Frame_Demux_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/10/26 21:31:18",
+ "timestampMillis": "1768051878854",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Demux\\Frame_Demux\\reports\\.db\\v++_compile_Frame_Demux_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

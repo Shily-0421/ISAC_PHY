@@ -1,0 +1,159 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\Coarse_Synchronization\\Coarse_Synchronization.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "01/10/26 18:41:58",
+ "timestampMillis": "1768041718178",
+ "buildStep": {
+  "cmdId": "c7ef45cf-0f97-4f8e-ae28-59d3ea0501cf",
+  "name": "vitis-run",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\Coarse_Synchronization\\logs\\Coarse_Synchronization.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\hls_config.cfg --work_dir Coarse_Synchronization ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\hls_config.cfg",
+   "--work_dir",
+   "Coarse_Synchronization"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/10/26 18:41:58",
+ "timestampMillis": "1768041718178",
+ "status": {
+  "cmdId": "c7ef45cf-0f97-4f8e-ae28-59d3ea0501cf",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "01/10/26 18:42:00",
+ "timestampMillis": "1768041720112",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\Coarse_Synchronization.cpp",
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\ssb_seq_imag.hpp",
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\ssb_seq_real.hpp",
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\ssb_seq.hpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "01/10/26 18:42:00",
+ "timestampMillis": "1768041720113",
+ "buildStep": {
+  "cmdId": "b745707e-c57d-400d-b7fb-3d8fda9e6804",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\Coarse_Synchronization\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/10/26 18:42:00",
+ "timestampMillis": "1768041720113",
+ "status": {
+  "cmdId": "b745707e-c57d-400d-b7fb-3d8fda9e6804",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/10/26 18:42:07",
+ "timestampMillis": "1768041727384",
+ "status": {
+  "cmdId": "b745707e-c57d-400d-b7fb-3d8fda9e6804",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/10/26 18:42:07",
+ "timestampMillis": "1768041727450",
+ "status": {
+  "cmdId": "c7ef45cf-0f97-4f8e-ae28-59d3ea0501cf",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/10/26 18:42:07",
+ "timestampMillis": "1768041727450",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/10/26 18:42:07",
+ "timestampMillis": "1768041727450",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

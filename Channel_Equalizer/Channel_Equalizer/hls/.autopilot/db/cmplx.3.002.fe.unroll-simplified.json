@@ -1,0 +1,72 @@
+{
+  "0": {
+    "basicblocks": 8,
+    "calls": "",
+    "control_depth": 3,
+    "def_use_depth": 15,
+    "file": "Channel_Equalizer.cpp",
+    "fileloc": 13,
+    "instructions": 261,
+    "loads": {
+      "G": 1,
+      "L": 10
+    },
+    "memory_accesses": 38,
+    "name": "Channel_Equalizer",
+    "stores": {
+      "L": 18
+    },
+    "total_instructions": 1380
+  },
+  "1": {
+    "basicblocks": 55,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 3,
+    "file": "hls_cordic_apfixed.h",
+    "fileloc": 51,
+    "instructions": 959,
+    "loads": {
+      "L": 3
+    },
+    "memory_accesses": 0,
+    "name": "cordic_circ_apfixed<18, 3, 0>",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 959
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 7,
+    "file": "hls_cordic_apfixed.h",
+    "fileloc": 32,
+    "instructions": 24,
+    "memory_accesses": 0,
+    "name": "circ_range_redux<16, 3, 17>",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 24
+  },
+  "3": {
+    "basicblocks": 14,
+    "calls": "2 1",
+    "control_depth": 0,
+    "def_use_depth": 3,
+    "file": "hls_cordic_apfixed.h",
+    "fileloc": 201,
+    "instructions": 114,
+    "loads": {
+      "L": 11
+    },
+    "memory_accesses": 0,
+    "name": "generic_sincos<16, 3>",
+    "stores": {
+      "L": 9
+    },
+    "total_instructions": 1097
+  }
+}

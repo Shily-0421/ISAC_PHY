@@ -1,0 +1,71 @@
+  **** HLS Build v2025.2 6295257
+INFO: [HLS 200-2005] Using work_dir C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=Coarse_Synchronization.cpp' from hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=ssb_seq_imag.hpp' from hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/ssb_seq_imag.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=ssb_seq_real.hpp' from hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/ssb_seq_real.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./ssb_seq.hpp' from hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/ssb_seq.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=tb.cpp' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding test bench file 'C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/tb.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=Coarse_Synchronization' from hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xczu47dr-ffve1156-2-i' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu47dr-ffve1156-2-i'
+INFO: [HLS 200-1465] Applying config ini 'clock=491.52MHz' from hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.035ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 2.48 seconds; current allocated memory: 137.793 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file 'Coarse_Synchronization.cpp' ... 
+ERROR: [HLS 207-4850] constant expression evaluates to 65504 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:14:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:14:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 65434 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:15:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:15:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 65381 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:16:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:16:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 65346 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:17:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:17:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 65331 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:18:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:18:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 65339 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:19:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:19:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 65371 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:20:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:20:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 65428 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:21:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:21:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 65512 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:22:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:22:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 65381 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:79:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:79:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 64557 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:80:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:80:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 63733 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:81:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:81:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 62915 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:82:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:82:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 62107 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:83:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:83:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 61313 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:84:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:84:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 60538 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:85:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:85:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 59787 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:86:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:86:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 59063 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:87:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:87:1)
+ERROR: [HLS 207-4850] constant expression evaluates to 58370 which cannot be narrowed to type 'int16_t' (aka 'short') (./ssb_seq_real.hpp:88:1)
+INFO: [HLS 207-5253] insert an explicit cast to silence this issue (./ssb_seq_real.hpp:88:1)
+ERROR: [HLS 207-92] too many errors emitted, stopping now
+ERROR: syntax check failed.
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 3.993 seconds; peak allocated memory: 139.473 MB.

@@ -1,0 +1,3 @@
+relativeroot=C:/Project/2025_ISAC/HLS_Repository/Peak_Detection
+original_argv=--mode hls --package --config C:\Project\2025_ISAC\HLS_Repository\Peak_Detection\hls_config.cfg --work_dir Peak_Detection 
+

@@ -1,0 +1,859 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        _ZN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EE4readERS4_
+Args:            
+  - Callee:          'hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>::read(hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>&)'
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 30, Column: 20 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - Callee:          'hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 214, Column: 17 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - Callee:          'hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 191, Column: 24 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_191_11
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 177, Column: 24 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_177_10
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 163, Column: 23 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_163_9
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 149, Column: 23 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_149_8
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 135, Column: 23 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_135_7
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 121, Column: 23 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_121_6
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 107, Column: 23 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_107_5
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 93, Column: 22 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_93_4
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 57, Column: 22 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_57_3
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 43, Column: 22 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_43_2
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 37, Column: 22 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_37_1
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_191_11
+  - String:          ''' ('
+  - LoopLoc:         'Coarse_Synchronization.cpp:191:24'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Coarse_Synchronization
+  - String:          ''' completely with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_177_10
+  - String:          ''' ('
+  - LoopLoc:         'Coarse_Synchronization.cpp:177:24'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Coarse_Synchronization
+  - String:          ''' completely with a factor of '
+  - Factor:          '4'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_163_9
+  - String:          ''' ('
+  - LoopLoc:         'Coarse_Synchronization.cpp:163:23'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Coarse_Synchronization
+  - String:          ''' completely with a factor of '
+  - Factor:          '8'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_149_8
+  - String:          ''' ('
+  - LoopLoc:         'Coarse_Synchronization.cpp:149:23'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Coarse_Synchronization
+  - String:          ''' completely with a factor of '
+  - Factor:          '16'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_135_7
+  - String:          ''' ('
+  - LoopLoc:         'Coarse_Synchronization.cpp:135:23'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Coarse_Synchronization
+  - String:          ''' completely with a factor of '
+  - Factor:          '32'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_121_6
+  - String:          ''' ('
+  - LoopLoc:         'Coarse_Synchronization.cpp:121:23'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Coarse_Synchronization
+  - String:          ''' completely with a factor of '
+  - Factor:          '64'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_107_5
+  - String:          ''' ('
+  - LoopLoc:         'Coarse_Synchronization.cpp:107:23'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Coarse_Synchronization
+  - String:          ''' completely with a factor of '
+  - Factor:          '128'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_93_4
+  - String:          ''' ('
+  - LoopLoc:         'Coarse_Synchronization.cpp:93:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Coarse_Synchronization
+  - String:          ''' completely with a factor of '
+  - Factor:          '256'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_57_3
+  - String:          ''' ('
+  - LoopLoc:         'Coarse_Synchronization.cpp:57:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Coarse_Synchronization
+  - String:          ''' completely with a factor of '
+  - Factor:          '512'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_43_2
+  - String:          ''' ('
+  - LoopLoc:         'Coarse_Synchronization.cpp:43:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Coarse_Synchronization
+  - String:          ''' completely with a factor of '
+  - Factor:          '511'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_37_1
+  - String:          ''' ('
+  - LoopLoc:         'Coarse_Synchronization.cpp:37:22'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Coarse_Synchronization
+  - String:          ''' completely with a factor of '
+  - Factor:          '511'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 30, Column: 20 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - Callee:          'hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 214, Column: 17 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - Callee:          'hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_Coarse_Synchronization_ir
+Args:            
+  - Callee:          'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_Coarse_Synchronization_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 14, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 28, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=1 type=complete  variable=Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::in_imag_sign'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  Coarse_Synchronization
+  - String:          ' '
+  - VarLoc:          'Coarse_Synchronization.cpp:28:0'
+  - String:          ' '
+  - PragmaSrcLoc:    'Coarse_Synchronization.cpp:18:1'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+  - VarName:         'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::in_imag_sign'
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '1'
+  - String:          ''' for array '''
+  - Name:            'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::in_imag_sign'
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 27, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=1 type=complete  variable=Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::in_real_sign'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  Coarse_Synchronization
+  - String:          ' '
+  - VarLoc:          'Coarse_Synchronization.cpp:27:0'
+  - String:          ' '
+  - PragmaSrcLoc:    'Coarse_Synchronization.cpp:18:1'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+  - VarName:         'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::in_real_sign'
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '1'
+  - String:          ''' for array '''
+  - Name:            'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::in_real_sign'
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 49, Column: 38 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=1 type=complete  variable=add_tree_0_imag'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  Coarse_Synchronization
+  - String:          ' '
+  - VarLoc:          'Coarse_Synchronization.cpp:49:38'
+  - String:          ' '
+  - PragmaSrcLoc:    'Coarse_Synchronization.cpp:18:1'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+  - VarName:         add_tree_0_imag
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '1'
+  - String:          ''' for array '''
+  - Name:            add_tree_0_imag
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 49, Column: 16 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=1 type=complete  variable=add_tree_0_real'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  Coarse_Synchronization
+  - String:          ' '
+  - VarLoc:          'Coarse_Synchronization.cpp:49:16'
+  - String:          ' '
+  - PragmaSrcLoc:    'Coarse_Synchronization.cpp:18:1'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+  - VarName:         add_tree_0_real
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '1'
+  - String:          ''' for array '''
+  - Name:            add_tree_0_real
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 83, Column: 37 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=1 type=complete  variable=add_tree_1_imag'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  Coarse_Synchronization
+  - String:          ' '
+  - VarLoc:          'Coarse_Synchronization.cpp:83:37'
+  - String:          ' '
+  - PragmaSrcLoc:    'Coarse_Synchronization.cpp:18:1'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+  - VarName:         add_tree_1_imag
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '1'
+  - String:          ''' for array '''
+  - Name:            add_tree_1_imag
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 83, Column: 13 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=1 type=complete  variable=add_tree_1_real'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  Coarse_Synchronization
+  - String:          ' '
+  - VarLoc:          'Coarse_Synchronization.cpp:83:13'
+  - String:          ' '
+  - PragmaSrcLoc:    'Coarse_Synchronization.cpp:18:1'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+  - VarName:         add_tree_1_real
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '1'
+  - String:          ''' for array '''
+  - Name:            add_tree_1_real
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 84, Column: 37 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=1 type=complete  variable=add_tree_2_imag'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  Coarse_Synchronization
+  - String:          ' '
+  - VarLoc:          'Coarse_Synchronization.cpp:84:37'
+  - String:          ' '
+  - PragmaSrcLoc:    'Coarse_Synchronization.cpp:18:1'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+  - VarName:         add_tree_2_imag
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '1'
+  - String:          ''' for array '''
+  - Name:            add_tree_2_imag
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 84, Column: 13 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=1 type=complete  variable=add_tree_2_real'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  Coarse_Synchronization
+  - String:          ' '
+  - VarLoc:          'Coarse_Synchronization.cpp:84:13'
+  - String:          ' '
+  - PragmaSrcLoc:    'Coarse_Synchronization.cpp:18:1'
+    DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+  - VarName:         add_tree_2_real
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 18, Column: 1 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '1'
+  - String:          ''' for array '''
+  - Name:            add_tree_2_real
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 27, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          _ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEEE12in_real_sign
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 28, Column: 0 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          _ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEEE12in_imag_sign
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 49, Column: 16 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          add_tree_0_real
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 49, Column: 38 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          add_tree_0_imag
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 83, Column: 13 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          add_tree_1_real
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 83, Column: 37 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          add_tree_1_imag
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 84, Column: 13 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          add_tree_2_real
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: Coarse_Synchronization.cpp, Line: 84, Column: 37 }
+Function:        _Z22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          add_tree_2_imag
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...

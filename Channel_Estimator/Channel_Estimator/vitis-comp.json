@@ -1,0 +1,9 @@
+{
+  "name": "Channel_Estimator",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": ["..\/hls_config.cfg"],
+    "work_dir": "."
+  }
+}

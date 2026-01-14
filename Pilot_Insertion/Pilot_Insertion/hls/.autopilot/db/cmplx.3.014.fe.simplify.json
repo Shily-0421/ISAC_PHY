@@ -1,0 +1,22 @@
+{
+  "0": {
+    "basicblocks": 16,
+    "calls": "",
+    "control_depth": 3,
+    "def_use_depth": 6,
+    "file": "Pilot_Insertion.cpp",
+    "fileloc": 21,
+    "instructions": 155,
+    "loads": {
+      "G": 6,
+      "L": 3
+    },
+    "memory_accesses": 33,
+    "name": "Pilot_Insertion",
+    "stores": {
+      "G": 12,
+      "L": 8
+    },
+    "total_instructions": 186
+  }
+}

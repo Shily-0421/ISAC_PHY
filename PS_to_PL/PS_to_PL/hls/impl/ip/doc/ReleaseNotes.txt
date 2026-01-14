@@ -1,0 +1,5 @@
+
+Family       : zynquplus
+Device       : xczu47dr
+Package      : -ffve1156
+Speed Grade  : -2-i

@@ -1,0 +1,120 @@
+
+
+================================================================
+== Synthesis Summary Report of 'Channel_Interpolator'
+================================================================
++ General Information: 
+    * Date:           Sun Jan 11 20:52:48 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        Channel_Interpolator
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: zynquplusRFSOC
+    * Target device:  xczu47dr-ffve1156-2-i
+    
+
+* Performance & Resource Estimates: 
++------------------------+--------+---------------+----------+---------+------+----------+---------+--------+-------+----------+----+-----------+-----------+-----+
+|         Modules        |  Issue |               | Iteration|         | Trip |          |      Latency     |       |          |    |           |           |     |
+|         & Loops        |  Type  | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns)  | Slack |   BRAM   | DSP|     FF    |    LUT    | URAM|
++------------------------+--------+---------------+----------+---------+------+----------+---------+--------+-------+----------+----+-----------+-----------+-----+
+|+ Channel_Interpolator  |  Timing|              -|         -|        1|     -|       yes|        5|  10.175|  -0.07|  14 (~0%)|   -|  442 (~0%)|  514 (~0%)|    -|
++------------------------+--------+---------------+----------+---------+------+----------+---------+--------+-------+----------+----+-----------+-----------+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* AXIS
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| Interface | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TVALID |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| M_AXIS    | out       | both          | 32    | 4     | 1     | 1      | 4     | 1      |
+| S_AXIS    | in        | both          | 32    | 4     | 1     | 1      | 4     | 1      |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+----------+
+| Interface | Type         | Ports    |
++-----------+--------------+----------+
+| ap_clk    | clock        | ap_clk   |
+| ap_rst_n  | reset        | ap_rst_n |
+| ap_ctrl   | ap_ctrl_none |          |
++-----------+--------------+----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+------------------------------------------------------------------------------+
+| Argument | Direction | Datatype                                                                     |
++----------+-----------+------------------------------------------------------------------------------+
+| S_AXIS   | in        | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
+| M_AXIS   | out       | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
++----------+-----------+------------------------------------------------------------------------------+
+
+* SW-to-HW Mapping
++----------+--------------+-----------+
+| Argument | HW Interface | HW Type   |
++----------+--------------+-----------+
+| S_AXIS   | S_AXIS       | interface |
+| M_AXIS   | M_AXIS       | interface |
++----------+--------------+-----------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++--------------------------+-----+--------+--------------+--------+----------+---------+
+| Name                     | DSP | Pragma | Variable     | Op     | Impl     | Latency |
++--------------------------+-----+--------+--------------+--------+----------+---------+
+| + Channel_Interpolator   | 0   |        |              |        |          |         |
+|   icmp_ln81_fu_174_p2    |     |        | icmp_ln81    | seteq  | auto     | 0       |
+|   add_ln86_fu_181_p2     |     |        | add_ln86     | add    | fabric   | 0       |
+|   add_ln25_fu_270_p2     |     |        | add_ln25     | add    | fabric   | 0       |
+|   diff_fu_300_p2         |     |        | diff         | sub    | fabric   | 0       |
+|   icmp_ln38_fu_306_p2    |     |        | icmp_ln38    | setgt  | auto     | 0       |
+|   diff_wrapped_fu_311_p2 |     |        | diff_wrapped | add    | fabric   | 0       |
+|   icmp_ln41_fu_316_p2    |     |        | icmp_ln41    | setlt  | auto     | 0       |
+|   add_ln42_fu_321_p2     |     |        | add_ln42     | add    | fabric   | 0       |
+|   select_ln41_fu_353_p3  |     |        | select_ln41  | select | auto_sel | 0       |
+|   empty_23_fu_360_p3     |     |        | empty_23     | select | auto_sel | 0       |
+|   middle_phase_fu_367_p2 |     |        | middle_phase | add    | fabric   | 0       |
+|   out_last_fu_197_p2     |     |        | out_last     | seteq  | auto     | 0       |
+|   icmp_ln107_fu_203_p2   |     |        | icmp_ln107   | setlt  | auto     | 0       |
+|   icmp_ln111_fu_209_p2   |     |        | icmp_ln111   | setgt  | auto     | 0       |
+|   add_ln116_fu_215_p2    |     |        | add_ln116    | add    | fabric   | 0       |
+|   select_ln111_fu_221_p3 |     |        | select_ln111 | select | auto_sel | 0       |
+|   xor_ln111_fu_229_p2    |     |        | xor_ln111    | xor    | auto     | 0       |
++--------------------------+-----+--------+--------------+--------+----------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++------------------------+-------+------+------+------+--------+--------------+--------+---------+------------------+
+| Name                   | Usage | Type | BRAM | URAM | Pragma | Variable     | Impl   | Latency | Bitwidth, Depth, |
+|                        |       |      |      |      |        |              |        |         | Banks            |
++------------------------+-------+------+------+------+--------+--------------+--------+---------+------------------+
+| + Channel_Interpolator |       |      | 14   | 0    |        |              |        |         |                  |
+|   polar_buffer_fifo_U  | fifo  |      | 14   |      |        | polar_buffer | memory | 0       | 32, 4104, 1      |
++------------------------+-------+------+------+------+--------+--------------+--------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+---------------------------------------------------+-------------------------------------------------------+
+| Type      | Options                                           | Location                                              |
++-----------+---------------------------------------------------+-------------------------------------------------------+
+| INLINE    |                                                   | in interpolator (Channel_Interpolator.cpp:17)         |
+| INTERFACE | mode=ap_ctrl_none port=return                     | in channel_interpolator (Channel_Interpolator.cpp:61) |
+| INTERFACE | mode=axis register_mode=both port=S_AXIS register | in channel_interpolator (Channel_Interpolator.cpp:62) |
+| INTERFACE | mode=axis register_mode=both port=M_AXIS register | in channel_interpolator (Channel_Interpolator.cpp:63) |
+| PIPELINE  | style=flp ii=1                                    | in channel_interpolator (Channel_Interpolator.cpp:64) |
+| STREAM    | variable=polar_buffer type=fifo depth=(4096 +8)   | in channel_interpolator (Channel_Interpolator.cpp:67) |
++-----------+---------------------------------------------------+-------------------------------------------------------+
+
+

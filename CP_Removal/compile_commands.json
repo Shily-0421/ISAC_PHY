@@ -1,0 +1,15 @@
+[
+  {
+    "directory": "C:\\Project\\2025_ISAC\\HLS_Repository\\CP_Removal",
+    "arguments": [
+      "C:\\Xilinx\\2025.2\\Vitis\\win64\\tools\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.2\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\2025.2\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=CP_Removal",
+      "-c",
+      "C:\\Project\\2025_ISAC\\HLS_Repository\\CP_Removal\\CP_Removal.cpp"
+    ],
+    "file": "C:\\Project\\2025_ISAC\\HLS_Repository\\CP_Removal\\CP_Removal.cpp"
+  }
+]

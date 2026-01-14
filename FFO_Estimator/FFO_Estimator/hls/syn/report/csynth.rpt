@@ -1,0 +1,127 @@
+
+
+================================================================
+== Synthesis Summary Report of 'FFO_Estimator'
+================================================================
++ General Information: 
+    * Date:           Mon Jan 12 15:38:34 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        FFO_Estimator
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: zynquplusRFSOC
+    * Target device:  xczu47dr-ffve1156-2-i
+    
+
+* Performance & Resource Estimates: 
++-----------------+------+---------------+----------+---------+------+----------+---------+--------+------+---------+---------+-----------+-----------+-----+
+|     Modules     | Issue|               | Iteration|         | Trip |          |      Latency     |      |         |         |           |           |     |
+|     & Loops     | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns)  | Slack|  BRAM   |   DSP   |     FF    |    LUT    | URAM|
++-----------------+------+---------------+----------+---------+------+----------+---------+--------+------+---------+---------+-----------+-----------+-----+
+|+ FFO_Estimator  |     -|              -|         -|        1|     -|       yes|        8|  16.280|  0.32|  2 (~0%)|  4 (~0%)|  808 (~0%)|  319 (~0%)|    -|
++-----------------+------+---------------+----------+---------+------+----------+---------+--------+------+---------+---------+-----------+-----------+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* AXIS
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| Interface | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TVALID |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| M_AXIS    | out       | both          | 32    | 4     | 1     | 1      | 4     | 1      |
+| S_AXIS    | in        | both          | 32    | 4     | 1     | 1      | 4     | 1      |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+
+* Other Ports
++-----------+--------+-----------+----------+
+| Port      | Mode   | Direction | Bitwidth |
++-----------+--------+-----------+----------+
+| multi_out | ap_vld | out       | 64       |
++-----------+--------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+----------+
+| Interface | Type         | Ports    |
++-----------+--------------+----------+
+| ap_clk    | clock        | ap_clk   |
+| ap_rst_n  | reset        | ap_rst_n |
+| ap_ctrl   | ap_ctrl_none |          |
++-----------+--------------+----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++-----------+-----------+------------------------------------------------------------------------------+
+| Argument  | Direction | Datatype                                                                     |
++-----------+-----------+------------------------------------------------------------------------------+
+| S_AXIS    | in        | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
+| M_AXIS    | out       | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
+| multi_out | out       | ap_uint<64>&                                                                 |
++-----------+-----------+------------------------------------------------------------------------------+
+
+* SW-to-HW Mapping
++-----------+------------------+-----------+
+| Argument  | HW Interface     | HW Type   |
++-----------+------------------+-----------+
+| S_AXIS    | S_AXIS           | interface |
+| M_AXIS    | M_AXIS           | interface |
+| multi_out | multi_out        | port      |
+| multi_out | multi_out_ap_vld | port      |
++-----------+------------------+-----------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++--------------------------------------+-----+--------+-------------+--------+-----------+---------+
+| Name                                 | DSP | Pragma | Variable    | Op     | Impl      | Latency |
++--------------------------------------+-----+--------+-------------+--------+-----------+---------+
+| + FFO_Estimator                      | 4   |        |             |        |           |         |
+|   add_ln53_fu_174_p2                 |     |        | add_ln53    | add    | fabric    | 0       |
+|   icmp_ln53_fu_216_p2                |     |        | icmp_ln53   | seteq  | auto      | 0       |
+|   add_ln56_fu_221_p2                 |     |        | add_ln56    | add    | fabric    | 0       |
+|   icmp_ln56_fu_236_p2                |     |        | icmp_ln56   | seteq  | auto      | 0       |
+|   mac_muladd_16ns_16ns_32s_32_4_1_U3 | 1   |        | mul_ln22    | mul    | dsp_slice | 3       |
+|   mul_16ns_16ns_32_2_1_U1            | 1   |        | mul_ln22_1  | mul    | auto      | 1       |
+|   mac_muladd_16ns_16ns_32s_32_4_1_U3 | 1   |        | add_ln22    | add    | dsp_slice | 3       |
+|   mul_16ns_16ns_32_2_1_U2            | 1   |        | mul_ln23    | mul    | auto      | 1       |
+|   mac_mulsub_16ns_16ns_32s_32_4_1_U4 | 1   |        | mul_ln23_1  | mul    | dsp_slice | 3       |
+|   mac_mulsub_16ns_16ns_32s_32_4_1_U4 | 1   |        | sub_ln23    | sub    | dsp_slice | 3       |
+|   icmp_ln63_fu_190_p2                |     |        | icmp_ln63   | setgt  | auto      | 0       |
+|   add_ln67_fu_196_p2                 |     |        | add_ln67    | add    | fabric    | 0       |
+|   select_ln63_fu_202_p3              |     |        | select_ln63 | select | auto_sel  | 0       |
++--------------------------------------+-----+--------+-------------+--------+-----------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++----------------------+-------+------+------+------+--------+-------------+--------+---------+------------------+
+| Name                 | Usage | Type | BRAM | URAM | Pragma | Variable    | Impl   | Latency | Bitwidth, Depth, |
+|                      |       |      |      |      |        |             |        |         | Banks            |
++----------------------+-------+------+------+------+--------+-------------+--------+---------+------------------+
+| + FFO_Estimator      |       |      | 2    | 0    |        |             |        |         |                  |
+|   data_buffer_fifo_U | fifo  |      | 2    |      |        | data_buffer | memory | 0       | 32, 136, 1       |
++----------------------+-------+------+------+------+--------+-------------+--------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+---------------------------------------------------+--------------------------------------------+
+| Type      | Options                                           | Location                                   |
++-----------+---------------------------------------------------+--------------------------------------------+
+| INLINE    |                                                   | in complex_multiply (FFO_Estimator.cpp:14) |
+| INTERFACE | mode=ap_ctrl_none port=return                     | in ffo_estimator (FFO_Estimator.cpp:37)    |
+| INTERFACE | mode=axis register_mode=both port=S_AXIS register | in ffo_estimator (FFO_Estimator.cpp:38)    |
+| INTERFACE | mode=axis register_mode=both port=M_AXIS register | in ffo_estimator (FFO_Estimator.cpp:39)    |
+| INTERFACE | mode=ap_vld port=multi_out register               | in ffo_estimator (FFO_Estimator.cpp:40)    |
+| PIPELINE  | style=flp ii=1                                    | in ffo_estimator (FFO_Estimator.cpp:42)    |
+| STREAM    | variable=data_buffer type=fifo depth=(128+8)      | in ffo_estimator (FFO_Estimator.cpp:45)    |
++-----------+---------------------------------------------------+--------------------------------------------+
+
+

@@ -1,0 +1,22 @@
+{
+  "0": {
+    "basicblocks": 12,
+    "calls": "",
+    "control_depth": 3,
+    "def_use_depth": 10,
+    "file": "Channel_Interpolator.cpp",
+    "fileloc": 57,
+    "instructions": 258,
+    "loads": {
+      "G": 4,
+      "L": 8
+    },
+    "memory_accesses": 49,
+    "name": "Channel_Interpolator",
+    "stores": {
+      "G": 5,
+      "L": 22
+    },
+    "total_instructions": 274
+  }
+}

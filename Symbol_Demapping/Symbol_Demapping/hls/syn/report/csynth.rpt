@@ -1,0 +1,104 @@
+
+
+================================================================
+== Synthesis Summary Report of 'Symbol_Demapping'
+================================================================
++ General Information: 
+    * Date:           Sun Jan 11 18:16:54 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        Symbol_Demapping
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: zynquplusRFSOC
+    * Target device:  xczu47dr-ffve1156-2-i
+    
+
+* Performance & Resource Estimates: 
++--------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
+|       Modules      | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |          |           |     |
+|       & Loops      | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP|    FF    |    LUT    | URAM|
++--------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
+|+ Symbol_Demapping  |     -|              -|         -|        1|     -|       yes|        2|  4.070|  0.11|     -|   -|  94 (~0%)|  266 (~0%)|    -|
++--------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* AXIS
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| Interface | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TVALID |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| M_AXIS    | out       | both          | 16    | 2     | 1     | 1      | 2     | 1      |
+| S_AXIS    | in        | both          | 32    | 4     | 1     | 1      | 4     | 1      |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+----------+
+| Interface | Type         | Ports    |
++-----------+--------------+----------+
+| ap_clk    | clock        | ap_clk   |
+| ap_rst_n  | reset        | ap_rst_n |
+| ap_ctrl   | ap_ctrl_none |          |
++-----------+--------------+----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+------------------------------------------------------------------------------+
+| Argument | Direction | Datatype                                                                     |
++----------+-----------+------------------------------------------------------------------------------+
+| S_AXIS   | in        | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
+| M_AXIS   | out       | stream<hls::axis<ap_uint<16>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
++----------+-----------+------------------------------------------------------------------------------+
+
+* SW-to-HW Mapping
++----------+--------------+-----------+
+| Argument | HW Interface | HW Type   |
++----------+--------------+-----------+
+| S_AXIS   | S_AXIS       | interface |
+| M_AXIS   | M_AXIS       | interface |
++----------+--------------+-----------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++------------------------+-----+--------+------------+--------+----------+---------+
+| Name                   | DSP | Pragma | Variable   | Op     | Impl     | Latency |
++------------------------+-----+--------+------------+--------+----------+---------+
+| + Symbol_Demapping     | 0   |        |            |        |          |         |
+|   icmp_ln32_fu_140_p2  |     |        | icmp_ln32  | setgt  | auto     | 0       |
+|   demod_bits_fu_190_p3 |     |        | demod_bits | select | auto_sel | 0       |
+|   icmp_ln35_fu_146_p2  |     |        | icmp_ln35  | setgt  | auto     | 0       |
+|   sub_ln38_fu_152_p2   |     |        | sub_ln38   | sub    | fabric   | 0       |
+|   abs_real_fu_197_p3   |     |        | abs_real   | select | auto_sel | 0       |
+|   abs_imag_fu_158_p2   |     |        | abs_imag   | sub    | fabric   | 0       |
+|   abs_imag_1_fu_202_p3 |     |        | abs_imag_1 | select | auto_sel | 0       |
+|   icmp_ln41_fu_207_p2  |     |        | icmp_ln41  | setlt  | auto     | 0       |
+|   icmp_ln44_fu_213_p2  |     |        | icmp_ln44  | setlt  | auto     | 0       |
+|   add_ln68_fu_178_p2   |     |        | add_ln68   | add    | fabric   | 0       |
++------------------------+-----+--------+------------+--------+----------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+---------------------------------------------------+-----------------------------------------------+
+| Type      | Options                                           | Location                                      |
++-----------+---------------------------------------------------+-----------------------------------------------+
+| INTERFACE | mode=ap_ctrl_none port=return                     | in symbol_demapping (Symbol_Demapping.cpp:15) |
+| INTERFACE | mode=axis register_mode=both port=S_AXIS register | in symbol_demapping (Symbol_Demapping.cpp:16) |
+| INTERFACE | mode=axis register_mode=both port=M_AXIS register | in symbol_demapping (Symbol_Demapping.cpp:17) |
+| PIPELINE  | ii=1 style=flp                                    | in symbol_demapping (Symbol_Demapping.cpp:18) |
++-----------+---------------------------------------------------+-----------------------------------------------+
+
+

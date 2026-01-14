@@ -1,0 +1,80 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        _ZN3hls6streamINS_4axisI7ap_uintILi64EELm0ELm0ELm0ELh56ELb0EEELi0EE4readERS4_
+Args:            
+  - Callee:          'hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'hls::stream<hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>::read(hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>&)'
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: Peak_Detection.cpp, Line: 47, Column: 26 }
+Function:        _Z14Peak_DetectionRN3hls6streamINS_4axisI7ap_uintILi64EELm0ELm0ELm0ELh56ELb0EEELi0EEERS2_ILi16EE
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'complex_abs(int, int)'
+    DebugLoc:        { File: Peak_Detection.cpp, Line: 21, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'Peak_Detection(hls::stream<hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<16>&)'
+    DebugLoc:        { File: Peak_Detection.cpp, Line: 31, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: Peak_Detection.cpp, Line: 42, Column: 12 }
+Function:        _Z14Peak_DetectionRN3hls6streamINS_4axisI7ap_uintILi64EELm0ELm0ELm0ELh56ELb0EEELi0EEERS2_ILi16EE
+Args:            
+  - Callee:          'hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'Peak_Detection(hls::stream<hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<16>&)'
+    DebugLoc:        { File: Peak_Detection.cpp, Line: 31, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: Peak_Detection.cpp, Line: 41, Column: 20 }
+Function:        _Z14Peak_DetectionRN3hls6streamINS_4axisI7ap_uintILi64EELm0ELm0ELm0ELh56ELb0EEELi0EEERS2_ILi16EE
+Args:            
+  - Callee:          'hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'Peak_Detection(hls::stream<hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<16>&)'
+    DebugLoc:        { File: Peak_Detection.cpp, Line: 31, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_Peak_Detection_ir
+Args:            
+  - Callee:          'Peak_Detection(hls::stream<hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<16>&)'
+    DebugLoc:        { File: Peak_Detection.cpp, Line: 31, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_Peak_Detection_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: Peak_Detection.cpp, Line: 31, Column: 0 }
+Function:        _Z14Peak_DetectionRN3hls6streamINS_4axisI7ap_uintILi64EELm0ELm0ELm0ELh56ELb0EEELi0EEERS2_ILi16EE
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'Peak_Detection(hls::stream<hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<16>&)'
+    DebugLoc:        { File: Peak_Detection.cpp, Line: 31, Column: 0 }
+  - String:          ''''
+...

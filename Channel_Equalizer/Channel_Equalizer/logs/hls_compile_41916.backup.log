@@ -1,0 +1,123 @@
+  **** HLS Build v2025.2 6295257
+INFO: [HLS 200-2005] Using work_dir C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=Channel_Equalizer.cpp' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=Channel_Equalizer' from hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xczu47dr-ffve1156-2-i' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu47dr-ffve1156-2-i'
+INFO: [HLS 200-1465] Applying config ini 'clock=491.52Mhz' from hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.035ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 6.135 seconds; current allocated memory: 138.109 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file 'Channel_Equalizer.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 21.815 seconds; current allocated memory: 144.359 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 9,243 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 4,137 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,383 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,167 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 871 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 871 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 871 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 871 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 871 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 961 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 956 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 913 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 854 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 854 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 821 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 780 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/report/csynth_design_size.rpt:2)
+WARNING: [HLS 214-387] Ignore depth setting for top argument 'S_AXIS_DATA' (Channel_Equalizer.cpp:15:0)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_61_1' is marked as complete unroll implied by the pipeline pragma (C:/Xilinx/2025.2/Vitis/common/technology/autopilot/etc/hls_cordic_apfixed.h:61:22)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_61_1' (C:/Xilinx/2025.2/Vitis/common/technology/autopilot/etc/hls_cordic_apfixed.h:61:22) in function 'cordic_apfixed::cordic_circ_apfixed<18, 3, 0>' completely with a factor of 18 (C:/Xilinx/2025.2/Vitis/common/technology/autopilot/etc/hls_cordic_apfixed.h:53:0)
+WARNING: [HLS 214-189] Pipeline directive for loop 'VITIS_LOOP_61_1' (C:/Xilinx/2025.2/Vitis/common/technology/autopilot/etc/hls_cordic_apfixed.h:61:22) in function 'cordic_apfixed::cordic_circ_apfixed<18, 3, 0>' has been removed because the loop is unrolled completely (C:/Xilinx/2025.2/Vitis/common/technology/autopilot/etc/hls_cordic_apfixed.h:62:1)
+INFO: [HLS 214-178] Inlining function 'void cordic_apfixed::circ_range_redux<16, 3, 17>(ap_ufixed<16, 3, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_uint<2>&, ap_ufixed<17, 1, (ap_q_mode)5, (ap_o_mode)3, 0>&)' into 'void cordic_apfixed::generic_sincos<16, 3>(ap_fixed<16, 3, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<((16) - (3)) + (2), 2, (ap_q_mode)5, (ap_o_mode)3, 0>&, ap_fixed<((16) - (3)) + (2), 2, (ap_q_mode)5, (ap_o_mode)3, 0>&)' (C:/Xilinx/2025.2/Vitis/common/technology/autopilot/etc/hls_cordic_apfixed.h:202:0)
+INFO: [HLS 214-178] Inlining function 'void cordic_apfixed::generic_sincos<16, 3>(ap_fixed<16, 3, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<((16) - (3)) + (2), 2, (ap_q_mode)5, (ap_o_mode)3, 0>&, ap_fixed<((16) - (3)) + (2), 2, (ap_q_mode)5, (ap_o_mode)3, 0>&)' into 'void hls::sincos<16, 3>(ap_fixed<16, 3, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<((16) - (3)) + (2), 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<((16) - (3)) + (2), 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (C:/Xilinx/2025.2/Vitis/common/technology/autopilot\hls_math.h:1917:0)
+INFO: [HLS 214-178] Inlining function 'hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'Channel_Equalizer(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (Channel_Equalizer.cpp:15:0)
+INFO: [HLS 214-178] Inlining function 'void hls::sincos<16, 3>(ap_fixed<16, 3, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<((16) - (3)) + (2), 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<((16) - (3)) + (2), 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' into 'Channel_Equalizer(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (Channel_Equalizer.cpp:15:0)
+INFO: [HLS 214-364] Automatically inlining function 'void cordic_apfixed::cordic_circ_apfixed<18, 3, 0>(ap_fixed<18, 3, (ap_q_mode)5, (ap_o_mode)3, 0>&, ap_fixed<18, 3, (ap_q_mode)5, (ap_o_mode)3, 0>&, ap_fixed<18, 3, (ap_q_mode)5, (ap_o_mode)3, 0>&)' to improve effectiveness of pipeline pragma in function 'Channel_Equalizer(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (C:/Xilinx/2025.2/Vitis/common/technology/autopilot/etc/hls_cordic_apfixed.h:240:5)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 10.1 seconds; current allocated memory: 145.594 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.002 seconds; current allocated memory: 145.594 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.036 seconds; current allocated memory: 151.473 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.039 seconds; current allocated memory: 153.676 MB.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (Channel_Equalizer.cpp:20:1) to (Channel_Equalizer.cpp:97:1) in function 'Channel_Equalizer'... converting 61 basic blocks.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.177 seconds; current allocated memory: 176.684 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.165 seconds; current allocated memory: 176.691 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'Channel_Equalizer' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'Channel_Equalizer' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=sub_ln86) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln85) to 3 in order to utilize available DSP registers.
+INFO: [HLS 200-486] Changing DSP latency (root=add_ln42) to 3 in order to utilize available DSP registers.
+WARNING: [HLS 200-1015] Estimated delay Estimated delay (2.063ns)  of 'mul' operation 36 bit ('mul_ln38', C:/Xilinx/2025.2/Vitis/common/technology/autopilot/etc/hls_cordic_apfixed.h:38->C:/Xilinx/2025.2/Vitis/common/technology/autopilot/etc/hls_cordic_apfixed.h:217->C:/Xilinx/2025.2/Vitis/common/technology/autopilot\hls_math.h:1918->Channel_Equalizer.cpp:82) exceeds the target cycle time (target cycle time: 2.035ns, clock uncertainty: 0.549ns, effective cycle time: 1.486ns).
+
+Resolution: For help on HLS 200-1015 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1015.html
+INFO: [SCHED 204-61] Pipelining function 'Channel_Equalizer'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 37, function 'Channel_Equalizer'
+WARNING: [HLS 200-871] Estimated clock period (2.063 ns) exceeds the target (target clock period: 2.035 ns, clock uncertainty: 0.549 ns, effective delay budget: 1.486 ns).
+Resolution: For help on HLS 200-871 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'Channel_Equalizer' consists of the following:
+	'mul' operation 36 bit ('mul_ln38', C:/Xilinx/2025.2/Vitis/common/technology/autopilot/etc/hls_cordic_apfixed.h:38->C:/Xilinx/2025.2/Vitis/common/technology/autopilot/etc/hls_cordic_apfixed.h:217->C:/Xilinx/2025.2/Vitis/common/technology/autopilot\hls_math.h:1918->Channel_Equalizer.cpp:82) [87]  (2.063 ns)
+
+Resolution: For help on HLS 200-1016 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.297 seconds; current allocated memory: 178.414 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.078 seconds; current allocated memory: 179.504 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'Channel_Equalizer' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'Channel_Equalizer/S_AXIS_POLAR_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Channel_Equalizer/S_AXIS_POLAR_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Channel_Equalizer/S_AXIS_POLAR_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Channel_Equalizer/S_AXIS_POLAR_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Channel_Equalizer/S_AXIS_DATA_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Channel_Equalizer/S_AXIS_DATA_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Channel_Equalizer/S_AXIS_DATA_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Channel_Equalizer/S_AXIS_DATA_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Channel_Equalizer/M_AXIS_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Channel_Equalizer/M_AXIS_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Channel_Equalizer/M_AXIS_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Channel_Equalizer/M_AXIS_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on function 'Channel_Equalizer' to 'ap_ctrl_none'.
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_16ns_3ns_18s_18_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_16s_15s_29s_29_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mac_mulsub_16s_15s_29s_29_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_16ns_21ns_36_5_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_15s_29_2_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_16s_16s_30_2_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_15_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_3_10_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_3_16_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'Channel_Equalizer'.
+INFO: [RTMG 210-279] Implementing memory 'Channel_Equalizer_ABS_INV_ROM_AUTO_1R' using auto ROMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 1.528 seconds; current allocated memory: 185.137 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.611 seconds; current allocated memory: 196.332 MB.
+INFO: [HLS 200-2225] Wrote inferred directives to file C:/Project/2025_ISAC/HLS_Repository/Channel_Equalizer/Channel_Equalizer/hls/syn/inferred_directives.ini
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.819 seconds; current allocated memory: 200.379 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for Channel_Equalizer.
+INFO: [VLOG 209-307] Generating Verilog RTL for Channel_Equalizer.
+INFO: [HLS 200-789] **** Estimated Fmax: 484.73 MHz
+INFO: [HLS 200-112] Total CPU user time: 3 seconds. Total CPU system time: 2 seconds. Total elapsed time: 44.716 seconds; peak allocated memory: 200.453 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 49s

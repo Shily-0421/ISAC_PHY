@@ -1,0 +1,6 @@
+# Inferred from performance & pipeline pragmas/directives
+set_directive_array_partition coarse_synchronization/Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::in_imag_sign -dim=1 -type=complete Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::in_imag_sign
+set_directive_array_partition coarse_synchronization/Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::in_real_sign -dim=1 -type=complete Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::in_real_sign
+set_directive_array_partition coarse_synchronization/add_tree_0_imag -dim=1 -type=complete add_tree_0_imag
+set_directive_array_partition coarse_synchronization/add_tree_1_imag -dim=1 -type=complete add_tree_1_imag
+set_directive_array_partition coarse_synchronization/add_tree_2_imag -dim=1 -type=complete add_tree_2_imag

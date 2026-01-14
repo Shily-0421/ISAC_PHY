@@ -1,0 +1,288 @@
+
+
+================================================================
+== Synthesis Summary Report of 'CRC_Decoder'
+================================================================
++ General Information: 
+    * Date:           Mon Jan 12 23:06:48 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        CRC_Decoder
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: zynquplusRFSOC
+    * Target device:  xczu47dr-ffve1156-2-i
+    
+
+* Performance & Resource Estimates: 
++---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
+|    Modules    | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |          |           |     |
+|    & Loops    | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP|    FF    |    LUT    | URAM|
++---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
+|+ CRC_Decoder  |     -|              -|         -|        3|     -|        no|        2|  4.070|  0.20|     -|   -|  99 (~0%)|  743 (~0%)|    -|
++---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* AXIS
++-----------+-----------+---------------+-------+-------+-------+--------+-------+-------+--------+
+| Interface | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TUSER | TVALID |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+-------+--------+
+| M_AXI     | out       | both          | 16    | 2     | 1     | 1      | 2     | 16    | 1      |
+| S_AXI     | in        | both          | 16    | 2     | 1     | 1      | 2     |       | 1      |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+-------+--------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+----------+
+| Interface | Type         | Ports    |
++-----------+--------------+----------+
+| ap_clk    | clock        | ap_clk   |
+| ap_rst_n  | reset        | ap_rst_n |
+| ap_ctrl   | ap_ctrl_none |          |
++-----------+--------------+----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+-------------------------------------------------------------------------------+
+| Argument | Direction | Datatype                                                                      |
++----------+-----------+-------------------------------------------------------------------------------+
+| S_AXI    | in        | stream<hls::axis<ap_uint<16>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>&  |
+| M_AXI    | out       | stream<hls::axis<ap_uint<16>, 16UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
++----------+-----------+-------------------------------------------------------------------------------+
+
+* SW-to-HW Mapping
++----------+--------------+-----------+
+| Argument | HW Interface | HW Type   |
++----------+--------------+-----------+
+| S_AXI    | S_AXI        | interface |
+| M_AXI    | M_AXI        | interface |
++----------+--------------+-----------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++-------------------------+-----+--------+-------------+-------+--------+---------+
+| Name                    | DSP | Pragma | Variable    | Op    | Impl   | Latency |
++-------------------------+-----+--------+-------------+-------+--------+---------+
+| + CRC_Decoder           | 0   |        |             |       |        |         |
+|   icmp_ln32_fu_212_p2   |     |        | icmp_ln32   | seteq | auto   | 0       |
+|   icmp_ln66_fu_282_p2   |     |        | icmp_ln66   | seteq | auto   | 0       |
+|   xor_ln81_fu_412_p2    |     |        | xor_ln81    | xor   | auto   | 0       |
+|   xor_ln81_1_fu_452_p2  |     |        | xor_ln81_1  | xor   | auto   | 0       |
+|   xor_ln81_2_fu_458_p2  |     |        | xor_ln81_2  | xor   | auto   | 0       |
+|   xor_ln81_3_fu_462_p2  |     |        | xor_ln81_3  | xor   | auto   | 0       |
+|   xor_ln81_4_fu_468_p2  |     |        | xor_ln81_4  | xor   | auto   | 0       |
+|   xor_ln81_5_fu_474_p2  |     |        | xor_ln81_5  | xor   | auto   | 0       |
+|   xor_ln81_6_fu_479_p2  |     |        | xor_ln81_6  | xor   | auto   | 0       |
+|   xor_ln81_7_fu_485_p2  |     |        | xor_ln81_7  | xor   | auto   | 0       |
+|   xor_ln81_8_fu_491_p2  |     |        | xor_ln81_8  | xor   | auto   | 0       |
+|   xor_ln82_fu_497_p2    |     |        | xor_ln82    | xor   | auto   | 0       |
+|   xor_ln82_1_fu_533_p2  |     |        | xor_ln82_1  | xor   | auto   | 0       |
+|   xor_ln82_2_fu_539_p2  |     |        | xor_ln82_2  | xor   | auto   | 0       |
+|   xor_ln82_3_fu_543_p2  |     |        | xor_ln82_3  | xor   | auto   | 0       |
+|   xor_ln82_4_fu_549_p2  |     |        | xor_ln82_4  | xor   | auto   | 0       |
+|   xor_ln82_5_fu_554_p2  |     |        | xor_ln82_5  | xor   | auto   | 0       |
+|   xor_ln82_6_fu_560_p2  |     |        | xor_ln82_6  | xor   | auto   | 0       |
+|   xor_ln82_7_fu_566_p2  |     |        | xor_ln82_7  | xor   | auto   | 0       |
+|   xor_ln82_8_fu_572_p2  |     |        | xor_ln82_8  | xor   | auto   | 0       |
+|   xor_ln83_fu_578_p2    |     |        | xor_ln83    | xor   | auto   | 0       |
+|   xor_ln83_1_fu_614_p2  |     |        | xor_ln83_1  | xor   | auto   | 0       |
+|   xor_ln83_2_fu_620_p2  |     |        | xor_ln83_2  | xor   | auto   | 0       |
+|   xor_ln83_3_fu_624_p2  |     |        | xor_ln83_3  | xor   | auto   | 0       |
+|   xor_ln83_4_fu_630_p2  |     |        | xor_ln83_4  | xor   | auto   | 0       |
+|   xor_ln83_5_fu_635_p2  |     |        | xor_ln83_5  | xor   | auto   | 0       |
+|   xor_ln83_6_fu_641_p2  |     |        | xor_ln83_6  | xor   | auto   | 0       |
+|   xor_ln83_7_fu_647_p2  |     |        | xor_ln83_7  | xor   | auto   | 0       |
+|   xor_ln83_8_fu_653_p2  |     |        | xor_ln83_8  | xor   | auto   | 0       |
+|   xor_ln84_fu_659_p2    |     |        | xor_ln84    | xor   | auto   | 0       |
+|   xor_ln84_1_fu_687_p2  |     |        | xor_ln84_1  | xor   | auto   | 0       |
+|   xor_ln84_2_fu_693_p2  |     |        | xor_ln84_2  | xor   | auto   | 0       |
+|   xor_ln84_3_fu_697_p2  |     |        | xor_ln84_3  | xor   | auto   | 0       |
+|   xor_ln84_4_fu_703_p2  |     |        | xor_ln84_4  | xor   | auto   | 0       |
+|   xor_ln84_5_fu_709_p2  |     |        | xor_ln84_5  | xor   | auto   | 0       |
+|   xor_ln84_6_fu_714_p2  |     |        | xor_ln84_6  | xor   | auto   | 0       |
+|   xor_ln84_7_fu_720_p2  |     |        | xor_ln84_7  | xor   | auto   | 0       |
+|   xor_ln84_8_fu_726_p2  |     |        | xor_ln84_8  | xor   | auto   | 0       |
+|   xor_ln85_fu_732_p2    |     |        | xor_ln85    | xor   | auto   | 0       |
+|   xor_ln85_1_fu_736_p2  |     |        | xor_ln85_1  | xor   | auto   | 0       |
+|   xor_ln85_2_fu_741_p2  |     |        | xor_ln85_2  | xor   | auto   | 0       |
+|   xor_ln85_3_fu_746_p2  |     |        | xor_ln85_3  | xor   | auto   | 0       |
+|   xor_ln85_4_fu_752_p2  |     |        | xor_ln85_4  | xor   | auto   | 0       |
+|   xor_ln85_5_fu_758_p2  |     |        | xor_ln85_5  | xor   | auto   | 0       |
+|   xor_ln86_fu_764_p2    |     |        | xor_ln86    | xor   | auto   | 0       |
+|   xor_ln86_1_fu_768_p2  |     |        | xor_ln86_1  | xor   | auto   | 0       |
+|   xor_ln86_2_fu_773_p2  |     |        | xor_ln86_2  | xor   | auto   | 0       |
+|   xor_ln86_3_fu_778_p2  |     |        | xor_ln86_3  | xor   | auto   | 0       |
+|   xor_ln86_4_fu_784_p2  |     |        | xor_ln86_4  | xor   | auto   | 0       |
+|   xor_ln86_5_fu_790_p2  |     |        | xor_ln86_5  | xor   | auto   | 0       |
+|   xor_ln86_6_fu_796_p2  |     |        | xor_ln86_6  | xor   | auto   | 0       |
+|   xor_ln86_7_fu_802_p2  |     |        | xor_ln86_7  | xor   | auto   | 0       |
+|   xor_ln86_8_fu_808_p2  |     |        | xor_ln86_8  | xor   | auto   | 0       |
+|   xor_ln86_9_fu_814_p2  |     |        | xor_ln86_9  | xor   | auto   | 0       |
+|   xor_ln86_10_fu_820_p2 |     |        | xor_ln86_10 | xor   | auto   | 0       |
+|   xor_ln86_11_fu_826_p2 |     |        | xor_ln86_11 | xor   | auto   | 0       |
+|   xor_ln87_fu_832_p2    |     |        | xor_ln87    | xor   | auto   | 0       |
+|   xor_ln87_1_fu_838_p2  |     |        | xor_ln87_1  | xor   | auto   | 0       |
+|   xor_ln87_2_fu_842_p2  |     |        | xor_ln87_2  | xor   | auto   | 0       |
+|   xor_ln87_3_fu_847_p2  |     |        | xor_ln87_3  | xor   | auto   | 0       |
+|   xor_ln87_4_fu_853_p2  |     |        | xor_ln87_4  | xor   | auto   | 0       |
+|   xor_ln87_5_fu_858_p2  |     |        | xor_ln87_5  | xor   | auto   | 0       |
+|   xor_ln87_6_fu_864_p2  |     |        | xor_ln87_6  | xor   | auto   | 0       |
+|   xor_ln87_7_fu_870_p2  |     |        | xor_ln87_7  | xor   | auto   | 0       |
+|   xor_ln87_8_fu_876_p2  |     |        | xor_ln87_8  | xor   | auto   | 0       |
+|   xor_ln87_9_fu_882_p2  |     |        | xor_ln87_9  | xor   | auto   | 0       |
+|   xor_ln87_10_fu_888_p2 |     |        | xor_ln87_10 | xor   | auto   | 0       |
+|   xor_ln87_11_fu_894_p2 |     |        | xor_ln87_11 | xor   | auto   | 0       |
+|   xor_ln88_fu_900_p2    |     |        | xor_ln88    | xor   | auto   | 0       |
+|   xor_ln88_1_fu_906_p2  |     |        | xor_ln88_1  | xor   | auto   | 0       |
+|   xor_ln88_2_fu_910_p2  |     |        | xor_ln88_2  | xor   | auto   | 0       |
+|   xor_ln88_3_fu_915_p2  |     |        | xor_ln88_3  | xor   | auto   | 0       |
+|   xor_ln88_4_fu_921_p2  |     |        | xor_ln88_4  | xor   | auto   | 0       |
+|   xor_ln88_5_fu_926_p2  |     |        | xor_ln88_5  | xor   | auto   | 0       |
+|   xor_ln88_6_fu_932_p2  |     |        | xor_ln88_6  | xor   | auto   | 0       |
+|   xor_ln88_7_fu_938_p2  |     |        | xor_ln88_7  | xor   | auto   | 0       |
+|   xor_ln88_8_fu_944_p2  |     |        | xor_ln88_8  | xor   | auto   | 0       |
+|   xor_ln88_9_fu_950_p2  |     |        | xor_ln88_9  | xor   | auto   | 0       |
+|   xor_ln88_10_fu_956_p2 |     |        | xor_ln88_10 | xor   | auto   | 0       |
+|   xor_ln88_11_fu_962_p2 |     |        | xor_ln88_11 | xor   | auto   | 0       |
+|   xor_ln89_fu_968_p2    |     |        | xor_ln89    | xor   | auto   | 0       |
+|   xor_ln89_1_fu_973_p2  |     |        | xor_ln89_1  | xor   | auto   | 0       |
+|   xor_ln89_2_fu_979_p2  |     |        | xor_ln89_2  | xor   | auto   | 0       |
+|   xor_ln89_3_fu_985_p2  |     |        | xor_ln89_3  | xor   | auto   | 0       |
+|   xor_ln89_4_fu_991_p2  |     |        | xor_ln89_4  | xor   | auto   | 0       |
+|   xor_ln89_5_fu_997_p2  |     |        | xor_ln89_5  | xor   | auto   | 0       |
+|   xor_ln89_6_fu_1003_p2 |     |        | xor_ln89_6  | xor   | auto   | 0       |
+|   xor_ln90_fu_1009_p2   |     |        | xor_ln90    | xor   | auto   | 0       |
+|   xor_ln90_1_fu_1014_p2 |     |        | xor_ln90_1  | xor   | auto   | 0       |
+|   xor_ln90_2_fu_1020_p2 |     |        | xor_ln90_2  | xor   | auto   | 0       |
+|   xor_ln90_3_fu_1026_p2 |     |        | xor_ln90_3  | xor   | auto   | 0       |
+|   xor_ln90_4_fu_1032_p2 |     |        | xor_ln90_4  | xor   | auto   | 0       |
+|   xor_ln90_5_fu_1038_p2 |     |        | xor_ln90_5  | xor   | auto   | 0       |
+|   xor_ln90_6_fu_1044_p2 |     |        | xor_ln90_6  | xor   | auto   | 0       |
+|   xor_ln91_fu_1050_p2   |     |        | xor_ln91    | xor   | auto   | 0       |
+|   xor_ln91_1_fu_1056_p2 |     |        | xor_ln91_1  | xor   | auto   | 0       |
+|   xor_ln91_2_fu_1060_p2 |     |        | xor_ln91_2  | xor   | auto   | 0       |
+|   xor_ln91_3_fu_1064_p2 |     |        | xor_ln91_3  | xor   | auto   | 0       |
+|   xor_ln91_4_fu_1069_p2 |     |        | xor_ln91_4  | xor   | auto   | 0       |
+|   xor_ln91_5_fu_1075_p2 |     |        | xor_ln91_5  | xor   | auto   | 0       |
+|   xor_ln91_6_fu_1081_p2 |     |        | xor_ln91_6  | xor   | auto   | 0       |
+|   xor_ln91_7_fu_1087_p2 |     |        | xor_ln91_7  | xor   | auto   | 0       |
+|   xor_ln92_fu_1093_p2   |     |        | xor_ln92    | xor   | auto   | 0       |
+|   xor_ln92_1_fu_1099_p2 |     |        | xor_ln92_1  | xor   | auto   | 0       |
+|   xor_ln92_2_fu_1103_p2 |     |        | xor_ln92_2  | xor   | auto   | 0       |
+|   xor_ln92_3_fu_1108_p2 |     |        | xor_ln92_3  | xor   | auto   | 0       |
+|   xor_ln92_4_fu_1114_p2 |     |        | xor_ln92_4  | xor   | auto   | 0       |
+|   xor_ln92_5_fu_1120_p2 |     |        | xor_ln92_5  | xor   | auto   | 0       |
+|   xor_ln92_6_fu_1126_p2 |     |        | xor_ln92_6  | xor   | auto   | 0       |
+|   xor_ln93_fu_1132_p2   |     |        | xor_ln93    | xor   | auto   | 0       |
+|   xor_ln93_1_fu_1137_p2 |     |        | xor_ln93_1  | xor   | auto   | 0       |
+|   xor_ln93_2_fu_1143_p2 |     |        | xor_ln93_2  | xor   | auto   | 0       |
+|   xor_ln93_3_fu_1149_p2 |     |        | xor_ln93_3  | xor   | auto   | 0       |
+|   xor_ln93_4_fu_1155_p2 |     |        | xor_ln93_4  | xor   | auto   | 0       |
+|   xor_ln93_5_fu_1161_p2 |     |        | xor_ln93_5  | xor   | auto   | 0       |
+|   xor_ln94_fu_1167_p2   |     |        | xor_ln94    | xor   | auto   | 0       |
+|   xor_ln94_1_fu_1173_p2 |     |        | xor_ln94_1  | xor   | auto   | 0       |
+|   xor_ln94_2_fu_1179_p2 |     |        | xor_ln94_2  | xor   | auto   | 0       |
+|   xor_ln94_3_fu_1185_p2 |     |        | xor_ln94_3  | xor   | auto   | 0       |
+|   xor_ln95_fu_1191_p2   |     |        | xor_ln95    | xor   | auto   | 0       |
+|   xor_ln95_1_fu_1195_p2 |     |        | xor_ln95_1  | xor   | auto   | 0       |
+|   xor_ln95_2_fu_1201_p2 |     |        | xor_ln95_2  | xor   | auto   | 0       |
+|   xor_ln95_3_fu_1207_p2 |     |        | xor_ln95_3  | xor   | auto   | 0       |
+|   xor_ln96_fu_1213_p2   |     |        | xor_ln96    | xor   | auto   | 0       |
+|   xor_ln96_1_fu_1218_p2 |     |        | xor_ln96_1  | xor   | auto   | 0       |
+|   xor_ln96_2_fu_1223_p2 |     |        | xor_ln96_2  | xor   | auto   | 0       |
+|   xor_ln96_3_fu_1229_p2 |     |        | xor_ln96_3  | xor   | auto   | 0       |
+|   xor_ln96_4_fu_1235_p2 |     |        | xor_ln96_4  | xor   | auto   | 0       |
+|   add_ln98_fu_1337_p2   |     |        | add_ln98    | add   | fabric | 0       |
+|   xor_ln117_fu_1362_p2  |     |        | xor_ln117   | xor   | auto   | 0       |
+|   xor_ln47_fu_1375_p2   |     |        | xor_ln47    | xor   | auto   | 0       |
+|   xor_ln47_1_fu_1379_p2 |     |        | xor_ln47_1  | xor   | auto   | 0       |
+|   xor_ln47_2_fu_1385_p2 |     |        | xor_ln47_2  | xor   | auto   | 0       |
+|   xor_ln47_3_fu_1389_p2 |     |        | xor_ln47_3  | xor   | auto   | 0       |
+|   xor_ln47_4_fu_1394_p2 |     |        | xor_ln47_4  | xor   | auto   | 0       |
+|   xor_ln48_fu_1400_p2   |     |        | xor_ln48    | xor   | auto   | 0       |
+|   xor_ln48_1_fu_1404_p2 |     |        | xor_ln48_1  | xor   | auto   | 0       |
+|   xor_ln48_2_fu_1410_p2 |     |        | xor_ln48_2  | xor   | auto   | 0       |
+|   xor_ln48_3_fu_1414_p2 |     |        | xor_ln48_3  | xor   | auto   | 0       |
+|   xor_ln48_4_fu_1419_p2 |     |        | xor_ln48_4  | xor   | auto   | 0       |
+|   xor_ln49_fu_1425_p2   |     |        | xor_ln49    | xor   | auto   | 0       |
+|   xor_ln49_1_fu_1429_p2 |     |        | xor_ln49_1  | xor   | auto   | 0       |
+|   xor_ln49_2_fu_1434_p2 |     |        | xor_ln49_2  | xor   | auto   | 0       |
+|   xor_ln49_3_fu_1439_p2 |     |        | xor_ln49_3  | xor   | auto   | 0       |
+|   xor_ln49_4_fu_1444_p2 |     |        | xor_ln49_4  | xor   | auto   | 0       |
+|   xor_ln50_fu_1450_p2   |     |        | xor_ln50    | xor   | auto   | 0       |
+|   xor_ln50_1_fu_1454_p2 |     |        | xor_ln50_1  | xor   | auto   | 0       |
+|   xor_ln50_2_fu_1460_p2 |     |        | xor_ln50_2  | xor   | auto   | 0       |
+|   xor_ln50_3_fu_1464_p2 |     |        | xor_ln50_3  | xor   | auto   | 0       |
+|   xor_ln50_4_fu_1469_p2 |     |        | xor_ln50_4  | xor   | auto   | 0       |
+|   xor_ln51_fu_1475_p2   |     |        | xor_ln51    | xor   | auto   | 0       |
+|   xor_ln51_1_fu_1479_p2 |     |        | xor_ln51_1  | xor   | auto   | 0       |
+|   xor_ln51_2_fu_1484_p2 |     |        | xor_ln51_2  | xor   | auto   | 0       |
+|   xor_ln52_fu_1489_p2   |     |        | xor_ln52    | xor   | auto   | 0       |
+|   xor_ln52_1_fu_1494_p2 |     |        | xor_ln52_1  | xor   | auto   | 0       |
+|   xor_ln52_2_fu_1499_p2 |     |        | xor_ln52_2  | xor   | auto   | 0       |
+|   xor_ln52_3_fu_1504_p2 |     |        | xor_ln52_3  | xor   | auto   | 0       |
+|   xor_ln52_4_fu_1509_p2 |     |        | xor_ln52_4  | xor   | auto   | 0       |
+|   xor_ln53_fu_1515_p2   |     |        | xor_ln53    | xor   | auto   | 0       |
+|   xor_ln53_1_fu_1519_p2 |     |        | xor_ln53_1  | xor   | auto   | 0       |
+|   xor_ln53_2_fu_1525_p2 |     |        | xor_ln53_2  | xor   | auto   | 0       |
+|   xor_ln53_3_fu_1530_p2 |     |        | xor_ln53_3  | xor   | auto   | 0       |
+|   xor_ln53_4_fu_1534_p2 |     |        | xor_ln53_4  | xor   | auto   | 0       |
+|   xor_ln53_5_fu_1539_p2 |     |        | xor_ln53_5  | xor   | auto   | 0       |
+|   xor_ln54_fu_1545_p2   |     |        | xor_ln54    | xor   | auto   | 0       |
+|   xor_ln54_1_fu_1549_p2 |     |        | xor_ln54_1  | xor   | auto   | 0       |
+|   xor_ln54_2_fu_1555_p2 |     |        | xor_ln54_2  | xor   | auto   | 0       |
+|   xor_ln54_3_fu_1560_p2 |     |        | xor_ln54_3  | xor   | auto   | 0       |
+|   xor_ln54_4_fu_1564_p2 |     |        | xor_ln54_4  | xor   | auto   | 0       |
+|   xor_ln54_5_fu_1569_p2 |     |        | xor_ln54_5  | xor   | auto   | 0       |
+|   xor_ln55_fu_1575_p2   |     |        | xor_ln55    | xor   | auto   | 0       |
+|   xor_ln55_1_fu_1580_p2 |     |        | xor_ln55_1  | xor   | auto   | 0       |
+|   xor_ln55_2_fu_1586_p2 |     |        | xor_ln55_2  | xor   | auto   | 0       |
+|   xor_ln56_fu_1592_p2   |     |        | xor_ln56    | xor   | auto   | 0       |
+|   xor_ln56_1_fu_1596_p2 |     |        | xor_ln56_1  | xor   | auto   | 0       |
+|   xor_ln56_2_fu_1601_p2 |     |        | xor_ln56_2  | xor   | auto   | 0       |
+|   xor_ln57_fu_1607_p2   |     |        | xor_ln57    | xor   | auto   | 0       |
+|   xor_ln57_1_fu_1612_p2 |     |        | xor_ln57_1  | xor   | auto   | 0       |
+|   xor_ln57_2_fu_1617_p2 |     |        | xor_ln57_2  | xor   | auto   | 0       |
+|   xor_ln58_fu_1623_p2   |     |        | xor_ln58    | xor   | auto   | 0       |
+|   xor_ln58_1_fu_1627_p2 |     |        | xor_ln58_1  | xor   | auto   | 0       |
+|   xor_ln58_2_fu_1633_p2 |     |        | xor_ln58_2  | xor   | auto   | 0       |
+|   xor_ln58_3_fu_1638_p2 |     |        | xor_ln58_3  | xor   | auto   | 0       |
+|   xor_ln59_fu_1644_p2   |     |        | xor_ln59    | xor   | auto   | 0       |
+|   xor_ln59_1_fu_1648_p2 |     |        | xor_ln59_1  | xor   | auto   | 0       |
+|   xor_ln59_2_fu_1653_p2 |     |        | xor_ln59_2  | xor   | auto   | 0       |
+|   xor_ln60_fu_1659_p2   |     |        | xor_ln60    | xor   | auto   | 0       |
+|   xor_ln60_1_fu_1663_p2 |     |        | xor_ln60_1  | xor   | auto   | 0       |
+|   xor_ln61_fu_1669_p2   |     |        | xor_ln61    | xor   | auto   | 0       |
+|   xor_ln61_1_fu_1673_p2 |     |        | xor_ln61_1  | xor   | auto   | 0       |
+|   xor_ln62_fu_1679_p2   |     |        | xor_ln62    | xor   | auto   | 0       |
+|   xor_ln62_1_fu_1684_p2 |     |        | xor_ln62_1  | xor   | auto   | 0       |
++-------------------------+-----+--------+-------------+-------+--------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+--------------------------------------------------+--------------------------------------+
+| Type      | Options                                          | Location                             |
++-----------+--------------------------------------------------+--------------------------------------+
+| INTERFACE | mode=ap_ctrl_none port=return                    | in crc_decoder (CRC_Decoder.cpp:14)  |
+| INTERFACE | mode=axis register_mode=both port=S_AXI register | in crc_decoder (CRC_Decoder.cpp:15)  |
+| INTERFACE | mode=axis register_mode=both port=M_AXI register | in crc_decoder (CRC_Decoder.cpp:16)  |
+| UNROLL    |                                                  | in crc_decoder (CRC_Decoder.cpp:43)  |
+| UNROLL    |                                                  | in crc_decoder (CRC_Decoder.cpp:77)  |
+| UNROLL    |                                                  | in crc_decoder (CRC_Decoder.cpp:112) |
++-----------+--------------------------------------------------+--------------------------------------+
+
+

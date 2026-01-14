@@ -1,0 +1,17 @@
+#-----------------------------------------------------------
+# Vivado v2021.2 (64-bit)
+# SW Build 3367213 on Tue Oct 19 02:48:09 MDT 2021
+# IP Build 3369179 on Thu Oct 21 08:25:16 MDT 2021
+# Start of session at: Tue Mar 18 19:46:44 2025
+# Process ID: 107764
+# Current directory: D:/Project/TxRx_5G/Rx/LDPC_OUT/solution1/impl/ip
+# Command line: vivado.exe -notrace -mode batch -source run_ippack.tcl
+# Log file: D:/Project/TxRx_5G/Rx/LDPC_OUT/solution1/impl/ip/vivado.log
+# Journal file: D:/Project/TxRx_5G/Rx/LDPC_OUT/solution1/impl/ip\vivado.jou
+# Running On: N-bomb, OS: Windows, CPU Frequency: 4292 MHz, CPU Physical cores: 32, Host memory: 100537 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Software/Xilinx/Vivado/2021.2/data/ip'.
+INFO: [Common 17-206] Exiting Vivado at Tue Mar 18 19:46:48 2025...

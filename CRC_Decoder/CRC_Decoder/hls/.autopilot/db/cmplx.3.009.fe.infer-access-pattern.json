@@ -1,0 +1,22 @@
+{
+  "0": {
+    "basicblocks": 6,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 16,
+    "file": "CRC_Decoder.cpp",
+    "fileloc": 10,
+    "instructions": 675,
+    "loads": {
+      "G": 33,
+      "L": 33
+    },
+    "memory_accesses": 0,
+    "name": "CRC_Decoder",
+    "stores": {
+      "G": 33,
+      "L": 39
+    },
+    "total_instructions": 771
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "0": {
+    "basicblocks": 8,
+    "calls": "",
+    "control_depth": 3,
+    "def_use_depth": 13,
+    "file": "Symbol_Demapping.cpp",
+    "fileloc": 11,
+    "instructions": 96,
+    "loads": {
+      "G": 2,
+      "L": 2
+    },
+    "memory_accesses": 15,
+    "name": "Symbol_Demapping",
+    "stores": {
+      "G": 5,
+      "L": 4
+    },
+    "total_instructions": 107
+  }
+}

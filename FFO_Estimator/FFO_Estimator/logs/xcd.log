@@ -1,0 +1,100 @@
+01/12/26 15:33:39: Running xcd server. This server was built by gradle.
+01/12/26 15:33:39: Server was asked to start on port: '49830'
+01/12/26 15:33:39: Server is using token UUID: '2fe38043-6f8b-48c9-a2b2-1a68a066eacf'
+01/12/26 15:33:39: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/12/26 15:33:39: Attempting to start server on port '49830'
+01/12/26 15:33:39: Running Dispatch Server
+01/12/26 15:33:39: Version 2.2.0
+01/12/26 15:33:41: Dispatch Server: Accepted socket connection from client
+01/12/26 15:33:41: Starting Socket connection
+01/12/26 15:33:41: EXCHANGE_TOKEN received, server token: 2fe38043-6f8b-48c9-a2b2-1a68a066eacf, passed token: 2fe38043-6f8b-48c9-a2b2-1a68a066eacf
+01/12/26 15:33:41: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/12/26 15:33:41: SESSION_MGR: creating session with session uuid: '7c26ec97-f763-4c3d-a81e-7204f133ecf3' and name 'v++_compile_FFO_Estimator'
+01/12/26 15:33:41: KERNEL_SVC: creating session with uuid: '7c26ec97-f763-4c3d-a81e-7204f133ecf3' and name 'v++_compile_FFO_Estimator'
+01/12/26 15:33:41: GUIDANCE_SMGR: creating guidance session with uuid: '7c26ec97-f763-4c3d-a81e-7204f133ecf3' and name 'v++_compile_FFO_Estimator'
+01/12/26 15:33:41: SYSTEM_DIAGRAM: creating session with uuid: '7c26ec97-f763-4c3d-a81e-7204f133ecf3' and name 'v++_compile_FFO_Estimator'
+01/12/26 15:33:45: Dispatch Server: Accepted socket connection from client
+01/12/26 15:33:45: Starting Socket connection
+01/12/26 15:34:03: SESSION_MGR: closing session for UUID '7c26ec97-f763-4c3d-a81e-7204f133ecf3' with name 'v++_compile_FFO_Estimator'
+01/12/26 15:34:03: KERNEL_SVC: closing session for UUID '7c26ec97-f763-4c3d-a81e-7204f133ecf3' with name 'v++_compile_FFO_Estimator'
+01/12/26 15:34:03: GUIDANCE_SMGR: closing session for UUID '7c26ec97-f763-4c3d-a81e-7204f133ecf3' with name 'v++_compile_FFO_Estimator'
+01/12/26 15:34:03: SYSTEM_DIAGRAM: closing session for UUID '7c26ec97-f763-4c3d-a81e-7204f133ecf3' with name 'v++_compile_FFO_Estimator'
+01/12/26 15:34:03: STOP_SERVER received, server token: 2fe38043-6f8b-48c9-a2b2-1a68a066eacf, passed token: 2fe38043-6f8b-48c9-a2b2-1a68a066eacf
+01/12/26 15:34:03: Socket received request to stop server.
+01/12/26 15:34:03: Dispatch Server: do_await_stop
+01/12/26 15:34:03: SERVER: destructor for server bound to port 49830
+01/12/26 15:38:14: Running xcd server. This server was built by gradle.
+01/12/26 15:38:14: Server was asked to start on port: '53996'
+01/12/26 15:38:14: Server is using token UUID: 'd8c48d9d-7036-4891-8b71-5a6e84f32e5e'
+01/12/26 15:38:14: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/12/26 15:38:14: Attempting to start server on port '53996'
+01/12/26 15:38:14: Running Dispatch Server
+01/12/26 15:38:14: Version 2.2.0
+01/12/26 15:38:16: Dispatch Server: Accepted socket connection from client
+01/12/26 15:38:16: Starting Socket connection
+01/12/26 15:38:16: EXCHANGE_TOKEN received, server token: d8c48d9d-7036-4891-8b71-5a6e84f32e5e, passed token: d8c48d9d-7036-4891-8b71-5a6e84f32e5e
+01/12/26 15:38:16: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/12/26 15:38:16: SESSION_MGR: creating session with session uuid: '94ed8a6a-156b-462f-b1f3-e53fdd12acb1' and name 'v++_compile_FFO_Estimator'
+01/12/26 15:38:16: KERNEL_SVC: creating session with uuid: '94ed8a6a-156b-462f-b1f3-e53fdd12acb1' and name 'v++_compile_FFO_Estimator'
+01/12/26 15:38:16: GUIDANCE_SMGR: creating guidance session with uuid: '94ed8a6a-156b-462f-b1f3-e53fdd12acb1' and name 'v++_compile_FFO_Estimator'
+01/12/26 15:38:16: SYSTEM_DIAGRAM: creating session with uuid: '94ed8a6a-156b-462f-b1f3-e53fdd12acb1' and name 'v++_compile_FFO_Estimator'
+01/12/26 15:38:18: Dispatch Server: Accepted socket connection from client
+01/12/26 15:38:18: Starting Socket connection
+01/12/26 15:38:34: SESSION_MGR: closing session for UUID '94ed8a6a-156b-462f-b1f3-e53fdd12acb1' with name 'v++_compile_FFO_Estimator'
+01/12/26 15:38:34: KERNEL_SVC: closing session for UUID '94ed8a6a-156b-462f-b1f3-e53fdd12acb1' with name 'v++_compile_FFO_Estimator'
+01/12/26 15:38:34: GUIDANCE_SMGR: closing session for UUID '94ed8a6a-156b-462f-b1f3-e53fdd12acb1' with name 'v++_compile_FFO_Estimator'
+01/12/26 15:38:34: SYSTEM_DIAGRAM: closing session for UUID '94ed8a6a-156b-462f-b1f3-e53fdd12acb1' with name 'v++_compile_FFO_Estimator'
+01/12/26 15:38:34: STOP_SERVER received, server token: d8c48d9d-7036-4891-8b71-5a6e84f32e5e, passed token: d8c48d9d-7036-4891-8b71-5a6e84f32e5e
+01/12/26 15:38:34: Socket received request to stop server.
+01/12/26 15:38:34: Dispatch Server: do_await_stop
+01/12/26 15:38:34: SERVER: destructor for server bound to port 53996
+01/12/26 15:39:33: Running xcd server. This server was built by gradle.
+01/12/26 15:39:33: Server was asked to start on port: '51307'
+01/12/26 15:39:33: Server is using token UUID: '8b546ffa-e157-4a91-bc81-4967949f21fd'
+01/12/26 15:39:33: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/12/26 15:39:33: Attempting to start server on port '51307'
+01/12/26 15:39:33: Running Dispatch Server
+01/12/26 15:39:33: Version 2.2.0
+01/12/26 15:39:36: Dispatch Server: Accepted socket connection from client
+01/12/26 15:39:36: Starting Socket connection
+01/12/26 15:39:36: EXCHANGE_TOKEN received, server token: 8b546ffa-e157-4a91-bc81-4967949f21fd, passed token: 8b546ffa-e157-4a91-bc81-4967949f21fd
+01/12/26 15:39:36: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/12/26 15:39:36: SESSION_MGR: creating session with session uuid: 'ffed20ea-05f9-4f38-84fd-47714e8077e3' and name 'vitis-run_compile_FFO_Estimator'
+01/12/26 15:39:36: KERNEL_SVC: creating session with uuid: 'ffed20ea-05f9-4f38-84fd-47714e8077e3' and name 'vitis-run_compile_FFO_Estimator'
+01/12/26 15:39:36: GUIDANCE_SMGR: creating guidance session with uuid: 'ffed20ea-05f9-4f38-84fd-47714e8077e3' and name 'vitis-run_compile_FFO_Estimator'
+01/12/26 15:39:36: SYSTEM_DIAGRAM: creating session with uuid: 'ffed20ea-05f9-4f38-84fd-47714e8077e3' and name 'vitis-run_compile_FFO_Estimator'
+01/12/26 15:39:38: Dispatch Server: Accepted socket connection from client
+01/12/26 15:39:38: Starting Socket connection
+01/12/26 15:39:44: SESSION_MGR: closing session for UUID 'ffed20ea-05f9-4f38-84fd-47714e8077e3' with name 'vitis-run_compile_FFO_Estimator'
+01/12/26 15:39:44: KERNEL_SVC: closing session for UUID 'ffed20ea-05f9-4f38-84fd-47714e8077e3' with name 'vitis-run_compile_FFO_Estimator'
+01/12/26 15:39:44: GUIDANCE_SMGR: closing session for UUID 'ffed20ea-05f9-4f38-84fd-47714e8077e3' with name 'vitis-run_compile_FFO_Estimator'
+01/12/26 15:39:44: SYSTEM_DIAGRAM: closing session for UUID 'ffed20ea-05f9-4f38-84fd-47714e8077e3' with name 'vitis-run_compile_FFO_Estimator'
+01/12/26 15:39:44: STOP_SERVER received, server token: 8b546ffa-e157-4a91-bc81-4967949f21fd, passed token: 8b546ffa-e157-4a91-bc81-4967949f21fd
+01/12/26 15:39:44: Socket received request to stop server.
+01/12/26 15:39:44: Dispatch Server: do_await_stop
+01/12/26 15:39:44: SERVER: destructor for server bound to port 51307
+01/12/26 16:10:03: Running xcd server. This server was built by gradle.
+01/12/26 16:10:03: Server was asked to start on port: '64566'
+01/12/26 16:10:03: Server is using token UUID: '15dc8fc8-cc09-426b-94f5-e9b85b8f0e3a'
+01/12/26 16:10:03: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/12/26 16:10:03: Attempting to start server on port '64566'
+01/12/26 16:10:03: Running Dispatch Server
+01/12/26 16:10:03: Version 2.2.0
+01/12/26 16:10:06: Dispatch Server: Accepted socket connection from client
+01/12/26 16:10:06: Starting Socket connection
+01/12/26 16:10:06: EXCHANGE_TOKEN received, server token: 15dc8fc8-cc09-426b-94f5-e9b85b8f0e3a, passed token: 15dc8fc8-cc09-426b-94f5-e9b85b8f0e3a
+01/12/26 16:10:06: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/12/26 16:10:06: SESSION_MGR: creating session with session uuid: '99121fed-4172-47c6-b6c9-0cc73bdb30e4' and name 'vitis-run_compile_FFO_Estimator'
+01/12/26 16:10:06: KERNEL_SVC: creating session with uuid: '99121fed-4172-47c6-b6c9-0cc73bdb30e4' and name 'vitis-run_compile_FFO_Estimator'
+01/12/26 16:10:06: GUIDANCE_SMGR: creating guidance session with uuid: '99121fed-4172-47c6-b6c9-0cc73bdb30e4' and name 'vitis-run_compile_FFO_Estimator'
+01/12/26 16:10:06: SYSTEM_DIAGRAM: creating session with uuid: '99121fed-4172-47c6-b6c9-0cc73bdb30e4' and name 'vitis-run_compile_FFO_Estimator'
+01/12/26 16:10:08: Dispatch Server: Accepted socket connection from client
+01/12/26 16:10:08: Starting Socket connection
+01/12/26 16:10:13: SESSION_MGR: closing session for UUID '99121fed-4172-47c6-b6c9-0cc73bdb30e4' with name 'vitis-run_compile_FFO_Estimator'
+01/12/26 16:10:13: KERNEL_SVC: closing session for UUID '99121fed-4172-47c6-b6c9-0cc73bdb30e4' with name 'vitis-run_compile_FFO_Estimator'
+01/12/26 16:10:13: GUIDANCE_SMGR: closing session for UUID '99121fed-4172-47c6-b6c9-0cc73bdb30e4' with name 'vitis-run_compile_FFO_Estimator'
+01/12/26 16:10:13: SYSTEM_DIAGRAM: closing session for UUID '99121fed-4172-47c6-b6c9-0cc73bdb30e4' with name 'vitis-run_compile_FFO_Estimator'
+01/12/26 16:10:13: STOP_SERVER received, server token: 15dc8fc8-cc09-426b-94f5-e9b85b8f0e3a, passed token: 15dc8fc8-cc09-426b-94f5-e9b85b8f0e3a
+01/12/26 16:10:13: Socket received request to stop server.
+01/12/26 16:10:13: Dispatch Server: do_await_stop
+01/12/26 16:10:13: SERVER: destructor for server bound to port 64566

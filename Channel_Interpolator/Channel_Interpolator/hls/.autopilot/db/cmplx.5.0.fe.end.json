@@ -1,0 +1,20 @@
+{
+    "0": {
+        "name": "Channel_Interpolator",
+        "file": "Channel_Interpolator.cpp",
+        "fileloc": "57",
+        "instructions": "66",
+        "total_instructions": "66",
+        "calls": "",
+        "basicblocks": "6",
+        "memory_accesses": "11",
+        "control_depth": "2",
+        "def_use_depth": "10",
+        "loads": {
+            "G": "3"
+        },
+        "stores": {
+            "G": "3"
+        }
+    }
+}

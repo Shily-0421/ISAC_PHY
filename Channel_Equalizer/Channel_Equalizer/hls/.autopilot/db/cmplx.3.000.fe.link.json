@@ -1,0 +1,99 @@
+{
+  "0": {
+    "basicblocks": 10,
+    "calls": "",
+    "control_depth": 3,
+    "def_use_depth": 3,
+    "file": "Channel_Equalizer.cpp",
+    "fileloc": 13,
+    "instructions": 569,
+    "loads": {
+      "G": 1,
+      "L": 20
+    },
+    "memory_accesses": 117,
+    "name": "Channel_Equalizer",
+    "stores": {
+      "L": 20
+    },
+    "total_instructions": 9511
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "5",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "hls_cordic_apfixed.pp.cpp",
+    "fileloc": 0,
+    "instructions": 2,
+    "memory_accesses": 0,
+    "name": "",
+    "total_instructions": 2179
+  },
+  "2": {
+    "basicblocks": 10,
+    "calls": "",
+    "control_depth": 2,
+    "def_use_depth": 3,
+    "file": "hls_cordic_apfixed.h",
+    "fileloc": 51,
+    "instructions": 194,
+    "loads": {
+      "L": 10
+    },
+    "memory_accesses": 37,
+    "name": "cordic_circ_apfixed<18, 3, 0>",
+    "stores": {
+      "L": 7
+    },
+    "total_instructions": 1805
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 2,
+    "file": "hls_cordic_apfixed.h",
+    "fileloc": 32,
+    "instructions": 67,
+    "loads": {
+      "L": 2
+    },
+    "memory_accesses": 0,
+    "name": "circ_range_redux<16, 3, 17>",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 853
+  },
+  "4": {
+    "basicblocks": 19,
+    "calls": "3 2",
+    "control_depth": 0,
+    "def_use_depth": 3,
+    "file": "hls_cordic_apfixed.h",
+    "fileloc": 201,
+    "instructions": 261,
+    "loads": {
+      "L": 15
+    },
+    "memory_accesses": 0,
+    "name": "generic_sincos<16, 3>",
+    "stores": {
+      "L": 14
+    },
+    "total_instructions": 4495
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "hls_cordic_apfixed.cpp",
+    "fileloc": 41,
+    "instructions": 129,
+    "memory_accesses": 0,
+    "name": "__cxx_global_var_init",
+    "total_instructions": 2177
+  }
+}

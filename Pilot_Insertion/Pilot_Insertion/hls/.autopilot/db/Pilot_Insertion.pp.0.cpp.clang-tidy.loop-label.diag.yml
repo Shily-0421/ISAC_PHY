@@ -1,0 +1,68 @@
+---
+MainSourceFile:  'C:/Project/2025_ISAC/HLS_Repository/Pilot_Insertion/Pilot_Insertion/hls/.autopilot/db/Pilot_Insertion.pp.0.cpp'
+Diagnostics:
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_676_1:  '
+      FilePath:        'C:\Xilinx\2025.2\Vitis\common\technology\autopilot\etc\ap_int_ref.h'
+      FileOffset:      676
+      Replacements:
+        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Pilot_Insertion\Pilot_Insertion\hls\.autopilot\db\Pilot_Insertion.pp.0.cpp'
+          Offset:          279855
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_676_1: '
+    Level:           Remark
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Pilot_Insertion'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_690_1:  '
+      FilePath:        'C:\Xilinx\2025.2\Vitis\common\technology\autopilot\etc\ap_int_ref.h'
+      FileOffset:      690
+      Replacements:
+        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Pilot_Insertion\Pilot_Insertion\hls\.autopilot\db\Pilot_Insertion.pp.0.cpp'
+          Offset:          280326
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_690_1: '
+    Level:           Remark
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Pilot_Insertion'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_704_1:  '
+      FilePath:        'C:\Xilinx\2025.2\Vitis\common\technology\autopilot\etc\ap_int_ref.h'
+      FileOffset:      704
+      Replacements:
+        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Pilot_Insertion\Pilot_Insertion\hls\.autopilot\db\Pilot_Insertion.pp.0.cpp'
+          Offset:          280798
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_704_1: '
+    Level:           Remark
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Pilot_Insertion'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_1251_1:  '
+      FilePath:        'C:\Xilinx\2025.2\Vitis\common\technology\autopilot\etc\ap_fixed_base.h'
+      FileOffset:      1251
+      Replacements:
+        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Pilot_Insertion\Pilot_Insertion\hls\.autopilot\db\Pilot_Insertion.pp.0.cpp'
+          Offset:          625385
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_1251_1: '
+    Level:           Remark
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Pilot_Insertion'
+  - DiagnosticName:  clang-diagnostic-error
+    DiagnosticMessage:
+      Message:         'Invalid Directive: for current device, rom_1p + auto is invalid combination for BIND_STORAGE''s option ''type + impl'''
+      FilePath:        Pilot_Insertion.cpp
+      FileOffset:      36
+      Replacements:    []
+    Level:           Error
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Pilot_Insertion'
+  - DiagnosticName:  clang-diagnostic-error
+    DiagnosticMessage:
+      Message:         'Invalid Directive: for current device, rom_1p + auto is invalid combination for BIND_STORAGE''s option ''type + impl'''
+      FilePath:        Pilot_Insertion.cpp
+      FileOffset:      37
+      Replacements:    []
+    Level:           Error
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Pilot_Insertion'
+...

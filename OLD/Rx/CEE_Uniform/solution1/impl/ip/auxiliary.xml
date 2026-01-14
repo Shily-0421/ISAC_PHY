@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xd:acceleratorMap xmlns:xd="http://www.xilinx.com/xidane" xd:functionName="CEE_Uniform" xd:componentRef="CEE_Uniform" xd:initiationInterval="95" xd:clockPeriod="2.5" xd:sequential="true" xd:hostMachine="64" xd:reset="control">
+  <xd:arg xd:name="S_AXI" xd:originalName="S_AXI" xd:direction="in" xd:interfaceRef="S_AXI" xd:busTypeRef="axis" xd:dataWidth="32"/>
+  <xd:arg xd:name="M_AXI" xd:originalName="M_AXI" xd:direction="out" xd:interfaceRef="M_AXI" xd:busTypeRef="axis" xd:dataWidth="32"/>
+  <xd:latencyEstimates xd:best-case="150" xd:worst-case="150" xd:average-case="150"/>
+  <xd:resourceEstimates xd:LUT="15807" xd:FF="30074" xd:BRAM="0" xd:DSP="198"/>
+</xd:acceleratorMap>

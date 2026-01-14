@@ -1,0 +1,11 @@
+INFO: [SIM 2] *************** CSIM start ***************
+   Compiling ../../../../tb.cpp in debug mode
+   Compiling ../../../../Peak_Detection.cpp in debug mode
+   Generating csim.exe
+2
+2
+2
+2
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 1
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

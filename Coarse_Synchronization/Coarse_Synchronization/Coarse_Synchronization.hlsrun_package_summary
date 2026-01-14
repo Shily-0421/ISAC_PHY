@@ -1,0 +1,159 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\Coarse_Synchronization\\Coarse_Synchronization.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "01/10/26 18:50:58",
+ "timestampMillis": "1768042258201",
+ "buildStep": {
+  "cmdId": "aacf375c-e7fe-45b7-837d-865bc07e47f3",
+  "name": "vitis-run",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\Coarse_Synchronization\\logs\\Coarse_Synchronization.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\hls_config.cfg --work_dir Coarse_Synchronization ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\hls_config.cfg",
+   "--work_dir",
+   "Coarse_Synchronization"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/10/26 18:50:58",
+ "timestampMillis": "1768042258202",
+ "status": {
+  "cmdId": "aacf375c-e7fe-45b7-837d-865bc07e47f3",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "01/10/26 18:51:00",
+ "timestampMillis": "1768042260838",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "Coarse_Synchronization",
+     "file": "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\Coarse_Synchronization\\Coarse_Synchronization.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\Coarse_Synchronization.cpp",
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\ssb_seq_imag.hpp",
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\ssb_seq_real.hpp",
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\ssb_seq.hpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "01/10/26 18:51:00",
+ "timestampMillis": "1768042260839",
+ "buildStep": {
+  "cmdId": "e808148e-59e1-4f7d-b1a8-ec2c89f1e963",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization\\Coarse_Synchronization\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Coarse_Synchronization"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/10/26 18:51:00",
+ "timestampMillis": "1768042260839",
+ "status": {
+  "cmdId": "e808148e-59e1-4f7d-b1a8-ec2c89f1e963",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/10/26 18:51:13",
+ "timestampMillis": "1768042273746",
+ "status": {
+  "cmdId": "e808148e-59e1-4f7d-b1a8-ec2c89f1e963",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/10/26 18:51:13",
+ "timestampMillis": "1768042273831",
+ "status": {
+  "cmdId": "aacf375c-e7fe-45b7-837d-865bc07e47f3",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/10/26 18:51:13",
+ "timestampMillis": "1768042273832",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/10/26 18:51:13",
+ "timestampMillis": "1768042273832",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

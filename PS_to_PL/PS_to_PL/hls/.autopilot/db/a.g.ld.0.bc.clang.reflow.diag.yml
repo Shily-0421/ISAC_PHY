@@ -1,0 +1,11 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_PS_to_PL_ir
+Args:            
+  - Callee:          'PS_to_PL(ap_uint<32>*, ap_uint<32>&)'
+    DebugLoc:        { File: PS_to_PL.cpp, Line: 6, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_PS_to_PL_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...

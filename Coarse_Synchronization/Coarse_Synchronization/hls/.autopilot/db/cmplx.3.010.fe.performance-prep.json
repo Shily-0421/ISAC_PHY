@@ -1,0 +1,22 @@
+{
+  "0": {
+    "basicblocks": 2564,
+    "calls": "",
+    "control_depth": 2,
+    "def_use_depth": 22,
+    "file": "Coarse_Synchronization.cpp",
+    "fileloc": 11,
+    "instructions": 21108,
+    "loads": {
+      "G": 1864,
+      "L": 1683
+    },
+    "memory_accesses": 9453,
+    "name": "Coarse_Synchronization",
+    "stores": {
+      "G": 1026,
+      "L": 4878
+    },
+    "total_instructions": 21140
+  }
+}

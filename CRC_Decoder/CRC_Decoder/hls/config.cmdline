@@ -1,3 +1,3 @@
 relativeroot=C:/Project/2025_ISAC/HLS_Repository/CRC_Decoder
-original_argv=-c --mode hls --config C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\hls_config.cfg --work_dir CRC_Decoder 
+original_argv=--mode hls --package --config C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\hls_config.cfg --work_dir CRC_Decoder 
 

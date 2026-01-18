@@ -1,10 +1,10 @@
 
 
 ================================================================
-== Synthesis Summary Report of 'Frame_Demux'
+== Synthesis Summary Report of 'Cx_Mul'
 ================================================================
 + General Information: 
-    * Date:           Wed Jan 14 23:07:58 2026
+    * Date:           Wed Jan 14 23:14:21 2026
     * Version:        2025.2 (Build 6295257 on Nov 14 2025)
     * Project:        Cx_Mul
     * Solution:       hls (Vivado IP Flow Target)
@@ -13,12 +13,12 @@
     
 
 * Performance & Resource Estimates: 
-+---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---------+----------+-----+
-|    Modules    | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |         |          |     |
-|    & Loops    | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP|    FF   |    LUT   | URAM|
-+---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---------+----------+-----+
-|+ Frame_Demux  |     -|              -|         -|        1|     -|       yes|        1|  2.035|  0.99|     -|   -|  3 (~0%)|  45 (~0%)|    -|
-+---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+---------+----------+-----+
++----------+------+---------------+----------+---------+------+----------+---------+--------+------+------+---------+-----------+-----------+-----+
+|  Modules | Issue|               | Iteration|         | Trip |          |      Latency     |      |      |         |           |           |     |
+|  & Loops | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns)  | Slack| BRAM |   DSP   |     FF    |    LUT    | URAM|
++----------+------+---------------+----------+---------+------+----------+---------+--------+------+------+---------+-----------+-----------+-----+
+|+ Cx_Mul  |     -|              -|         -|        1|     -|       yes|        5|  10.175|  0.32|     -|  4 (~0%)|  271 (~0%)|  107 (~0%)|    -|
++----------+------+---------------+----------+---------+------+----------+---------+--------+------+------+---------+-----------+-----------+-----+
     Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
 
 
@@ -30,8 +30,8 @@
 | Interface | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TVALID |
 +-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
 | M_AXIS    | out       | both          | 32    | 4     | 1     | 1      | 4     | 1      |
-| S_AXIS_A  | out       | both          | 32    | 4     | 1     | 1      | 4     | 1      |
-| S_AXIS_B  | out       | both          | 32    | 4     | 1     | 1      | 4     | 1      |
+| S_AXIS_A  | in        | both          | 32    | 4     | 1     | 1      | 4     | 1      |
+| S_AXIS_B  | in        | both          | 32    | 4     | 1     | 1      | 4     | 1      |
 +-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
 
 * TOP LEVEL CONTROL
@@ -51,8 +51,8 @@
 +----------+-----------+------------------------------------------------------------------------------+
 | Argument | Direction | Datatype                                                                     |
 +----------+-----------+------------------------------------------------------------------------------+
-| S_AXIS_A | out       | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
-| S_AXIS_B | out       | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
+| S_AXIS_A | in        | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
+| S_AXIS_B | in        | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
 | M_AXIS   | out       | stream<hls::axis<ap_uint<32>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
 +----------+-----------+------------------------------------------------------------------------------+
 
@@ -69,7 +69,18 @@
 ================================================================
 == Bind Op Report
 ================================================================
-  No bind op info in design
++------------------------------------+-----+--------+------------+-----+-----------+---------+
+| Name                               | DSP | Pragma | Variable   | Op  | Impl      | Latency |
++------------------------------------+-----+--------+------------+-----+-----------+---------+
+| + Cx_Mul                           | 4   |        |            |     |           |         |
+|   mul_16s_16s_31_2_1_U1            | 1   |        | mul_ln39   | mul | auto      | 1       |
+|   mac_mulsub_16s_16s_31s_31_4_1_U3 | 1   |        | mul_ln39_1 | mul | dsp_slice | 3       |
+|   mac_mulsub_16s_16s_31s_31_4_1_U3 | 1   |        | sub_ln39   | sub | dsp_slice | 3       |
+|   mul_16s_16s_31_2_1_U2            | 1   |        | mul_ln40   | mul | auto      | 1       |
+|   mac_muladd_16s_16s_31s_31_4_1_U4 | 1   |        | mul_ln40_1 | mul | dsp_slice | 3       |
+|   mac_muladd_16s_16s_31s_31_4_1_U4 | 1   |        | add_ln40   | add | dsp_slice | 3       |
++------------------------------------+-----+--------+------------+-----+-----------+---------+
+
 
 ================================================================
 == Storage Report
@@ -80,14 +91,14 @@
 == Pragma Report
 ================================================================
 * Valid Pragma Syntax
-+-----------+-----------------------------------------------------+--------------------------------+
-| Type      | Options                                             | Location                       |
-+-----------+-----------------------------------------------------+--------------------------------+
-| INTERFACE | mode=ap_ctrl_none port=return                       | in frame_demux (Cx_Mul.cpp:18) |
-| INTERFACE | mode=axis register_mode=both port=S_AXIS_A register | in frame_demux (Cx_Mul.cpp:19) |
-| INTERFACE | mode=axis register_mode=both port=S_AXIS_B register | in frame_demux (Cx_Mul.cpp:20) |
-| INTERFACE | mode=axis register_mode=both port=M_AXIS register   | in frame_demux (Cx_Mul.cpp:21) |
-| PIPELINE  | style=flp ii=1                                      | in frame_demux (Cx_Mul.cpp:22) |
-+-----------+-----------------------------------------------------+--------------------------------+
++-----------+-----------------------------------------------------+---------------------------+
+| Type      | Options                                             | Location                  |
++-----------+-----------------------------------------------------+---------------------------+
+| INTERFACE | mode=ap_ctrl_none port=return                       | in cx_mul (Cx_Mul.cpp:18) |
+| INTERFACE | mode=axis register_mode=both port=S_AXIS_A register | in cx_mul (Cx_Mul.cpp:19) |
+| INTERFACE | mode=axis register_mode=both port=S_AXIS_B register | in cx_mul (Cx_Mul.cpp:20) |
+| INTERFACE | mode=axis register_mode=both port=M_AXIS register   | in cx_mul (Cx_Mul.cpp:21) |
+| PIPELINE  | style=flp ii=1                                      | in cx_mul (Cx_Mul.cpp:22) |
++-----------+-----------------------------------------------------+---------------------------+
 
 

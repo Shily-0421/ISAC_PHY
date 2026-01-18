@@ -1,0 +1,1176 @@
+  **** HLS Build v2025.2 6295257
+INFO: [HLS 200-2005] Using work_dir C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=Coarse_Synchronization.cpp' from hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=ssb_seq_imag.hpp' from hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/ssb_seq_imag.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=ssb_seq_real.hpp' from hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/ssb_seq_real.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./ssb_seq.hpp' from hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/ssb_seq.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=tb.cpp' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding test bench file 'C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/tb.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=Coarse_Synchronization' from hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xczu47dr-ffve1156-2-i' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu47dr-ffve1156-2-i'
+INFO: [HLS 200-1465] Applying config ini 'clock=491.52MHz' from hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.035ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.573 seconds; current allocated memory: 137.496 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file 'Coarse_Synchronization.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 4.087 seconds; current allocated memory: 140.336 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 1,825 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 27,423 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 26,306 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 25,205 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21,048 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21,048 instructions in the design after the 'Array/Struct' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21,048 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21,048 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21,048 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21,144 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21,140 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21,122 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 26,434 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 13,243 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 13,159 instructions in the design after the 'HW Transforms' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 13,125 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_191_11' is marked as complete unroll implied by the pipeline pragma (Coarse_Synchronization.cpp:191:24)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_177_10' is marked as complete unroll implied by the pipeline pragma (Coarse_Synchronization.cpp:177:24)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_163_9' is marked as complete unroll implied by the pipeline pragma (Coarse_Synchronization.cpp:163:23)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_149_8' is marked as complete unroll implied by the pipeline pragma (Coarse_Synchronization.cpp:149:23)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_135_7' is marked as complete unroll implied by the pipeline pragma (Coarse_Synchronization.cpp:135:23)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_121_6' is marked as complete unroll implied by the pipeline pragma (Coarse_Synchronization.cpp:121:23)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_107_5' is marked as complete unroll implied by the pipeline pragma (Coarse_Synchronization.cpp:107:23)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_93_4' is marked as complete unroll implied by the pipeline pragma (Coarse_Synchronization.cpp:93:22)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_57_3' is marked as complete unroll implied by the pipeline pragma (Coarse_Synchronization.cpp:57:22)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_43_2' is marked as complete unroll implied by the pipeline pragma (Coarse_Synchronization.cpp:43:22)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_37_1' is marked as complete unroll implied by the pipeline pragma (Coarse_Synchronization.cpp:37:22)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_191_11' (Coarse_Synchronization.cpp:191:24) in function 'Coarse_Synchronization' completely with a factor of 2 (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_177_10' (Coarse_Synchronization.cpp:177:24) in function 'Coarse_Synchronization' completely with a factor of 4 (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_163_9' (Coarse_Synchronization.cpp:163:23) in function 'Coarse_Synchronization' completely with a factor of 8 (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_149_8' (Coarse_Synchronization.cpp:149:23) in function 'Coarse_Synchronization' completely with a factor of 16 (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_135_7' (Coarse_Synchronization.cpp:135:23) in function 'Coarse_Synchronization' completely with a factor of 32 (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_121_6' (Coarse_Synchronization.cpp:121:23) in function 'Coarse_Synchronization' completely with a factor of 64 (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_107_5' (Coarse_Synchronization.cpp:107:23) in function 'Coarse_Synchronization' completely with a factor of 128 (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_93_4' (Coarse_Synchronization.cpp:93:22) in function 'Coarse_Synchronization' completely with a factor of 256 (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_57_3' (Coarse_Synchronization.cpp:57:22) in function 'Coarse_Synchronization' completely with a factor of 512 (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_43_2' (Coarse_Synchronization.cpp:43:22) in function 'Coarse_Synchronization' completely with a factor of 511 (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_37_1' (Coarse_Synchronization.cpp:37:22) in function 'Coarse_Synchronization' completely with a factor of 511 (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-178] Inlining function 'hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-178] Inlining function 'hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (Coarse_Synchronization.cpp:14:0)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::in_imag_sign' due to pipeline pragma (Coarse_Synchronization.cpp:18:1)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'Coarse_Synchronization(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 1ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::in_real_sign' due to pipeline pragma (Coarse_Synchronization.cpp:18:1)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'add_tree_0_imag' due to pipeline pragma (Coarse_Synchronization.cpp:18:1)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'add_tree_0_real' due to pipeline pragma (Coarse_Synchronization.cpp:18:1)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'add_tree_1_imag' due to pipeline pragma (Coarse_Synchronization.cpp:18:1)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'add_tree_1_real' due to pipeline pragma (Coarse_Synchronization.cpp:18:1)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'add_tree_2_imag' due to pipeline pragma (Coarse_Synchronization.cpp:18:1)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=1' for array 'add_tree_2_real' due to pipeline pragma (Coarse_Synchronization.cpp:18:1)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEEE12in_real_sign': Complete partitioning on dimension 1. (Coarse_Synchronization.cpp:27:0)
+INFO: [HLS 214-248] Applying array_partition to '_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEEE12in_imag_sign': Complete partitioning on dimension 1. (Coarse_Synchronization.cpp:28:0)
+INFO: [HLS 214-248] Applying array_partition to 'add_tree_0_real': Complete partitioning on dimension 1. (Coarse_Synchronization.cpp:49:16)
+INFO: [HLS 214-248] Applying array_partition to 'add_tree_0_imag': Complete partitioning on dimension 1. (Coarse_Synchronization.cpp:49:38)
+INFO: [HLS 214-248] Applying array_partition to 'add_tree_1_real': Complete partitioning on dimension 1. (Coarse_Synchronization.cpp:83:13)
+INFO: [HLS 214-248] Applying array_partition to 'add_tree_1_imag': Complete partitioning on dimension 1. (Coarse_Synchronization.cpp:83:37)
+INFO: [HLS 214-248] Applying array_partition to 'add_tree_2_real': Complete partitioning on dimension 1. (Coarse_Synchronization.cpp:84:13)
+INFO: [HLS 214-248] Applying array_partition to 'add_tree_2_imag': Complete partitioning on dimension 1. (Coarse_Synchronization.cpp:84:37)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 48.699 seconds; current allocated memory: 142.555 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.002 seconds; current allocated memory: 142.555 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.36 seconds; current allocated memory: 183.988 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.687 seconds; current allocated memory: 207.656 MB.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (Coarse_Synchronization.cpp:18:1) to (Coarse_Synchronization.cpp:230:1) in function 'Coarse_Synchronization'... converting 4 basic blocks.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 5 seconds. CPU system time: 0 seconds. Elapsed time: 6.302 seconds; current allocated memory: 262.957 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 5 seconds. CPU system time: 1 seconds. Elapsed time: 5.284 seconds; current allocated memory: 265.637 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'Coarse_Synchronization' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'Coarse_Synchronization' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining function 'Coarse_Synchronization'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 18, function 'Coarse_Synchronization'
+WARNING: [HLS 200-871] Estimated clock period (1.516 ns) exceeds the target (target clock period: 2.035 ns, clock uncertainty: 0.549 ns, effective delay budget: 1.486 ns).
+Resolution: For help on HLS 200-871 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
+WARNING: [HLS 200-1016] The critical path in module 'Coarse_Synchronization' consists of the following:
+	'mul' operation 32 bit ('mul_ln209', Coarse_Synchronization.cpp:209) [8693]  (1.516 ns)
+
+Resolution: For help on HLS 200-1016 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 3 seconds. CPU system time: 0 seconds. Elapsed time: 3.871 seconds; current allocated memory: 287.969 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 2 seconds. CPU system time: 0 seconds. Elapsed time: 1.868 seconds; current allocated memory: 287.969 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'Coarse_Synchronization' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'Coarse_Synchronization/S_AXIS_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Coarse_Synchronization/S_AXIS_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Coarse_Synchronization/S_AXIS_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Coarse_Synchronization/S_AXIS_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Coarse_Synchronization/M_AXIS_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Coarse_Synchronization/M_AXIS_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Coarse_Synchronization/M_AXIS_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Coarse_Synchronization/M_AXIS_V_user_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Coarse_Synchronization/M_AXIS_V_last_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on function 'Coarse_Synchronization' to 'ap_ctrl_none'.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_real_sign_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_real_sign_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_real_sign_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_real_sign_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_real_sign_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_real_sign_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_real_sign_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_real_sign_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_real_sign' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1501' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1512' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1523' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1534' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1545' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1556' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1567' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1578' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1589' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1600' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1611' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1622' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1633' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1644' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1655' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1666' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1677' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1688' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1699' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1710' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1721' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1732' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1743' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1754' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1765' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1776' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1787' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1798' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1809' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1820' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1831' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1842' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1853' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1864' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1875' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1886' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1897' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_94' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_83' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_72' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_61' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_50' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_47' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_46' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_45' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_44' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_43' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_42' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_41' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_40' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_39' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_38' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_37' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_36' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_35' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_34' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_33' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_32' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_31' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_30' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_29' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_28' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_27' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_26' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_25' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_24' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_23' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_22' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_21' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_20' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_19' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_18' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_17' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_16' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_15' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_14' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_13' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_12' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_11' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_10' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_9' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1502' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1503' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1504' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1505' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1506' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1507' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1508' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1509' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1510' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1511' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1513' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1514' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1515' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1516' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1517' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1518' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1519' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1520' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1521' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1522' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1524' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1525' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1526' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1527' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1528' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1529' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1530' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1531' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1532' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1533' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1535' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1536' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1537' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1538' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1539' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1540' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1541' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1542' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1543' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1544' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1546' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1547' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1548' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1549' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1550' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1551' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1552' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1553' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1554' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1555' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1557' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1558' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1559' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1560' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1561' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1562' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1563' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1564' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1565' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1566' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1568' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1569' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1570' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1571' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1572' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1573' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1574' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1575' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1576' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1577' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1579' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1580' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1581' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1582' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1583' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1584' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1585' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1586' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1587' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1588' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1590' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1591' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1592' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1593' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1594' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1595' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1596' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1597' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1598' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1599' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1601' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1602' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1603' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1604' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1605' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1606' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1607' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1608' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1609' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1610' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1612' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1613' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1614' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1615' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1616' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1617' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1618' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1619' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1620' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1621' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1623' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1624' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1625' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1626' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1627' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1628' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1629' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1630' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1631' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1632' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1634' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1635' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1636' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1637' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1638' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1639' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1640' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1641' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1642' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1643' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1645' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1646' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1647' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1648' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1649' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1650' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1651' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1652' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1653' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1654' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1656' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1657' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1658' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1659' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1660' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1661' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1662' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1663' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1664' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1665' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1667' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1668' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1669' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1670' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1671' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1672' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1673' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1674' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1675' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1676' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1678' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1679' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1680' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1681' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1682' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1683' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1684' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1685' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1686' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1687' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1689' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1690' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1691' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1692' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1693' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1694' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1695' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1696' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1697' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1698' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1700' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1701' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1702' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1703' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1704' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1705' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1706' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1707' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1708' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1709' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1711' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1712' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1713' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1714' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1715' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1716' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1717' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1718' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1719' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1720' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1722' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1723' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1724' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1725' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1726' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1727' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1728' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1729' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1730' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1731' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1733' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1734' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1735' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1736' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1737' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1738' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1739' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1740' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1741' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1742' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1744' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1745' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1746' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1747' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1748' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1749' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1750' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1751' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1752' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1753' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1755' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1756' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1757' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1758' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1759' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1760' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1761' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1762' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1763' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1764' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1766' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1767' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1768' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1769' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1770' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1771' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1772' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1773' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1774' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1775' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1777' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1778' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1779' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1780' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1781' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1782' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1783' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1784' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1785' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1786' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1788' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1789' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1790' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1791' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1792' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1793' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1794' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1795' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1796' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1797' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1799' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1800' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1801' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1802' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1803' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1804' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1805' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1806' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1807' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1808' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1810' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1811' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1812' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1813' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1814' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1815' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1816' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1817' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1818' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1819' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1821' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1822' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1823' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1824' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1825' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1826' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1827' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1828' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1829' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1830' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1832' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1833' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1834' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1835' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1836' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1837' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1838' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1839' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1840' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1841' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1843' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1844' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1845' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1846' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1847' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1848' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1849' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1850' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1851' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1852' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1854' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1855' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1856' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1857' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1858' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1859' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1860' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1861' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1862' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1863' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1865' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1866' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1867' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1868' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1869' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1870' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1871' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1872' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1873' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1874' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1876' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1877' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1878' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1879' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1880' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1881' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1882' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1883' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1884' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1885' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1887' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1888' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1889' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1890' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1891' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1892' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1893' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1894' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1895' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1896' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1898' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1899' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1900' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1901' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1906' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_99' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_98' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_97' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_96' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_95' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_93' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_92' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_91' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_90' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_89' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_88' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_87' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_86' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_85' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_84' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_82' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_81' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_80' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_79' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_78' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_77' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_76' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_75' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_74' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_73' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_71' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_70' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_69' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_68' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_67' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_66' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_65' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_64' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_63' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_62' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_60' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_59' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_58' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_57' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_56' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_55' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_54' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_53' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_52' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_51' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_49' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_48' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_imag_sign_8' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_imag_sign_7' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_imag_sign_6' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_imag_sign_5' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_imag_sign_4' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_imag_sign_3' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_imag_sign_2' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_imag_sign_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'Coarse_Synchronization_stream_stream_axis_0_in_imag_sign' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1902' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1010' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1021' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1032' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1043' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1054' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1065' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1076' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1087' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1098' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1109' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1120' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1131' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1142' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1153' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1164' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1175' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1186' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1197' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1208' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1219' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1230' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1241' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1252' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1263' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1274' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1285' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1296' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1307' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1318' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1329' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1340' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1351' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1362' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1373' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1384' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1395' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1406' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1417' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1428' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1439' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1450' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1453' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1454' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1455' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1456' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1457' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1458' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1459' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1460' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1461' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1462' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1463' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1464' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1465' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1466' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1467' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1468' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1469' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1470' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1471' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1472' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1473' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1474' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1475' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1476' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1477' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1478' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1479' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1480' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1481' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1482' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1483' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1484' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1485' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1486' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1487' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1488' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1489' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1490' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1491' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1492' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1493' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1494' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1495' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1496' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1497' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1498' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1499' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1500' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1903' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1904' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1905' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_999' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1004' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1005' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1006' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1007' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1008' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1009' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1011' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1012' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1013' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1014' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1015' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1016' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1017' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1018' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1019' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1020' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1022' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1023' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1024' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1025' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1026' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1027' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1028' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1029' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1030' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1031' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1033' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1034' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1035' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1036' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1037' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1038' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1039' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1040' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1041' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1042' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1044' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1045' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1046' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1047' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1048' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1049' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1050' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1051' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1052' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1053' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1055' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1056' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1057' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1058' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1059' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1060' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1061' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1062' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1063' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1064' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1066' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1067' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1068' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1069' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1070' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1071' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1072' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1073' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1074' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1075' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1077' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1078' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1079' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1080' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1081' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1082' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1083' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1084' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1085' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1086' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1088' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1089' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1090' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1091' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1092' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1093' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1094' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1095' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1096' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1097' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1099' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1100' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1101' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1102' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1103' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1104' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1105' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1106' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1107' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1108' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1110' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1111' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1112' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1113' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1114' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1115' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1116' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1117' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1118' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1119' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1121' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1122' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1123' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1124' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1125' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1126' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1127' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1128' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1129' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1130' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1132' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1133' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1134' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1135' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1136' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1137' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1138' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1139' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1140' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1141' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1143' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1144' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1145' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1146' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1147' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1148' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1149' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1150' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1151' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1152' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1154' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1155' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1156' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1157' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1158' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1159' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1160' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1161' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1162' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1163' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1165' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1166' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1167' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1168' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1169' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1170' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1171' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1172' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1173' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1174' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1176' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1177' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1178' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1179' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1180' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1181' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1182' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1183' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1184' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1185' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1187' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1188' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1189' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1190' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1191' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1192' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1193' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1194' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1195' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1196' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1198' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1199' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1200' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1201' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1202' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1203' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1204' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1205' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1206' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1207' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1209' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1210' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1211' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1212' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1213' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1214' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1215' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1216' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1217' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1218' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1220' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1221' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1222' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1223' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1224' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1225' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1226' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1227' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1228' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1229' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1231' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1232' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1233' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1234' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1235' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1236' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1237' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1238' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1239' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1240' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1242' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1243' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1244' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1245' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1246' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1247' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1248' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1249' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1250' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1251' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1253' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1254' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1255' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1256' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1257' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1258' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1259' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1260' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1261' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1262' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1264' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1265' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1266' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1267' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1268' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1269' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1270' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1271' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1272' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1273' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1275' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1276' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1277' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1278' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1279' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1280' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1281' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1282' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1283' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1284' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1286' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1287' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1288' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1289' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1290' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1291' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1292' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1293' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1294' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1295' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1297' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1298' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1299' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1300' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1301' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1302' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1303' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1304' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1305' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1306' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1308' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1309' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1310' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1311' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1312' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1313' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1314' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1315' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1316' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1317' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1319' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1320' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1321' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1322' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1323' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1324' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1325' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1326' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1327' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1328' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1330' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1331' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1332' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1333' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1334' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1335' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1336' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1337' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1338' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1339' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1341' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1342' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1343' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1344' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1345' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1346' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1347' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1348' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1349' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1350' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1352' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1353' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1354' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1355' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1356' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1357' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1358' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1359' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1360' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1361' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1363' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1364' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1365' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1366' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1367' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1368' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1369' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1370' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1371' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1372' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1374' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1375' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1376' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1377' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1378' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1379' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1380' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1381' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1382' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1383' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1385' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1386' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1387' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1388' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1389' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1390' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1391' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1392' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1393' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1394' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1396' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1397' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1398' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1399' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1400' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1401' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1402' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1403' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1404' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1405' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1407' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1408' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1409' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1410' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1411' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1412' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1413' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1414' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1415' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1416' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1418' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1419' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1420' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1421' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1422' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1423' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1424' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1425' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1426' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1427' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1429' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1430' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1431' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1432' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1433' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1434' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1435' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1436' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1437' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1438' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1440' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1441' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1442' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1443' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1444' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1445' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1446' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1447' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1448' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1449' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1451' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'p_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh5_1452' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'sync_res_abs_delay_1' is power-on initialization.
+WARNING: [RTGEN 206-101] Register 'sync_res_abs_delay_2' is power-on initialization.
+INFO: [RTGEN 206-104] Estimated max fanout for 'Coarse_Synchronization' is 8684 from HDL expression: (~((1'b1 == ap_block_state1_pp0_stage0_iter0) | ((1'b1 == ap_CS_iter17_fsm_state18) & (1'b1 == ap_block_state18_pp0_stage0_iter17)) | ((1'b1 == ap_CS_iter16_fsm_state17) & (1'b1 == ap_block_state17_pp0_stage0_iter16))) & (1'b1 == ap_CS_iter0_fsm_state1))
+INFO: [RTGEN 206-100] Generating core module 'mul_31s_31s_32_5_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_10_1_1': 12 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_11_1_1': 36 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_12_1_1': 18 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_13_1_1': 36 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_14_1_1': 64 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_15_1_1': 566 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_16_1_1': 292 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'Coarse_Synchronization'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 2 seconds. CPU system time: 1 seconds. Elapsed time: 24.943 seconds; current allocated memory: 379.484 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 3 seconds. CPU system time: 2 seconds. Elapsed time: 6.49 seconds; current allocated memory: 541.883 MB.
+INFO: [HLS 200-2225] Wrote inferred directives to file C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/syn/inferred_directives.ini
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 0.712 seconds; current allocated memory: 541.883 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for Coarse_Synchronization.
+INFO: [VLOG 209-307] Generating Verilog RTL for Coarse_Synchronization.
+INFO: [HLS 200-789] **** Estimated Fmax: 659.63 MHz
+INFO: [HLS 200-112] Total CPU user time: 24 seconds. Total CPU system time: 6 seconds. Total elapsed time: 106.07 seconds; peak allocated memory: 541.883 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 1m 49s

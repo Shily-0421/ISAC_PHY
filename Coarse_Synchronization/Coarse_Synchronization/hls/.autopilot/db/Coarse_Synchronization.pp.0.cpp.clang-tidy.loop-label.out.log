@@ -18,58 +18,58 @@ C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronizatio
       ^
       VITIS_LOOP_1251_1: 
 C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:5801:7: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51093:5: remark: Added loop label VITIS_LOOP_37_1:   [xilinx-label-all-loops]
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51095:5: remark: Added loop label VITIS_LOOP_39_1:   [xilinx-label-all-loops]
     for (uint16_t i = 0; i < 512 - 1; i++) {
     ^
-    VITIS_LOOP_37_1: 
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51093:5: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51099:5: remark: Added loop label VITIS_LOOP_43_2:   [xilinx-label-all-loops]
+    VITIS_LOOP_39_1: 
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51095:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51101:5: remark: Added loop label VITIS_LOOP_45_2:   [xilinx-label-all-loops]
     for (uint16_t i = 0; i < 512 - 1; i++) {
     ^
-    VITIS_LOOP_43_2: 
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51099:5: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51113:5: remark: Added loop label VITIS_LOOP_57_3:   [xilinx-label-all-loops]
+    VITIS_LOOP_45_2: 
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51101:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51117:5: remark: Added loop label VITIS_LOOP_61_3:   [xilinx-label-all-loops]
     for (uint16_t i = 0; i < 512; i++) {
     ^
-    VITIS_LOOP_57_3: 
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51113:5: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51149:5: remark: Added loop label VITIS_LOOP_93_4:   [xilinx-label-all-loops]
+    VITIS_LOOP_61_3: 
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51117:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51169:5: remark: Added loop label VITIS_LOOP_113_4:   [xilinx-label-all-loops]
     for (uint16_t i = 0; i < 512/2; i++) {
     ^
-    VITIS_LOOP_93_4: 
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51149:5: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51155:5: remark: Added loop label VITIS_LOOP_107_5:   [xilinx-label-all-loops]
+    VITIS_LOOP_113_4: 
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51169:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51175:5: remark: Added loop label VITIS_LOOP_127_5:   [xilinx-label-all-loops]
     for (uint16_t i = 0; i < 512/4; i++) {
     ^
-    VITIS_LOOP_107_5: 
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51155:5: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51161:5: remark: Added loop label VITIS_LOOP_121_6:   [xilinx-label-all-loops]
+    VITIS_LOOP_127_5: 
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51175:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51181:5: remark: Added loop label VITIS_LOOP_141_6:   [xilinx-label-all-loops]
     for (uint16_t i = 0; i < 512/8; i++) {
     ^
-    VITIS_LOOP_121_6: 
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51161:5: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51167:5: remark: Added loop label VITIS_LOOP_135_7:   [xilinx-label-all-loops]
+    VITIS_LOOP_141_6: 
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51181:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51187:5: remark: Added loop label VITIS_LOOP_155_7:   [xilinx-label-all-loops]
     for (uint16_t i = 0; i < 512/16; i++) {
     ^
-    VITIS_LOOP_135_7: 
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51167:5: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51173:5: remark: Added loop label VITIS_LOOP_149_8:   [xilinx-label-all-loops]
+    VITIS_LOOP_155_7: 
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51187:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51193:5: remark: Added loop label VITIS_LOOP_169_8:   [xilinx-label-all-loops]
     for (uint16_t i = 0; i < 512/32; i++) {
     ^
-    VITIS_LOOP_149_8: 
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51173:5: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51179:5: remark: Added loop label VITIS_LOOP_163_9:   [xilinx-label-all-loops]
+    VITIS_LOOP_169_8: 
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51193:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51201:5: remark: Added loop label VITIS_LOOP_185_9:   [xilinx-label-all-loops]
     for (uint16_t i = 0; i < 512/64; i++) {
     ^
-    VITIS_LOOP_163_9: 
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51179:5: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51185:5: remark: Added loop label VITIS_LOOP_177_10:   [xilinx-label-all-loops]
+    VITIS_LOOP_185_9: 
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51201:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51209:5: remark: Added loop label VITIS_LOOP_201_10:   [xilinx-label-all-loops]
     for (uint16_t i = 0; i < 512/128; i++) {
     ^
-    VITIS_LOOP_177_10: 
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51185:5: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51191:5: remark: Added loop label VITIS_LOOP_191_11:   [xilinx-label-all-loops]
+    VITIS_LOOP_201_10: 
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51209:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51217:5: remark: Added loop label VITIS_LOOP_217_11:   [xilinx-label-all-loops]
     for (uint16_t i = 0; i < 512/256; i++) {
     ^
-    VITIS_LOOP_191_11: 
-C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51191:5: note: FIX-IT applied suggested code changes
+    VITIS_LOOP_217_11: 
+C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp:51217:5: note: FIX-IT applied suggested code changes

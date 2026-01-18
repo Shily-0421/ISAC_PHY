@@ -44,37 +44,97 @@ Coarse_Synchronization.cpp:17:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsVali
 Coarse_Synchronization.cpp:18:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=style=flp II=1_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE style=flp II=1
 ^
-Coarse_Synchronization.cpp:38:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+Coarse_Synchronization.cpp:29:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=in_real_sign_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=in_real_sign
+^
+Coarse_Synchronization.cpp:30:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=in_imag_sign_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=in_imag_sign
+^
+Coarse_Synchronization.cpp:40:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
 ^
-Coarse_Synchronization.cpp:44:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+Coarse_Synchronization.cpp:46:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
 ^
-Coarse_Synchronization.cpp:58:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+Coarse_Synchronization.cpp:52:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_0_real_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_0_real
+^
+Coarse_Synchronization.cpp:53:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_0_imag_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_0_imag
+^
+Coarse_Synchronization.cpp:62:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
 ^
-Coarse_Synchronization.cpp:94:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+Coarse_Synchronization.cpp:96:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_1_real_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_1_real
+^
+Coarse_Synchronization.cpp:97:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_1_imag_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_1_imag
+^
+Coarse_Synchronization.cpp:98:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_2_real_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_2_real
+^
+Coarse_Synchronization.cpp:99:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_2_imag_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_2_imag
+^
+Coarse_Synchronization.cpp:100:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_3_real_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_3_real
+^
+Coarse_Synchronization.cpp:101:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_3_imag_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_3_imag
+^
+Coarse_Synchronization.cpp:102:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_4_real_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_4_real
+^
+Coarse_Synchronization.cpp:103:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_4_imag_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_4_imag
+^
+Coarse_Synchronization.cpp:104:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_5_real_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_5_real
+^
+Coarse_Synchronization.cpp:105:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_5_imag_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_5_imag
+^
+Coarse_Synchronization.cpp:106:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_6_real_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_6_real
+^
+Coarse_Synchronization.cpp:107:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_6_imag_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_6_imag
+^
+Coarse_Synchronization.cpp:108:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_7_real_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_7_real
+^
+Coarse_Synchronization.cpp:109:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_7_imag_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_7_imag
+^
+Coarse_Synchronization.cpp:110:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_8_real_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_8_real
+^
+Coarse_Synchronization.cpp:111:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=array_partition_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=dim=1 type=complete variable=add_tree_8_imag_XLX_SEP_ [-Wdump-hls-pragmas]
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_8_imag
+^
+Coarse_Synchronization.cpp:114:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
 ^
-Coarse_Synchronization.cpp:108:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+Coarse_Synchronization.cpp:128:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
 ^
-Coarse_Synchronization.cpp:122:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+Coarse_Synchronization.cpp:142:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
 ^
-Coarse_Synchronization.cpp:136:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+Coarse_Synchronization.cpp:156:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
 ^
-Coarse_Synchronization.cpp:150:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+Coarse_Synchronization.cpp:170:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
 ^
-Coarse_Synchronization.cpp:164:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+Coarse_Synchronization.cpp:186:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
 ^
-Coarse_Synchronization.cpp:178:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+Coarse_Synchronization.cpp:202:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
 ^
-Coarse_Synchronization.cpp:192:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
+Coarse_Synchronization.cpp:218:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Coarse_Synchronization_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS UNROLL
 ^
-26 warnings generated.
+46 warnings generated.

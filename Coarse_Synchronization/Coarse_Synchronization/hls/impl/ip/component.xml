@@ -208,7 +208,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>1d16a6c5</spirit:value>
+            <spirit:value>b2a823ae</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -224,7 +224,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>aa2f2bc6</spirit:value>
+            <spirit:value>153dfa0e</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -240,7 +240,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>3268b12b</spirit:value>
+            <spirit:value>3c617dcf</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -256,7 +256,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>a922a19c</spirit:value>
+            <spirit:value>1035def7</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -563,7 +563,11 @@
         <spirit:userFileType>USED_IN_out_of_context</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>hdl/verilog/Coarse_Synchronization_mul_31s_31s_32_5_1.v</spirit:name>
+        <spirit:name>hdl/verilog/Coarse_Synchronization_mac_muladd_16s_16s_32s_32_4_1.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/verilog/Coarse_Synchronization_mul_16s_16s_32_2_1.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -606,7 +610,12 @@
     <spirit:fileSet>
       <spirit:name>xilinx_verilogbehavioralsimulation_view_fileset</spirit:name>
       <spirit:file>
-        <spirit:name>hdl/verilog/Coarse_Synchronization_mul_31s_31s_32_5_1.v</spirit:name>
+        <spirit:name>hdl/verilog/Coarse_Synchronization_mac_muladd_16s_16s_32s_32_4_1.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+        <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/verilog/Coarse_Synchronization_mul_16s_16s_32_2_1.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
@@ -664,7 +673,11 @@
         <spirit:userFileType>USED_IN_out_of_context</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>hdl/vhdl/Coarse_Synchronization_mul_31s_31s_32_5_1.vhd</spirit:name>
+        <spirit:name>hdl/vhdl/Coarse_Synchronization_mac_muladd_16s_16s_32s_32_4_1.vhd</spirit:name>
+        <spirit:fileType>vhdlSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/vhdl/Coarse_Synchronization_mul_16s_16s_32_2_1.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
       </spirit:file>
       <spirit:file>
@@ -702,13 +715,18 @@
       <spirit:file>
         <spirit:name>hdl/vhdl/Coarse_Synchronization.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
-        <spirit:userFileType>CHECKSUM_7b8bf372</spirit:userFileType>
+        <spirit:userFileType>CHECKSUM_ff15c9b7</spirit:userFileType>
       </spirit:file>
     </spirit:fileSet>
     <spirit:fileSet>
       <spirit:name>xilinx_vhdlbehavioralsimulation_view_fileset</spirit:name>
       <spirit:file>
-        <spirit:name>hdl/vhdl/Coarse_Synchronization_mul_31s_31s_32_5_1.vhd</spirit:name>
+        <spirit:name>hdl/vhdl/Coarse_Synchronization_mac_muladd_16s_16s_32s_32_4_1.vhd</spirit:name>
+        <spirit:fileType>vhdlSource</spirit:fileType>
+        <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/vhdl/Coarse_Synchronization_mul_16s_16s_32_2_1.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
         <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
       </spirit:file>
@@ -810,7 +828,7 @@
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>latency</spirit:name>
-      <spirit:value spirit:id="PARAM_VALUE.latency" spirit:order="4">17</spirit:value>
+      <spirit:value spirit:id="PARAM_VALUE.latency" spirit:order="4">15</spirit:value>
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>II</spirit:name>
@@ -827,8 +845,8 @@
       </xilinx:taxonomies>
       <xilinx:displayName>Coarse_synchronization</xilinx:displayName>
       <xilinx:definitionSource>HLS</xilinx:definitionSource>
-      <xilinx:coreRevision>2114430291</xilinx:coreRevision>
-      <xilinx:coreCreationDateTime>2026-01-10T10:51:13Z</xilinx:coreCreationDateTime>
+      <xilinx:coreRevision>2114437391</xilinx:coreRevision>
+      <xilinx:coreCreationDateTime>2026-01-15T09:11:16Z</xilinx:coreCreationDateTime>
       <xilinx:sdxKernelAttributes>
         <xilinx:sdx_kernel>true</xilinx:sdx_kernel>
         <xilinx:sdx_kernel_type>hls</xilinx:sdx_kernel_type>
@@ -837,9 +855,9 @@
     <xilinx:packagingInfo>
       <xilinx:xilinxVersion>2025.2</xilinx:xilinxVersion>
       <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="db5eb774"/>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="3bbf6da7"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="affe4afd"/>
       <xilinx:checksum xilinx:scope="ports" xilinx:value="feef3b81"/>
-      <xilinx:checksum xilinx:scope="parameters" xilinx:value="7dd9d9c5"/>
+      <xilinx:checksum xilinx:scope="parameters" xilinx:value="379096c7"/>
     </xilinx:packagingInfo>
   </spirit:vendorExtensions>
 </spirit:component>

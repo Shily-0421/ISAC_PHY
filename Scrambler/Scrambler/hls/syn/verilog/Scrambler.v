@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="Scrambler_Scrambler,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=1.314000,HLS_SYN_LAT=15363,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=90,HLS_SYN_LUT=372,HLS_VERSION=2025_2}" *)
+(* CORE_GENERATION_INFO="Scrambler_Scrambler,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=1.314000,HLS_SYN_LAT=7171,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=88,HLS_SYN_LUT=369,HLS_VERSION=2025_2}" *)
 
 (* DowngradeIPIdentifiedWarnings="yes" *)
 module Scrambler (
@@ -71,8 +71,8 @@ reg   [1:0] p_1_reg_1640;
 reg   [0:0] p_2_reg_1645;
 wire   [0:0] icmp_ln38_fu_284_p2;
 reg   [0:0] icmp_ln38_reg_1650;
-wire   [13:0] i_3_fu_290_p2;
-reg   [13:0] i_3_reg_1659;
+wire   [12:0] i_3_fu_290_p2;
+reg   [12:0] i_3_reg_1659;
 reg   [0:0] icmp_ln31_reg_1664;
 reg   [0:0] icmp_ln31_reg_1664_pp0_iter1_reg;
 reg   [0:0] p_0_0_01279_1521061_fu_100;
@@ -139,8 +139,8 @@ reg   [0:0] p_0_0_01279204631_fu_220;
 wire   [0:0] xor_ln105_2_fu_1036_p2;
 reg   [0:0] p_0_0_01280204532_fu_224;
 wire   [0:0] xor_ln87_fu_928_p2;
-reg   [13:0] i_fu_228;
-reg   [13:0] ap_sig_allocacmp_i_2;
+reg   [12:0] i_fu_228;
+reg   [12:0] ap_sig_allocacmp_i_2;
 wire    ap_loop_init;
 wire   [0:0] xor_ln38_fu_398_p2;
 wire   [0:0] or_ln38_3_fu_580_p2;
@@ -325,7 +325,7 @@ initial begin
 #0 p_0_0_01280_1204830_fu_216 = 1'd0;
 #0 p_0_0_01279204631_fu_220 = 1'd0;
 #0 p_0_0_01280204532_fu_224 = 1'd0;
-#0 i_fu_228 = 14'd0;
+#0 i_fu_228 = 13'd0;
 end
 
 Scrambler_flow_control_loop_delay_pipe_no_ap_cont flow_control_loop_delay_pipe_no_ap_cont_U(
@@ -492,7 +492,7 @@ end
 
 always @ (posedge ap_clk) begin
     if ((~((1'b1 == ap_block_state1_pp0_stage0_iter0) | ((1'b1 == ap_CS_iter2_fsm_state3) & (1'b1 == ap_block_state3_pp0_stage0_iter2)) | ((1'b1 == ap_CS_iter1_fsm_state2) & (1'b1 == ap_block_state2_pp0_stage0_iter1))) & (1'b1 == ap_CS_iter0_fsm_state1) & (ap_loop_init == 1'b1))) begin
-        i_fu_228 <= 14'd0;
+        i_fu_228 <= 13'd0;
     end else if ((~((1'b1 == ap_block_state2_pp0_stage0_iter1) | ((1'b1 == ap_CS_iter2_fsm_state3) & (1'b1 == ap_block_state3_pp0_stage0_iter2))) & (1'b1 == ap_CS_iter1_fsm_state2))) begin
         i_fu_228 <= i_3_reg_1659;
     end
@@ -630,7 +630,7 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_iter0_fsm_state1) & (ap_loop_init == 1'b1))) begin
-        ap_sig_allocacmp_i_2 = 14'd0;
+        ap_sig_allocacmp_i_2 = 13'd0;
     end else if ((1'b1 == ap_CS_iter1_fsm_state2)) begin
         ap_sig_allocacmp_i_2 = i_3_reg_1659;
     end else begin
@@ -783,11 +783,11 @@ always @ (*) begin
     ap_rst_n_inv = ~ap_rst_n;
 end
 
-assign i_3_fu_290_p2 = (ap_sig_allocacmp_i_2 + 14'd1);
+assign i_3_fu_290_p2 = (ap_sig_allocacmp_i_2 + 13'd1);
 
-assign icmp_ln31_fu_296_p2 = ((ap_sig_allocacmp_i_2 == 14'd15359) ? 1'b1 : 1'b0);
+assign icmp_ln31_fu_296_p2 = ((ap_sig_allocacmp_i_2 == 13'd7167) ? 1'b1 : 1'b0);
 
-assign icmp_ln38_fu_284_p2 = ((ap_sig_allocacmp_i_2 == 14'd0) ? 1'b1 : 1'b0);
+assign icmp_ln38_fu_284_p2 = ((ap_sig_allocacmp_i_2 == 13'd0) ? 1'b1 : 1'b0);
 
 assign or_ln38_1_fu_516_p2 = (p_0_0_01279_5206621_fu_180 | icmp_ln38_reg_1650);
 

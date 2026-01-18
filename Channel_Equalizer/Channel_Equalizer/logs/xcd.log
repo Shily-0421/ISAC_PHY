@@ -688,3 +688,53 @@
 01/11/26 23:35:33: Socket received request to stop server.
 01/11/26 23:35:33: Dispatch Server: do_await_stop
 01/11/26 23:35:33: SERVER: destructor for server bound to port 62508
+01/16/26 22:34:50: Running xcd server. This server was built by gradle.
+01/16/26 22:34:50: Server was asked to start on port: '51556'
+01/16/26 22:34:50: Server is using token UUID: '8f0605dd-66db-4b95-95b7-8d6a92651680'
+01/16/26 22:34:50: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/16/26 22:34:50: Attempting to start server on port '51556'
+01/16/26 22:34:50: Running Dispatch Server
+01/16/26 22:34:50: Version 2.2.0
+01/16/26 22:34:53: Dispatch Server: Accepted socket connection from client
+01/16/26 22:34:53: Starting Socket connection
+01/16/26 22:34:53: EXCHANGE_TOKEN received, server token: 8f0605dd-66db-4b95-95b7-8d6a92651680, passed token: 8f0605dd-66db-4b95-95b7-8d6a92651680
+01/16/26 22:34:53: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/16/26 22:34:53: SESSION_MGR: creating session with session uuid: 'f86f0874-8a5c-4f31-b88b-422be122186a' and name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:34:53: KERNEL_SVC: creating session with uuid: 'f86f0874-8a5c-4f31-b88b-422be122186a' and name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:34:53: GUIDANCE_SMGR: creating guidance session with uuid: 'f86f0874-8a5c-4f31-b88b-422be122186a' and name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:34:53: SYSTEM_DIAGRAM: creating session with uuid: 'f86f0874-8a5c-4f31-b88b-422be122186a' and name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:34:57: Dispatch Server: Accepted socket connection from client
+01/16/26 22:34:57: Starting Socket connection
+01/16/26 22:35:04: SESSION_MGR: closing session for UUID 'f86f0874-8a5c-4f31-b88b-422be122186a' with name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:35:04: KERNEL_SVC: closing session for UUID 'f86f0874-8a5c-4f31-b88b-422be122186a' with name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:35:04: GUIDANCE_SMGR: closing session for UUID 'f86f0874-8a5c-4f31-b88b-422be122186a' with name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:35:04: SYSTEM_DIAGRAM: closing session for UUID 'f86f0874-8a5c-4f31-b88b-422be122186a' with name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:35:04: STOP_SERVER received, server token: 8f0605dd-66db-4b95-95b7-8d6a92651680, passed token: 8f0605dd-66db-4b95-95b7-8d6a92651680
+01/16/26 22:35:04: Socket received request to stop server.
+01/16/26 22:35:04: Dispatch Server: do_await_stop
+01/16/26 22:35:04: SERVER: destructor for server bound to port 51556
+01/16/26 22:35:47: Running xcd server. This server was built by gradle.
+01/16/26 22:35:47: Server was asked to start on port: '61701'
+01/16/26 22:35:47: Server is using token UUID: '92e00459-80c1-4494-8a40-6bcf98e9a980'
+01/16/26 22:35:47: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/16/26 22:35:47: Attempting to start server on port '61701'
+01/16/26 22:35:47: Running Dispatch Server
+01/16/26 22:35:47: Version 2.2.0
+01/16/26 22:35:49: Dispatch Server: Accepted socket connection from client
+01/16/26 22:35:49: Starting Socket connection
+01/16/26 22:35:49: EXCHANGE_TOKEN received, server token: 92e00459-80c1-4494-8a40-6bcf98e9a980, passed token: 92e00459-80c1-4494-8a40-6bcf98e9a980
+01/16/26 22:35:49: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/16/26 22:35:49: SESSION_MGR: creating session with session uuid: 'a0c2c502-16ab-4896-bc27-db8d02390373' and name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:35:49: KERNEL_SVC: creating session with uuid: 'a0c2c502-16ab-4896-bc27-db8d02390373' and name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:35:49: GUIDANCE_SMGR: creating guidance session with uuid: 'a0c2c502-16ab-4896-bc27-db8d02390373' and name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:35:49: SYSTEM_DIAGRAM: creating session with uuid: 'a0c2c502-16ab-4896-bc27-db8d02390373' and name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:35:51: Dispatch Server: Accepted socket connection from client
+01/16/26 22:35:51: Starting Socket connection
+01/16/26 22:35:57: SESSION_MGR: closing session for UUID 'a0c2c502-16ab-4896-bc27-db8d02390373' with name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:35:57: KERNEL_SVC: closing session for UUID 'a0c2c502-16ab-4896-bc27-db8d02390373' with name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:35:57: GUIDANCE_SMGR: closing session for UUID 'a0c2c502-16ab-4896-bc27-db8d02390373' with name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:35:57: SYSTEM_DIAGRAM: closing session for UUID 'a0c2c502-16ab-4896-bc27-db8d02390373' with name 'vitis-run_compile_Channel_Equalizer'
+01/16/26 22:35:57: STOP_SERVER received, server token: 92e00459-80c1-4494-8a40-6bcf98e9a980, passed token: 92e00459-80c1-4494-8a40-6bcf98e9a980
+01/16/26 22:35:57: Socket received request to stop server.
+01/16/26 22:35:57: Dispatch Server: do_await_stop
+01/16/26 22:35:57: SERVER: destructor for server bound to port 61701

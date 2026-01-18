@@ -89,8 +89,8 @@ set ArgLastReadFirstWriteLatency {
 set hasDtUnsupportedChannel 0
 
 set PerformanceInfo {[
-	{"Name" : "Latency", "Min" : "15363", "Max" : "15363"}
-	, {"Name" : "Interval", "Min" : "15360", "Max" : "15360"}
+	{"Name" : "Latency", "Min" : "7171", "Max" : "7171"}
+	, {"Name" : "Interval", "Min" : "7168", "Max" : "7168"}
 ]}
 
 set PipelineEnableSignalInfo {[

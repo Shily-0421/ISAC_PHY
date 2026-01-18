@@ -6,7 +6,7 @@
         <unit>ns</unit>
         <ProductFamily>zynquplusRFSOC</ProductFamily>
         <Part>xczu47dr-ffve1156-2-i</Part>
-        <TopModelName>Frame_Demux</TopModelName>
+        <TopModelName>Cx_Mul</TopModelName>
         <TargetClockPeriod>2.04</TargetClockPeriod>
         <ClockUncertainty>0.55</ClockUncertainty>
         <TargetInitiationInterval>1</TargetInitiationInterval>
@@ -16,18 +16,18 @@
         <PipelineType>yes(flp)</PipelineType>
         <SummaryOfTimingAnalysis>
             <unit>ns</unit>
-            <EstimatedClockPeriod>0.497</EstimatedClockPeriod>
+            <EstimatedClockPeriod>1.173</EstimatedClockPeriod>
         </SummaryOfTimingAnalysis>
         <SummaryOfOverallLatency>
             <unit>clock cycles</unit>
-            <Best-caseLatency>1</Best-caseLatency>
-            <Average-caseLatency>1</Average-caseLatency>
-            <Worst-caseLatency>1</Worst-caseLatency>
-            <Best-caseRealTimeLatency>2.035 ns</Best-caseRealTimeLatency>
-            <Average-caseRealTimeLatency>2.035 ns</Average-caseRealTimeLatency>
-            <Worst-caseRealTimeLatency>2.035 ns</Worst-caseRealTimeLatency>
+            <Best-caseLatency>5</Best-caseLatency>
+            <Average-caseLatency>5</Average-caseLatency>
+            <Worst-caseLatency>5</Worst-caseLatency>
+            <Best-caseRealTimeLatency>10.175 ns</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>10.175 ns</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>10.175 ns</Worst-caseRealTimeLatency>
             <PipelineInitiationInterval>1</PipelineInitiationInterval>
-            <PipelineDepth>2</PipelineDepth>
+            <PipelineDepth>6</PipelineDepth>
             <Interval-min>1</Interval-min>
             <Interval-max>1</Interval-max>
             <PerformancePragma>-</PerformancePragma>
@@ -40,10 +40,10 @@
     </PerformanceEstimates>
     <AreaEstimates>
         <Resources>
-            <FF>3</FF>
-            <LUT>45</LUT>
+            <DSP>4</DSP>
+            <FF>271</FF>
+            <LUT>107</LUT>
             <BRAM_18K>0</BRAM_18K>
-            <DSP>0</DSP>
             <URAM>0</URAM>
         </Resources>
         <AvailableResources>
@@ -57,7 +57,7 @@
     <InterfaceSummary>
         <RtlPorts>
             <name>ap_clk</name>
-            <Object>Frame_Demux</Object>
+            <Object>Cx_Mul</Object>
             <Type>return value</Type>
             <Scope/>
             <IOProtocol>ap_ctrl_none</IOProtocol>
@@ -68,7 +68,7 @@
         </RtlPorts>
         <RtlPorts>
             <name>ap_rst_n</name>
-            <Object>Frame_Demux</Object>
+            <Object>Cx_Mul</Object>
             <Type>return value</Type>
             <Scope/>
             <IOProtocol>ap_ctrl_none</IOProtocol>
@@ -84,7 +84,7 @@
             <Scope/>
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
-            <Dir>out</Dir>
+            <Dir>in</Dir>
             <Bits>32</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
@@ -96,7 +96,7 @@
             <Scope/>
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
-            <Dir>out</Dir>
+            <Dir>in</Dir>
             <Bits>1</Bits>
             <Attribute>control</Attribute>
             <CType>int</CType>
@@ -108,7 +108,7 @@
             <Scope/>
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
-            <Dir>in</Dir>
+            <Dir>out</Dir>
             <Bits>1</Bits>
             <Attribute>control</Attribute>
             <CType>int</CType>
@@ -120,7 +120,7 @@
             <Scope/>
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
-            <Dir>out</Dir>
+            <Dir>in</Dir>
             <Bits>1</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
@@ -132,7 +132,7 @@
             <Scope/>
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
-            <Dir>out</Dir>
+            <Dir>in</Dir>
             <Bits>4</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
@@ -144,7 +144,7 @@
             <Scope/>
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
-            <Dir>out</Dir>
+            <Dir>in</Dir>
             <Bits>4</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
@@ -156,7 +156,7 @@
             <Scope/>
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
-            <Dir>out</Dir>
+            <Dir>in</Dir>
             <Bits>32</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
@@ -168,7 +168,7 @@
             <Scope/>
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
-            <Dir>out</Dir>
+            <Dir>in</Dir>
             <Bits>1</Bits>
             <Attribute>control</Attribute>
             <CType>int</CType>
@@ -180,7 +180,7 @@
             <Scope/>
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
-            <Dir>in</Dir>
+            <Dir>out</Dir>
             <Bits>1</Bits>
             <Attribute>control</Attribute>
             <CType>int</CType>
@@ -192,7 +192,7 @@
             <Scope/>
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
-            <Dir>out</Dir>
+            <Dir>in</Dir>
             <Bits>1</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
@@ -204,7 +204,7 @@
             <Scope/>
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
-            <Dir>out</Dir>
+            <Dir>in</Dir>
             <Bits>4</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
@@ -216,7 +216,7 @@
             <Scope/>
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
-            <Dir>out</Dir>
+            <Dir>in</Dir>
             <Bits>4</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
@@ -295,29 +295,30 @@
         </RtlPorts>
     </InterfaceSummary>
     <RTLDesignHierarchy>
-        <TopModule MAX_DEPTH="1">
-            <ModuleName>Frame_Demux</ModuleName>
+        <TopModule MAX_DEPTH="2">
+            <ModuleName>Cx_Mul</ModuleName>
+            <BindInstances>mul_16s_16s_31_2_1_U1 mac_mulsub_16s_16s_31s_31_4_1_U3 mac_mulsub_16s_16s_31s_31_4_1_U3 mul_16s_16s_31_2_1_U2 mac_muladd_16s_16s_31s_31_4_1_U4 mac_muladd_16s_16s_31s_31_4_1_U4</BindInstances>
         </TopModule>
     </RTLDesignHierarchy>
     <ModuleInformation>
         <Module>
-            <Name>Frame_Demux</Name>
+            <Name>Cx_Mul</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
                     <TargetClockPeriod>2.04</TargetClockPeriod>
                     <ClockUncertainty>0.55</ClockUncertainty>
                     <TargetInitiationInterval>1</TargetInitiationInterval>
-                    <EstimatedClockPeriod>0.497</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>1.173</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>1</Best-caseLatency>
-                    <Average-caseLatency>1</Average-caseLatency>
-                    <Worst-caseLatency>1</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>2.035 ns</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>2.035 ns</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>2.035 ns</Worst-caseRealTimeLatency>
+                    <Best-caseLatency>5</Best-caseLatency>
+                    <Average-caseLatency>5</Average-caseLatency>
+                    <Worst-caseLatency>5</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>10.175 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>10.175 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>10.175 ns</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>1</PipelineInitiationInterval>
-                    <PipelineDepth>2</PipelineDepth>
+                    <PipelineDepth>6</PipelineDepth>
                     <PipelineType>yes(flp)</PipelineType>
                     <PerformancePragma>-</PerformancePragma>
                 </SummaryOfOverallLatency>
@@ -329,36 +330,44 @@
             </PerformanceEstimates>
             <AreaEstimates>
                 <Resources>
-                    <FF>3</FF>
+                    <DSP>4</DSP>
+                    <AVAIL_DSP>4272</AVAIL_DSP>
+                    <UTIL_DSP>~0</UTIL_DSP>
+                    <FF>271</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
-                    <LUT>45</LUT>
+                    <LUT>107</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
                     <UTIL_LUT>~0</UTIL_LUT>
                     <BRAM_18K>0</BRAM_18K>
                     <AVAIL_BRAM>2160</AVAIL_BRAM>
                     <UTIL_BRAM>0</UTIL_BRAM>
-                    <DSP>0</DSP>
-                    <AVAIL_DSP>4272</AVAIL_DSP>
-                    <UTIL_DSP>0</UTIL_DSP>
                     <URAM>0</URAM>
                     <AVAIL_URAM>80</AVAIL_URAM>
                     <UTIL_URAM>0</UTIL_URAM>
                 </Resources>
             </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="mul" PRAGMA="" RTLNAME="mul_16s_16s_31_2_1_U1" SOURCE="Cx_Mul.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="mul_ln39" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="" OPTYPE="mul" PRAGMA="" RTLNAME="mac_mulsub_16s_16s_31s_31_4_1_U3" SOURCE="Cx_Mul.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="mul_ln39_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="" OPTYPE="sub" PRAGMA="" RTLNAME="mac_mulsub_16s_16s_31s_31_4_1_U3" SOURCE="Cx_Mul.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln39" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="auto" LATENCY="1" LOOP="" OPTYPE="mul" PRAGMA="" RTLNAME="mul_16s_16s_31_2_1_U2" SOURCE="Cx_Mul.cpp:40" STORAGESUBTYPE="" URAM="0" VARIABLE="mul_ln40" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="" OPTYPE="mul" PRAGMA="" RTLNAME="mac_muladd_16s_16s_31s_31_4_1_U4" SOURCE="Cx_Mul.cpp:40" STORAGESUBTYPE="" URAM="0" VARIABLE="mul_ln40_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="1" ID="" IMPL="dsp_slice" LATENCY="3" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="mac_muladd_16s_16s_31s_31_4_1_U4" SOURCE="Cx_Mul.cpp:40" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln40" VISIBLE="true"/>
+            </BindNodes>
         </Module>
     </ModuleInformation>
     <FIFOInformation/>
     <UserConfigCommands/>
     <Args>
-        <Arg ArgName="S_AXIS_A" index="0" direction="out" srcType="stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="96">
+        <Arg ArgName="S_AXIS_A" index="0" direction="in" srcType="stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="96">
             <hwRefs>
-                <hwRef type="interface" interface="S_AXIS_A" name="" usage="data" direction="out"/>
+                <hwRef type="interface" interface="S_AXIS_A" name="" usage="data" direction="in"/>
             </hwRefs>
         </Arg>
-        <Arg ArgName="S_AXIS_B" index="1" direction="out" srcType="stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="96">
+        <Arg ArgName="S_AXIS_B" index="1" direction="in" srcType="stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="96">
             <hwRefs>
-                <hwRef type="interface" interface="S_AXIS_B" name="" usage="data" direction="out"/>
+                <hwRef type="interface" interface="S_AXIS_B" name="" usage="data" direction="in"/>
             </hwRefs>
         </Arg>
         <Arg ArgName="M_AXIS" index="2" direction="out" srcType="stream&lt;hls::axis&lt;ap_uint&lt;32&gt;, 0UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="96">
@@ -391,7 +400,7 @@
                 <port>ap_rst_n</port>
             </ports>
         </Interface>
-        <Interface InterfaceName="S_AXIS_A" type="axi4stream" busTypeName="axis" mode="master" direction="out" dataWidth="32" portPrefix="S_AXIS_A_">
+        <Interface InterfaceName="S_AXIS_A" type="axi4stream" busTypeName="axis" mode="slave" direction="in" dataWidth="32" portPrefix="S_AXIS_A_">
             <ports>
                 <port>S_AXIS_A_TDATA</port>
                 <port>S_AXIS_A_TKEEP</port>
@@ -404,7 +413,7 @@
                 <constraint constraint_type="pragma interface" mode="axis" register_option="1" register_mode="both" argName="S_AXIS_A"/>
             </constraints>
         </Interface>
-        <Interface InterfaceName="S_AXIS_B" type="axi4stream" busTypeName="axis" mode="master" direction="out" dataWidth="32" portPrefix="S_AXIS_B_">
+        <Interface InterfaceName="S_AXIS_B" type="axi4stream" busTypeName="axis" mode="slave" direction="in" dataWidth="32" portPrefix="S_AXIS_B_">
             <ports>
                 <port>S_AXIS_B_TDATA</port>
                 <port>S_AXIS_B_TKEEP</port>
@@ -437,8 +446,8 @@
                 <table>
                     <keys size="9">Interface, Direction, Register Mode, TDATA, TKEEP, TLAST, TREADY, TSTRB, TVALID</keys>
                     <column name="M_AXIS">out, both, 32, 4, 1, 1, 4, 1</column>
-                    <column name="S_AXIS_A">out, both, 32, 4, 1, 1, 4, 1</column>
-                    <column name="S_AXIS_B">out, both, 32, 4, 1, 1, 4, 1</column>
+                    <column name="S_AXIS_A">in, both, 32, 4, 1, 1, 4, 1</column>
+                    <column name="S_AXIS_B">in, both, 32, 4, 1, 1, 4, 1</column>
                 </table>
             </item>
             <item name="TOP LEVEL CONTROL">
@@ -456,8 +465,8 @@
             <item name="Top Function Arguments">
                 <table>
                     <keys size="3">Argument, Direction, Datatype</keys>
-                    <column name="S_AXIS_A">out, stream&lt;hls::axis&lt;ap_uint&lt;32&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
-                    <column name="S_AXIS_B">out, stream&lt;hls::axis&lt;ap_uint&lt;32&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
+                    <column name="S_AXIS_A">in, stream&lt;hls::axis&lt;ap_uint&lt;32&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
+                    <column name="S_AXIS_B">in, stream&lt;hls::axis&lt;ap_uint&lt;32&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
                     <column name="M_AXIS">out, stream&lt;hls::axis&lt;ap_uint&lt;32&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
                 </table>
             </item>
@@ -473,10 +482,10 @@
     </ReportSWInterface>
     <ResolutionUrl key="ZZZ">docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&amp;url=ug1448-hls-guidance&amp;resourceid=ZZZ.html</ResolutionUrl>
     <PragmaReport>
-        <Pragma type="interface" location="Cx_Mul.cpp:18" status="valid" parentFunction="frame_demux" variable="return" isDirective="0" options="mode=ap_ctrl_none port=return"/>
-        <Pragma type="interface" location="Cx_Mul.cpp:19" status="valid" parentFunction="frame_demux" variable="S_AXIS_A" isDirective="0" options="mode=axis register_mode=both port=S_AXIS_A register"/>
-        <Pragma type="interface" location="Cx_Mul.cpp:20" status="valid" parentFunction="frame_demux" variable="S_AXIS_B" isDirective="0" options="mode=axis register_mode=both port=S_AXIS_B register"/>
-        <Pragma type="interface" location="Cx_Mul.cpp:21" status="valid" parentFunction="frame_demux" variable="M_AXIS" isDirective="0" options="mode=axis register_mode=both port=M_AXIS register"/>
-        <Pragma type="pipeline" location="Cx_Mul.cpp:22" status="valid" parentFunction="frame_demux" variable="" isDirective="0" options="style=flp ii=1"/>
+        <Pragma type="interface" location="Cx_Mul.cpp:18" status="valid" parentFunction="cx_mul" variable="return" isDirective="0" options="mode=ap_ctrl_none port=return"/>
+        <Pragma type="interface" location="Cx_Mul.cpp:19" status="valid" parentFunction="cx_mul" variable="S_AXIS_A" isDirective="0" options="mode=axis register_mode=both port=S_AXIS_A register"/>
+        <Pragma type="interface" location="Cx_Mul.cpp:20" status="valid" parentFunction="cx_mul" variable="S_AXIS_B" isDirective="0" options="mode=axis register_mode=both port=S_AXIS_B register"/>
+        <Pragma type="interface" location="Cx_Mul.cpp:21" status="valid" parentFunction="cx_mul" variable="M_AXIS" isDirective="0" options="mode=axis register_mode=both port=M_AXIS register"/>
+        <Pragma type="pipeline" location="Cx_Mul.cpp:22" status="valid" parentFunction="cx_mul" variable="" isDirective="0" options="style=flp ii=1"/>
     </PragmaReport>
 </profile>

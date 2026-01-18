@@ -8,7 +8,7 @@
 #define C_INIT 0x02210001   // n_RNTI << 15 + q << 14 + n_ID
                             // 0000 0010 0010 0001 0000 0000 0000 0001
 
-#define DATA_SLOT_NUM 15
+#define DATA_SLOT_NUM 7
 #define BIT_PER_SLOT (4096 * 4)
 
 typedef ap_axiu<16, 0, 0, 0> axis_data_t;

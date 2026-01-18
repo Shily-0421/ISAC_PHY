@@ -19,24 +19,24 @@
 <PipelineType>yes(flp)</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>1.516</EstimatedClockPeriod>
+<EstimatedClockPeriod>1.303</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>17</Best-caseLatency>
-<Average-caseLatency>17</Average-caseLatency>
-<Worst-caseLatency>17</Worst-caseLatency>
-<Best-caseRealTimeLatency>34.595 ns</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>34.595 ns</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>34.595 ns</Worst-caseRealTimeLatency>
+<Best-caseLatency>15</Best-caseLatency>
+<Average-caseLatency>15</Average-caseLatency>
+<Worst-caseLatency>15</Worst-caseLatency>
+<Best-caseRealTimeLatency>30.525 ns</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>30.525 ns</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>30.525 ns</Worst-caseRealTimeLatency>
 <PipelineInitiationInterval>1</PipelineInitiationInterval>
-<PipelineDepth>18</PipelineDepth>
+<PipelineDepth>16</PipelineDepth>
 <Interval-min>1</Interval-min>
 <Interval-max>1</Interval-max>
 <PerformancePragma>-</PerformancePragma>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
-<IssueType>Timing Violation</IssueType>
+<IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
 <SourceLocation>Coarse_Synchronization.cpp:18</SourceLocation>
 </SummaryOfViolations>
@@ -44,9 +44,9 @@
 
 <AreaEstimates>
 <Resources>
-<DSP>6</DSP>
-<FF>19490</FF>
-<LUT>40260</LUT>
+<DSP>2</DSP>
+<FF>17255</FF>
+<LUT>38296</LUT>
 <BRAM_18K>0</BRAM_18K>
 <URAM>0</URAM>
 </Resources>

@@ -1,3 +1,3 @@
 set ModuleHierarchy {[{
-"Name" : "Frame_Demux", "RefName" : "Frame_Demux","ID" : "0","Type" : "pipeline"
+"Name" : "Cx_Mul", "RefName" : "Cx_Mul","ID" : "0","Type" : "pipeline"
 }]}

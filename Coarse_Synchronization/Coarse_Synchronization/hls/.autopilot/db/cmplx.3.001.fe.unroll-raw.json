@@ -6,7 +6,7 @@
     "def_use_depth": 7,
     "file": "Coarse_Synchronization.cpp",
     "fileloc": 11,
-    "instructions": 27410,
+    "instructions": 26404,
     "loads": {
       "G": 2051,
       "L": 2061
@@ -17,6 +17,6 @@
       "G": 1026,
       "L": 5133
     },
-    "total_instructions": 27423
+    "total_instructions": 26417
   }
 }

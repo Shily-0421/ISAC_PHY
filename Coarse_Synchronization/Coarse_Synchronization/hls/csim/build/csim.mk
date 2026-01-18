@@ -94,6 +94,6 @@ $(ObjDir)/tb.o: ../../../../tb.cpp $(ObjDir)/.dir csim.mk
 
 $(ObjDir)/Coarse_Synchronization.o: ../../../../Coarse_Synchronization.cpp $(ObjDir)/.dir csim.mk
 	$(Echo) "   Compiling ../../../../Coarse_Synchronization.cpp in $(BuildMode) mode" $(AVE_DIR_DLOG)
-	$(Verb)  $(CXX) -std=gnu++17 ${CCFLAG} -c -MMD  -fhls-csim -fhlstoplevel= $(IFLAG) $(DFLAG) $< -o $@ ; \
+	$(Verb)  $(CXX) -std=gnu++17 ${CCFLAG} -c -MMD  -fhls-csim -fhlstoplevel=Coarse_Synchronization $(IFLAG) $(DFLAG) $< -o $@ ; \
 
 -include $(ObjDir)/Coarse_Synchronization.d

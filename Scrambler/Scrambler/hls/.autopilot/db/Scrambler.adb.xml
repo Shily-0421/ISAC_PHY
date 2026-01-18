@@ -509,7 +509,7 @@ entry:31 %p_0_0_01280204532 = alloca i32 1
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="41" bw="14" op_0_bw="32">
+<Node id="41" bw="13" op_0_bw="32">
 <![CDATA[
 entry:32 %i = alloca i32 1
 
@@ -734,9 +734,9 @@ entry:46 %specaxissidechannel_ln31 = specaxissidechannel void @_ssdm_op_SpecAXIS
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="56" bw="0" op_0_bw="14" op_1_bw="14">
+<Node id="56" bw="0" op_0_bw="13" op_1_bw="13">
 <![CDATA[
-entry:47 %store_ln31 = store i14 0, i14 %i
+entry:47 %store_ln31 = store i13 0, i13 %i
 
 ]]></Node>
 <StgValue><ssdm name="store_ln31"/></StgValue>
@@ -764,9 +764,9 @@ entry:48 %br_ln31 = br void %for.body.split
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="91" bw="14" op_0_bw="14" op_1_bw="0">
+<Node id="91" bw="13" op_0_bw="13" op_1_bw="0">
 <![CDATA[
-for.body.split:32 %i_2 = load i14 %i
+for.body.split:32 %i_2 = load i13 %i
 
 ]]></Node>
 <StgValue><ssdm name="i_2"/></StgValue>
@@ -854,9 +854,9 @@ for.body.split:40 %p_2 = extractvalue i21 %empty
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="100" bw="1" op_0_bw="14" op_1_bw="14">
+<Node id="100" bw="1" op_0_bw="13" op_1_bw="13">
 <![CDATA[
-for.body.split:41 %icmp_ln38 = icmp_eq  i14 %i_2, i14 0
+for.body.split:41 %icmp_ln38 = icmp_eq  i13 %i_2, i13 0
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln38"/></StgValue>
@@ -869,9 +869,9 @@ for.body.split:41 %icmp_ln38 = icmp_eq  i14 %i_2, i14 0
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="238" bw="14" op_0_bw="14" op_1_bw="14">
+<Node id="238" bw="13" op_0_bw="13" op_1_bw="13">
 <![CDATA[
-for.body.split:179 %i_3 = add i14 %i_2, i14 1
+for.body.split:179 %i_3 = add i13 %i_2, i13 1
 
 ]]></Node>
 <StgValue><ssdm name="i_3"/></StgValue>
@@ -884,9 +884,9 @@ for.body.split:179 %i_3 = add i14 %i_2, i14 1
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="239" bw="1" op_0_bw="14" op_1_bw="14">
+<Node id="239" bw="1" op_0_bw="13" op_1_bw="13">
 <![CDATA[
-for.body.split:180 %icmp_ln31 = icmp_eq  i14 %i_2, i14 15359
+for.body.split:180 %icmp_ln31 = icmp_eq  i13 %i_2, i13 7167
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln31"/></StgValue>
@@ -3452,9 +3452,9 @@ for.body.split:178 %write_ln126 = write void @_ssdm_op_Write.axis.volatile.i16P0
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="240" bw="0" op_0_bw="14" op_1_bw="14" op_2_bw="0" op_3_bw="0">
+<Node id="240" bw="0" op_0_bw="13" op_1_bw="13" op_2_bw="0" op_3_bw="0">
 <![CDATA[
-for.body.split:181 %store_ln31 = store i14 %i_3, i14 %i
+for.body.split:181 %store_ln31 = store i13 %i_3, i13 %i
 
 ]]></Node>
 <StgValue><ssdm name="store_ln31"/></StgValue>
@@ -3967,7 +3967,7 @@ for.body.split:33 %specpipeline_ln32 = specpipeline void @_ssdm_op_SpecPipeline,
 
 <Node id="93" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
 <![CDATA[
-for.body.split:34 %speclooptripcount_ln31 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 15360, i64 15360, i64 15360
+for.body.split:34 %speclooptripcount_ln31 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 7168, i64 7168, i64 7168
 
 ]]></Node>
 <StgValue><ssdm name="speclooptripcount_ln31"/></StgValue>

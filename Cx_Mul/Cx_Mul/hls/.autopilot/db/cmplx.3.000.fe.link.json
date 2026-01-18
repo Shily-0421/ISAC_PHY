@@ -11,10 +11,10 @@
       "L": 2
     },
     "memory_accesses": 36,
-    "name": "Frame_Demux",
+    "name": "Cx_Mul",
     "stores": {
       "L": 2
     },
-    "total_instructions": 2110
+    "total_instructions": 2284
   }
 }

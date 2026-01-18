@@ -6,17 +6,17 @@
     "def_use_depth": 23,
     "file": "Coarse_Synchronization.cpp",
     "fileloc": 11,
-    "instructions": 13159,
+    "instructions": 12130,
     "loads": {
-      "G": 1813,
+      "G": 1812,
       "L": 4
     },
-    "memory_accesses": 2850,
+    "memory_accesses": 2849,
     "name": "Coarse_Synchronization",
     "stores": {
       "G": 1026,
       "L": 5
     },
-    "total_instructions": 13159
+    "total_instructions": 12130
   }
 }

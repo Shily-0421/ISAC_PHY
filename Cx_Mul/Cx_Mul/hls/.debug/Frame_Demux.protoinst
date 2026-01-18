@@ -1,9 +1,0 @@
-{
-	"version": "1.0",
-	"modules": {
-		"Frame_Demux": {
-			"proto_instances": {
-			}
-		}
-	}
-}

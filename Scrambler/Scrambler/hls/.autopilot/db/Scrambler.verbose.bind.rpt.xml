@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'Scrambler'" level="0">
-<item name = "Date">Sun Jan 11 17:59:15 2026
+<item name = "Date">Fri Jan 16 23:08:01 2026
 </item>
 <item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
 <item name = "Project">Scrambler</item>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">15363, 15363, 31.264 us, 31.264 us, 15361, 15361, loop auto-rewind flp (delay=1 clock cycles(s))</column>
+<column name="">7171, 7171, 14.593 us, 14.593 us, 7169, 7169, loop auto-rewind flp (delay=1 clock cycles(s))</column>
 </table>
 </item>
 <item name = "Detail">
@@ -35,7 +35,7 @@
 </item>
 <item name = "Loop"><table name="" hasTotal="0">
 <keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
-<column name="- VITIS_LOOP_31_1">15361, 15361, 3, 1, 1, 15360, yes(flp)</column>
+<column name="- VITIS_LOOP_31_1">7169, 7169, 3, 1, 1, 7168, yes(flp)</column>
 </table>
 </item>
 </section>

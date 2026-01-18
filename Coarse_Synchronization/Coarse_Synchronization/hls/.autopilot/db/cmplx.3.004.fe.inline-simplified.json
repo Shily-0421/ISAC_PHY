@@ -3,20 +3,20 @@
     "basicblocks": 2564,
     "calls": "",
     "control_depth": 2,
-    "def_use_depth": 22,
+    "def_use_depth": 20,
     "file": "Coarse_Synchronization.cpp",
     "fileloc": 11,
-    "instructions": 21048,
+    "instructions": 20748,
     "loads": {
-      "G": 1864,
-      "L": 1674
+      "G": 1865,
+      "L": 1829
     },
-    "memory_accesses": 9438,
+    "memory_accesses": 9846,
     "name": "Coarse_Synchronization",
     "stores": {
       "G": 1026,
-      "L": 4872
+      "L": 5124
     },
-    "total_instructions": 21048
+    "total_instructions": 20748
   }
 }

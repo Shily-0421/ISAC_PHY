@@ -51082,6 +51082,8 @@ __attribute__((sdx_kernel("Coarse_Synchronization", 0))) void Coarse_Synchroniza
 
     static ap_uint<1> in_real_sign[512];
     static ap_uint<1> in_imag_sign[512];
+#pragma HLS array_partition dim=1 type=complete variable=in_real_sign
+#pragma HLS array_partition dim=1 type=complete variable=in_imag_sign
 
     axis_complex_t in;
 
@@ -51090,19 +51092,21 @@ __attribute__((sdx_kernel("Coarse_Synchronization", 0))) void Coarse_Synchroniza
     ap_uint<32> in_data;
     in_data = in.data;
 
-    VITIS_LOOP_37_1: for (uint16_t i = 0; i < 512 - 1; i++) {
+    VITIS_LOOP_39_1: for (uint16_t i = 0; i < 512 - 1; i++) {
 #pragma HLS UNROLL
         in_real_sign[i] = in_real_sign[i + 1];
     }
     in_real_sign[512 - 1] = in_data.range(15, 15);
 
-    VITIS_LOOP_43_2: for (uint16_t i = 0; i < 512 - 1; i++) {
+    VITIS_LOOP_45_2: for (uint16_t i = 0; i < 512 - 1; i++) {
 #pragma HLS UNROLL
         in_imag_sign[i] = in_imag_sign[i + 1];
     }
     in_imag_sign[512 - 1] = in_data.range(31, 31);
 
-    ap_int<16> add_tree_0_real[512], add_tree_0_imag[512];
+    int16_t add_tree_0_real[512], add_tree_0_imag[512];
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_0_real
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_0_imag
 
 
 
@@ -51110,7 +51114,7 @@ __attribute__((sdx_kernel("Coarse_Synchronization", 0))) void Coarse_Synchroniza
 
 
 
-    VITIS_LOOP_57_3: for (uint16_t i = 0; i < 512; i++) {
+    VITIS_LOOP_61_3: for (uint16_t i = 0; i < 512; i++) {
 #pragma HLS UNROLL
         ap_uint<2> in_sign;
         in_sign.range(1, 1) = in_real_sign[i];
@@ -51136,64 +51140,88 @@ __attribute__((sdx_kernel("Coarse_Synchronization", 0))) void Coarse_Synchroniza
         }
     }
 
-    int32_t add_tree_1_real[512/2], add_tree_1_imag[512/2];
-    int32_t add_tree_2_real[512/4], add_tree_2_imag[512/4];
-    int32_t add_tree_3_real[512/8], add_tree_3_imag[512/8];
-    int32_t add_tree_4_real[512/16], add_tree_4_imag[512/16];
-    int32_t add_tree_5_real[512/32], add_tree_5_imag[512/32];
-    int32_t add_tree_6_real[512/64], add_tree_6_imag[512/64];
-    int32_t add_tree_7_real[512/128], add_tree_7_imag[512/128];
-    int32_t add_tree_8_real[512/256], add_tree_8_imag[512/256];
-    int32_t add_tree_9_real, add_tree_9_imag;
+    int16_t add_tree_1_real[512/2], add_tree_1_imag[512/2];
+    int16_t add_tree_2_real[512/4], add_tree_2_imag[512/4];
+    int16_t add_tree_3_real[512/8], add_tree_3_imag[512/8];
+    int16_t add_tree_4_real[512/16], add_tree_4_imag[512/16];
+    int16_t add_tree_5_real[512/32], add_tree_5_imag[512/32];
+    int16_t add_tree_6_real[512/64], add_tree_6_imag[512/64];
+    int16_t add_tree_7_real[512/128], add_tree_7_imag[512/128];
+    int16_t add_tree_8_real[512/256], add_tree_8_imag[512/256];
+    int16_t add_tree_9_real, add_tree_9_imag;
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_1_real
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_1_imag
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_2_real
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_2_imag
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_3_real
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_3_imag
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_4_real
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_4_imag
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_5_real
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_5_imag
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_6_real
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_6_imag
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_7_real
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_7_imag
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_8_real
+#pragma HLS array_partition dim=1 type=complete variable=add_tree_8_imag
 
-    VITIS_LOOP_93_4: for (uint16_t i = 0; i < 512/2; i++) {
+    VITIS_LOOP_113_4: for (uint16_t i = 0; i < 512/2; i++) {
 #pragma HLS UNROLL
         add_tree_1_real[i] = (add_tree_0_real[2*i] + add_tree_0_real[2*i + 1]) >> 1;
         add_tree_1_imag[i] = (add_tree_0_imag[2*i] + add_tree_0_imag[2*i + 1]) >> 1;
     }
-# 107 "Coarse_Synchronization.cpp"
-    VITIS_LOOP_107_5: for (uint16_t i = 0; i < 512/4; i++) {
+# 127 "Coarse_Synchronization.cpp"
+    VITIS_LOOP_127_5: for (uint16_t i = 0; i < 512/4; i++) {
 #pragma HLS UNROLL
         add_tree_2_real[i] = (add_tree_1_real[2*i] + add_tree_1_real[2*i + 1]) >> 1;
         add_tree_2_imag[i] = (add_tree_1_imag[2*i] + add_tree_1_imag[2*i + 1]) >> 1;
     }
-# 121 "Coarse_Synchronization.cpp"
-    VITIS_LOOP_121_6: for (uint16_t i = 0; i < 512/8; i++) {
+# 141 "Coarse_Synchronization.cpp"
+    VITIS_LOOP_141_6: for (uint16_t i = 0; i < 512/8; i++) {
 #pragma HLS UNROLL
         add_tree_3_real[i] = (add_tree_2_real[2*i] + add_tree_2_real[2*i + 1]) >> 1;
         add_tree_3_imag[i] = (add_tree_2_imag[2*i] + add_tree_2_imag[2*i + 1]) >> 1;
     }
-# 135 "Coarse_Synchronization.cpp"
-    VITIS_LOOP_135_7: for (uint16_t i = 0; i < 512/16; i++) {
+# 155 "Coarse_Synchronization.cpp"
+    VITIS_LOOP_155_7: for (uint16_t i = 0; i < 512/16; i++) {
 #pragma HLS UNROLL
         add_tree_4_real[i] = (add_tree_3_real[2*i] + add_tree_3_real[2*i + 1]) >> 1;
         add_tree_4_imag[i] = (add_tree_3_imag[2*i] + add_tree_3_imag[2*i + 1]) >> 1;
     }
-# 149 "Coarse_Synchronization.cpp"
-    VITIS_LOOP_149_8: for (uint16_t i = 0; i < 512/32; i++) {
+# 169 "Coarse_Synchronization.cpp"
+    VITIS_LOOP_169_8: for (uint16_t i = 0; i < 512/32; i++) {
 #pragma HLS UNROLL
+
+
         add_tree_5_real[i] = (add_tree_4_real[2*i] + add_tree_4_real[2*i + 1]) >> 1;
         add_tree_5_imag[i] = (add_tree_4_imag[2*i] + add_tree_4_imag[2*i + 1]) >> 1;
     }
-# 163 "Coarse_Synchronization.cpp"
-    VITIS_LOOP_163_9: for (uint16_t i = 0; i < 512/64; i++) {
+# 185 "Coarse_Synchronization.cpp"
+    VITIS_LOOP_185_9: for (uint16_t i = 0; i < 512/64; i++) {
 #pragma HLS UNROLL
+
+
         add_tree_6_real[i] = (add_tree_5_real[2*i] + add_tree_5_real[2*i + 1]) >> 1;
         add_tree_6_imag[i] = (add_tree_5_imag[2*i] + add_tree_5_imag[2*i + 1]) >> 1;
     }
-# 177 "Coarse_Synchronization.cpp"
-    VITIS_LOOP_177_10: for (uint16_t i = 0; i < 512/128; i++) {
+# 201 "Coarse_Synchronization.cpp"
+    VITIS_LOOP_201_10: for (uint16_t i = 0; i < 512/128; i++) {
 #pragma HLS UNROLL
+
+
         add_tree_7_real[i] = (add_tree_6_real[2*i] + add_tree_6_real[2*i + 1]) >> 1;
         add_tree_7_imag[i] = (add_tree_6_imag[2*i] + add_tree_6_imag[2*i + 1]) >> 1;
     }
-# 191 "Coarse_Synchronization.cpp"
-    VITIS_LOOP_191_11: for (uint16_t i = 0; i < 512/256; i++) {
+# 217 "Coarse_Synchronization.cpp"
+    VITIS_LOOP_217_11: for (uint16_t i = 0; i < 512/256; i++) {
 #pragma HLS UNROLL
+
+
         add_tree_8_real[i] = (add_tree_7_real[2*i] + add_tree_7_real[2*i + 1]) >> 1;
         add_tree_8_imag[i] = (add_tree_7_imag[2*i] + add_tree_7_imag[2*i + 1]) >> 1;
     }
-# 205 "Coarse_Synchronization.cpp"
+# 235 "Coarse_Synchronization.cpp"
     add_tree_9_real = (add_tree_8_real[0] + add_tree_8_real[1]) >> 1;
     add_tree_9_imag = (add_tree_8_imag[0] + add_tree_8_imag[1]) >> 1;
 

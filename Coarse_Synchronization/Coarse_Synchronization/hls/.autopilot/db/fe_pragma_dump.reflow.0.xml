@@ -1,63 +1,72 @@
 <pragmas>
-<pragma file="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="_ZN8ssdm_intILi4ELb0EEC2EDU4_" off="0" region="0" recursive="0"/>
-<pragma file="Coarse_Synchronization.cpp" line="18" pragmaType="pipeline" parentfunction="Coarse_Synchronization" off="0" ii="1" style="flp"/>
-<pragma file="Coarse_Synchronization.cpp" line="0" pragmaType="fpga.handshake.mode" parentfunction="Coarse_Synchronization" mode="ap_ctrl_none" name="ap_ctrl_none"/>
-<pragma file="Coarse_Synchronization.cpp" line="192" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
-<pragma file="Coarse_Synchronization.cpp" line="178" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
-<pragma file="Coarse_Synchronization.cpp" line="164" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
-<pragma file="Coarse_Synchronization.cpp" line="150" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
-<pragma file="Coarse_Synchronization.cpp" line="136" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
-<pragma file="Coarse_Synchronization.cpp" line="122" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
-<pragma file="Coarse_Synchronization.cpp" line="108" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
-<pragma file="Coarse_Synchronization.cpp" line="94" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
-<pragma file="Coarse_Synchronization.cpp" line="58" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
-<pragma file="Coarse_Synchronization.cpp" line="44" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
-<pragma file="Coarse_Synchronization.cpp" line="38" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
-<pragma file="Coarse_Synchronization.cpp" line="16" pragmaType="interface" parentfunction="Coarse_Synchronization" mode="axis" port="S_AXIS" register="1" register_mode="both" name="" depth="-1"/>
-<pragma file="Coarse_Synchronization.cpp" line="17" pragmaType="interface" parentfunction="Coarse_Synchronization" mode="axis" port="M_AXIS" register="1" register_mode="both" name="" depth="-1"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_last_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_dest_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_user_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_id_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<2, false>& ap_range_ref<2, false>::operator=<1, false>(ap_int_base<1, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_id_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_dest_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_user_ptr" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<1>::ap_uint<32, false>(ap_range_ref<32, false> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<1>::ap_uint(int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_data_ptr" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<4, false>::ap_int_base(int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<17, true>::ap_int_base<16, true>(ap_int_base<16, true> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<16, true>::ap_int_base(int)" off="0" region="0" recursive="0"/>
-<pragma file="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\etc/ap_common.h" line="522" pragmaType="inline" parentfunction="ssdm_int<16, true>::ssdm_int(short)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_user_ptr" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<2, false>::operator unsigned long long() const" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<2, false>::ap_int_base<1, false>(ap_int_base<1, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_strb_ptr" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_last_ptr" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int<16>::ap_int(int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<17, true>::ap_int_base(int)" off="0" region="0" recursive="0"/>
-<pragma file="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="_ZN8ssdm_intILi1ELb0EEC2EDU1_" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<17, true>::RType<17, true>::arg1 operator>><17, true>(ap_int_base<17, true> const&, int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<17, true>::operator long long() const" off="0" region="0" recursive="0"/>
-<pragma file="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\etc/ap_common.h" line="522" pragmaType="inline" parentfunction="_ZN8ssdm_intILi17ELb1EEC2EDB17_" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_keep_ptr" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int<17>::ap_int<17, true>(ap_int_base<17, true> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<4>::ap_uint(int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::ap_int_base(int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<16, true>::RType<16, true>::plus operator+<16, true, 16, true>(ap_int_base<16, true> const&, ap_int_base<16, true> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="write" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<2, false>& ap_range_ref<2, false>::operator=<1, false>(ap_int_base<1, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_user_ptr" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_dest_ptr" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_id_ptr" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_dest_ptr" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_id_ptr" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::ap_int_base<32, false>(ap_range_ref<32, false> const&)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_last_ptr" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>::ap_range_ref(ap_int_base<32, false>*, int, int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_data_ptr" off="0" region="0" recursive="0"/>
-<pragma file="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="_ZN8ssdm_intILi2ELb0EEC2EDU2_" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get_strb_ptr" off="0" region="0" recursive="0"/>
+<pragma file="Coarse_Synchronization.cpp" line="18" pragmaType="pipeline" parentfunction="Coarse_Synchronization" off="0" ii="1" style="flp"/>
+<pragma file="Coarse_Synchronization.cpp" line="0" pragmaType="fpga.handshake.mode" parentfunction="Coarse_Synchronization" mode="ap_ctrl_none" name="ap_ctrl_none"/>
+<pragma file="Coarse_Synchronization.cpp" line="218" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
+<pragma file="Coarse_Synchronization.cpp" line="202" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
+<pragma file="Coarse_Synchronization.cpp" line="186" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
+<pragma file="Coarse_Synchronization.cpp" line="170" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
+<pragma file="Coarse_Synchronization.cpp" line="156" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
+<pragma file="Coarse_Synchronization.cpp" line="142" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
+<pragma file="Coarse_Synchronization.cpp" line="128" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
+<pragma file="Coarse_Synchronization.cpp" line="114" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
+<pragma file="Coarse_Synchronization.cpp" line="62" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
+<pragma file="Coarse_Synchronization.cpp" line="46" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
+<pragma file="Coarse_Synchronization.cpp" line="40" pragmaType="unroll" parentfunction="Coarse_Synchronization" factor="-1" skip_exit_check="0"/>
+<pragma file="Coarse_Synchronization.cpp" line="16" pragmaType="interface" parentfunction="Coarse_Synchronization" mode="axis" port="S_AXIS" register="1" register_mode="both" name="" depth="-1"/>
+<pragma file="Coarse_Synchronization.cpp" line="17" pragmaType="interface" parentfunction="Coarse_Synchronization" mode="axis" port="M_AXIS" register="1" register_mode="both" name="" depth="-1"/>
+<pragma file="Coarse_Synchronization.cpp" line="29" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEEE12in_real_sign"/>
+<pragma file="Coarse_Synchronization.cpp" line="30" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="_ZZ22Coarse_SynchronizationRN3hls6streamINS_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEERNS0_INS1_IS3_Lm1ELm0ELm0ELh56ELb0EEELi0EEEE12in_imag_sign"/>
+<pragma file="Coarse_Synchronization.cpp" line="52" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_0_real"/>
+<pragma file="Coarse_Synchronization.cpp" line="53" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_0_imag"/>
+<pragma file="Coarse_Synchronization.cpp" line="96" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_1_real"/>
+<pragma file="Coarse_Synchronization.cpp" line="97" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_1_imag"/>
+<pragma file="Coarse_Synchronization.cpp" line="98" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_2_real"/>
+<pragma file="Coarse_Synchronization.cpp" line="99" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_2_imag"/>
+<pragma file="Coarse_Synchronization.cpp" line="100" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_3_real"/>
+<pragma file="Coarse_Synchronization.cpp" line="101" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_3_imag"/>
+<pragma file="Coarse_Synchronization.cpp" line="102" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_4_real"/>
+<pragma file="Coarse_Synchronization.cpp" line="103" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_4_imag"/>
+<pragma file="Coarse_Synchronization.cpp" line="104" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_5_real"/>
+<pragma file="Coarse_Synchronization.cpp" line="105" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_5_imag"/>
+<pragma file="Coarse_Synchronization.cpp" line="106" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_6_real"/>
+<pragma file="Coarse_Synchronization.cpp" line="107" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_6_imag"/>
+<pragma file="Coarse_Synchronization.cpp" line="108" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_7_real"/>
+<pragma file="Coarse_Synchronization.cpp" line="109" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_7_imag"/>
+<pragma file="Coarse_Synchronization.cpp" line="110" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_8_real"/>
+<pragma file="Coarse_Synchronization.cpp" line="111" pragmaType="array_partition" parentfunction="Coarse_Synchronization" dim="1" factor="0" mode="complete" dynamic="0" variable="add_tree_8_imag"/>
+<pragma file="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="_ZN8ssdm_intILi1ELb0EEC2EDU1_" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<4, false>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<2, false>::ap_int_base<1, false>(ap_int_base<1, false> const&)" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<2, false>::ap_range_ref(ap_int_base<2, false>*, int, int)" off="0" region="0" recursive="0"/>
-<pragma file="" line="0" pragmaType="inline" parentfunction="get" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_data_ptr" off="0" region="0" recursive="0"/>
 <pragma file="" line="0" pragmaType="inline" parentfunction="get_keep_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<1>::ap_uint(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_strb_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_last_ptr" off="0" region="0" recursive="0"/>
+<pragma file="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="_ZN8ssdm_intILi4ELb0EEC2EDU4_" off="0" region="0" recursive="0"/>
+<pragma file="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="_ZN8ssdm_intILi2ELb0EEC2EDU2_" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::ap_int_base<32, false>(ap_range_ref<32, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_data_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<32, false>::ap_range_ref(ap_int_base<32, false>*, int, int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_keep_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_strb_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<2, false>::operator unsigned long long() const" off="0" region="0" recursive="0"/>
 </pragmas>

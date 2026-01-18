@@ -173,3 +173,53 @@
 01/11/26 17:59:50: Socket received request to stop server.
 01/11/26 17:59:50: Dispatch Server: do_await_stop
 01/11/26 17:59:50: SERVER: destructor for server bound to port 57011
+01/16/26 23:07:39: Running xcd server. This server was built by gradle.
+01/16/26 23:07:39: Server was asked to start on port: '63712'
+01/16/26 23:07:39: Server is using token UUID: 'e6e899c4-602f-425d-aa01-f26a54344196'
+01/16/26 23:07:39: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/16/26 23:07:39: Attempting to start server on port '63712'
+01/16/26 23:07:39: Running Dispatch Server
+01/16/26 23:07:39: Version 2.2.0
+01/16/26 23:07:41: Dispatch Server: Accepted socket connection from client
+01/16/26 23:07:41: Starting Socket connection
+01/16/26 23:07:41: EXCHANGE_TOKEN received, server token: e6e899c4-602f-425d-aa01-f26a54344196, passed token: e6e899c4-602f-425d-aa01-f26a54344196
+01/16/26 23:07:41: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/16/26 23:07:41: SESSION_MGR: creating session with session uuid: 'c1c34510-bf61-4a03-9e83-7956dc2b0bbc' and name 'v++_compile_Scrambler'
+01/16/26 23:07:41: KERNEL_SVC: creating session with uuid: 'c1c34510-bf61-4a03-9e83-7956dc2b0bbc' and name 'v++_compile_Scrambler'
+01/16/26 23:07:41: GUIDANCE_SMGR: creating guidance session with uuid: 'c1c34510-bf61-4a03-9e83-7956dc2b0bbc' and name 'v++_compile_Scrambler'
+01/16/26 23:07:41: SYSTEM_DIAGRAM: creating session with uuid: 'c1c34510-bf61-4a03-9e83-7956dc2b0bbc' and name 'v++_compile_Scrambler'
+01/16/26 23:07:43: Dispatch Server: Accepted socket connection from client
+01/16/26 23:07:43: Starting Socket connection
+01/16/26 23:08:03: SESSION_MGR: closing session for UUID 'c1c34510-bf61-4a03-9e83-7956dc2b0bbc' with name 'v++_compile_Scrambler'
+01/16/26 23:08:03: KERNEL_SVC: closing session for UUID 'c1c34510-bf61-4a03-9e83-7956dc2b0bbc' with name 'v++_compile_Scrambler'
+01/16/26 23:08:03: GUIDANCE_SMGR: closing session for UUID 'c1c34510-bf61-4a03-9e83-7956dc2b0bbc' with name 'v++_compile_Scrambler'
+01/16/26 23:08:03: SYSTEM_DIAGRAM: closing session for UUID 'c1c34510-bf61-4a03-9e83-7956dc2b0bbc' with name 'v++_compile_Scrambler'
+01/16/26 23:08:03: STOP_SERVER received, server token: e6e899c4-602f-425d-aa01-f26a54344196, passed token: e6e899c4-602f-425d-aa01-f26a54344196
+01/16/26 23:08:03: Socket received request to stop server.
+01/16/26 23:08:03: Dispatch Server: do_await_stop
+01/16/26 23:08:03: SERVER: destructor for server bound to port 63712
+01/16/26 23:10:35: Running xcd server. This server was built by gradle.
+01/16/26 23:10:35: Server was asked to start on port: '59419'
+01/16/26 23:10:35: Server is using token UUID: 'af58c0b0-8f99-49c7-b18f-4b6b953ac2d9'
+01/16/26 23:10:35: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/16/26 23:10:35: Attempting to start server on port '59419'
+01/16/26 23:10:35: Running Dispatch Server
+01/16/26 23:10:35: Version 2.2.0
+01/16/26 23:10:38: Dispatch Server: Accepted socket connection from client
+01/16/26 23:10:38: Starting Socket connection
+01/16/26 23:10:38: EXCHANGE_TOKEN received, server token: af58c0b0-8f99-49c7-b18f-4b6b953ac2d9, passed token: af58c0b0-8f99-49c7-b18f-4b6b953ac2d9
+01/16/26 23:10:38: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/16/26 23:10:38: SESSION_MGR: creating session with session uuid: 'e86e94dd-df8b-43db-8070-c3e40d20505e' and name 'vitis-run_compile_Scrambler'
+01/16/26 23:10:38: KERNEL_SVC: creating session with uuid: 'e86e94dd-df8b-43db-8070-c3e40d20505e' and name 'vitis-run_compile_Scrambler'
+01/16/26 23:10:38: GUIDANCE_SMGR: creating guidance session with uuid: 'e86e94dd-df8b-43db-8070-c3e40d20505e' and name 'vitis-run_compile_Scrambler'
+01/16/26 23:10:38: SYSTEM_DIAGRAM: creating session with uuid: 'e86e94dd-df8b-43db-8070-c3e40d20505e' and name 'vitis-run_compile_Scrambler'
+01/16/26 23:10:40: Dispatch Server: Accepted socket connection from client
+01/16/26 23:10:40: Starting Socket connection
+01/16/26 23:10:47: SESSION_MGR: closing session for UUID 'e86e94dd-df8b-43db-8070-c3e40d20505e' with name 'vitis-run_compile_Scrambler'
+01/16/26 23:10:47: KERNEL_SVC: closing session for UUID 'e86e94dd-df8b-43db-8070-c3e40d20505e' with name 'vitis-run_compile_Scrambler'
+01/16/26 23:10:47: GUIDANCE_SMGR: closing session for UUID 'e86e94dd-df8b-43db-8070-c3e40d20505e' with name 'vitis-run_compile_Scrambler'
+01/16/26 23:10:47: SYSTEM_DIAGRAM: closing session for UUID 'e86e94dd-df8b-43db-8070-c3e40d20505e' with name 'vitis-run_compile_Scrambler'
+01/16/26 23:10:47: STOP_SERVER received, server token: af58c0b0-8f99-49c7-b18f-4b6b953ac2d9, passed token: af58c0b0-8f99-49c7-b18f-4b6b953ac2d9
+01/16/26 23:10:47: Socket received request to stop server.
+01/16/26 23:10:47: Dispatch Server: do_await_stop
+01/16/26 23:10:47: SERVER: destructor for server bound to port 59419

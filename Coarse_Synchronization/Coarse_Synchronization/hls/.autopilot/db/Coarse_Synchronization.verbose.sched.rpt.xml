@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'Coarse_Synchronization'" level="0">
-<item name = "Date">Sat Jan 10 18:49:40 2026
+<item name = "Date">Thu Jan 15 17:06:48 2026
 </item>
 <item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
 <item name = "Project">Coarse_Synchronization</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">2.04 ns, 1.516 ns, 0.55 ns</column>
+<column name="ap_clk">2.04 ns, 1.303 ns, 0.55 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">17, 17, 34.595 ns, 34.595 ns, 1, 1, yes(flp)</column>
+<column name="">15, 15, 30.525 ns, 30.525 ns, 1, 1, yes(flp)</column>
 </table>
 </item>
 <item name = "Detail">

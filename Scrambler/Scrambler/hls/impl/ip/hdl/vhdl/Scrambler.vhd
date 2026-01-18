@@ -32,7 +32,7 @@ architecture behav of Scrambler is
     attribute DowngradeIPIdentifiedWarnings of behav : architecture is "yes";
     attribute CORE_GENERATION_INFO : STRING;
     attribute CORE_GENERATION_INFO of behav : architecture is
-    "Scrambler_Scrambler,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=1.314000,HLS_SYN_LAT=15363,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=90,HLS_SYN_LUT=372,HLS_VERSION=2025_2}";
+    "Scrambler_Scrambler,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=1.314000,HLS_SYN_LAT=7171,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=88,HLS_SYN_LUT=369,HLS_VERSION=2025_2}";
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_logic_0 : STD_LOGIC := '0';
     constant ap_ST_iter0_fsm_state1 : STD_LOGIC_VECTOR (0 downto 0) := "1";
@@ -44,9 +44,9 @@ architecture behav of Scrambler is
     constant ap_const_lv32_0 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
     constant ap_const_lv32_1 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000001";
     constant ap_const_lv1_1 : STD_LOGIC_VECTOR (0 downto 0) := "1";
-    constant ap_const_lv14_0 : STD_LOGIC_VECTOR (13 downto 0) := "00000000000000";
-    constant ap_const_lv14_1 : STD_LOGIC_VECTOR (13 downto 0) := "00000000000001";
-    constant ap_const_lv14_3BFF : STD_LOGIC_VECTOR (13 downto 0) := "11101111111111";
+    constant ap_const_lv13_0 : STD_LOGIC_VECTOR (12 downto 0) := "0000000000000";
+    constant ap_const_lv13_1 : STD_LOGIC_VECTOR (12 downto 0) := "0000000000001";
+    constant ap_const_lv13_1BFF : STD_LOGIC_VECTOR (12 downto 0) := "1101111111111";
     constant ap_const_lv32_2 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000010";
     constant ap_const_lv32_3 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000011";
     constant ap_const_lv32_4 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000100";
@@ -87,8 +87,8 @@ architecture behav of Scrambler is
     signal p_2_reg_1645 : STD_LOGIC_VECTOR (0 downto 0);
     signal icmp_ln38_fu_284_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal icmp_ln38_reg_1650 : STD_LOGIC_VECTOR (0 downto 0);
-    signal i_3_fu_290_p2 : STD_LOGIC_VECTOR (13 downto 0);
-    signal i_3_reg_1659 : STD_LOGIC_VECTOR (13 downto 0);
+    signal i_3_fu_290_p2 : STD_LOGIC_VECTOR (12 downto 0);
+    signal i_3_reg_1659 : STD_LOGIC_VECTOR (12 downto 0);
     signal icmp_ln31_reg_1664 : STD_LOGIC_VECTOR (0 downto 0);
     signal icmp_ln31_reg_1664_pp0_iter1_reg : STD_LOGIC_VECTOR (0 downto 0);
     signal p_0_0_01279_1521061_fu_100 : STD_LOGIC_VECTOR (0 downto 0) := "0";
@@ -155,8 +155,8 @@ architecture behav of Scrambler is
     signal xor_ln105_2_fu_1036_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal p_0_0_01280204532_fu_224 : STD_LOGIC_VECTOR (0 downto 0) := "0";
     signal xor_ln87_fu_928_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal i_fu_228 : STD_LOGIC_VECTOR (13 downto 0) := "00000000000000";
-    signal ap_sig_allocacmp_i_2 : STD_LOGIC_VECTOR (13 downto 0);
+    signal i_fu_228 : STD_LOGIC_VECTOR (12 downto 0) := "0000000000000";
+    signal ap_sig_allocacmp_i_2 : STD_LOGIC_VECTOR (12 downto 0);
     signal ap_loop_init : STD_LOGIC;
     signal xor_ln38_fu_398_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal or_ln38_3_fu_580_p2 : STD_LOGIC_VECTOR (0 downto 0);
@@ -525,7 +525,7 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if ((not(((ap_const_boolean_1 = ap_block_state1_pp0_stage0_iter0) or ((ap_const_logic_1 = ap_CS_iter2_fsm_state3) and (ap_const_boolean_1 = ap_block_state3_pp0_stage0_iter2)) or ((ap_const_logic_1 = ap_CS_iter1_fsm_state2) and (ap_const_boolean_1 = ap_block_state2_pp0_stage0_iter1)))) and (ap_const_logic_1 = ap_CS_iter0_fsm_state1) and (ap_loop_init = ap_const_logic_1))) then 
-                i_fu_228 <= ap_const_lv14_0;
+                i_fu_228 <= ap_const_lv13_0;
             elsif ((not(((ap_const_boolean_1 = ap_block_state2_pp0_stage0_iter1) or ((ap_const_logic_1 = ap_CS_iter2_fsm_state3) and (ap_const_boolean_1 = ap_block_state3_pp0_stage0_iter2)))) and (ap_const_logic_1 = ap_CS_iter1_fsm_state2))) then 
                 i_fu_228 <= i_3_reg_1659;
             end if; 
@@ -803,7 +803,7 @@ begin
     ap_sig_allocacmp_i_2_assign_proc : process(ap_CS_iter0_fsm_state1, ap_CS_iter1_fsm_state2, i_3_reg_1659, i_fu_228, ap_loop_init)
     begin
         if (((ap_const_logic_1 = ap_CS_iter0_fsm_state1) and (ap_loop_init = ap_const_logic_1))) then 
-            ap_sig_allocacmp_i_2 <= ap_const_lv14_0;
+            ap_sig_allocacmp_i_2 <= ap_const_lv13_0;
         elsif ((ap_const_logic_1 = ap_CS_iter1_fsm_state2)) then 
             ap_sig_allocacmp_i_2 <= i_3_reg_1659;
         else 
@@ -811,9 +811,9 @@ begin
         end if; 
     end process;
 
-    i_3_fu_290_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_2) + unsigned(ap_const_lv14_1));
-    icmp_ln31_fu_296_p2 <= "1" when (ap_sig_allocacmp_i_2 = ap_const_lv14_3BFF) else "0";
-    icmp_ln38_fu_284_p2 <= "1" when (ap_sig_allocacmp_i_2 = ap_const_lv14_0) else "0";
+    i_3_fu_290_p2 <= std_logic_vector(unsigned(ap_sig_allocacmp_i_2) + unsigned(ap_const_lv13_1));
+    icmp_ln31_fu_296_p2 <= "1" when (ap_sig_allocacmp_i_2 = ap_const_lv13_1BFF) else "0";
+    icmp_ln38_fu_284_p2 <= "1" when (ap_sig_allocacmp_i_2 = ap_const_lv13_0) else "0";
     or_ln38_1_fu_516_p2 <= (p_0_0_01279_5206621_fu_180 or icmp_ln38_reg_1650);
     or_ln38_2_fu_575_p2 <= (p_0_0_01279204631_fu_220 or icmp_ln38_reg_1650);
     or_ln38_3_fu_580_p2 <= (p_0_0_01280204532_fu_224 or icmp_ln38_reg_1650);

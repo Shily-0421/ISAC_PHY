@@ -2,7 +2,7 @@
   {
     "csim": false,
     "functionLabel": "",
-    "functionName": "Frame_Demux",
+    "functionName": "Cx_Mul",
     "id": 0,
     "ifcond": "",
     "insert_position": "",
@@ -12,7 +12,7 @@
       "option": [
         {
           "name": "name",
-          "value": "Frame_Demux"
+          "value": "Cx_Mul"
         }
       ]
     },

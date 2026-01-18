@@ -50008,13 +50008,13 @@ private:
 
 typedef ap_axiu<32, 0, 0, 0> axis_complex_t;
 
-__attribute__((sdx_kernel("Frame_Demux", 0))) void Frame_Demux(
+__attribute__((sdx_kernel("Cx_Mul", 0))) void Cx_Mul(
     hls::stream<axis_complex_t> &S_AXIS_A,
     hls::stream<axis_complex_t> &S_AXIS_B,
     hls::stream<axis_complex_t> &M_AXIS
 ) {
 #line 1 "directive"
-#pragma HLSDIRECTIVE TOP name=Frame_Demux
+#pragma HLSDIRECTIVE TOP name=Cx_Mul
 # 17 "Cx_Mul.cpp"
 
 #pragma HLS INTERFACE mode=ap_ctrl_none port=return
@@ -50024,14 +50024,14 @@ __attribute__((sdx_kernel("Frame_Demux", 0))) void Frame_Demux(
 #pragma HLS PIPELINE style=flp II=1
 
     axis_complex_t in_A;
-    S_AXIS_A.write(in_A);
+    S_AXIS_A.read(in_A);
 
     ap_fixed<16, 1> in_A_real, in_A_imag;
     in_A_real.range(15, 0) = in_A.data.range(15, 0);
     in_A_imag.range(15, 0) = in_A.data.range(31, 16);
 
     axis_complex_t in_B;
-    S_AXIS_B.write(in_B);
+    S_AXIS_B.read(in_B);
 
     ap_fixed<16, 1> in_B_real, in_B_imag;
     in_B_real.range(15, 0) = in_B.data.range(15, 0);

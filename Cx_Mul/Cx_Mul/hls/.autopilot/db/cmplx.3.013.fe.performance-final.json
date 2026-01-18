@@ -3,15 +3,18 @@
     "basicblocks": 1,
     "calls": "",
     "control_depth": 0,
-    "def_use_depth": 1,
+    "def_use_depth": 12,
     "file": "Cx_Mul.cpp",
     "fileloc": 13,
-    "instructions": 82,
-    "memory_accesses": 15,
-    "name": "Frame_Demux",
-    "stores": {
-      "L": 12
+    "instructions": 105,
+    "loads": {
+      "L": 2
     },
-    "total_instructions": 91
+    "memory_accesses": 9,
+    "name": "Cx_Mul",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 114
   }
 }

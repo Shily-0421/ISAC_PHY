@@ -3,8 +3,8 @@
 # SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
 # IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
 # SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-# Start of session at: Sat Jan 10 18:51:03 2026
-# Process ID         : 30256
+# Start of session at: Thu Jan 15 17:11:11 2026
+# Process ID         : 35600
 # Current directory  : C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/impl/ip
 # Command line       : vivado.exe -notrace -mode batch -source run_ippack.tcl
 # Log file           : C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/impl/ip/vivado.log
@@ -19,14 +19,13 @@
 # Host memory        : 100535 MB
 # Swap memory        : 6442 MB
 # Total Virtual      : 106977 MB
-# Available Virtual  : 61227 MB
+# Available Virtual  : 63943 MB
 #-----------------------------------------------------------
 source run_ippack.tcl -notrace
 INFO: calling package_hls_ip ip_types=vitis sysgen json_file=C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/hls_data.json outdir=C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/impl/ip srcdir=C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls ippack_options_dict= ippack_options_dict=
 INFO: Copied 1 ipmisc file(s) to C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/impl/ip/misc
-INFO: Copied 10 verilog file(s) to C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/impl/ip/hdl/verilog
-INFO: Copied 10 vhdl file(s) to C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/impl/ip/hdl/vhdl
-ipx::create_core: Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 536.914 ; gain = 214.566
+INFO: Copied 11 verilog file(s) to C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/impl/ip/hdl/verilog
+INFO: Copied 11 vhdl file(s) to C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/impl/ip/hdl/vhdl
 INFO: Import ports from HDL: C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/impl/ip/hdl/vhdl/Coarse_Synchronization.vhd (Coarse_Synchronization)
 INFO: Add clock interface ap_clk
 INFO: Add reset interface ap_rst_n
@@ -40,4 +39,4 @@ INFO: Calling post_process_sysgen to specialize IP
 Generating sysgen info xml from json file
 INFO: Created IP C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/impl/ip/component.xml
 INFO: Created IP archive C:/Project/2025_ISAC/HLS_Repository/Coarse_Synchronization/Coarse_Synchronization/hls/impl/ip/xilinx_com_hls_Coarse_Synchronization_1_0.zip
-INFO: [Common 17-206] Exiting Vivado at Sat Jan 10 18:51:13 2026...
+INFO: [Common 17-206] Exiting Vivado at Thu Jan 15 17:11:16 2026...

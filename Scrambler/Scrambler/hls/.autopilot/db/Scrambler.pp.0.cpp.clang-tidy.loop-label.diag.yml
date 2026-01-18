@@ -68,7 +68,7 @@ Diagnostics:
       FileOffset:      74
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp'
-          Offset:          2238924
+          Offset:          2238923
           Length:          0
           ReplacementText: 'VITIS_LOOP_74_2: '
     Level:           Remark
@@ -80,7 +80,7 @@ Diagnostics:
       FileOffset:      81
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp'
-          Offset:          2239082
+          Offset:          2239081
           Length:          0
           ReplacementText: 'VITIS_LOOP_81_3: '
     Level:           Remark

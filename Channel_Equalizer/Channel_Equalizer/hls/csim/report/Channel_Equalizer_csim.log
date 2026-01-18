@@ -1,7 +1,7 @@
 INFO: [SIM 2] *************** CSIM start ***************
-   Compiling ../../../../Channel_Equalizer.cpp in debug mode
+   Compiling ../../../../tb.cpp in debug mode
    Generating csim.exe
-3843702152
-INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 1
+-0.00012207+1
+1.5708
 INFO: [SIM 1] CSim done with 0 errors.
 INFO: [SIM 3] *************** CSIM finish ***************

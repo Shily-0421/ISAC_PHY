@@ -1385,4 +1385,11 @@ assign xor_ln96_4_fu_1235_p2 = (xor_ln96_3_fu_1229_p2 ^ xor_ln96_1_fu_1218_p2);
 
 assign xor_ln96_fu_1213_p2 = (tmp_28_fu_671_p3 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5);
 
+
+reg find_kernel_block = 0;
+// synthesis translate_off
+`include "CRC_Decoder_hls_deadlock_kernel_monitor_top.vh"
+// synthesis translate_on
+
 endmodule //CRC_Decoder
+

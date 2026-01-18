@@ -26,6 +26,8 @@ void Coarse_Synchronization(
     
     static ap_uint<1> in_real_sign[SYNC_SEQ_LEN];
     static ap_uint<1> in_imag_sign[SYNC_SEQ_LEN];
+    #pragma HLS array_partition dim=1 type=complete variable=in_real_sign
+    #pragma HLS array_partition dim=1 type=complete variable=in_imag_sign
     
     axis_complex_t in;
     
@@ -35,18 +37,20 @@ void Coarse_Synchronization(
     in_data = in.data;
     
     for (uint16_t i = 0; i < SYNC_SEQ_LEN - 1; i++) {
-#pragma HLS UNROLL
+    #pragma HLS UNROLL
         in_real_sign[i] = in_real_sign[i + 1];
     }
     in_real_sign[SYNC_SEQ_LEN - 1] = in_data.range(15, 15);
 
     for (uint16_t i = 0; i < SYNC_SEQ_LEN - 1; i++) {
-#pragma HLS UNROLL
+    #pragma HLS UNROLL
         in_imag_sign[i] = in_imag_sign[i + 1];
     }
     in_imag_sign[SYNC_SEQ_LEN - 1] = in_data.range(31, 31);
 
-    ap_int<16> add_tree_0_real[SYNC_SEQ_LEN], add_tree_0_imag[SYNC_SEQ_LEN];
+    int16_t add_tree_0_real[SYNC_SEQ_LEN], add_tree_0_imag[SYNC_SEQ_LEN];
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_0_real
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_0_imag
 
     // local_pss     rx_pss     conj(rx_pss)       multiply
     //   a + bi       1 + i         1 - i        a+b + (-a+b)i
@@ -55,7 +59,7 @@ void Coarse_Synchronization(
     //               -1 - i        -1 + i       -a-b +  (a-b)i
 
     for (uint16_t i = 0; i < SYNC_SEQ_LEN; i++) {
-#pragma HLS UNROLL
+    #pragma HLS UNROLL
         ap_uint<2> in_sign;
         in_sign.range(1, 1) = in_real_sign[i];
         in_sign.range(0, 0) = in_imag_sign[i];
@@ -80,18 +84,34 @@ void Coarse_Synchronization(
         }
     }
 
-    int32_t add_tree_1_real[SYNC_SEQ_LEN/2], add_tree_1_imag[SYNC_SEQ_LEN/2];
-    int32_t add_tree_2_real[SYNC_SEQ_LEN/4], add_tree_2_imag[SYNC_SEQ_LEN/4];
-    int32_t add_tree_3_real[SYNC_SEQ_LEN/8], add_tree_3_imag[SYNC_SEQ_LEN/8];
-    int32_t add_tree_4_real[SYNC_SEQ_LEN/16], add_tree_4_imag[SYNC_SEQ_LEN/16];
-    int32_t add_tree_5_real[SYNC_SEQ_LEN/32], add_tree_5_imag[SYNC_SEQ_LEN/32];
-    int32_t add_tree_6_real[SYNC_SEQ_LEN/64], add_tree_6_imag[SYNC_SEQ_LEN/64];
-    int32_t add_tree_7_real[SYNC_SEQ_LEN/128], add_tree_7_imag[SYNC_SEQ_LEN/128];
-    int32_t add_tree_8_real[SYNC_SEQ_LEN/256], add_tree_8_imag[SYNC_SEQ_LEN/256];
-    int32_t add_tree_9_real, add_tree_9_imag;
+    int16_t add_tree_1_real[SYNC_SEQ_LEN/2], add_tree_1_imag[SYNC_SEQ_LEN/2];
+    int16_t add_tree_2_real[SYNC_SEQ_LEN/4], add_tree_2_imag[SYNC_SEQ_LEN/4];
+    int16_t add_tree_3_real[SYNC_SEQ_LEN/8], add_tree_3_imag[SYNC_SEQ_LEN/8];
+    int16_t add_tree_4_real[SYNC_SEQ_LEN/16], add_tree_4_imag[SYNC_SEQ_LEN/16];
+    int16_t add_tree_5_real[SYNC_SEQ_LEN/32], add_tree_5_imag[SYNC_SEQ_LEN/32];
+    int16_t add_tree_6_real[SYNC_SEQ_LEN/64], add_tree_6_imag[SYNC_SEQ_LEN/64];
+    int16_t add_tree_7_real[SYNC_SEQ_LEN/128], add_tree_7_imag[SYNC_SEQ_LEN/128];
+    int16_t add_tree_8_real[SYNC_SEQ_LEN/256], add_tree_8_imag[SYNC_SEQ_LEN/256];
+    int16_t add_tree_9_real, add_tree_9_imag;
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_1_real
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_1_imag
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_2_real
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_2_imag
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_3_real
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_3_imag
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_4_real
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_4_imag
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_5_real
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_5_imag
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_6_real
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_6_imag
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_7_real
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_7_imag
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_8_real
+    #pragma HLS array_partition dim=1 type=complete variable=add_tree_8_imag
 
     for (uint16_t i = 0; i < SYNC_SEQ_LEN/2; i++) {
-#pragma HLS UNROLL
+    #pragma HLS UNROLL
         add_tree_1_real[i] = (add_tree_0_real[2*i] + add_tree_0_real[2*i + 1]) >> 1;
         add_tree_1_imag[i] = (add_tree_0_imag[2*i] + add_tree_0_imag[2*i + 1]) >> 1;
     }
@@ -105,7 +125,7 @@ void Coarse_Synchronization(
     // std::cout << "max_imag: " << max_imag << std::endl;
 
     for (uint16_t i = 0; i < SYNC_SEQ_LEN/4; i++) {
-#pragma HLS UNROLL
+    #pragma HLS UNROLL
         add_tree_2_real[i] = (add_tree_1_real[2*i] + add_tree_1_real[2*i + 1]) >> 1;
         add_tree_2_imag[i] = (add_tree_1_imag[2*i] + add_tree_1_imag[2*i + 1]) >> 1;
     }
@@ -119,7 +139,7 @@ void Coarse_Synchronization(
     // std::cout << "max_imag: " << max_imag << std::endl;
 
     for (uint16_t i = 0; i < SYNC_SEQ_LEN/8; i++) {
-#pragma HLS UNROLL
+    #pragma HLS UNROLL
         add_tree_3_real[i] = (add_tree_2_real[2*i] + add_tree_2_real[2*i + 1]) >> 1;
         add_tree_3_imag[i] = (add_tree_2_imag[2*i] + add_tree_2_imag[2*i + 1]) >> 1;
     }
@@ -133,7 +153,7 @@ void Coarse_Synchronization(
     // std::cout << "max_imag: " << max_imag << std::endl;
 
     for (uint16_t i = 0; i < SYNC_SEQ_LEN/16; i++) {
-#pragma HLS UNROLL
+    #pragma HLS UNROLL
         add_tree_4_real[i] = (add_tree_3_real[2*i] + add_tree_3_real[2*i + 1]) >> 1;
         add_tree_4_imag[i] = (add_tree_3_imag[2*i] + add_tree_3_imag[2*i + 1]) >> 1;
     }
@@ -147,7 +167,9 @@ void Coarse_Synchronization(
     // std::cout << "max_imag: " << max_imag << std::endl;
 
     for (uint16_t i = 0; i < SYNC_SEQ_LEN/32; i++) {
-#pragma HLS UNROLL
+    #pragma HLS UNROLL
+    // #pragma HLS BIND_OP variable=add_tree_5_real op=add impl=dsp
+    // #pragma HLS BIND_OP variable=add_tree_5_imag op=add impl=dsp
         add_tree_5_real[i] = (add_tree_4_real[2*i] + add_tree_4_real[2*i + 1]) >> 1;
         add_tree_5_imag[i] = (add_tree_4_imag[2*i] + add_tree_4_imag[2*i + 1]) >> 1;
     }
@@ -161,7 +183,9 @@ void Coarse_Synchronization(
     // std::cout << "max_imag: " << max_imag << std::endl;
     
     for (uint16_t i = 0; i < SYNC_SEQ_LEN/64; i++) {
-#pragma HLS UNROLL
+    #pragma HLS UNROLL
+    // #pragma HLS BIND_OP variable=add_tree_6_real op=add impl=dsp
+    // #pragma HLS BIND_OP variable=add_tree_6_imag op=add impl=dsp
         add_tree_6_real[i] = (add_tree_5_real[2*i] + add_tree_5_real[2*i + 1]) >> 1;
         add_tree_6_imag[i] = (add_tree_5_imag[2*i] + add_tree_5_imag[2*i + 1]) >> 1;
     }
@@ -175,7 +199,9 @@ void Coarse_Synchronization(
     // std::cout << "max_imag: " << max_imag << std::endl;
     
     for (uint16_t i = 0; i < SYNC_SEQ_LEN/128; i++) {
-#pragma HLS UNROLL
+    #pragma HLS UNROLL
+    // #pragma HLS BIND_OP variable=add_tree_7_real op=add impl=dsp
+    // #pragma HLS BIND_OP variable=add_tree_7_imag op=add impl=dsp
         add_tree_7_real[i] = (add_tree_6_real[2*i] + add_tree_6_real[2*i + 1]) >> 1;
         add_tree_7_imag[i] = (add_tree_6_imag[2*i] + add_tree_6_imag[2*i + 1]) >> 1;
     }
@@ -189,7 +215,9 @@ void Coarse_Synchronization(
     // std::cout << "max_imag: " << max_imag << std::endl;
     
     for (uint16_t i = 0; i < SYNC_SEQ_LEN/256; i++) {
-#pragma HLS UNROLL
+    #pragma HLS UNROLL
+    // #pragma HLS BIND_OP variable=add_tree_8_real op=add impl=dsp
+    // #pragma HLS BIND_OP variable=add_tree_8_imag op=add impl=dsp
         add_tree_8_real[i] = (add_tree_7_real[2*i] + add_tree_7_real[2*i + 1]) >> 1;
         add_tree_8_imag[i] = (add_tree_7_imag[2*i] + add_tree_7_imag[2*i + 1]) >> 1;
     }
@@ -202,6 +230,8 @@ void Coarse_Synchronization(
     // std::cout << "max_real: " << max_real << std::endl;
     // std::cout << "max_imag: " << max_imag << std::endl;
     
+    // #pragma HLS BIND_OP variable=add_tree_9_real op=add impl=dsp
+    // #pragma HLS BIND_OP variable=add_tree_9_imag op=add impl=dsp
     add_tree_9_real = (add_tree_8_real[0] + add_tree_8_real[1]) >> 1;
     add_tree_9_imag = (add_tree_8_imag[0] + add_tree_8_imag[1]) >> 1;
     // std::cout << add_tree_9_real << '+' << add_tree_9_imag << 'i' << std::endl;

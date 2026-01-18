@@ -51,134 +51,134 @@ Diagnostics:
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_37_1:  '
+      Message:         'Added loop label VITIS_LOOP_39_1:  '
       FilePath:        Coarse_Synchronization.cpp
-      FileOffset:      37
+      FileOffset:      39
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp'
-          Offset:          2246749
+          Offset:          2246889
           Length:          0
-          ReplacementText: 'VITIS_LOOP_37_1: '
+          ReplacementText: 'VITIS_LOOP_39_1: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_43_2:  '
+      Message:         'Added loop label VITIS_LOOP_45_2:  '
       FilePath:        Coarse_Synchronization.cpp
-      FileOffset:      43
+      FileOffset:      45
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp'
-          Offset:          2246918
+          Offset:          2247058
           Length:          0
-          ReplacementText: 'VITIS_LOOP_43_2: '
+          ReplacementText: 'VITIS_LOOP_45_2: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_57_3:  '
+      Message:         'Added loop label VITIS_LOOP_61_3:  '
       FilePath:        Coarse_Synchronization.cpp
-      FileOffset:      57
+      FileOffset:      61
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp'
-          Offset:          2247153
+          Offset:          2247436
           Length:          0
-          ReplacementText: 'VITIS_LOOP_57_3: '
+          ReplacementText: 'VITIS_LOOP_61_3: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_93_4:  '
+      Message:         'Added loop label VITIS_LOOP_113_4:  '
       FilePath:        Coarse_Synchronization.cpp
-      FileOffset:      93
+      FileOffset:      113
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp'
-          Offset:          2248833
+          Offset:          2250284
           Length:          0
-          ReplacementText: 'VITIS_LOOP_93_4: '
+          ReplacementText: 'VITIS_LOOP_113_4: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_107_5:  '
+      Message:         'Added loop label VITIS_LOOP_127_5:  '
       FilePath:        Coarse_Synchronization.cpp
-      FileOffset:      107
+      FileOffset:      127
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp'
-          Offset:          2249106
+          Offset:          2250557
           Length:          0
-          ReplacementText: 'VITIS_LOOP_107_5: '
+          ReplacementText: 'VITIS_LOOP_127_5: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_121_6:  '
+      Message:         'Added loop label VITIS_LOOP_141_6:  '
       FilePath:        Coarse_Synchronization.cpp
-      FileOffset:      121
+      FileOffset:      141
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp'
-          Offset:          2249379
+          Offset:          2250830
           Length:          0
-          ReplacementText: 'VITIS_LOOP_121_6: '
+          ReplacementText: 'VITIS_LOOP_141_6: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_135_7:  '
+      Message:         'Added loop label VITIS_LOOP_155_7:  '
       FilePath:        Coarse_Synchronization.cpp
-      FileOffset:      135
+      FileOffset:      155
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp'
-          Offset:          2249652
+          Offset:          2251103
           Length:          0
-          ReplacementText: 'VITIS_LOOP_135_7: '
+          ReplacementText: 'VITIS_LOOP_155_7: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_149_8:  '
+      Message:         'Added loop label VITIS_LOOP_169_8:  '
       FilePath:        Coarse_Synchronization.cpp
-      FileOffset:      149
+      FileOffset:      169
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp'
-          Offset:          2249926
+          Offset:          2251377
           Length:          0
-          ReplacementText: 'VITIS_LOOP_149_8: '
+          ReplacementText: 'VITIS_LOOP_169_8: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_163_9:  '
+      Message:         'Added loop label VITIS_LOOP_185_9:  '
       FilePath:        Coarse_Synchronization.cpp
-      FileOffset:      163
+      FileOffset:      185
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp'
-          Offset:          2250200
+          Offset:          2251653
           Length:          0
-          ReplacementText: 'VITIS_LOOP_163_9: '
+          ReplacementText: 'VITIS_LOOP_185_9: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_177_10:  '
+      Message:         'Added loop label VITIS_LOOP_201_10:  '
       FilePath:        Coarse_Synchronization.cpp
-      FileOffset:      177
+      FileOffset:      201
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp'
-          Offset:          2250474
+          Offset:          2251929
           Length:          0
-          ReplacementText: 'VITIS_LOOP_177_10: '
+          ReplacementText: 'VITIS_LOOP_201_10: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_191_11:  '
+      Message:         'Added loop label VITIS_LOOP_217_11:  '
       FilePath:        Coarse_Synchronization.cpp
-      FileOffset:      191
+      FileOffset:      217
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization\Coarse_Synchronization\hls\.autopilot\db\Coarse_Synchronization.pp.0.cpp'
-          Offset:          2250749
+          Offset:          2252206
           Length:          0
-          ReplacementText: 'VITIS_LOOP_191_11: '
+          ReplacementText: 'VITIS_LOOP_217_11: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Coarse_Synchronization'
 ...

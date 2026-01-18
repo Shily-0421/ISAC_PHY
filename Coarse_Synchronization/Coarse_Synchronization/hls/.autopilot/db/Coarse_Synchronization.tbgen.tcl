@@ -85,11 +85,11 @@ set ArgLastReadFirstWriteLatency {
 		S_AXIS_V_keep_V {Type I LastRead 0 FirstWrite -1}
 		S_AXIS_V_strb_V {Type I LastRead 0 FirstWrite -1}
 		S_AXIS_V_last_V {Type I LastRead 0 FirstWrite -1}
-		M_AXIS_V_data_V {Type O LastRead -1 FirstWrite 16}
-		M_AXIS_V_keep_V {Type O LastRead -1 FirstWrite 16}
-		M_AXIS_V_strb_V {Type O LastRead -1 FirstWrite 16}
-		M_AXIS_V_user_V {Type O LastRead -1 FirstWrite 16}
-		M_AXIS_V_last_V {Type O LastRead -1 FirstWrite 16}
+		M_AXIS_V_data_V {Type O LastRead -1 FirstWrite 14}
+		M_AXIS_V_keep_V {Type O LastRead -1 FirstWrite 14}
+		M_AXIS_V_strb_V {Type O LastRead -1 FirstWrite 14}
+		M_AXIS_V_user_V {Type O LastRead -1 FirstWrite 14}
+		M_AXIS_V_last_V {Type O LastRead -1 FirstWrite 14}
 		Coarse_Synchronization_stream_stream_axis_0_in_real_sign_8 {Type IO LastRead -1 FirstWrite -1}
 		Coarse_Synchronization_stream_stream_axis_0_in_real_sign_7 {Type IO LastRead -1 FirstWrite -1}
 		Coarse_Synchronization_stream_stream_axis_0_in_real_sign_6 {Type IO LastRead -1 FirstWrite -1}
@@ -1118,7 +1118,7 @@ set ArgLastReadFirstWriteLatency {
 set hasDtUnsupportedChannel 0
 
 set PerformanceInfo {[
-	{"Name" : "Latency", "Min" : "17", "Max" : "17"}
+	{"Name" : "Latency", "Min" : "15", "Max" : "15"}
 	, {"Name" : "Interval", "Min" : "1", "Max" : "1"}
 ]}
 

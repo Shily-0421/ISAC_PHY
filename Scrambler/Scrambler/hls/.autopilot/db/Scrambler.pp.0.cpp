@@ -50023,7 +50023,7 @@ __attribute__((sdx_kernel("Scrambler", 0))) void Scrambler(
 #pragma HLS ARRAY_PARTITION dim=1 type=complete variable=x2_q
 #pragma HLS ARRAY_PARTITION dim=1 type=complete variable=x2_c
 
-    VITIS_LOOP_31_1: for (uint32_t i = 0; i < 15 * ((4096 * 4) / 16); i ++) {
+    VITIS_LOOP_31_1: for (uint32_t i = 0; i < 7 * ((4096 * 4) / 16); i ++) {
 #pragma HLS PIPELINE style=flp
 
         axis_data_t in, out;

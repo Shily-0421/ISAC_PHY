@@ -7,7 +7,7 @@ set RtlHierarchyInfo {[
 		"ControlExist" : "0", "ap_start" : "0", "ap_ready" : "0", "ap_done" : "0", "ap_continue" : "0", "ap_idle" : "0", "real_start" : "0",
 		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
 		"II" : "0",
-		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "15363", "EstimateLatencyMax" : "15363",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "7171", "EstimateLatencyMax" : "7171",
 		"Combinational" : "0",
 		"Datapath" : "0",
 		"ClockEnable" : "0",

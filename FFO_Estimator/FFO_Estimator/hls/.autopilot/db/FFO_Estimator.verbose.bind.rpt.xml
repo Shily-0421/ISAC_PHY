@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'FFO_Estimator'" level="0">
-<item name = "Date">Mon Jan 12 15:38:32 2026
+<item name = "Date">Sun Jan 18 21:39:57 2026
 </item>
 <item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
 <item name = "Project">FFO_Estimator</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">2.04 ns, 1.173 ns, 0.55 ns</column>
+<column name="ap_clk">2.04 ns, 1.452 ns, 0.55 ns</column>
 </table>
 </item>
 </section>

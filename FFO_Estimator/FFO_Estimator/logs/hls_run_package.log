@@ -23,7 +23,7 @@ INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
   **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
   **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
   **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-  **** Start of session at: Mon Jan 12 16:10:09 2026
+  **** Start of session at: Sun Jan 18 21:40:43 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
@@ -36,17 +36,16 @@ INFO: Import ports from HDL: C:/Project/2025_ISAC/HLS_Repository/FFO_Estimator/F
 INFO: Add clock interface ap_clk
 INFO: Add reset interface ap_rst_n
 INFO: Add axi4stream interface S_AXIS
-INFO: Add axi4stream interface M_AXIS
+INFO: Add data interface multi_out
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.2/Vivado/data/ip'.
-INFO: Add data interface multi_out
 INFO: Calling post_process_vitis to specialize IP
 INFO: Calling post_process_sysgen to specialize IP
 Generating sysgen info xml from json file
 INFO: Created IP C:/Project/2025_ISAC/HLS_Repository/FFO_Estimator/FFO_Estimator/hls/impl/ip/component.xml
 INFO: Created IP archive C:/Project/2025_ISAC/HLS_Repository/FFO_Estimator/FFO_Estimator/hls/impl/ip/xilinx_com_hls_FFO_Estimator_1_0.zip
-INFO: [Common 17-206] Exiting Vivado at Mon Jan 12 16:10:13 2026...
+INFO: [Common 17-206] Exiting Vivado at Sun Jan 18 21:40:48 2026...
 INFO: [HLS 200-802] Generated output file FFO_Estimator/FFO_Estimator.zip
-INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 6.818 seconds; peak allocated memory: 203.945 MB.
-INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 10s
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 7.377 seconds; peak allocated memory: 202.711 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 11s

@@ -1,0 +1,162 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: dma_read_512bit.cpp, Line: 21, Column: 15 }
+Function:        _Z15dma_read_512bitP7ap_uintILi512EERN3hls6streamINS2_4axisIS0_Lm0ELm0ELm0ELh56ELb0EEELi0EEES_ILi32EE
+Args:            
+  - Callee:          'hls::axis<ap_uint<512>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'dma_read_512bit(ap_uint<512>*, hls::stream<hls::axis<ap_uint<512>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<32>)'
+    DebugLoc:        { File: dma_read_512bit.cpp, Line: 13, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: dma_read_512bit.cpp, Line: 21, Column: 15 }
+Function:        _Z15dma_read_512bitP7ap_uintILi512EERN3hls6streamINS2_4axisIS0_Lm0ELm0ELm0ELh56ELb0EEELi0EEES_ILi32EE
+Args:            
+  - Callee:          'hls::axis<ap_uint<512>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'dma_read_512bit(ap_uint<512>*, hls::stream<hls::axis<ap_uint<512>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<32>)'
+    DebugLoc:        { File: dma_read_512bit.cpp, Line: 13, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_dma_read_512bit_ir
+Args:            
+  - Callee:          'dma_read_512bit(ap_uint<512>*, hls::stream<hls::axis<ap_uint<512>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<32>)'
+    DebugLoc:        { File: dma_read_512bit.cpp, Line: 13, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_dma_read_512bit_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: dma_read_512bit.cpp, Line: 13, Column: 0 }
+Function:        _Z15dma_read_512bitP7ap_uintILi512EERN3hls6streamINS2_4axisIS0_Lm0ELm0ELm0ELh56ELb0EEELi0EEES_ILi32EE
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::axis<ap_uint<512>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'dma_read_512bit(ap_uint<512>*, hls::stream<hls::axis<ap_uint<512>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<32>)'
+    DebugLoc:        { File: dma_read_512bit.cpp, Line: 13, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-burst-inference
+Name:            BurstInferred
+DebugLoc:        { File: dma_read_512bit.cpp, Line: 19, Column: 22 }
+Function:        _Z15dma_read_512bitP7ap_uintILi512EERN3hls6streamINS2_4axisIS0_Lm0ELm0ELm0ELh56ELb0EEELi0EEES_ILi32EE
+Args:            
+  - String:          'Sequential '
+  - Direction:       read
+  - String:          ' of '
+  - Length:          variable
+  - String:          ' length'
+  - String:          ' has been inferred'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        DDR_BUFFER1seq
+  - ArrayName:       DDR_BUFFER
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_19_1
+  - String:          ' '
+  - LoopLoc:         'dma_read_512bit.cpp:19:22'
+  - String:          ' '
+  - Function:        'dma_read_512bit(ap_uint<512>*, hls::stream<hls::axis<ap_uint<512>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<32>)'
+    DebugLoc:        { File: dma_read_512bit.cpp, Line: 13, Column: 0 }
+  - String:          ' '
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      load
+    DebugLoc:        { File: dma_read_512bit.cpp, Line: 22, Column: 12 }
+  - OrigDirection:   read
+  - OrigID:          for.inc.load.4
+...
+--- !Missed
+Pass:            reflow-burst-widen
+Name:            GreaterOrEqualThreshold
+DebugLoc:        { File: dma_read_512bit.cpp, Line: 19, Column: 22 }
+Function:        _Z15dma_read_512bitP7ap_uintILi512EERN3hls6streamINS2_4axisIS0_Lm0ELm0ELm0ELh56ELb0EEELi0EEES_ILi32EE
+Args:            
+  - String:          'Could not widen since type '
+  - Type:            i512
+  - String:          ' size is greater than or equal to the max_widen_bitwidth threshold of '
+  - Threshold:       '512'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: dma_read_512bit.cpp, Line: 19, Column: 22 }
+  - OrigDirection:   read
+  - OrigID:          DDR_BUFFER1seq
+  - ArrayName:       DDR_BUFFER
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_19_1
+  - String:          ' '
+  - LoopLoc:         'dma_read_512bit.cpp:19:22'
+  - String:          ' '
+  - Function:        'dma_read_512bit(ap_uint<512>*, hls::stream<hls::axis<ap_uint<512>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<32>)'
+    DebugLoc:        { File: dma_read_512bit.cpp, Line: 13, Column: 0 }
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredVerboseSummary
+DebugLoc:        { File: dma_read_512bit.cpp, Line: 19, Column: 22 }
+Function:        _Z15dma_read_512bitP7ap_uintILi512EERN3hls6streamINS2_4axisIS0_Lm0ELm0ELm0ELh56ELb0EEELi0EEES_ILi32EE
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       reads
+  - String:          ' of '
+  - Length:          variable
+  - String:          ' length and bit width '
+  - Width:           '512'
+  - String:          ' has been inferred.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        seq
+  - ArrayName:       ''
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_19_1
+  - String:          ' '
+  - LoopLoc:         'dma_read_512bit.cpp:19:22'
+  - String:          ' '
+  - Function:        'dma_read_512bit(ap_uint<512>*, hls::stream<hls::axis<ap_uint<512>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<32>)'
+    DebugLoc:        { File: dma_read_512bit.cpp, Line: 13, Column: 0 }
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredSummary
+DebugLoc:        { File: dma_read_512bit.cpp, Line: 19, Column: 22 }
+Function:        _Z15dma_read_512bitP7ap_uintILi512EERN3hls6streamINS2_4axisIS0_Lm0ELm0ELm0ELh56ELb0EEELi0EEES_ILi32EE
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       reads
+  - String:          ' of '
+  - Length:          variable
+  - String:          ' length and bit width '
+  - Width:           '512'
+  - String:          ' in loop '''
+  - LoopName:        VITIS_LOOP_19_1
+  - String:          '''('
+  - LoopLoc:         'dma_read_512bit.cpp:19:22'
+  - String:          ')'
+  - String:          ' has been inferred on bundle '''
+  - BundleName:      gmem
+  - String:          '''.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+...

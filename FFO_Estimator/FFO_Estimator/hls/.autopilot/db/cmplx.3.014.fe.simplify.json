@@ -1,23 +1,22 @@
 {
   "0": {
-    "basicblocks": 6,
+    "basicblocks": 22,
     "calls": "",
     "control_depth": 2,
-    "def_use_depth": 7,
+    "def_use_depth": 9,
     "file": "FFO_Estimator.cpp",
-    "fileloc": 32,
-    "instructions": 100,
+    "fileloc": 34,
+    "instructions": 123,
     "loads": {
-      "G": 1,
-      "L": 4
+      "G": 7,
+      "L": 2
     },
-    "memory_accesses": 15,
+    "memory_accesses": 33,
     "name": "FFO_Estimator",
     "stores": {
-      "G": 1,
-      "L": 4,
+      "G": 17,
       "T": 1
     },
-    "total_instructions": 120
+    "total_instructions": 125
   }
 }

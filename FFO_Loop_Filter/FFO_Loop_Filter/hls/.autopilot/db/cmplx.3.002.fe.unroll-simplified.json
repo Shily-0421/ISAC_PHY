@@ -1,0 +1,38 @@
+{
+  "0": {
+    "basicblocks": 7,
+    "calls": "1 1 1",
+    "control_depth": 0,
+    "def_use_depth": 7,
+    "file": "FFO_Loop_Filter.cpp",
+    "fileloc": 11,
+    "instructions": 119,
+    "loads": {
+      "G": 10,
+      "L": 3,
+      "T": 2
+    },
+    "memory_accesses": 0,
+    "name": "FFO_Loop_Filter",
+    "stores": {
+      "G": 12,
+      "T": 1
+    },
+    "total_instructions": 128
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 1,
+    "file": "FFO_Loop_Filter.cpp",
+    "fileloc": 25,
+    "instructions": 3,
+    "memory_accesses": 0,
+    "name": "operator()",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 3
+  }
+}

@@ -50002,7 +50002,9 @@ private:
 
 
 
-typedef ap_axiu<32, 0, 0, 0> axis_complex_t;
+
+
+typedef ap_axiu<32, 1, 0, 0> axis_sync_t;
 typedef ap_uint<64> multi_t;
 
 multi_t Complex_Multiply (
@@ -50028,44 +50030,131 @@ multi_t Complex_Multiply (
 }
 
 __attribute__((sdx_kernel("FFO_Estimator", 0))) void FFO_Estimator(
-    hls::stream<axis_complex_t> &S_AXIS,
-    hls::stream<axis_complex_t> &M_AXIS,
+    hls::stream<axis_sync_t> &S_AXIS,
     multi_t &multi_out
 ) {
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=FFO_Estimator
-# 36 "FFO_Estimator.cpp"
+# 37 "FFO_Estimator.cpp"
 
 #pragma HLS INTERFACE mode=ap_ctrl_none port=return
 #pragma HLS INTERFACE mode=axis register_mode=both port=S_AXIS register
-#pragma HLS INTERFACE mode=axis register_mode=both port=M_AXIS register
 #pragma HLS INTERFACE mode=ap_vld port=multi_out register
 
 #pragma HLS PIPELINE style=flp II=1
 
     static hls::stream<ap_uint<32>> data_buffer;
-#pragma HLS STREAM variable=data_buffer type=fifo depth=(128+8)
+#pragma HLS STREAM variable=data_buffer type=fifo depth=512
 
-    static uint16_t cnt = 0;
+    static uint16_t state = (unsigned(0));
+#pragma HLS RESET variable=state
 
-    axis_complex_t in_pkt;
+    static uint16_t cnt_s0 = 0;
+#pragma HLS RESET variable=cnt_s0
+    static uint16_t cnt_s2 = 0;
+#pragma HLS RESET variable=cnt_s2
+    static uint16_t cnt_s3 = 0;
+#pragma HLS RESET variable=cnt_s3
+    static uint16_t cnt_s4 = 0;
+#pragma HLS RESET variable=cnt_s4
+
+    static ap_int<36> phase_real_sum = 0, phase_imag_sum = 0;
+#pragma HLS RESET variable=phase_real_sum
+#pragma HLS RESET variable=phase_imag_sum
+
+
+
+
+
+
+
+
+    axis_sync_t in_pkt;
     S_AXIS.read(in_pkt);
-    M_AXIS.write(in_pkt);
+    switch (state) {
+        case (unsigned(0)): {
 
-    if (cnt >= 16 && cnt <= 143 ) {
-        data_buffer.write(in_pkt.data);
-    }
-    else if (cnt >= (4096 + 16) && cnt <= (4096 + 143)) {
-        ap_uint<32> data_prev, data_curr;
-        data_buffer.read(data_prev);
-        data_curr = in_pkt.data;
-        multi_out = Complex_Multiply(data_prev, data_curr);
-    }
+            data_buffer.write(in_pkt.data);
 
-    if (cnt >= 4096 + 256 - 1) {
-        cnt = 0;
-    }
-    else {
-        cnt ++;
+            if (cnt_s0 >= 449 - 1) {
+                state = (unsigned(1));
+            }
+            else {
+                cnt_s0++;
+            }
+            break;
+
+        }
+        case (unsigned(1)): {
+
+            data_buffer.write(in_pkt.data);
+            data_buffer.read();
+
+            if (in_pkt.user) {
+                state = (unsigned(2));
+            }
+            break;
+
+        }
+        case (unsigned(2)): {
+
+            if (cnt_s2 >= 3647 - 1) {
+                cnt_s2 = 0;
+
+                phase_real_sum = 0;
+                phase_imag_sum = 0;
+
+                state = (unsigned(3));
+            }
+            else {
+                cnt_s2++;
+            }
+            break;
+
+        }
+        case (unsigned(3)): {
+
+            ap_uint<32> data_prev, data_curr;
+            data_buffer.write(in_pkt.data);
+
+            data_buffer.read(data_prev);
+            data_curr = in_pkt.data;
+
+            ap_uint<64> phase;
+            phase = Complex_Multiply(data_prev, data_curr);
+            phase_real_sum += ap_int<36>(phase.range(63, 32));
+            phase_imag_sum += ap_int<36>(phase.range(31, 0));
+
+            if (cnt_s3 >= 128 - 1) {
+                cnt_s3 = 0;
+
+                multi_out.range(63, 32) = phase_imag_sum.range(35, 4);
+                multi_out.range(31, 0) = phase_real_sum.range(35, 4);
+
+                state = (unsigned(4));
+            }
+            else {
+                cnt_s3++;
+            }
+            break;
+
+        }
+        case (unsigned(4)): {
+
+            if (cnt_s4 >= 15 * (4096 + 256) - 1) {
+                cnt_s4 = 0;
+                state = (unsigned(1));
+            }
+            else {
+                cnt_s4++;
+            }
+            break;
+
+        }
+        default: {
+
+            state = (unsigned(0));
+            break;
+        }
     }
 }

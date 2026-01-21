@@ -1,0 +1,99 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 33, Column: 17 }
+Function:        _Z15FFO_Loop_FilterR7ap_uintILi16EERS_ILi32EE
+Args:            
+  - Callee:          'FFO_Loop_Filter(ap_uint<16>&, ap_uint<32>&)::$_0::operator()(ap_uint<16>) const'
+    DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 25, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'FFO_Loop_Filter(ap_uint<16>&, ap_uint<32>&)'
+    DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 14, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 14, Column: 0 }
+Function:        _Z15FFO_Loop_FilterR7ap_uintILi16EERS_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_58_3
+  - String:          ''' ('
+  - LoopLoc:         'FFO_Loop_Filter.cpp:58:26'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          FFO_Loop_Filter
+  - String:          ''' completely with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 14, Column: 0 }
+Function:        _Z15FFO_Loop_FilterR7ap_uintILi16EERS_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_54_2
+  - String:          ''' ('
+  - LoopLoc:         'FFO_Loop_Filter.cpp:54:26'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          FFO_Loop_Filter
+  - String:          ''' completely with a factor of '
+  - Factor:          '4'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 14, Column: 0 }
+Function:        _Z15FFO_Loop_FilterR7ap_uintILi16EERS_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_46_1
+  - String:          ''' ('
+  - LoopLoc:         'FFO_Loop_Filter.cpp:46:26'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          FFO_Loop_Filter
+  - String:          ''' completely with a factor of '
+  - Factor:          '7'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 33, Column: 17 }
+Function:        _Z15FFO_Loop_FilterR7ap_uintILi16EERS_ILi32EE
+Args:            
+  - Callee:          'FFO_Loop_Filter(ap_uint<16>&, ap_uint<32>&)::$_0::operator()(ap_uint<16>) const'
+    DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 25, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'FFO_Loop_Filter(ap_uint<16>&, ap_uint<32>&)'
+    DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 14, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_FFO_Loop_Filter_ir
+Args:            
+  - Callee:          'FFO_Loop_Filter(ap_uint<16>&, ap_uint<32>&)'
+    DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 14, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_FFO_Loop_Filter_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 14, Column: 0 }
+Function:        _Z15FFO_Loop_FilterR7ap_uintILi16EERS_ILi32EE
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'FFO_Loop_Filter(ap_uint<16>&, ap_uint<32>&)::$_0::operator()(ap_uint<16>) const'
+    DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 25, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'FFO_Loop_Filter(ap_uint<16>&, ap_uint<32>&)'
+    DebugLoc:        { File: FFO_Loop_Filter.cpp, Line: 14, Column: 0 }
+  - String:          ''''
+...

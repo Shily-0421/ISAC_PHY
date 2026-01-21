@@ -1,0 +1,245 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\dma_write_512bit\\dma_write_512bit.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "01/20/26 20:59:15",
+ "timestampMillis": "1768913955112",
+ "buildStep": {
+  "cmdId": "b532a2b9-fa3f-474a-91a9-3e2272fa38c6",
+  "name": "v++",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\dma_write_512bit\\logs\\dma_write_512bit.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\\Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\hls_config.cfg --work_dir dma_write_512bit ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\hls_config.cfg",
+   "--work_dir",
+   "dma_write_512bit"
+  ],
+  "iniFiles": [
+   {
+    "path": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\hls_config.cfg",
+    "content": "part=xczu47dr-ffve1156-2-i\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nclock=400MHz\nsyn.file=dma_write_512bit.cpp\nsyn.top=dma_write_512bit"
+   }
+  ],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/20/26 20:59:15",
+ "timestampMillis": "1768913955112",
+ "status": {
+  "cmdId": "b532a2b9-fa3f-474a-91a9-3e2272fa38c6",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "01/20/26 20:59:17",
+ "timestampMillis": "1768913957230",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "dma_write_512bit",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\dma_write_512bit.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "01/20/26 20:59:17",
+ "timestampMillis": "1768913957230",
+ "buildStep": {
+  "cmdId": "c25aad6b-46d2-4722-b5ac-82958865e0da",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\dma_write_512bit\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/20/26 20:59:17",
+ "timestampMillis": "1768913957231",
+ "status": {
+  "cmdId": "c25aad6b-46d2-4722-b5ac-82958865e0da",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/20/26 20:59:17",
+ "timestampMillis": "1768913957231",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\dma_write_512bit\\hls\\hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/20/26 20:59:17",
+ "timestampMillis": "1768913957231",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\dma_write_512bit\\hls\\syn\\report\\csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/20/26 20:59:17",
+ "timestampMillis": "1768913957232",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\dma_write_512bit\\hls\\syn\\report\\csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/20/26 20:59:33",
+ "timestampMillis": "1768913973152",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\dma_write_512bit\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/20/26 20:59:33",
+ "timestampMillis": "1768913973153",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\dma_write_512bit\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/20/26 20:59:33",
+ "timestampMillis": "1768913973153",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\dma_write_512bit\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/20/26 20:59:33",
+ "timestampMillis": "1768913973153",
+ "status": {
+  "cmdId": "c25aad6b-46d2-4722-b5ac-82958865e0da",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/20/26 20:59:33",
+ "timestampMillis": "1768913973245",
+ "status": {
+  "cmdId": "b532a2b9-fa3f-474a-91a9-3e2272fa38c6",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/20/26 20:59:33",
+ "timestampMillis": "1768913973261",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\dma_write_512bit\\reports\\v++_compile_dma_write_512bit_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/20/26 20:59:33",
+ "timestampMillis": "1768913973262",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write_512bit\\dma_write_512bit\\reports\\.db\\v++_compile_dma_write_512bit_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

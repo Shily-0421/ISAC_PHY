@@ -1,0 +1,20 @@
+{
+  "0": {
+    "basicblocks": 4,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 3,
+    "file": "dma_read_512bit.cpp",
+    "fileloc": 9,
+    "instructions": 75,
+    "loads": {
+      "T": 1
+    },
+    "memory_accesses": 7,
+    "name": "dma_read_512bit",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 79
+  }
+}

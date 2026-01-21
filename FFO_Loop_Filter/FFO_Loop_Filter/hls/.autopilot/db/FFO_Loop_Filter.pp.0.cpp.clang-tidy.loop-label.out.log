@@ -1,0 +1,35 @@
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:2265:5: remark: Added loop label VITIS_LOOP_676_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^
+    VITIS_LOOP_676_1: 
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:2265:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:2279:5: remark: Added loop label VITIS_LOOP_690_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^
+    VITIS_LOOP_690_1: 
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:2279:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:2293:5: remark: Added loop label VITIS_LOOP_704_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^
+    VITIS_LOOP_704_1: 
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:2293:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:5801:7: remark: Added loop label VITIS_LOOP_1251_1:   [xilinx-label-all-loops]
+      for (i = 0; i < __N - 1; ++i) {
+      ^
+      VITIS_LOOP_1251_1: 
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:5801:7: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:50048:9: remark: Added loop label VITIS_LOOP_46_1:   [xilinx-label-all-loops]
+        for (int i = 0; i < 7; i++) {
+        ^
+        VITIS_LOOP_46_1: 
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:50048:9: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:50056:9: remark: Added loop label VITIS_LOOP_54_2:   [xilinx-label-all-loops]
+        for (int i = 0; i < 4; i++) {
+        ^
+        VITIS_LOOP_54_2: 
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:50056:9: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:50060:9: remark: Added loop label VITIS_LOOP_58_3:   [xilinx-label-all-loops]
+        for (int i = 0; i < 2; i++) {
+        ^
+        VITIS_LOOP_58_3: 
+C:\Project\2025_ISAC\HLS_Repository\FFO_Loop_Filter\FFO_Loop_Filter\hls\.autopilot\db\FFO_Loop_Filter.pp.0.cpp:50060:9: note: FIX-IT applied suggested code changes

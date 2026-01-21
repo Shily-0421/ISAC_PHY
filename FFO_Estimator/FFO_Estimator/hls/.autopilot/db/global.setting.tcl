@@ -19,7 +19,7 @@ set ResetLevelFlag 0
 set ResetStyle control
 set ResetSyncFlag 1
 set ResetRegisterFlag 0
-set ResetVariableFlag 0
+set ResetVariableFlag 1
 set ResetRegisterNum 0
 set FsmEncStyle onehot
 set MaxFanout 0

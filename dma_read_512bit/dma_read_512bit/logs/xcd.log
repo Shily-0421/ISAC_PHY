@@ -1,0 +1,75 @@
+01/20/26 20:54:07: Running xcd server. This server was built by gradle.
+01/20/26 20:54:07: Server was asked to start on port: '58706'
+01/20/26 20:54:07: Server is using token UUID: '47f3ae38-b5f9-487d-95fb-de9cc4ae6993'
+01/20/26 20:54:07: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/20/26 20:54:07: Attempting to start server on port '58706'
+01/20/26 20:54:07: Running Dispatch Server
+01/20/26 20:54:07: Version 2.2.0
+01/20/26 20:54:09: Dispatch Server: Accepted socket connection from client
+01/20/26 20:54:09: Starting Socket connection
+01/20/26 20:54:09: EXCHANGE_TOKEN received, server token: 47f3ae38-b5f9-487d-95fb-de9cc4ae6993, passed token: 47f3ae38-b5f9-487d-95fb-de9cc4ae6993
+01/20/26 20:54:09: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/20/26 20:54:09: SESSION_MGR: creating session with session uuid: 'd44b43f8-209a-49fa-b1c6-89d8dca692f2' and name 'v++_compile_dma_read_512bit'
+01/20/26 20:54:09: KERNEL_SVC: creating session with uuid: 'd44b43f8-209a-49fa-b1c6-89d8dca692f2' and name 'v++_compile_dma_read_512bit'
+01/20/26 20:54:09: GUIDANCE_SMGR: creating guidance session with uuid: 'd44b43f8-209a-49fa-b1c6-89d8dca692f2' and name 'v++_compile_dma_read_512bit'
+01/20/26 20:54:09: SYSTEM_DIAGRAM: creating session with uuid: 'd44b43f8-209a-49fa-b1c6-89d8dca692f2' and name 'v++_compile_dma_read_512bit'
+01/20/26 20:54:13: Dispatch Server: Accepted socket connection from client
+01/20/26 20:54:13: Starting Socket connection
+01/20/26 20:54:33: SESSION_MGR: closing session for UUID 'd44b43f8-209a-49fa-b1c6-89d8dca692f2' with name 'v++_compile_dma_read_512bit'
+01/20/26 20:54:33: KERNEL_SVC: closing session for UUID 'd44b43f8-209a-49fa-b1c6-89d8dca692f2' with name 'v++_compile_dma_read_512bit'
+01/20/26 20:54:33: GUIDANCE_SMGR: closing session for UUID 'd44b43f8-209a-49fa-b1c6-89d8dca692f2' with name 'v++_compile_dma_read_512bit'
+01/20/26 20:54:33: SYSTEM_DIAGRAM: closing session for UUID 'd44b43f8-209a-49fa-b1c6-89d8dca692f2' with name 'v++_compile_dma_read_512bit'
+01/20/26 20:54:33: STOP_SERVER received, server token: 47f3ae38-b5f9-487d-95fb-de9cc4ae6993, passed token: 47f3ae38-b5f9-487d-95fb-de9cc4ae6993
+01/20/26 20:54:33: Socket received request to stop server.
+01/20/26 20:54:33: Dispatch Server: do_await_stop
+01/20/26 20:54:33: SERVER: destructor for server bound to port 58706
+01/20/26 20:55:28: Running xcd server. This server was built by gradle.
+01/20/26 20:55:28: Server was asked to start on port: '63775'
+01/20/26 20:55:28: Server is using token UUID: 'ca305cf8-be2f-4bde-b507-699af3d23aa2'
+01/20/26 20:55:28: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/20/26 20:55:28: Attempting to start server on port '63775'
+01/20/26 20:55:28: Running Dispatch Server
+01/20/26 20:55:28: Version 2.2.0
+01/20/26 20:55:30: Dispatch Server: Accepted socket connection from client
+01/20/26 20:55:30: Starting Socket connection
+01/20/26 20:55:30: EXCHANGE_TOKEN received, server token: ca305cf8-be2f-4bde-b507-699af3d23aa2, passed token: ca305cf8-be2f-4bde-b507-699af3d23aa2
+01/20/26 20:55:30: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/20/26 20:55:30: SESSION_MGR: creating session with session uuid: 'f0125b2c-13ae-448c-aea1-5771ab749767' and name 'v++_compile_dma_read_512bit'
+01/20/26 20:55:30: KERNEL_SVC: creating session with uuid: 'f0125b2c-13ae-448c-aea1-5771ab749767' and name 'v++_compile_dma_read_512bit'
+01/20/26 20:55:30: GUIDANCE_SMGR: creating guidance session with uuid: 'f0125b2c-13ae-448c-aea1-5771ab749767' and name 'v++_compile_dma_read_512bit'
+01/20/26 20:55:30: SYSTEM_DIAGRAM: creating session with uuid: 'f0125b2c-13ae-448c-aea1-5771ab749767' and name 'v++_compile_dma_read_512bit'
+01/20/26 20:55:32: Dispatch Server: Accepted socket connection from client
+01/20/26 20:55:32: Starting Socket connection
+01/20/26 20:55:50: SESSION_MGR: closing session for UUID 'f0125b2c-13ae-448c-aea1-5771ab749767' with name 'v++_compile_dma_read_512bit'
+01/20/26 20:55:50: KERNEL_SVC: closing session for UUID 'f0125b2c-13ae-448c-aea1-5771ab749767' with name 'v++_compile_dma_read_512bit'
+01/20/26 20:55:50: GUIDANCE_SMGR: closing session for UUID 'f0125b2c-13ae-448c-aea1-5771ab749767' with name 'v++_compile_dma_read_512bit'
+01/20/26 20:55:50: SYSTEM_DIAGRAM: closing session for UUID 'f0125b2c-13ae-448c-aea1-5771ab749767' with name 'v++_compile_dma_read_512bit'
+01/20/26 20:55:50: STOP_SERVER received, server token: ca305cf8-be2f-4bde-b507-699af3d23aa2, passed token: ca305cf8-be2f-4bde-b507-699af3d23aa2
+01/20/26 20:55:50: Socket received request to stop server.
+01/20/26 20:55:50: Dispatch Server: do_await_stop
+01/20/26 20:55:50: SERVER: destructor for server bound to port 63775
+01/20/26 20:56:04: Running xcd server. This server was built by gradle.
+01/20/26 20:56:04: Server was asked to start on port: '64761'
+01/20/26 20:56:04: Server is using token UUID: 'c571b96a-b06c-4714-96ea-be630e710778'
+01/20/26 20:56:04: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+01/20/26 20:56:04: Attempting to start server on port '64761'
+01/20/26 20:56:04: Running Dispatch Server
+01/20/26 20:56:04: Version 2.2.0
+01/20/26 20:56:07: Dispatch Server: Accepted socket connection from client
+01/20/26 20:56:07: Starting Socket connection
+01/20/26 20:56:07: EXCHANGE_TOKEN received, server token: c571b96a-b06c-4714-96ea-be630e710778, passed token: c571b96a-b06c-4714-96ea-be630e710778
+01/20/26 20:56:07: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+01/20/26 20:56:07: SESSION_MGR: creating session with session uuid: '5ac3ac8d-06c5-43be-9962-9c725fc63f0f' and name 'vitis-run_compile_dma_read_512bit'
+01/20/26 20:56:07: KERNEL_SVC: creating session with uuid: '5ac3ac8d-06c5-43be-9962-9c725fc63f0f' and name 'vitis-run_compile_dma_read_512bit'
+01/20/26 20:56:07: GUIDANCE_SMGR: creating guidance session with uuid: '5ac3ac8d-06c5-43be-9962-9c725fc63f0f' and name 'vitis-run_compile_dma_read_512bit'
+01/20/26 20:56:07: SYSTEM_DIAGRAM: creating session with uuid: '5ac3ac8d-06c5-43be-9962-9c725fc63f0f' and name 'vitis-run_compile_dma_read_512bit'
+01/20/26 20:56:09: Dispatch Server: Accepted socket connection from client
+01/20/26 20:56:09: Starting Socket connection
+01/20/26 20:56:16: SESSION_MGR: closing session for UUID '5ac3ac8d-06c5-43be-9962-9c725fc63f0f' with name 'vitis-run_compile_dma_read_512bit'
+01/20/26 20:56:16: KERNEL_SVC: closing session for UUID '5ac3ac8d-06c5-43be-9962-9c725fc63f0f' with name 'vitis-run_compile_dma_read_512bit'
+01/20/26 20:56:16: GUIDANCE_SMGR: closing session for UUID '5ac3ac8d-06c5-43be-9962-9c725fc63f0f' with name 'vitis-run_compile_dma_read_512bit'
+01/20/26 20:56:16: SYSTEM_DIAGRAM: closing session for UUID '5ac3ac8d-06c5-43be-9962-9c725fc63f0f' with name 'vitis-run_compile_dma_read_512bit'
+01/20/26 20:56:16: STOP_SERVER received, server token: c571b96a-b06c-4714-96ea-be630e710778, passed token: c571b96a-b06c-4714-96ea-be630e710778
+01/20/26 20:56:16: Socket received request to stop server.
+01/20/26 20:56:16: Dispatch Server: do_await_stop
+01/20/26 20:56:16: SERVER: destructor for server bound to port 64761

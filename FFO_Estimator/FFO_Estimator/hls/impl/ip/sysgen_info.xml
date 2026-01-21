@@ -2,36 +2,6 @@
 <AdditionalInfo>
   <CTypeInfo>
       <RtlPort>
-        <name>M_AXIS_TDATA</name>
-        <type>Unsigned</type>
-        <fractionWidth>0</fractionWidth>
-      </RtlPort>
-      <RtlPort>
-        <name>M_AXIS_TKEEP</name>
-        <type>Unsigned</type>
-        <fractionWidth>0</fractionWidth>
-      </RtlPort>
-      <RtlPort>
-        <name>M_AXIS_TLAST</name>
-        <type>Unsigned</type>
-        <fractionWidth>0</fractionWidth>
-      </RtlPort>
-      <RtlPort>
-        <name>M_AXIS_TREADY</name>
-        <type>Unsigned</type>
-        <fractionWidth>0</fractionWidth>
-      </RtlPort>
-      <RtlPort>
-        <name>M_AXIS_TSTRB</name>
-        <type>Unsigned</type>
-        <fractionWidth>0</fractionWidth>
-      </RtlPort>
-      <RtlPort>
-        <name>M_AXIS_TVALID</name>
-        <type>Unsigned</type>
-        <fractionWidth>0</fractionWidth>
-      </RtlPort>
-      <RtlPort>
         <name>multi_out</name>
         <type>Unsigned</type>
         <fractionWidth>0</fractionWidth>
@@ -63,6 +33,11 @@
       </RtlPort>
       <RtlPort>
         <name>S_AXIS_TSTRB</name>
+        <type>Unsigned</type>
+        <fractionWidth>0</fractionWidth>
+      </RtlPort>
+      <RtlPort>
+        <name>S_AXIS_TUSER</name>
         <type>Unsigned</type>
         <fractionWidth>0</fractionWidth>
       </RtlPort>

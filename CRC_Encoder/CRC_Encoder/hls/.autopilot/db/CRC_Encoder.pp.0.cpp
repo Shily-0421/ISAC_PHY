@@ -50054,7 +50054,7 @@ __attribute__((sdx_kernel("CRC_Encoder", 0))) void CRC_Encoder (
 
         cnt++;
     }
-    else if (cnt < 4096 -1) {
+    else if (cnt < 4096 / 4 - 1) {
 
         axis_data_t in;
         ap_uint<16> in_data;
@@ -50099,6 +50099,8 @@ __attribute__((sdx_kernel("CRC_Encoder", 0))) void CRC_Encoder (
             crc[i] = lfsr_c[i];
         }
         out.data = crc;
+        out.keep = -1;
+        out.strb = -1;
         out.last = 1;
 
         M_AXI.write(out);

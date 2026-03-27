@@ -1,0 +1,3 @@
+relativeroot=C:/Project/2025_ISAC/HLS_Repository/Packet_Counter
+original_argv=--mode hls --package --config C:\Project\2025_ISAC\HLS_Repository\Packet_Counter\hls_config.cfg --work_dir Packet_Counter 
+

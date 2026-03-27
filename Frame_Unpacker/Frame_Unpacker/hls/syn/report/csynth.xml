@@ -1,0 +1,912 @@
+<profile>
+    <ReportVersion>
+        <Version>2025.2</Version>
+    </ReportVersion>
+    <UserAssignments>
+        <unit>ns</unit>
+        <ProductFamily>zynquplusRFSOC</ProductFamily>
+        <Part>xczu47dr-ffve1156-2-i</Part>
+        <TopModelName>Frame_Unpacker</TopModelName>
+        <TargetClockPeriod>2.50</TargetClockPeriod>
+        <ClockUncertainty>0.68</ClockUncertainty>
+        <FlowTarget>vivado</FlowTarget>
+    </UserAssignments>
+    <PerformanceEstimates>
+        <PipelineType>no</PipelineType>
+        <SummaryOfTimingAnalysis>
+            <unit>ns</unit>
+            <EstimatedClockPeriod>1.825</EstimatedClockPeriod>
+        </SummaryOfTimingAnalysis>
+        <SummaryOfOverallLatency>
+            <unit>clock cycles</unit>
+            <Best-caseLatency>7200</Best-caseLatency>
+            <Average-caseLatency>undef</Average-caseLatency>
+            <Worst-caseLatency>460611</Worst-caseLatency>
+            <Best-caseRealTimeLatency>18.000 us</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>undef</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>1.152 ms</Worst-caseRealTimeLatency>
+            <Interval-min>7201</Interval-min>
+            <Interval-max>460612</Interval-max>
+            <PerformancePragma>-</PerformancePragma>
+        </SummaryOfOverallLatency>
+        <SummaryOfLoopLatency>
+            <VITIS_LOOP_136_2>
+                <Slack>1.82</Slack>
+                <TripCount>6</TripCount>
+                <isPerfectNested>0</isPerfectNested>
+                <Latency>6168</Latency>
+                <AbsoluteTimeLatency>15420</AbsoluteTimeLatency>
+                <IterationLatency>1028</IterationLatency>
+                <PerformancePragma>-</PerformancePragma>
+                <InstanceList/>
+            </VITIS_LOOP_136_2>
+            <VITIS_LOOP_150_4>
+                <Slack>1.82</Slack>
+                <TripCount>
+                    <range>
+                        <min>0</min>
+                        <max>63</max>
+                    </range>
+                </TripCount>
+                <isPerfectNested>0</isPerfectNested>
+                <Latency>
+                    <range>
+                        <min>0</min>
+                        <max>453411</max>
+                    </range>
+                </Latency>
+                <AbsoluteTimeLatency>
+                    <range>
+                        <min>0</min>
+                        <max>1133527</max>
+                    </range>
+                </AbsoluteTimeLatency>
+                <IterationLatency>7197</IterationLatency>
+                <PerformancePragma>-</PerformancePragma>
+                <InstanceList/>
+                <VITIS_LOOP_165_6>
+                    <Slack>1.82</Slack>
+                    <TripCount>6</TripCount>
+                    <isPerfectNested>0</isPerfectNested>
+                    <Latency>6168</Latency>
+                    <AbsoluteTimeLatency>15420</AbsoluteTimeLatency>
+                    <IterationLatency>1028</IterationLatency>
+                    <PerformancePragma>-</PerformancePragma>
+                    <InstanceList/>
+                </VITIS_LOOP_165_6>
+            </VITIS_LOOP_150_4>
+        </SummaryOfLoopLatency>
+        <SummaryOfViolations>
+            <IssueType>-</IssueType>
+            <ViolationType>-</ViolationType>
+            <SourceLocation>Frame_Unpacker.cpp:136</SourceLocation>
+            <SummaryOfLoopViolations>
+                <VITIS_LOOP_136_2>
+                    <Name>VITIS_LOOP_136_2</Name>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>Frame_Unpacker.cpp:136</SourceLocation>
+                </VITIS_LOOP_136_2>
+                <VITIS_LOOP_150_4>
+                    <Name>VITIS_LOOP_150_4</Name>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>Frame_Unpacker.cpp:150</SourceLocation>
+                    <VITIS_LOOP_165_6>
+                        <Name>VITIS_LOOP_165_6</Name>
+                        <IssueType>-</IssueType>
+                        <ViolationType>-</ViolationType>
+                        <SourceLocation>Frame_Unpacker.cpp:165</SourceLocation>
+                    </VITIS_LOOP_165_6>
+                </VITIS_LOOP_150_4>
+            </SummaryOfLoopViolations>
+        </SummaryOfViolations>
+    </PerformanceEstimates>
+    <AreaEstimates>
+        <Resources>
+            <FF>240</FF>
+            <LUT>1238</LUT>
+            <BRAM_18K>0</BRAM_18K>
+            <DSP>0</DSP>
+            <URAM>0</URAM>
+        </Resources>
+        <AvailableResources>
+            <BRAM_18K>2160</BRAM_18K>
+            <DSP>4272</DSP>
+            <FF>850560</FF>
+            <LUT>425280</LUT>
+            <URAM>80</URAM>
+        </AvailableResources>
+    </AreaEstimates>
+    <InterfaceSummary>
+        <RtlPorts>
+            <name>ap_clk</name>
+            <Object>Frame_Unpacker</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_rst_n</name>
+            <Object>Frame_Unpacker</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TDATA</name>
+            <Object>S_AXIS_V_data_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>16</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TVALID</name>
+            <Object>S_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TREADY</name>
+            <Object>S_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TLAST</name>
+            <Object>S_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TKEEP</name>
+            <Object>S_AXIS_V_keep_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>2</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TSTRB</name>
+            <Object>S_AXIS_V_strb_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>2</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TUSER</name>
+            <Object>S_AXIS_V_user_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>2</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TDATA</name>
+            <Object>M_AXIS_V_data_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>16</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TVALID</name>
+            <Object>M_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TREADY</name>
+            <Object>M_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TLAST</name>
+            <Object>M_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TKEEP</name>
+            <Object>M_AXIS_V_keep_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>2</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TSTRB</name>
+            <Object>M_AXIS_V_strb_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>2</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+    </InterfaceSummary>
+    <RTLDesignHierarchy>
+        <TopModule MAX_DEPTH="3">
+            <ModuleName>Frame_Unpacker</ModuleName>
+            <InstancesList>
+                <Instance>
+                    <InstName>grp_Frame_Unpacker_Pipeline_VITIS_LOOP_113_1_fu_139</InstName>
+                    <ModuleName>Frame_Unpacker_Pipeline_VITIS_LOOP_113_1</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>139</ID>
+                    <BindInstances>icmp_ln113_fu_139_p2 i_2_fu_145_p2</BindInstances>
+                </Instance>
+                <Instance>
+                    <InstName>grp_Frame_Unpacker_Pipeline_VITIS_LOOP_138_3_fu_162</InstName>
+                    <ModuleName>Frame_Unpacker_Pipeline_VITIS_LOOP_138_3</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>162</ID>
+                    <BindInstances>icmp_ln138_fu_127_p2 j_4_fu_133_p2 icmp_ln143_fu_139_p2 and_ln141_1_fu_145_p2 and_ln141_fu_151_p2</BindInstances>
+                </Instance>
+                <Instance>
+                    <InstName>grp_Frame_Unpacker_Pipeline_VITIS_LOOP_153_5_fu_186</InstName>
+                    <ModuleName>Frame_Unpacker_Pipeline_VITIS_LOOP_153_5</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>186</ID>
+                    <BindInstances>icmp_ln153_fu_108_p2 j_2_fu_114_p2 icmp_ln156_fu_120_p2</BindInstances>
+                </Instance>
+                <Instance>
+                    <InstName>grp_Frame_Unpacker_Pipeline_VITIS_LOOP_167_7_fu_208</InstName>
+                    <ModuleName>Frame_Unpacker_Pipeline_VITIS_LOOP_167_7</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>208</ID>
+                    <BindInstances>icmp_ln167_fu_127_p2 k_2_fu_133_p2 icmp_ln172_fu_139_p2 and_ln171_fu_145_p2 empty_26_fu_151_p2</BindInstances>
+                </Instance>
+            </InstancesList>
+            <BindInstances>icmp_ln141_fu_240_p2 icmp_ln136_fu_249_p2 i_4_fu_255_p2 icmp_ln142_fu_261_p2 add_ln170_fu_301_p2 icmp_fu_282_p2 sub_ln150_fu_288_p2 select_ln150_fu_307_p3 empty_29_fu_317_p2 sub_ln150_1_fu_323_p2 select_ln150_1_fu_329_p3 icmp_ln150_fu_340_p2 icmp_ln170_fu_349_p2 icmp_ln170_1_fu_354_p2 or_ln170_fu_359_p2 icmp_ln165_fu_364_p2 j_fu_370_p2 icmp_ln171_fu_376_p2 i_7_fu_383_p2</BindInstances>
+        </TopModule>
+    </RTLDesignHierarchy>
+    <ModuleInformation>
+        <Module>
+            <Name>Frame_Unpacker_Pipeline_VITIS_LOOP_113_1</Name>
+            <Loops>
+                <VITIS_LOOP_113_1/>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>2.50</TargetClockPeriod>
+                    <ClockUncertainty>0.68</ClockUncertainty>
+                    <EstimatedClockPeriod>1.641</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>1025</Best-caseLatency>
+                    <Average-caseLatency>1025</Average-caseLatency>
+                    <Worst-caseLatency>1025</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>2.562 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>2.562 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>2.562 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>1024</PipelineInitiationInterval>
+                    <PipelineType>loop pipeline flpflp (delay=0 clock cycles(s))</PipelineType>
+                    <PerformancePragma>-</PerformancePragma>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <VITIS_LOOP_113_1>
+                        <Name>VITIS_LOOP_113_1</Name>
+                        <Slack>1.82</Slack>
+                        <TripCount>1023</TripCount>
+                        <isPerfectNested>0</isPerfectNested>
+                        <Latency>1023</Latency>
+                        <AbsoluteTimeLatency>2.558 us</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>2</PipelineDepth>
+                        <PipelineType>yes(flp)</PipelineType>
+                        <PerformancePragma>-</PerformancePragma>
+                        <InstanceList/>
+                    </VITIS_LOOP_113_1>
+                </SummaryOfLoopLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>Frame_Unpacker.cpp:113</SourceLocation>
+                    <SummaryOfLoopViolations>
+                        <VITIS_LOOP_113_1>
+                            <Name>VITIS_LOOP_113_1</Name>
+                            <IssueType>-</IssueType>
+                            <ViolationType>-</ViolationType>
+                            <SourceLocation>Frame_Unpacker.cpp:113</SourceLocation>
+                        </VITIS_LOOP_113_1>
+                    </SummaryOfLoopViolations>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <FF>58</FF>
+                    <AVAIL_FF>850560</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>130</LUT>
+                    <AVAIL_LUT>425280</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>2160</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>4272</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>80</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_113_1" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln113_fu_139_p2" SOURCE="Frame_Unpacker.cpp:113" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln113" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_113_1" OPTYPE="add" PRAGMA="" RTLNAME="i_2_fu_145_p2" SOURCE="Frame_Unpacker.cpp:113" STORAGESUBTYPE="" URAM="0" VARIABLE="i_2" VISIBLE="true"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>Frame_Unpacker_Pipeline_VITIS_LOOP_138_3</Name>
+            <Loops>
+                <VITIS_LOOP_138_3/>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>2.50</TargetClockPeriod>
+                    <ClockUncertainty>0.68</ClockUncertainty>
+                    <EstimatedClockPeriod>1.641</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>1025</Best-caseLatency>
+                    <Average-caseLatency>1025</Average-caseLatency>
+                    <Worst-caseLatency>1025</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>2.562 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>2.562 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>2.562 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>1024</PipelineInitiationInterval>
+                    <PipelineType>loop pipeline flpflp (delay=0 clock cycles(s))</PipelineType>
+                    <PerformancePragma>-</PerformancePragma>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <VITIS_LOOP_138_3>
+                        <Name>VITIS_LOOP_138_3</Name>
+                        <Slack>1.82</Slack>
+                        <TripCount>1023</TripCount>
+                        <isPerfectNested>0</isPerfectNested>
+                        <Latency>1023</Latency>
+                        <AbsoluteTimeLatency>2.558 us</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>2</PipelineDepth>
+                        <PipelineType>yes(flp)</PipelineType>
+                        <PerformancePragma>-</PerformancePragma>
+                        <InstanceList/>
+                    </VITIS_LOOP_138_3>
+                </SummaryOfLoopLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>Frame_Unpacker.cpp:138</SourceLocation>
+                    <SummaryOfLoopViolations>
+                        <VITIS_LOOP_138_3>
+                            <Name>VITIS_LOOP_138_3</Name>
+                            <IssueType>-</IssueType>
+                            <ViolationType>-</ViolationType>
+                            <SourceLocation>Frame_Unpacker.cpp:138</SourceLocation>
+                        </VITIS_LOOP_138_3>
+                    </SummaryOfLoopViolations>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <FF>17</FF>
+                    <AVAIL_FF>850560</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>127</LUT>
+                    <AVAIL_LUT>425280</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>2160</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>4272</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>80</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_138_3" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln138_fu_127_p2" SOURCE="Frame_Unpacker.cpp:138" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln138" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_138_3" OPTYPE="add" PRAGMA="" RTLNAME="j_4_fu_133_p2" SOURCE="Frame_Unpacker.cpp:138" STORAGESUBTYPE="" URAM="0" VARIABLE="j_4" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_138_3" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln143_fu_139_p2" SOURCE="Frame_Unpacker.cpp:143" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln143" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_138_3" OPTYPE="and" PRAGMA="" RTLNAME="and_ln141_1_fu_145_p2" SOURCE="Frame_Unpacker.cpp:141" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln141_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_138_3" OPTYPE="and" PRAGMA="" RTLNAME="and_ln141_fu_151_p2" SOURCE="Frame_Unpacker.cpp:141" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln141" VISIBLE="false"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>Frame_Unpacker_Pipeline_VITIS_LOOP_153_5</Name>
+            <Loops>
+                <VITIS_LOOP_153_5/>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>2.50</TargetClockPeriod>
+                    <ClockUncertainty>0.68</ClockUncertainty>
+                    <EstimatedClockPeriod>1.641</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>1025</Best-caseLatency>
+                    <Average-caseLatency>1025</Average-caseLatency>
+                    <Worst-caseLatency>1025</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>2.562 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>2.562 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>2.562 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>1024</PipelineInitiationInterval>
+                    <PipelineType>loop pipeline stpstp (delay=0 clock cycles(s))</PipelineType>
+                    <PerformancePragma>-</PerformancePragma>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <VITIS_LOOP_153_5>
+                        <Name>VITIS_LOOP_153_5</Name>
+                        <Slack>1.82</Slack>
+                        <TripCount>1023</TripCount>
+                        <isPerfectNested>0</isPerfectNested>
+                        <Latency>1023</Latency>
+                        <AbsoluteTimeLatency>2.558 us</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>2</PipelineDepth>
+                        <PipelineType>yes</PipelineType>
+                        <PerformancePragma>-</PerformancePragma>
+                        <InstanceList/>
+                    </VITIS_LOOP_153_5>
+                </SummaryOfLoopLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>Frame_Unpacker.cpp:153</SourceLocation>
+                    <SummaryOfLoopViolations>
+                        <VITIS_LOOP_153_5>
+                            <Name>VITIS_LOOP_153_5</Name>
+                            <IssueType>-</IssueType>
+                            <ViolationType>-</ViolationType>
+                            <SourceLocation>Frame_Unpacker.cpp:153</SourceLocation>
+                        </VITIS_LOOP_153_5>
+                    </SummaryOfLoopViolations>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <FF>14</FF>
+                    <AVAIL_FF>850560</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>115</LUT>
+                    <AVAIL_LUT>425280</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>2160</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>4272</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>80</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_153_5" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln153_fu_108_p2" SOURCE="Frame_Unpacker.cpp:153" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln153" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_153_5" OPTYPE="add" PRAGMA="" RTLNAME="j_2_fu_114_p2" SOURCE="Frame_Unpacker.cpp:153" STORAGESUBTYPE="" URAM="0" VARIABLE="j_2" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_153_5" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln156_fu_120_p2" SOURCE="Frame_Unpacker.cpp:156" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln156" VISIBLE="false"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>Frame_Unpacker_Pipeline_VITIS_LOOP_167_7</Name>
+            <Loops>
+                <VITIS_LOOP_167_7/>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>2.50</TargetClockPeriod>
+                    <ClockUncertainty>0.68</ClockUncertainty>
+                    <EstimatedClockPeriod>1.641</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>1025</Best-caseLatency>
+                    <Average-caseLatency>1025</Average-caseLatency>
+                    <Worst-caseLatency>1025</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>2.562 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>2.562 us</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>2.562 us</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>1024</PipelineInitiationInterval>
+                    <PipelineType>loop pipeline flpflp (delay=0 clock cycles(s))</PipelineType>
+                    <PerformancePragma>-</PerformancePragma>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <VITIS_LOOP_167_7>
+                        <Name>VITIS_LOOP_167_7</Name>
+                        <Slack>1.82</Slack>
+                        <TripCount>1023</TripCount>
+                        <isPerfectNested>0</isPerfectNested>
+                        <Latency>1023</Latency>
+                        <AbsoluteTimeLatency>2.558 us</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>2</PipelineDepth>
+                        <PipelineType>yes(flp)</PipelineType>
+                        <PerformancePragma>-</PerformancePragma>
+                        <InstanceList/>
+                    </VITIS_LOOP_167_7>
+                </SummaryOfLoopLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>Frame_Unpacker.cpp:167</SourceLocation>
+                    <SummaryOfLoopViolations>
+                        <VITIS_LOOP_167_7>
+                            <Name>VITIS_LOOP_167_7</Name>
+                            <IssueType>-</IssueType>
+                            <ViolationType>-</ViolationType>
+                            <SourceLocation>Frame_Unpacker.cpp:167</SourceLocation>
+                        </VITIS_LOOP_167_7>
+                    </SummaryOfLoopViolations>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <FF>17</FF>
+                    <AVAIL_FF>850560</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>127</LUT>
+                    <AVAIL_LUT>425280</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>2160</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>4272</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>80</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_167_7" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln167_fu_127_p2" SOURCE="Frame_Unpacker.cpp:167" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln167" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_167_7" OPTYPE="add" PRAGMA="" RTLNAME="k_2_fu_133_p2" SOURCE="Frame_Unpacker.cpp:167" STORAGESUBTYPE="" URAM="0" VARIABLE="k_2" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_167_7" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln172_fu_139_p2" SOURCE="Frame_Unpacker.cpp:172" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln172" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_167_7" OPTYPE="and" PRAGMA="" RTLNAME="and_ln171_fu_145_p2" SOURCE="Frame_Unpacker.cpp:171" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln171" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_167_7" OPTYPE="and" PRAGMA="" RTLNAME="empty_26_fu_151_p2" SOURCE="Frame_Unpacker.cpp:171" STORAGESUBTYPE="" URAM="0" VARIABLE="empty_26" VISIBLE="false"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>Frame_Unpacker</Name>
+            <Loops>
+                <VITIS_LOOP_136_2/>
+                <VITIS_LOOP_150_4>
+                    <VITIS_LOOP_165_6/>
+                </VITIS_LOOP_150_4>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>2.50</TargetClockPeriod>
+                    <ClockUncertainty>0.68</ClockUncertainty>
+                    <EstimatedClockPeriod>1.825</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>7200</Best-caseLatency>
+                    <Average-caseLatency>undef</Average-caseLatency>
+                    <Worst-caseLatency>460611</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>18.000 us</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>undef</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>1.152 ms</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>7201 ~ 460612</PipelineInitiationInterval>
+                    <PipelineType>no</PipelineType>
+                    <PerformancePragma>-</PerformancePragma>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <VITIS_LOOP_136_2>
+                        <Name>VITIS_LOOP_136_2</Name>
+                        <Slack>1.82</Slack>
+                        <TripCount>6</TripCount>
+                        <isPerfectNested>0</isPerfectNested>
+                        <Latency>6168</Latency>
+                        <AbsoluteTimeLatency>15.420 us</AbsoluteTimeLatency>
+                        <IterationLatency>1028</IterationLatency>
+                        <PipelineDepth>1028</PipelineDepth>
+                        <PipelineType>no</PipelineType>
+                        <PerformancePragma>-</PerformancePragma>
+                        <InstanceList>
+                            <Instance>grp_Frame_Unpacker_Pipeline_VITIS_LOOP_138_3_fu_162</Instance>
+                        </InstanceList>
+                    </VITIS_LOOP_136_2>
+                    <VITIS_LOOP_150_4>
+                        <Name>VITIS_LOOP_150_4</Name>
+                        <Slack>1.82</Slack>
+                        <TripCount>
+                            <range>
+                                <min>0</min>
+                                <max>63</max>
+                            </range>
+                        </TripCount>
+                        <isPerfectNested>0</isPerfectNested>
+                        <Latency>0 ~ 453411</Latency>
+                        <AbsoluteTimeLatency>0 ns ~ 1.134 ms</AbsoluteTimeLatency>
+                        <IterationLatency>7197</IterationLatency>
+                        <PipelineDepth>7197</PipelineDepth>
+                        <PipelineType>no</PipelineType>
+                        <PerformancePragma>-</PerformancePragma>
+                        <InstanceList>
+                            <Instance>grp_Frame_Unpacker_Pipeline_VITIS_LOOP_153_5_fu_186</Instance>
+                        </InstanceList>
+                        <VITIS_LOOP_165_6>
+                            <Name>VITIS_LOOP_165_6</Name>
+                            <Slack>1.82</Slack>
+                            <TripCount>6</TripCount>
+                            <isPerfectNested>0</isPerfectNested>
+                            <Latency>6168</Latency>
+                            <AbsoluteTimeLatency>15.420 us</AbsoluteTimeLatency>
+                            <IterationLatency>1028</IterationLatency>
+                            <PipelineDepth>1028</PipelineDepth>
+                            <PipelineType>no</PipelineType>
+                            <PerformancePragma>-</PerformancePragma>
+                            <InstanceList>
+                                <Instance>grp_Frame_Unpacker_Pipeline_VITIS_LOOP_167_7_fu_208</Instance>
+                            </InstanceList>
+                        </VITIS_LOOP_165_6>
+                    </VITIS_LOOP_150_4>
+                </SummaryOfLoopLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>Frame_Unpacker.cpp:136</SourceLocation>
+                    <SummaryOfLoopViolations>
+                        <VITIS_LOOP_136_2>
+                            <Name>VITIS_LOOP_136_2</Name>
+                            <IssueType>-</IssueType>
+                            <ViolationType>-</ViolationType>
+                            <SourceLocation>Frame_Unpacker.cpp:136</SourceLocation>
+                        </VITIS_LOOP_136_2>
+                        <VITIS_LOOP_150_4>
+                            <Name>VITIS_LOOP_150_4</Name>
+                            <IssueType>-</IssueType>
+                            <ViolationType>-</ViolationType>
+                            <SourceLocation>Frame_Unpacker.cpp:150</SourceLocation>
+                            <VITIS_LOOP_165_6>
+                                <Name>VITIS_LOOP_165_6</Name>
+                                <IssueType>-</IssueType>
+                                <ViolationType>-</ViolationType>
+                                <SourceLocation>Frame_Unpacker.cpp:165</SourceLocation>
+                            </VITIS_LOOP_165_6>
+                        </VITIS_LOOP_150_4>
+                    </SummaryOfLoopViolations>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <FF>240</FF>
+                    <AVAIL_FF>850560</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>1242</LUT>
+                    <AVAIL_LUT>425280</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>2160</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>4272</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>80</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln141_fu_240_p2" SOURCE="Frame_Unpacker.cpp:141" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln141" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_136_2" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln136_fu_249_p2" SOURCE="Frame_Unpacker.cpp:136" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln136" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_136_2" OPTYPE="add" PRAGMA="" RTLNAME="i_4_fu_255_p2" SOURCE="Frame_Unpacker.cpp:136" STORAGESUBTYPE="" URAM="0" VARIABLE="i_4" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_136_2" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln142_fu_261_p2" SOURCE="Frame_Unpacker.cpp:142" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln142" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="add_ln170_fu_301_p2" SOURCE="Frame_Unpacker.cpp:170" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln170" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setne" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setne" PRAGMA="" RTLNAME="icmp_fu_282_p2" SOURCE="" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln150_fu_288_p2" SOURCE="Frame_Unpacker.cpp:150" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln150" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln150_fu_307_p3" SOURCE="Frame_Unpacker.cpp:150" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln150" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setgt" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setgt" PRAGMA="" RTLNAME="empty_29_fu_317_p2" SOURCE="Frame_Unpacker.cpp:150" STORAGESUBTYPE="" URAM="0" VARIABLE="empty_29" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln150_1_fu_323_p2" SOURCE="Frame_Unpacker.cpp:150" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln150_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln150_1_fu_329_p3" SOURCE="Frame_Unpacker.cpp:150" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln150_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_150_4" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln150_fu_340_p2" SOURCE="Frame_Unpacker.cpp:150" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln150" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_150_4" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln170_fu_349_p2" SOURCE="Frame_Unpacker.cpp:170" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln170" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_150_4" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln170_1_fu_354_p2" SOURCE="Frame_Unpacker.cpp:170" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln170_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_150_4" OPTYPE="or" PRAGMA="" RTLNAME="or_ln170_fu_359_p2" SOURCE="Frame_Unpacker.cpp:170" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln170" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_165_6" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln165_fu_364_p2" SOURCE="Frame_Unpacker.cpp:165" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln165" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_165_6" OPTYPE="add" PRAGMA="" RTLNAME="j_fu_370_p2" SOURCE="Frame_Unpacker.cpp:165" STORAGESUBTYPE="" URAM="0" VARIABLE="j" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_165_6" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln171_fu_376_p2" SOURCE="Frame_Unpacker.cpp:171" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln171" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_150_4" OPTYPE="add" PRAGMA="" RTLNAME="i_7_fu_383_p2" SOURCE="Frame_Unpacker.cpp:150" STORAGESUBTYPE="" URAM="0" VARIABLE="i_7" VISIBLE="true"/>
+            </BindNodes>
+        </Module>
+    </ModuleInformation>
+    <FIFOInformation/>
+    <UserConfigCommands/>
+    <Args>
+        <Arg ArgName="S_AXIS" index="0" direction="in" srcType="stream&lt;hls::axis&lt;ap_int&lt;16&gt;, 2UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="64">
+            <hwRefs>
+                <hwRef type="interface" interface="S_AXIS" name="" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="M_AXIS" index="1" direction="out" srcType="stream&lt;hls::axis&lt;ap_int&lt;16&gt;, 0UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="64">
+            <hwRefs>
+                <hwRef type="interface" interface="M_AXIS" name="" usage="data" direction="out"/>
+            </hwRefs>
+        </Arg>
+    </Args>
+    <Interfaces>
+        <Interface InterfaceName="ap_clk" type="clock" busTypeName="clock" mode="slave">
+            <busParams>
+                <busParam busParamName="ASSOCIATED_BUSIF">S_AXIS:M_AXIS</busParam>
+                <busParam busParamName="ASSOCIATED_RESET">ap_rst_n</busParam>
+            </busParams>
+            <portMaps>
+                <portMap portMapName="ap_clk">CLK</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_clk</port>
+            </ports>
+        </Interface>
+        <Interface InterfaceName="ap_rst_n" type="reset" busTypeName="reset" mode="slave">
+            <busParams>
+                <busParam busParamName="POLARITY">ACTIVE_LOW</busParam>
+            </busParams>
+            <portMaps>
+                <portMap portMapName="ap_rst_n">RST</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_rst_n</port>
+            </ports>
+        </Interface>
+        <Interface InterfaceName="S_AXIS" type="axi4stream" busTypeName="axis" mode="slave" direction="in" dataWidth="16" portPrefix="S_AXIS_">
+            <ports>
+                <port>S_AXIS_TDATA</port>
+                <port>S_AXIS_TKEEP</port>
+                <port>S_AXIS_TLAST</port>
+                <port>S_AXIS_TREADY</port>
+                <port>S_AXIS_TSTRB</port>
+                <port>S_AXIS_TUSER</port>
+                <port>S_AXIS_TVALID</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="axis" register_option="1" register_mode="both" argName="S_AXIS"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="M_AXIS" type="axi4stream" busTypeName="axis" mode="master" direction="out" dataWidth="16" portPrefix="M_AXIS_">
+            <ports>
+                <port>M_AXIS_TDATA</port>
+                <port>M_AXIS_TKEEP</port>
+                <port>M_AXIS_TLAST</port>
+                <port>M_AXIS_TREADY</port>
+                <port>M_AXIS_TSTRB</port>
+                <port>M_AXIS_TVALID</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="axis" register_option="1" register_mode="both" argName="M_AXIS"/>
+            </constraints>
+        </Interface>
+    </Interfaces>
+    <ReportHWInterface>
+        <section name="HW Interfaces" level="0">
+            <item name="AXIS">
+                <table>
+                    <keys size="10">Interface, Direction, Register Mode, TDATA, TKEEP, TLAST, TREADY, TSTRB, TUSER, TVALID</keys>
+                    <column name="M_AXIS">out, both, 16, 2, 1, 1, 2, , 1</column>
+                    <column name="S_AXIS">in, both, 16, 2, 1, 1, 2, 2, 1</column>
+                </table>
+            </item>
+            <item name="TOP LEVEL CONTROL">
+                <table>
+                    <keys size="3">Interface, Type, Ports</keys>
+                    <column name="ap_clk">clock, ap_clk</column>
+                    <column name="ap_rst_n">reset, ap_rst_n</column>
+                    <column name="ap_ctrl">ap_ctrl_none, </column>
+                </table>
+            </item>
+        </section>
+    </ReportHWInterface>
+    <ReportSWInterface>
+        <section name="SW I/O Information" level="0">
+            <item name="Top Function Arguments">
+                <table>
+                    <keys size="3">Argument, Direction, Datatype</keys>
+                    <column name="S_AXIS">in, stream&lt;hls::axis&lt;ap_int&lt;16&gt; 2UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
+                    <column name="M_AXIS">out, stream&lt;hls::axis&lt;ap_int&lt;16&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
+                </table>
+            </item>
+            <item name="SW-to-HW Mapping">
+                <table>
+                    <keys size="3">Argument, HW Interface, HW Type</keys>
+                    <column name="S_AXIS">S_AXIS, interface</column>
+                    <column name="M_AXIS">M_AXIS, interface</column>
+                </table>
+            </item>
+        </section>
+    </ReportSWInterface>
+    <ResolutionUrl key="ZZZ">docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&amp;url=ug1448-hls-guidance&amp;resourceid=ZZZ.html</ResolutionUrl>
+    <ReportBurst>
+        <section name="M_AXI Burst Information" level="0" HEADER_NOTE="Note: All burst requests might be further partitioned into multiple requests during RTL generation based on max_read_burst_length or max_write_burst_length settings."/>
+    </ReportBurst>
+    <PragmaReport>
+        <Pragma type="interface" location="Frame_Unpacker.cpp:95" status="valid" parentFunction="frame_unpacker" variable="return" isDirective="0" options="mode=ap_ctrl_none port=return"/>
+        <Pragma type="interface" location="Frame_Unpacker.cpp:96" status="valid" parentFunction="frame_unpacker" variable="S_AXIS" isDirective="0" options="mode=axis register_mode=both port=S_AXIS register"/>
+        <Pragma type="interface" location="Frame_Unpacker.cpp:97" status="valid" parentFunction="frame_unpacker" variable="M_AXIS" isDirective="0" options="mode=axis register_mode=both port=M_AXIS register"/>
+        <Pragma type="pipeline" location="Frame_Unpacker.cpp:114" status="valid" parentFunction="frame_unpacker" variable="" isDirective="0" options="ii=1 style=flp"/>
+        <Pragma type="pipeline" location="Frame_Unpacker.cpp:139" status="valid" parentFunction="frame_unpacker" variable="" isDirective="0" options="ii=1 style=flp"/>
+        <Pragma type="pipeline" location="Frame_Unpacker.cpp:168" status="valid" parentFunction="frame_unpacker" variable="" isDirective="0" options="ii=1 style=flp"/>
+        <Pragma type="loop_flatten" location="Frame_Unpacker.cpp:136" status="valid" parentFunction="frame_unpacker" variable="" isDirective="0" options="off"/>
+        <Pragma type="loop_flatten" location="Frame_Unpacker.cpp:136" status="valid" parentFunction="frame_unpacker" variable="" isDirective="0" options="off"/>
+    </PragmaReport>
+    <AutoPragmaReport>
+        <AutoPragma type="loop_flatten" parentFunction="frame_unpacker" options="off" pragmaLocId="Frame_Unpacker.cpp:136:0" pragmaLocOpt="frame_unpacker/VITIS_LOOP_136_2" srcPragmaType="pipeline" srcPragmaLoc="Frame_Unpacker.cpp:139" srcPragmaSource="source-pragma" srcPragmaSourceDesc="pipeline Frame_Unpacker.cpp:139" srcIsDirective="0" srcIsSlxDirective="0" srcIsCsimDirective="0" directiveIni="syn.directive.loop_flatten=frame_unpacker/VITIS_LOOP_136_2 off" loopName="VITIS_LOOP_136_2" loopLoc="Frame_Unpacker.cpp:136:23"/>
+        <AutoPragma type="loop_flatten" parentFunction="frame_unpacker" options="off" pragmaLocId="Frame_Unpacker.cpp:165:0" pragmaLocOpt="frame_unpacker/VITIS_LOOP_165_6" srcPragmaType="pipeline" srcPragmaLoc="Frame_Unpacker.cpp:168" srcPragmaSource="source-pragma" srcPragmaSourceDesc="pipeline Frame_Unpacker.cpp:168" srcIsDirective="0" srcIsSlxDirective="0" srcIsCsimDirective="0" directiveIni="syn.directive.loop_flatten=frame_unpacker/VITIS_LOOP_165_6 off" loopName="VITIS_LOOP_165_6" loopLoc="Frame_Unpacker.cpp:165:27"/>
+        <AutoPragma type="pipeline" parentFunction="frame_unpacker" options="" pragmaLocId="Frame_Unpacker.cpp:153:0" pragmaLocOpt="frame_unpacker/VITIS_LOOP_153_5" srcTcl="config_compile -pipeline_loops 64" srcIni="syn.compile.pipeline_loops=64" srcPragmaType="" srcPragmaLoc="syn.compile.pipeline_loops=64" srcPragmaSource="config" srcPragmaSourceDesc="syn.compile.pipeline_loops=64" srcIsDirective="0" srcIsSlxDirective="0" srcIsCsimDirective="0" directiveIni="syn.directive.pipeline=frame_unpacker/VITIS_LOOP_153_5 " loopName="VITIS_LOOP_153_5" loopLoc="Frame_Unpacker.cpp:153:27"/>
+    </AutoPragmaReport>
+</profile>

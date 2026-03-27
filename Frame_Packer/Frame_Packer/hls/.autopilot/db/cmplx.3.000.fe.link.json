@@ -1,0 +1,38 @@
+{
+  "0": {
+    "basicblocks": 19,
+    "calls": "1 1",
+    "control_depth": 1,
+    "def_use_depth": 2,
+    "file": "Frame_Packer.cpp",
+    "fileloc": 16,
+    "instructions": 196,
+    "loads": {
+      "L": 8
+    },
+    "memory_accesses": 10,
+    "name": "Frame_Packer",
+    "stores": {
+      "T": 8
+    },
+    "total_instructions": 1980
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 2,
+    "file": "Frame_Packer.cpp",
+    "fileloc": 30,
+    "instructions": 38,
+    "loads": {
+      "L": 4
+    },
+    "memory_accesses": 0,
+    "name": "operator()",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 190
+  }
+}

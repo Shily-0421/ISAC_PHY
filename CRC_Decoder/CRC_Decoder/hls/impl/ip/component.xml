@@ -185,7 +185,7 @@
       <spirit:parameters>
         <spirit:parameter>
           <spirit:name>TUSER_WIDTH</spirit:name>
-          <spirit:value spirit:id="BUSIFPARAM_VALUE.M_AXI.TUSER_WIDTH">16</spirit:value>
+          <spirit:value spirit:id="BUSIFPARAM_VALUE.M_AXI.TUSER_WIDTH">2</spirit:value>
         </spirit:parameter>
         <spirit:parameter>
           <spirit:name>TDATA_NUM_BYTES</spirit:name>
@@ -208,7 +208,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>e7b5cfdd</spirit:value>
+            <spirit:value>3907f578</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -224,7 +224,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>a517d602</spirit:value>
+            <spirit:value>d2de5caa</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -240,7 +240,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>3f1333b1</spirit:value>
+            <spirit:value>711f4d45</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -256,7 +256,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>4cbcebc1</spirit:value>
+            <spirit:value>a2b70972</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -527,7 +527,7 @@
         <spirit:wire>
           <spirit:direction>out</spirit:direction>
           <spirit:vector>
-            <spirit:left spirit:format="long">15</spirit:left>
+            <spirit:left spirit:format="long">1</spirit:left>
             <spirit:right spirit:format="long">0</spirit:right>
           </spirit:vector>
           <spirit:wireTypeDefs>
@@ -616,7 +616,7 @@
       <spirit:file>
         <spirit:name>hdl/vhdl/CRC_Decoder.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
-        <spirit:userFileType>CHECKSUM_8428914a</spirit:userFileType>
+        <spirit:userFileType>CHECKSUM_fbc3863d</spirit:userFileType>
       </spirit:file>
     </spirit:fileSet>
     <spirit:fileSet>
@@ -701,8 +701,8 @@
       </xilinx:taxonomies>
       <xilinx:displayName>Crc_decoder</xilinx:displayName>
       <xilinx:definitionSource>HLS</xilinx:definitionSource>
-      <xilinx:coreRevision>2114436184</xilinx:coreRevision>
-      <xilinx:coreCreationDateTime>2026-01-14T13:04:30Z</xilinx:coreCreationDateTime>
+      <xilinx:coreRevision>2114518411</xilinx:coreRevision>
+      <xilinx:coreCreationDateTime>2026-03-12T15:31:55Z</xilinx:coreCreationDateTime>
       <xilinx:sdxKernelAttributes>
         <xilinx:sdx_kernel>true</xilinx:sdx_kernel>
         <xilinx:sdx_kernel_type>hls</xilinx:sdx_kernel_type>
@@ -710,9 +710,9 @@
     </xilinx:coreExtensions>
     <xilinx:packagingInfo>
       <xilinx:xilinxVersion>2025.2</xilinx:xilinxVersion>
-      <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="2e1d3563"/>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="9f4125b7"/>
-      <xilinx:checksum xilinx:scope="ports" xilinx:value="d4f38758"/>
+      <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="5e981d85"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="7d16a61b"/>
+      <xilinx:checksum xilinx:scope="ports" xilinx:value="a0ced095"/>
       <xilinx:checksum xilinx:scope="parameters" xilinx:value="38f44419"/>
     </xilinx:packagingInfo>
   </spirit:vendorExtensions>

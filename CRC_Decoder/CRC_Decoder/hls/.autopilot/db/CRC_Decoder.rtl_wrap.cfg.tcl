@@ -71,7 +71,7 @@ set DataType [list "ap_axiu<32, 0, 0, 0>" "struct ap_axis" $structMem 1 0 $struc
 set Port [list $PortName $Interface $DataType $Pointer $Dims $Const $Volatile $ArrayOpt]
 lappend PortList $Port
 set PortName "M_AXI"
-set BitWidth "80"
+set BitWidth "64"
 set ArrayOpt ""
 set Const "0"
 set Volatile "0"
@@ -117,7 +117,7 @@ set DataType0 "[list ap_uint 2]"
 set Port0 [list $PortName0 $Interface0 $DataType0 $Pointer0 $Dims0 $Const0 $Volatile0 $ArrayOpt0]
 lappend structMem $Port0
 set PortName0 "user"
-set BitWidth0 "16"
+set BitWidth0 "2"
 set ArrayOpt0 ""
 set Const0 "0"
 set Volatile0 "0"
@@ -125,7 +125,7 @@ set Pointer0 "0"
 set Reference0 "0"
 set Dims0 [list 0]
 set Interface0 "wire"
-set DataType0 "[list ap_uint 16]"
+set DataType0 "[list ap_uint 2]"
 set Port0 [list $PortName0 $Interface0 $DataType0 $Pointer0 $Dims0 $Const0 $Volatile0 $ArrayOpt0]
 lappend structMem $Port0
 set PortName0 "last"

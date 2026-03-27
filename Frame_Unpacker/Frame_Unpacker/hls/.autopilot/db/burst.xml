@@ -1,0 +1,3 @@
+<VitisHLS:BurstInfo>
+    <burst group="BURST_VERBOSE_MISSED" fe_name="CouldNotAnalyzeBoundsPatternMissed" src_info="Frame_Unpacker.cpp:150:23" msg_id="214-252" msg_severity="INFO" msg_body="Could not analyze the loop bounds" resolution="214-252" LoopLoc="Frame_Unpacker.cpp:150:23" LoopName="VITIS_LOOP_150_4" ParentFunc="Frame_Unpacker(hls::stream&lt;hls::axis&lt;ap_int&lt;16&gt;, 2ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;, hls::stream&lt;hls::axis&lt;ap_int&lt;16&gt;, 0ul, 0ul, 0ul, (unsigned char)56, false&gt;, 0&gt;&amp;)"/>
+</VitisHLS:BurstInfo>

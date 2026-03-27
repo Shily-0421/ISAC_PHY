@@ -510,8 +510,8 @@ Execute         source C:/Xilinx/2025.2/Vitis/tps/tcl/tdom/pkgIndex.tcl
 Execute         source C:/Xilinx/2025.2/Vitis/tps/tcl/tk8.6/pkgIndex.tcl 
 Execute         source C:/Xilinx/2025.2/Vitis/tps/tcl/tcl8.6/opt0.4/pkgIndex.tcl 
 Execute         source C:/Xilinx/2025.2/Vitis/tps/tcl/tcl8.6/pkgs/win/thread2.8.7/pkgIndex.tcl 
-Command       ap_source done; 0.178 sec.
-INFO-FLOW: Workspace C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls opened at Sun Jan 11 18:16:38 +0800 2026
+Command       ap_source done; 0.184 sec.
+INFO-FLOW: Workspace C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls opened at Thu Mar 12 23:32:26 +0800 2026
 Execute       send_msg_by_id INFO @200-1505@%s%s default  vivado 
 INFO: [HLS 200-1505] Using default flow_target 'vivado'
 Execute       send_msg_by_id INFO @200-2174@%s%s component hls_config.cfg 
@@ -536,7 +536,7 @@ DBG:HLSDevice: Trying to load device library: C:/Xilinx/2025.2/Vitis\lib\win64.o
 DBG:HLSDevice: first parts/arch.xml in RDI_DATADIR: C:/Xilinx/2025.2/Vivado/data/parts/arch.xml
 DBG:HLSDevice: init success
 INFO: [HLS 200-1611] Setting target device to 'xczu47dr-ffve1156-2-i'
-Command           create_platform done; 0.278 sec.
+Command           create_platform done; 0.291 sec.
 Execute           source C:/Xilinx/2025.2/Vitis/common/technology/xilinx/common/xilinx.gen 
 Execute             source C:/Xilinx/2025.2/Vitis/common/technology/xilinx/interface/plb46.gen 
 Execute             source C:/Xilinx/2025.2/Vitis/common/technology/xilinx/interface/axi4.gen 
@@ -551,7 +551,7 @@ Execute             source C:/Xilinx/2025.2/Vitis/common/technology/xilinx/ip/xf
 Execute             source C:/Xilinx/2025.2/Vitis/common/technology/xilinx/DSP48/dsp48.gen 
 Execute           ap_part_info -name xczu47dr-ffve1156-2-i -data info 
 Execute           config_compile -quiet -complex-mul-dsp=0 
-Command         set_part done; 0.336 sec.
+Command         set_part done; 0.349 sec.
 Execute         send_msg_by_id INFO @200-1465@%s 'clock=491.52Mhz' from hls_config.cfg(7) 
 INFO: [HLS 200-1465] Applying config ini 'clock=491.52Mhz' from hls_config.cfg(7)
 Execute         create_clock -period 491.52mhz 
@@ -560,12 +560,12 @@ INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.035ns.
 Execute         send_msg_by_id INFO @200-1465@%s 'package.output.format=ip_catalog' from hls_config.cfg(5) 
 INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
 Execute         config_export -format=ip_catalog 
-Command       apply_ini done; 0.36 sec.
+Command       apply_ini done; 0.373 sec.
 Execute       write_component -config C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/hls_config.cfg 
 Execute         send_msg_by_id INFO @200-2176@%s C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/vitis-comp.json 
 INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/vitis-comp.json
-Command     open_solution done; 0.601 sec.
-Command   open_component done; 0.604 sec.
+Command     open_solution done; 0.606 sec.
+Command   open_component done; 0.609 sec.
 Execute   apply_ini C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/config.cmdline -iscmdline 
 Execute   ::AP::init_summary_file csynth 
 Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
@@ -575,7 +575,7 @@ Execute     ap_part_info -name xczu47dr-ffve1156-2-i -data info
 INFO-FLOW: run_clang Symbol_Demapping.cpp.xilinx-performance-pragma-detector exec: C:/Xilinx/2025.2/Vitis/win64/tools/clang-16/bin/xilinx-performance-pragma-detector Symbol_Demapping.cpp -- -fhls -D__VITIS_HLS__ -DAESL_SYN -D__SYNTHESIS__ -D__HLS_SYN__ -I C:/Xilinx/2025.2/Vitis/common/technology/autopilot -I C:/Xilinx/2025.2/Vitis/common/technology/autopilot/ap_sysc -include etc/autopilot_ssdm_op.h -D__DSP48E2__ -target fpga64-xilinx-mingw32 --sysroot C:/Xilinx/2025.2/Vitis/tps/mingw/8.3.0/win64.o/nt {-hls-platform-db-name=C:/Xilinx/2025.2/Vitis\common/technology\xilinx/common/platform.db} -hls-platform-name=zynquplus_medium -device-resource-info=BRAM_2160.000000_DSP_4272.000000_FF_850560.000000_LUT_425280.000000_SLICE_53160.000000_URAM_80.000000 -device-name-info=xczu47dr-ffve1156-2-i > C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.cpp.xilinx-performance-pragma-detector.out.log 2> C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.cpp.xilinx-performance-pragma-detector.err.log
 INFO-FLOW: run_clang result=success num-err-msgs=0 num-stderr-lines=1
 Execute     elaborate -effort=medium -skip_syncheck=0 -keep_printf=0 -skip_cdt=0 -skip_transform=0 -ng=0 -g=0 -from_csynth_design=1 
-INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.669 seconds; current allocated memory: 137.098 MB.
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.792 seconds; current allocated memory: 137.184 MB.
 Execute       send_msg_by_id INFO @200-2191@%s%s C-Synthesis clang-16 
 INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
 Execute       set_directive_top Symbol_Demapping -name=Symbol_Demapping 
@@ -593,12 +593,12 @@ INFO-FLOW: run_clang clang exec: C:/Xilinx/2025.2/Vitis/win64/tools/clang-16/bin
 INFO-FLOW: run_clang result=success num-err-msgs=0 num-stderr-lines=0
 Execute       clang_tidy xilinx-systemc-detector -desc systemc-detector C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.pp.0.cpp  -target fpga -directive=C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/.systemc_flag 
 INFO-FLOW: exec C:/Xilinx/2025.2/Vitis/win64/tools/clang-16/bin/clang-tidy -header-filter=.* --checks=-*,xilinx-systemc-detector -import-directive=C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/.systemc_flag -fix-errors C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.pp.0.cpp -- - -target fpga -fhls -ferror-limit=0
-Command       clang_tidy done; 0.511 sec.
+Command       clang_tidy done; 0.571 sec.
 INFO-FLOW: Running: clang-tidy CDT preprocess 39
 Execute       clang_tidy xilinx-directive2pragma -desc directive2pragma C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.pp.0.cpp  -target fpga -directive=C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/all.directive.json 
 INFO-FLOW: exec C:/Xilinx/2025.2/Vitis/win64/tools/clang-16/bin/clang-tidy -header-filter=.* --checks=-*,xilinx-directive2pragma -import-directive=C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/all.directive.json -fix-errors C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.pp.0.cpp -- - -target fpga -fhls -ferror-limit=0
-Command       clang_tidy done; 0.772 sec.
-INFO-FLOW: Done: clang-tidy CDT preprocess 39 time: 0.8 seconds 
+Command       clang_tidy done; 0.879 sec.
+INFO-FLOW: Done: clang-tidy CDT preprocess 39 time: 0.9 seconds 
 INFO-FLOW: Calling xilinx-label-all-loops ... 
 INFO-FLOW: Calling xilinx-aggregate-on-hls-vector ... 
 Execute       clang_tidy -errorcheck -desc loop-label xilinx-label-all-loops,xilinx-aggregate-on-hls-vector,,xilinx-warn-mayneed-no-ctor-attribute C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.pp.0.cpp  -target fpga 
@@ -606,7 +606,7 @@ INFO-FLOW: run_clang loop-label exec: C:/Xilinx/2025.2/Vitis/win64/tools/clang-1
 Execute         source C:/Xilinx/2025.2/Vitis/tps/tcl/tcllib2.0/yaml/yaml.tcl 
 Execute           source C:/Xilinx/2025.2/Vitis/tps/tcl/tcllib2.0/cmdline/cmdline.tcl 
 INFO-FLOW: run_clang result=success num-err-msgs=0 num-stderr-lines=23
-Command       clang_tidy done; 1.038 sec.
+Command       clang_tidy done; 1.024 sec.
 INFO-FLOW: run_clang Symbol_Demapping.pp.0.cpp.xilinx-dataflow-lawyer exec: C:/Xilinx/2025.2/Vitis/win64/tools/clang-16/bin/xilinx-dataflow-lawyer -export-fixes=C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.pp.0.cpp.xilinx-dataflow-lawyer.diag.yml C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.pp.0.cpp -- - -target fpga -fhls -ferror-limit=0 -fstrict-dataflow > C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.pp.0.cpp.xilinx-dataflow-lawyer.out.log 2> C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.pp.0.cpp.xilinx-dataflow-lawyer.err.log
 INFO-FLOW: run_clang result=success num-err-msgs=0 num-stderr-lines=0
 Execute       ap_part_info -name xczu47dr-ffve1156-2-i -data info 
@@ -616,7 +616,7 @@ INFO-FLOW: run_clang result=success num-err-msgs=0 num-stderr-lines=0
 INFO-FLOW: converting llvm 16.0.4 bc to downstrem bc
 INFO-FLOW: run_clang Symbol_Demapping.bc.llvm-converter exec: C:/Xilinx/2025.2/Vitis/win64/tools/clang-16/bin/llvm-converter -opaque-pointers=0 C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.pre.g.bc -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.bc > C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.bc.llvm-converter.out.log 2> C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.bc.llvm-converter.err.log
 INFO-FLOW: run_clang result=success num-err-msgs=0 num-stderr-lines=0
-INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 4.309 seconds; current allocated memory: 139.512 MB.
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 4.454 seconds; current allocated memory: 139.723 MB.
 INFO-FLOW: Linking Debug ...
 INFO-FLOW: Linking dut bc code.
 Execute       run_link_or_opt -out C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.0.bc -args C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.bc 
@@ -631,13 +631,13 @@ INFO-FLOW: Linking math bc lib
 Execute       run_link_or_opt -out C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.2.m1.bc -args C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.1.lower.bc -only-needed C:/Xilinx/2025.2/Vitis/win64/lib/libhlsm_39.bc C:/Xilinx/2025.2/Vitis/win64/lib/libhlsmc++_39.bc 
 INFO-FLOW: run_clang a.g.ld.2.m1.bc.llvm-link exec: C:/Xilinx/2025.2/Vitis/win64/tools/clang-3.9-csynth/bin/llvm-link C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.1.lower.bc -only-needed C:/Xilinx/2025.2/Vitis/win64/lib/libhlsm_39.bc C:/Xilinx/2025.2/Vitis/win64/lib/libhlsmc++_39.bc -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.2.m1.bc > C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.2.m1.bc.llvm-link.out.log 2> C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.2.m1.bc.llvm-link.err.log
 INFO-FLOW: run_clang result=success num-err-msgs=0 num-stderr-lines=0
-Command       run_link_or_opt done; 1.487 sec.
+Command       run_link_or_opt done; 1.519 sec.
 Execute       run_link_or_opt -opt -out C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.3.fpc.bc -args C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.2.m1.bc -reflow-globaldce -hls-top-function-name=Symbol_Demapping -reflow-float-conversion 
 INFO-FLOW: run_clang a.g.ld.3.fpc.bc.opt exec: C:/Xilinx/2025.2/Vitis/win64/tools/clang-3.9-csynth/bin/opt -pass-remarks-missed=reflow|pasta|unroll|inline -pass-remarks=reflow|pasta|unroll|inline -pass-remarks-output=C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.3.fpc.bc.opt.diag.yml C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.2.m1.bc -reflow-globaldce -hls-top-function-name=Symbol_Demapping -reflow-float-conversion -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.3.fpc.bc > C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.3.fpc.bc.opt.out.log 2> C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.3.fpc.bc.opt.err.log
 INFO-FLOW: run_clang result=success num-err-msgs=0 num-stderr-lines=0
 INFO-FLOW: Running: gen_design_size_report post-opt
 INFO-FLOW: Done: gen_design_size_report post-opt time: 0 seconds 
-Command       run_link_or_opt done; 0.713 sec.
+Command       run_link_or_opt done; 0.745 sec.
 Execute       run_link_or_opt -out C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.4.m2.bc -args C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.3.fpc.bc -only-needed C:/Xilinx/2025.2/Vitis/win64/lib/libfloatconversion_39.bc 
 INFO-FLOW: run_clang a.g.ld.4.m2.bc.llvm-link exec: C:/Xilinx/2025.2/Vitis/win64/tools/clang-3.9-csynth/bin/llvm-link C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.3.fpc.bc -only-needed C:/Xilinx/2025.2/Vitis/win64/lib/libfloatconversion_39.bc -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.4.m2.bc > C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.4.m2.bc.llvm-link.out.log 2> C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.ld.4.m2.bc.llvm-link.err.log
 INFO-FLOW: run_clang result=success num-err-msgs=0 num-stderr-lines=0
@@ -681,42 +681,42 @@ Execute       send_msg_by_id INFO @200-1995@%s%s%s 111 Performance (step 4) (C:/
 INFO: [HLS 200-1995] There were 111 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/syn/report/csynth_design_size.rpt:2)
 Execute       send_msg_by_id INFO @200-1995@%s%s%s 95 HW Transforms (step 1) (C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/syn/report/csynth_design_size.rpt:2) 
 INFO: [HLS 200-1995] There were 95 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/syn/report/csynth_design_size.rpt:2)
-Command       send_msg_by_id done; 0.646 sec.
+Command       send_msg_by_id done; 0.316 sec.
 Execute       send_msg_by_id INFO @200-1995@%s%s%s 70 HW Transforms (step 2) (C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/syn/report/csynth_design_size.rpt:2) 
 INFO: [HLS 200-1995] There were 70 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/syn/report/csynth_design_size.rpt:2)
 INFO: [HLS 214-178] Inlining function 'hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'Symbol_Demapping(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (Symbol_Demapping.cpp:14:0)
 INFO: [HLS 214-178] Inlining function 'hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'Symbol_Demapping(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (Symbol_Demapping.cpp:14:0)
 INFO-FLOW: run_clang result=success num-err-msgs=0 num-stderr-lines=22
 INFO-FLOW: DBG:PUTS: copy_raw_kernel_xml ap_link_39: kernel.xml not generated: C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/kernel.internal.xml
-INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 8.141 seconds; current allocated memory: 141.574 MB.
-INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.001 seconds; current allocated memory: 141.574 MB.
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 7.865 seconds; current allocated memory: 141.551 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.002 seconds; current allocated memory: 141.551 MB.
 Execute       opt_and_import_c a -opt_level=2 -skip_syncheck=0 -ng=0 -keep_printf=0 
 Execute         cleanup_all_models 
 INFO: [HLS 200-10] Starting code transformations ...
 INFO-FLOW: Running Standard Transforms...
 Execute         transform -hls -share-std-xform -demangle-name -inline-byval-memcpy -always-inline -promote-dbg-pointer -interface-preproc -mem2reg -reassociate -gvn -reassociate -scalarrepl -mem2reg -keep-read-access -instcombine -dce -promote-dbg-pointer -bitop-raise -loop-simplify -indvarspre -indvars -loop-simplify -constprop -instcombine -simplifycfg -indvars -simplifycfg -dce -globaldce -basicaa -simplifycfg -mem2reg -globalopt -global-constprop -deadargelim -instcombine -simplifycfg -scalarrepl -instcombine -reassociate -licm -simplifycfg -loop-simplify -indvars -instcombine -simplifycfg -mem2reg -loop-simplify -indvars -instcombine -gvn -gvn -instcombine -adce -break-crit-edges -simplifycfg -loop-delete -global-array-opt -dce -dse -adce -find-syn-modules -top Symbol_Demapping -deadargelim -mem2reg -instcombine -dce -presyn-prepare -interface-preproc -syn-check -check-rec-only -find-region -simplifycfg -func-extr -function-inline -globaldce -mem2reg -instcombine -dce -gvn -globaldce -adce -adse -constprop -instcombine -bit-constprop -instcombine -dce -simplifycfg -bitop-raise -simplifycfg -dce -loop-delete -reassociate -globalopt -global-privatize -mem2reg -dce -global-constprop -pointer-simplify -constprop -dce -promote-dbg-pointer -norm-name C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.0.bc -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.1.bc -f -phase std-opt 
-INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.026 seconds; current allocated memory: 145.762 MB.
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.022 seconds; current allocated memory: 145.699 MB.
 INFO: [HLS 200-10] Checking synthesizability ...
 INFO-FLOW: Checking Synthesizability 1/2..
 Execute         transform -hls -syn-check -check-rec-only -scalarrepl -norm-name -dce -mem2reg -instcombine -directive-preproc -mem2reg -dse -dce -dce -pag -array-normalize -instcombine -dce -array-seg-normalize -instcombine -dce -data-pack -instcombine -dce -inst-simplify -array-flatten -instcombine -dce -array-burst -dce -deadargelim -promote-global-argument -simplifycfg -mem2reg -globaldce -dce -deadargelim -dce -instcombine -function-inline -globaldce -dce -doublePtrSimplify -doublePtrElim -dce -doublePtrSimplify -promote-dbg-pointer -dce -scalarrepl -dse -adse -instcombine -ptrLegalization -simplifycfg -dce -instcombine -pointer-simplify -ptrArgReplace -dce -instcombine -resolve-double-ptr -scalarrepl -norm-name -dce -mem2reg -instcombine -ptrLegalization -simplifycfg -deadargelim -instcombine -dce -inst-simplify -directive-preproc -mem2reg -dse -dce -globaldce C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.1.bc -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.2.prechk.bc -f 
 INFO-FLOW: Checking Synthesizability 2/2..
 Execute         transform -syn-check C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.2.prechk.bc -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.2.bc -f -phase syn-check 
-INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.021 seconds; current allocated memory: 147.688 MB.
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.016 seconds; current allocated memory: 147.582 MB.
 INFO-FLOW: Compiler optimizing ...
 INFO-FLOW: Share syncheck's 1.bc for syn flow: copy C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.g.1.bc to C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.o.1.bc
 INFO-FLOW: Presyn 1...
 Execute         transform -hls -tmp C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db -interface-port-rename -directive-preproc -mem2reg -dse -dce -scalarrepl -norm-name -deadargelim -dce -hls-dead-arg-elim -deadargelim -mem2reg -instcombine -dce -simplifycfg -dce -resource-proc -clib-intrinsic-prepare -dce -func-buffer -dce -pag -array-normalize -func-legal -instcombine -gvn -constprop -dce -simplifycfg -mem2reg -globaldce -resolve-double-ptr -dce -deadargelim -dce -instcombine -ptrArgReplace -mem2reg -dce -array-seg-normalize -deadargelim -instcombine -dce -directive-preproc -mem2reg -dse -dce -pointer-simplify -dce -dce -interface-preproc -data-pack -instcombine -dce -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -gvn -gvn -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -dse -adse -adce -loop-simplify -indvars -instcombine -gvn -loop-simplify -mem2reg -dce -find-region -instcombine -inst-simplify -interface-preproc -cfgopt -instcombine -indvars -loop-simplify -loop-bound -constprop -instcombine -simplifycfg -indvars -simplifycfg -dce -globaldce -clean-region -attach-range -gvn -inst-simplify -constprop -simplifycfg -dce -pointer-simplify -dce -globalopt -constprop -dce -ptrArgReplace -mem2reg -simplifycfg -dce -instcombine -dce -array-transform-check -array-reshape -instcombine -simplifycfg -dce -ptrArgReplace -deadargelim -mem2reg -instcombine -simplifycfg -dce -indvars -loop-simplify -loop-bound -constprop -instcombine -simplifycfg -indvars -simplifycfg -dce -globaldce -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -dse -duplicate-dataflow-processes -globaldce -instcombine -array-partition -prepare-dynamic-array-partition -instcombine -simplifycfg -dce -ptrArgReplace -global-constprop -deadargelim -mem2reg -func-legal -dce -global-constprop -deadargelim -mem2reg -simplifycfg -dce -merge-param -deadargelim -globalopt -constprop -dce -ptrArgReplace -mem2reg -simplifycfg -dce -mem-intrinsic-preproc -dce -global-internalize -global-privatize -mem2reg -globaldce -lcssa -loop-simplify -phi-select-elim -promote-global-argument -ptrArgReplace -mem2reg -dce -globalopt -mergereturn -simplify-global-access -mem2reg -dce -pointer-simplify -dce -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -functionattrs -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -gvn -gvn -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -dse -adse -adce -dce -norm-name -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -accesses-merge -function-inline -complex-op-raise -inst-simplify -globaldce -func-legal -dce -loop-bound -arraycheck -bitwidthmin2 -bitwidthmin2 -on-by-dataflow -loop-delete -instcombine -simplifycfg -globaldce -dce -gvn -deadargelim -dce -loop-simplify -clean-region -simplifycfg -propagate-stable-arguments -instcombine -simplifycfg -dce -globaldce -duplicate-dataflow-processes -stream-intrinsic-preproc -dce -check-ap-stream -loop-simplify -eliminate-keepreads -extract-dataflow-in-loop -loop-simplify -dce -gvn -deadargelim -dse -duplicate-dataflow-processes -check-dataflow-syntax -legalize-stream-variable -globaldce -extract-subproc -global-constprop -deadargelim -globaldce -legalize-global -dce -dead-channel-elimination -canonicalize-gep -globaldce -dce -gvn -hls-dead-arg-elim -deadargelim -canonicalize-dataflow -directive-preproc -dce -globaldce -scalar-preprocessing -scalar-propagation2 -scalar-stream -deadargelim -globaldce -mem2reg -check-dataflow-channels -function-stream -dce -globaldce -prop-fifo-spec -internal-stream-gen -canonicalize-gep -globaldce -dce -gvn -deadargelim -mergereturn -indvars -loop-simplify -instcombine -array-stream -array-seg-normalize -array-partition -clean-array-spec -func-legal -instcombine -simplifycfg -dce -bundle-memfifo-ops -deadargelim -directive-preproc -mem2reg -dse -dce -group-axi-access -licm -simplifycfg -dce -loop-delete -hls-display -norm-name C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.o.1.bc -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.o.1.tmp.bc -f 
 INFO-FLOW: Presyn 2...
 Execute         transform -hls -keep-callgraph -scalarrepl -mem2reg -attach-range -dce -pipe-mux-gen -indvars -loop-bound -inst-simplify -instcombine -dce -merge-array-access -mem2reg -dce -clean-region -mergereturn -if-conv -instcombine -dce -constprop -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -gvn -gvn -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -dse -adse -adce -scalarrepl -mem2reg -global-constprop -deadargelim -deadargelim -instcombine -dce -simplifycfg -ptrArgReplace -mem2reg -function-inline -globaldce -mem2reg -instcombine -dce -expr-balance -instcombine -dce -bitwidthmin2 -bitwidthmin2 -interface-preproc -directive-preproc -inst-rectify -instcombine -dce -basicaa -aggr-aa -aggrmodref-aa -aggr-aa -functionattrs -constprop -instcombine -bit-constprop -simplify-global-access -globalopt -globaldce -inst-simplify -instcombine -elimdeaddata -dce -loop-delete -simplifycfg -loop-simplify -barrier -norm-name C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.o.1.tmp.bc -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.o.2.bc -f -phase presyn 
-INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.037 seconds; current allocated memory: 168.762 MB.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.032 seconds; current allocated memory: 168.383 MB.
 Execute         transform -hls -auto-function-inline -globaldce -ptrArgReplace -mem2reg -dce -reset-lda -loop-simplify -indvars -aggr-aa -licm -loop-dep -loop-bound -licm -loop-simplify -loop-sink-hoist -flattenloopnest -array-flatten -gvn -instcombine -dce -array-map -dce -func-legal -gvn -adce -instcombine -cfgopt -simplifycfg-lite -loop-simplify -array-burst -promote-global-argument -dce -array-seg-normalize -basicaa -aggrmodref-aa -globalsmodref-aa -aggr-aa -gvn -gvn -basicaa -aggrmodref-aa -globalsmodref-aa -aggr-aa -dse -adse -adce -licm -inst-simplify -dce -globaldce -instcombine -array-stream -eliminate-keepreads -instcombine -dce -deadargelim -doublePtrSimplify -doublePtrElim -dce -doublePtrSimplify -promote-dbg-pointer -dce -scalarrepl -mem2reg -norm-name -mem2reg -instcombine -dse -adse -adce -ptrLegalization -dce -array-flatten -dce -instcombine -check-doubleptr -loop-rot -constprop -inst-simplify -cfgopt -simplifycfg-lite -loop-simplify -indvars -pointer-simplify -dce -loop-bound -loop-simplify -loop-preproc -constprop -global-constprop -gvn -mem2reg -instcombine -dce -loop-bound -loop-merge -dce -deadargelim -dce -canonicalize-dataflow -dce -deadargelim -globaldce -mem2reg -bram-byte-enable -inst-simplify -inst-rectify -instcombine -adce -deadargelim -load-elim -read-loop-dep -loop-simplify -loop-rewind-sink-hoist -loop-outline -hls-dead-arg-elim -directive-preproc -bitwidthmin2 -bitwidthmin2 -read-loop-dep -interface-preproc -directive-preproc -interface-gen -bram-byte-enable-spec-prop -mul2addshift -deadargelim -inst-simplify -dce -mem2reg -instcombine -gvn -dce -adse -loop-bound -instcombine -cfgopt -simplifycfg-lite -loop-simplify -clean-region -io-protocol -find-region -mem2reg -bitop-raise -complex-op-raise -inst-simplify -inst-rectify -instcombine -gvn -adce -deadargelim -float-op-raise -loop-simplify -phi-opt -bitop-raise -cfgopt -simplifycfg-lite -strip-dead-prototypes -interface-lower -bitop-lower -intrinsic-lower -auto-function-inline -basicaa -aggrmodref-aa -globalsmodref-aa -aggr-aa -inst-simplify -simplifycfg-lite -loop-simplify -mergereturn -inst-simplify -inst-rectify -globaldce -dce -load-elim -bitop-lower -float-op-raise -fma-raise -loop-rewind -pointer-simplify -dce -cfgopt -dce -loop-bound -loop-dep -read-loop-dep -dce -dyn-mem-reuse -dce -recurrence-min -dce -share-scalar-alloca -deadargelim -dce -check-stream -norm-name -legalize -inst-clarity -bitwidth -dce -validate-dataflow -dump-loop-dep-to-ir -check-all-ssdm -drop-inferred-ii -dump-complexity-metric C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.o.2.bc -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.o.3.bc -f -phase build-ssdm 
 Execute           AP::auto_get_db
 INFO-FLOW: Building ssdm...
 Execute         transform -hls -cdfg-build C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.o.3.bc -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/a.o.3.bc -f -phase build-ssdm 
-INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.032 seconds; current allocated memory: 169.020 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.029 seconds; current allocated memory: 168.418 MB.
 INFO-FLOW: Finish building internal data model.
-Command       opt_and_import_c done; 0.119 sec.
-Command     elaborate done; 12.575 sec.
+Command       opt_and_import_c done; 0.102 sec.
+Command     elaborate done; 12.426 sec.
 Execute     ap_eval exec zip -j C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/dut.hcp $dbDir/a.o.3.bc $dbDir/${topname}.rtl_wrap.cfg.tcl $dbDir/apatb_${topname}.cpp $dbDir/apatb_${topname}_util.cpp $dbDir/apatb_${topname}_ir.ll $dbDir/mapper_${topname}.cpp $dbDir/top-io-fe.xml $dbDir/kernel.internal.xml $workdir/../hls.app 
 INFO: [HLS 200-10] Starting hardware synthesis ...
 INFO-FLOW: Synthesizing C/C++ design AP::SynTopModule=Symbol_Demapping
@@ -744,7 +744,7 @@ INFO: [SCHED 204-11] Starting scheduling ...
 INFO: [SCHED 204-61] Pipelining function 'Symbol_Demapping'.
 INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, function 'Symbol_Demapping'
 INFO: [SCHED 204-11] Finished scheduling.
-INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.096 seconds; current allocated memory: 169.020 MB.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.076 seconds; current allocated memory: 168.418 MB.
 Execute     syn_report -verbosereport -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.verbose.sched.rpt 
 Execute       list_part -family xczu47dr-ffve1156-2-i 
 Execute         ap_family_info -name xczu47dr-ffve1156-2-i -data names 
@@ -758,7 +758,7 @@ INFO: [BIND 205-101] Performing variable lifetime analysis.
 INFO: [BIND 205-101] Exploring resource sharing.
 INFO: [BIND 205-101] Binding ...
 INFO: [BIND 205-100] Finished micro-architecture generation.
-INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.021 seconds; current allocated memory: 169.020 MB.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.016 seconds; current allocated memory: 168.418 MB.
 Execute     syn_report -verbosereport -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.verbose.bind.rpt 
 Execute       list_part -family xczu47dr-ffve1156-2-i 
 Execute         ap_family_info -name xczu47dr-ffve1156-2-i -data names 
@@ -786,8 +786,8 @@ INFO: [RTGEN 206-500] Setting interface mode on function 'Symbol_Demapping' to '
 WARNING: [RTGEN 206-101] Register 'cnt' is power-on initialization.
 WARNING: [RTGEN 206-101] Register 'pack_buffer' is power-on initialization.
 INFO: [RTGEN 206-100] Finished creating RTL model for 'Symbol_Demapping'.
-Command     create_rtl_model done; 1.727 sec.
-INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.749 seconds; current allocated memory: 170.102 MB.
+Command     create_rtl_model done; 1.78 sec.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.798 seconds; current allocated memory: 169.609 MB.
 Execute     source C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.rtl_wrap.cfg.tcl 
 Execute     gen_rtl Symbol_Demapping -istop -style xilinx -f -lang vhdl -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/syn/vhdl/Symbol_Demapping 
 Execute     gen_rtl Symbol_Demapping -istop -style xilinx -f -lang vlog -o C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/syn/verilog/Symbol_Demapping 
@@ -893,7 +893,7 @@ Execute     ap_part_info -name xczu47dr-ffve1156-2-i -data info -quiet
 Execute     source C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/global.setting.tcl 
 Execute     source C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/global.setting.tcl 
 Execute     source C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/Symbol_Demapping.compgen.tcl 
-INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.19 seconds; current allocated memory: 173.742 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.169 seconds; current allocated memory: 173.750 MB.
 INFO-FLOW: DBG:PROC: ::HLSREPORTS::create_csynth_xml bind_info_var='bind_info' RtlSubPrefix='Symbol_Demapping_' outfile=''
 INFO-FLOW: Running: create_csynth_xml read xml data
 INFO-FLOW: Done: create_csynth_xml read xml data time: 0 seconds 
@@ -948,13 +948,13 @@ INFO: [HLS 200-2225] Wrote inferred directives to file C:/Project/2025_ISAC/HLS_
 INFO-FLOW: DBG:PUTS:      update_csynth_reports wrote xml
 INFO-FLOW: DBG:PUTS:      update_csynth_reports appended to csynth rpt file
 INFO-FLOW: Done: add_csynth_report_sections time: 0 seconds 
-INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.341 seconds; current allocated memory: 175.246 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.338 seconds; current allocated memory: 175.258 MB.
 INFO: [VHDL 208-304] Generating VHDL RTL for Symbol_Demapping.
 INFO: [VLOG 209-307] Generating Verilog RTL for Symbol_Demapping.
 Execute     syn_report -model Symbol_Demapping -printsummary 
 INFO: [HLS 200-789] **** Estimated Fmax: 725.69 MHz
 Execute     AP::msg_collection_file -close 
-Command   csynth_design done; 15.637 sec.
+Command   csynth_design done; 15.551 sec.
 Execute   close_project 
 Execute     close_solution 
 Execute       cleanup_all 
@@ -1471,8 +1471,8 @@ Execute         source C:/Xilinx/2025.2/Vitis/tps/tcl/tdom/pkgIndex.tcl
 Execute         source C:/Xilinx/2025.2/Vitis/tps/tcl/tk8.6/pkgIndex.tcl 
 Execute         source C:/Xilinx/2025.2/Vitis/tps/tcl/tcl8.6/opt0.4/pkgIndex.tcl 
 Execute         source C:/Xilinx/2025.2/Vitis/tps/tcl/tcl8.6/pkgs/win/thread2.8.7/pkgIndex.tcl 
-Command       ap_source done; 0.192 sec.
-INFO-FLOW: Workspace C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls opened at Sun Jan 11 18:17:08 +0800 2026
+Command       ap_source done; 0.189 sec.
+INFO-FLOW: Workspace C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls opened at Thu Mar 12 23:32:59 +0800 2026
 Execute       source C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/.autopilot/db/global.setting.tcl 
 Execute       set_part xczu47dr-ffve1156-2-i 
 Execute         create_platform xczu47dr-ffve1156-2-i -board  
@@ -1480,7 +1480,7 @@ DBG:HLSDevice: Trying to load device library: C:/Xilinx/2025.2/Vitis\lib\win64.o
 DBG:HLSDevice: first parts/arch.xml in RDI_DATADIR: C:/Xilinx/2025.2/Vivado/data/parts/arch.xml
 DBG:HLSDevice: init success
 INFO: [HLS 200-1611] Setting target device to 'xczu47dr-ffve1156-2-i'
-Command         create_platform done; 0.279 sec.
+Command         create_platform done; 0.283 sec.
 Execute         source C:/Xilinx/2025.2/Vitis/common/technology/xilinx/common/xilinx.gen 
 Execute           source C:/Xilinx/2025.2/Vitis/common/technology/xilinx/interface/plb46.gen 
 Execute           source C:/Xilinx/2025.2/Vitis/common/technology/xilinx/interface/axi4.gen 
@@ -1495,7 +1495,7 @@ Execute           source C:/Xilinx/2025.2/Vitis/common/technology/xilinx/ip/xfir
 Execute           source C:/Xilinx/2025.2/Vitis/common/technology/xilinx/DSP48/dsp48.gen 
 Execute         ap_part_info -name xczu47dr-ffve1156-2-i -data info 
 Execute         config_compile -quiet -complex-mul-dsp=0 
-Command       set_part done; 0.341 sec.
+Command       set_part done; 0.339 sec.
 Execute       send_msg_by_id INFO @200-1505@%s%s default  vivado 
 INFO: [HLS 200-1505] Using default flow_target 'vivado'
 Execute       send_msg_by_id INFO @200-2174@%s%s component hls_config.cfg 
@@ -1530,7 +1530,7 @@ Execute             source C:/Xilinx/2025.2/Vitis/common/technology/xilinx/ip/xf
 Execute             source C:/Xilinx/2025.2/Vitis/common/technology/xilinx/DSP48/dsp48.gen 
 Execute           ap_part_info -name xczu47dr-ffve1156-2-i -data info 
 Execute           config_compile -quiet -complex-mul-dsp=0 
-Command         set_part done; 0.134 sec.
+Command         set_part done; 0.14 sec.
 Execute         send_msg_by_id INFO @200-1465@%s 'clock=491.52Mhz' from hls_config.cfg(7) 
 INFO: [HLS 200-1465] Applying config ini 'clock=491.52Mhz' from hls_config.cfg(7)
 Execute         create_clock -period 491.52mhz 
@@ -1539,12 +1539,12 @@ INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.035ns.
 Execute         send_msg_by_id INFO @200-1465@%s 'package.output.format=ip_catalog' from hls_config.cfg(5) 
 INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
 Execute         config_export -format=ip_catalog 
-Command       apply_ini done; 0.152 sec.
+Command       apply_ini done; 0.158 sec.
 Execute       write_component -config C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/hls_config.cfg 
 Execute         send_msg_by_id INFO @200-2176@%s C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/vitis-comp.json 
 INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/vitis-comp.json
-Command     open_solution done; 0.718 sec.
-Command   open_component done; 0.72 sec.
+Command     open_solution done; 0.715 sec.
+Command   open_component done; 0.717 sec.
 Execute   apply_ini C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/config.cmdline -iscmdline 
 Execute   ::AP::init_summary_file package-ip 
 Execute     AP::app_get_file_relativeroot [AP::app_get_root] {}
@@ -1655,7 +1655,7 @@ INFO-FLOW: DBG:PUTS:     IP package: exec C:/Project/2025_ISAC/HLS_Repository/Sy
 INFO-FLOW: DBG:PUTS:     IP package: success C:/Project/2025_ISAC/HLS_Repository/Symbol_Demapping/Symbol_Demapping/hls/impl/ip/pack.bat
 Execute     send_msg_by_id INFO @200-802@%s Symbol_Demapping/Symbol_Demapping.zip 
 INFO: [HLS 200-802] Generated output file Symbol_Demapping/Symbol_Demapping.zip
-Command   export_design done; 5.966 sec.
+Command   export_design done; 6.066 sec.
 Execute   close_project 
 Execute     close_solution 
 Execute       cleanup_all 

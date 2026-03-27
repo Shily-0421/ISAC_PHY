@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'CRC_Encoder'
 ================================================================
-* Date:           Mon Jan 12 16:40:41 2026
+* Date:           Thu Mar 12 18:09:21 2026
 
 * Version:        2025.2 (Build 6295257 on Nov 14 2025)
 * Project:        CRC_Encoder
@@ -75,7 +75,7 @@ IsGatedGlobalClock: 0
 
 * FSM state operations: 
 
-State 1 <SV = 0> <Delay = 1.26>
+State 1 <SV = 0> <Delay = 1.24>
 ST_1 : Operation 3 [1/1] (0.00ns)   --->   "%spectopmodule_ln9 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_4" [CRC_Encoder.cpp:9]   --->   Operation 3 'spectopmodule' 'spectopmodule_ln9' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%specinterface_ln9 = specinterface void @_ssdm_op_SpecInterface, i32 0, void @empty_5, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0" [CRC_Encoder.cpp:9]   --->   Operation 4 'specinterface' 'specinterface_ln9' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %S_AXI_V_data_V, i2 %S_AXI_V_keep_V, i2 %S_AXI_V_strb_V, i1 %S_AXI_V_last_V, void @empty, i32 1, i32 1, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0"   --->   Operation 5 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
@@ -88,8 +88,8 @@ ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void
 ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i2 %M_AXI_V_keep_V"   --->   Operation 12 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i2 %M_AXI_V_strb_V"   --->   Operation 13 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %M_AXI_V_last_V"   --->   Operation 14 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%cnt_load = load i12 %cnt" [CRC_Encoder.cpp:21]   --->   Operation 15 'load' 'cnt_load' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 16 [1/1] (0.80ns)   --->   "%icmp_ln21 = icmp_eq  i12 %cnt_load, i12 0" [CRC_Encoder.cpp:21]   --->   Operation 16 'icmp' 'icmp_ln21' <Predicate = true> <Delay = 0.80> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%cnt_load = load i10 %cnt" [CRC_Encoder.cpp:21]   --->   Operation 15 'load' 'cnt_load' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.78ns)   --->   "%icmp_ln21 = icmp_eq  i10 %cnt_load, i10 0" [CRC_Encoder.cpp:21]   --->   Operation 16 'icmp' 'icmp_ln21' <Predicate = true> <Delay = 0.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln21 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %M_AXI_V_data_V, i2 %M_AXI_V_keep_V, i2 %M_AXI_V_strb_V, i1 0, i1 %M_AXI_V_last_V, i1 0, i1 0, void @empty_2" [CRC_Encoder.cpp:21]   --->   Operation 17 'specaxissidechannel' 'specaxissidechannel_ln21' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln21 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %S_AXI_V_data_V, i2 %S_AXI_V_keep_V, i2 %S_AXI_V_strb_V, i1 0, i1 %S_AXI_V_last_V, i1 0, i1 0, void @empty_3" [CRC_Encoder.cpp:21]   --->   Operation 18 'specaxissidechannel' 'specaxissidechannel_ln21' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%CRC_Encoder_stream_stream_axis_0_lfsr_c_9_load = load i1 %CRC_Encoder_stream_stream_axis_0_lfsr_c_9" [CRC_Encoder.cpp:67]   --->   Operation 19 'load' 'CRC_Encoder_stream_stream_axis_0_lfsr_c_9_load' <Predicate = true> <Delay = 0.00>
@@ -109,7 +109,7 @@ ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%p_ZZ11CRC_EncoderRN3hls6streamINS_
 ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_10 = load i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1" [CRC_Encoder.cpp:67]   --->   Operation 33 'load' 'p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_10' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_11 = load i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0" [CRC_Encoder.cpp:67]   --->   Operation 34 'load' 'p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_11' <Predicate = true> <Delay = 0.00>
 ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%br_ln21 = br i1 %icmp_ln21, void %if.else, void %if.then" [CRC_Encoder.cpp:21]   --->   Operation 35 'br' 'br_ln21' <Predicate = true> <Delay = 0.00>
-ST_1 : Operation 36 [1/1] (0.80ns)   --->   "%icmp_ln55 = icmp_eq  i12 %cnt_load, i12 4095" [CRC_Encoder.cpp:55]   --->   Operation 36 'icmp' 'icmp_ln55' <Predicate = (!icmp_ln21)> <Delay = 0.80> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 36 [1/1] (0.78ns)   --->   "%icmp_ln55 = icmp_eq  i10 %cnt_load, i10 1023" [CRC_Encoder.cpp:55]   --->   Operation 36 'icmp' 'icmp_ln55' <Predicate = (!icmp_ln21)> <Delay = 0.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%br_ln55 = br i1 %icmp_ln55, void %if.then254, void %if.else520" [CRC_Encoder.cpp:55]   --->   Operation 37 'br' 'br_ln55' <Predicate = (!icmp_ln21)> <Delay = 0.00>
 ST_1 : Operation 38 [1/1] ( I:0.07ns O:0.07ns )   --->   "%empty_73 = read i21 @_ssdm_op_Read.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %S_AXI_V_data_V, i2 %S_AXI_V_keep_V, i2 %S_AXI_V_strb_V, i1 %S_AXI_V_last_V" [CRC_Encoder.cpp:60]   --->   Operation 38 'read' 'empty_73' <Predicate = (!icmp_ln21 & !icmp_ln55)> <Delay = 0.07> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.59> <Adapter> <Opcode : 'read' 'write'>
 ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%in_data_1 = extractvalue i21 %empty_73" [CRC_Encoder.cpp:60]   --->   Operation 39 'extractvalue' 'in_data_1' <Predicate = (!icmp_ln21 & !icmp_ln55)> <Delay = 0.00>
@@ -253,7 +253,7 @@ ST_1 : Operation 176 [1/1] (0.00ns) (grouped into LUT with out node xor_ln85_4) 
 ST_1 : Operation 177 [1/1] (0.00ns) (grouped into LUT with out node xor_ln85_4)   --->   "%xor_ln85_3 = xor i1 %xor_ln85_2, i1 %tmp_27" [CRC_Encoder.cpp:85]   --->   Operation 177 'xor' 'xor_ln85_3' <Predicate = (!icmp_ln21 & !icmp_ln55)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 178 [1/1] (0.28ns) (out node of the LUT)   --->   "%xor_ln85_4 = xor i1 %xor_ln85_3, i1 %xor_ln85_1" [CRC_Encoder.cpp:85]   --->   Operation 178 'xor' 'xor_ln85_4' <Predicate = (!icmp_ln21 & !icmp_ln55)> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
 ST_1 : Operation 179 [1/1] (0.00ns)   --->   "%crc = bitconcatenate i16 @_ssdm_op_BitConcatenate.i16.i1.i1.i1.i1.i1.i1.i1.i1.i1.i1.i1.i1.i1.i1.i1.i1, i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_11, i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_10, i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_9, i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_8, i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_7, i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_6, i1 %CRC_Encoder_stream_stream_axis_0_lfsr_c_load, i1 %CRC_Encoder_stream_stream_axis_0_lfsr_c_1_load, i1 %CRC_Encoder_stream_stream_axis_0_lfsr_c_2_load, i1 %CRC_Encoder_stream_stream_axis_0_lfsr_c_3_load, i1 %CRC_Encoder_stream_stream_axis_0_lfsr_c_4_load, i1 %CRC_Encoder_stream_stream_axis_0_lfsr_c_5_load, i1 %CRC_Encoder_stream_stream_axis_0_lfsr_c_6_load, i1 %CRC_Encoder_stream_stream_axis_0_lfsr_c_7_load, i1 %CRC_Encoder_stream_stream_axis_0_lfsr_c_8_load, i1 %CRC_Encoder_stream_stream_axis_0_lfsr_c_9_load" [CRC_Encoder.cpp:97]   --->   Operation 179 'bitconcatenate' 'crc' <Predicate = (!icmp_ln21 & icmp_ln55)> <Delay = 0.00>
-ST_1 : Operation 180 [2/2] (0.45ns)   --->   "%write_ln102 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXI_V_data_V, i2 %M_AXI_V_keep_V, i2 %M_AXI_V_strb_V, i1 %M_AXI_V_last_V, i16 %crc, i2 3, i2 3, i1 1" [CRC_Encoder.cpp:102]   --->   Operation 180 'write' 'write_ln102' <Predicate = (!icmp_ln21 & icmp_ln55)> <Delay = 0.45> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.59> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 180 [2/2] (0.45ns)   --->   "%write_ln104 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXI_V_data_V, i2 %M_AXI_V_keep_V, i2 %M_AXI_V_strb_V, i1 %M_AXI_V_last_V, i16 %crc, i2 3, i2 3, i1 1" [CRC_Encoder.cpp:104]   --->   Operation 180 'write' 'write_ln104' <Predicate = (!icmp_ln21 & icmp_ln55)> <Delay = 0.45> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.59> <Adapter> <Opcode : 'read' 'write'>
 ST_1 : Operation 181 [1/1] ( I:0.07ns O:0.07ns )   --->   "%empty = read i21 @_ssdm_op_Read.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %S_AXI_V_data_V, i2 %S_AXI_V_keep_V, i2 %S_AXI_V_strb_V, i1 %S_AXI_V_last_V" [CRC_Encoder.cpp:26]   --->   Operation 181 'read' 'empty' <Predicate = (icmp_ln21)> <Delay = 0.07> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.59> <Adapter> <Opcode : 'read' 'write'>
 ST_1 : Operation 182 [1/1] (0.00ns)   --->   "%in_data = extractvalue i21 %empty" [CRC_Encoder.cpp:26]   --->   Operation 182 'extractvalue' 'in_data' <Predicate = (icmp_ln21)> <Delay = 0.00>
 ST_1 : Operation 183 [1/1] (0.00ns)   --->   "%p_s = extractvalue i21 %empty" [CRC_Encoder.cpp:26]   --->   Operation 183 'extractvalue' 'p_s' <Predicate = (icmp_ln21)> <Delay = 0.00>
@@ -302,10 +302,10 @@ ST_2 : Operation 223 [1/1] (0.42ns)   --->   "%store_ln82 = store i1 %xor_ln82_5
 ST_2 : Operation 224 [1/1] (0.42ns)   --->   "%store_ln83 = store i1 %xor_ln83_3, i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2" [CRC_Encoder.cpp:83]   --->   Operation 224 'store' 'store_ln83' <Predicate = (!icmp_ln21 & !icmp_ln55)> <Delay = 0.42>
 ST_2 : Operation 225 [1/1] (0.42ns)   --->   "%store_ln84 = store i1 %xor_ln84_3, i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1" [CRC_Encoder.cpp:84]   --->   Operation 225 'store' 'store_ln84' <Predicate = (!icmp_ln21 & !icmp_ln55)> <Delay = 0.42>
 ST_2 : Operation 226 [1/1] (0.42ns)   --->   "%store_ln85 = store i1 %xor_ln85_4, i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0" [CRC_Encoder.cpp:85]   --->   Operation 226 'store' 'store_ln85' <Predicate = (!icmp_ln21 & !icmp_ln55)> <Delay = 0.42>
-ST_2 : Operation 227 [1/1] (0.80ns)   --->   "%add_ln87 = add i12 %cnt_load, i12 1" [CRC_Encoder.cpp:87]   --->   Operation 227 'add' 'add_ln87' <Predicate = (!icmp_ln21 & !icmp_ln55)> <Delay = 0.80> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_2 : Operation 228 [1/1] (0.47ns)   --->   "%br_ln89 = br void %if.end535" [CRC_Encoder.cpp:89]   --->   Operation 228 'br' 'br_ln89' <Predicate = (!icmp_ln21 & !icmp_ln55)> <Delay = 0.47>
-ST_2 : Operation 229 [1/2] ( I:0.45ns O:0.45ns )   --->   "%write_ln102 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXI_V_data_V, i2 %M_AXI_V_keep_V, i2 %M_AXI_V_strb_V, i1 %M_AXI_V_last_V, i16 %crc, i2 3, i2 3, i1 1" [CRC_Encoder.cpp:102]   --->   Operation 229 'write' 'write_ln102' <Predicate = (!icmp_ln21 & icmp_ln55)> <Delay = 0.45> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.59> <Adapter> <Opcode : 'read' 'write'>
-ST_2 : Operation 230 [1/1] (0.47ns)   --->   "%br_ln0 = br void %if.end535"   --->   Operation 230 'br' 'br_ln0' <Predicate = (!icmp_ln21 & icmp_ln55)> <Delay = 0.47>
+ST_2 : Operation 227 [1/1] (0.78ns)   --->   "%add_ln87 = add i10 %cnt_load, i10 1" [CRC_Encoder.cpp:87]   --->   Operation 227 'add' 'add_ln87' <Predicate = (!icmp_ln21 & !icmp_ln55)> <Delay = 0.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 228 [1/1] (0.47ns)   --->   "%br_ln89 = br void %if.end537" [CRC_Encoder.cpp:89]   --->   Operation 228 'br' 'br_ln89' <Predicate = (!icmp_ln21 & !icmp_ln55)> <Delay = 0.47>
+ST_2 : Operation 229 [1/2] ( I:0.45ns O:0.45ns )   --->   "%write_ln104 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXI_V_data_V, i2 %M_AXI_V_keep_V, i2 %M_AXI_V_strb_V, i1 %M_AXI_V_last_V, i16 %crc, i2 3, i2 3, i1 1" [CRC_Encoder.cpp:104]   --->   Operation 229 'write' 'write_ln104' <Predicate = (!icmp_ln21 & icmp_ln55)> <Delay = 0.45> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.59> <Adapter> <Opcode : 'read' 'write'>
+ST_2 : Operation 230 [1/1] (0.47ns)   --->   "%br_ln0 = br void %if.end537"   --->   Operation 230 'br' 'br_ln0' <Predicate = (!icmp_ln21 & icmp_ln55)> <Delay = 0.47>
 ST_2 : Operation 231 [1/2] ( I:0.45ns O:0.45ns )   --->   "%write_ln27 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXI_V_data_V, i2 %M_AXI_V_keep_V, i2 %M_AXI_V_strb_V, i1 %M_AXI_V_last_V, i16 %in_data, i2 %p_s, i2 %p_1, i1 %p_2" [CRC_Encoder.cpp:27]   --->   Operation 231 'write' 'write_ln27' <Predicate = (icmp_ln21)> <Delay = 0.45> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.59> <Adapter> <Opcode : 'read' 'write'>
 ST_2 : Operation 232 [1/1] (0.00ns) (grouped into LUT with out node xor_ln36_1)   --->   "%xor_ln36 = xor i1 %trunc_ln36, i1 %tmp" [CRC_Encoder.cpp:36]   --->   Operation 232 'xor' 'xor_ln36' <Predicate = (icmp_ln21)> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
 ST_2 : Operation 233 [1/1] (0.28ns) (out node of the LUT)   --->   "%xor_ln36_1 = xor i1 %xor_ln36, i1 1" [CRC_Encoder.cpp:36]   --->   Operation 233 'xor' 'xor_ln36_1' <Predicate = (icmp_ln21)> <Delay = 0.28> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.28> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
@@ -385,10 +385,10 @@ ST_2 : Operation 306 [1/1] (0.42ns)   --->   "%store_ln48 = store i1 %xor_ln48_2
 ST_2 : Operation 307 [1/1] (0.42ns)   --->   "%store_ln49 = store i1 %xor_ln49_1, i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2" [CRC_Encoder.cpp:49]   --->   Operation 307 'store' 'store_ln49' <Predicate = (icmp_ln21)> <Delay = 0.42>
 ST_2 : Operation 308 [1/1] (0.42ns)   --->   "%store_ln50 = store i1 %xor_ln50_1, i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1" [CRC_Encoder.cpp:50]   --->   Operation 308 'store' 'store_ln50' <Predicate = (icmp_ln21)> <Delay = 0.42>
 ST_2 : Operation 309 [1/1] (0.42ns)   --->   "%store_ln51 = store i1 %xor_ln51_1, i1 %p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0" [CRC_Encoder.cpp:51]   --->   Operation 309 'store' 'store_ln51' <Predicate = (icmp_ln21)> <Delay = 0.42>
-ST_2 : Operation 310 [1/1] (0.47ns)   --->   "%br_ln54 = br void %if.end535" [CRC_Encoder.cpp:54]   --->   Operation 310 'br' 'br_ln54' <Predicate = (icmp_ln21)> <Delay = 0.47>
-ST_2 : Operation 311 [1/1] (0.00ns)   --->   "%storemerge9591 = phi i12 1, void %if.then, i12 0, void %if.else520, i12 %add_ln87, void %if.then254" [CRC_Encoder.cpp:87]   --->   Operation 311 'phi' 'storemerge9591' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 312 [1/1] (0.00ns)   --->   "%store_ln87 = store i12 %storemerge9591, i12 %cnt" [CRC_Encoder.cpp:87]   --->   Operation 312 'store' 'store_ln87' <Predicate = true> <Delay = 0.00>
-ST_2 : Operation 313 [1/1] (0.00ns)   --->   "%ret_ln107 = ret" [CRC_Encoder.cpp:107]   --->   Operation 313 'ret' 'ret_ln107' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 310 [1/1] (0.47ns)   --->   "%br_ln54 = br void %if.end537" [CRC_Encoder.cpp:54]   --->   Operation 310 'br' 'br_ln54' <Predicate = (icmp_ln21)> <Delay = 0.47>
+ST_2 : Operation 311 [1/1] (0.00ns)   --->   "%storemerge9595 = phi i10 1, void %if.then, i10 0, void %if.else520, i10 %add_ln87, void %if.then254" [CRC_Encoder.cpp:87]   --->   Operation 311 'phi' 'storemerge9595' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 312 [1/1] (0.00ns)   --->   "%store_ln87 = store i10 %storemerge9595, i10 %cnt" [CRC_Encoder.cpp:87]   --->   Operation 312 'store' 'store_ln87' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 313 [1/1] (0.00ns)   --->   "%ret_ln109 = ret" [CRC_Encoder.cpp:109]   --->   Operation 313 'ret' 'ret_ln109' <Predicate = true> <Delay = 0.00>
 
 
 ============================================================
@@ -656,7 +656,7 @@ store_ln84                                                                      
 store_ln85                                                                           (store              ) [ 000]
 add_ln87                                                                             (add                ) [ 000]
 br_ln89                                                                              (br                 ) [ 000]
-write_ln102                                                                          (write              ) [ 000]
+write_ln104                                                                          (write              ) [ 000]
 br_ln0                                                                               (br                 ) [ 000]
 write_ln27                                                                           (write              ) [ 000]
 xor_ln36                                                                             (xor                ) [ 000]
@@ -738,9 +738,9 @@ store_ln49                                                                      
 store_ln50                                                                           (store              ) [ 000]
 store_ln51                                                                           (store              ) [ 000]
 br_ln54                                                                              (br                 ) [ 000]
-storemerge9591                                                                       (phi                ) [ 000]
+storemerge9595                                                                       (phi                ) [ 000]
 store_ln87                                                                           (store              ) [ 000]
-ret_ln107                                                                            (ret                ) [ 000]
+ret_ln109                                                                            (ret                ) [ 000]
 </LifeTime>
 
 <model>
@@ -1343,33 +1343,33 @@ ret_ln107                                                                       
 </pin_list>
 <bind>
 <opcode="write(1151) " fcode="write"/>
-<opset="write_ln61/1 write_ln102/1 write_ln27/1 "/>
+<opset="write_ln61/1 write_ln104/1 write_ln27/1 "/>
 </bind>
 </comp>
 
-<comp id="157" class="1005" name="storemerge9591_reg_157">
+<comp id="157" class="1005" name="storemerge9595_reg_157">
 <pin_list>
-<pin id="158" dir="0" index="0" bw="12" slack="2147483647"/>
-<pin id="159" dir="1" index="1" bw="12" slack="2147483647"/>
+<pin id="158" dir="0" index="0" bw="10" slack="2147483647"/>
+<pin id="159" dir="1" index="1" bw="10" slack="2147483647"/>
 </pin_list>
 <bind>
-<opset="storemerge9591 (phireg) "/>
+<opset="storemerge9595 (phireg) "/>
 </bind>
 </comp>
 
-<comp id="160" class="1004" name="storemerge9591_phi_fu_160">
+<comp id="160" class="1004" name="storemerge9595_phi_fu_160">
 <pin_list>
 <pin id="161" dir="0" index="0" bw="1" slack="0"/>
 <pin id="162" dir="0" index="1" bw="0" slack="2147483647"/>
 <pin id="163" dir="0" index="2" bw="1" slack="0"/>
 <pin id="164" dir="0" index="3" bw="0" slack="2147483647"/>
-<pin id="165" dir="0" index="4" bw="12" slack="0"/>
+<pin id="165" dir="0" index="4" bw="10" slack="0"/>
 <pin id="166" dir="0" index="5" bw="0" slack="2147483647"/>
-<pin id="167" dir="1" index="6" bw="12" slack="0"/>
+<pin id="167" dir="1" index="6" bw="10" slack="0"/>
 </pin_list>
 <bind>
 <opcode="phi(47) " fcode="phi"/>
-<opset="storemerge9591/2 "/>
+<opset="storemerge9595/2 "/>
 </bind>
 </comp>
 
@@ -1644,8 +1644,8 @@ ret_ln107                                                                       
 
 <comp id="325" class="1004" name="cnt_load_load_fu_325">
 <pin_list>
-<pin id="326" dir="0" index="0" bw="12" slack="0"/>
-<pin id="327" dir="1" index="1" bw="12" slack="0"/>
+<pin id="326" dir="0" index="0" bw="10" slack="0"/>
+<pin id="327" dir="1" index="1" bw="10" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
@@ -1655,7 +1655,7 @@ ret_ln107                                                                       
 
 <comp id="329" class="1004" name="icmp_ln21_fu_329">
 <pin_list>
-<pin id="330" dir="0" index="0" bw="12" slack="0"/>
+<pin id="330" dir="0" index="0" bw="10" slack="0"/>
 <pin id="331" dir="0" index="1" bw="1" slack="0"/>
 <pin id="332" dir="1" index="2" bw="1" slack="1"/>
 </pin_list>
@@ -1843,7 +1843,7 @@ ret_ln107                                                                       
 
 <comp id="399" class="1004" name="icmp_ln55_fu_399">
 <pin_list>
-<pin id="400" dir="0" index="0" bw="12" slack="0"/>
+<pin id="400" dir="0" index="0" bw="10" slack="0"/>
 <pin id="401" dir="0" index="1" bw="1" slack="0"/>
 <pin id="402" dir="1" index="2" bw="1" slack="1"/>
 </pin_list>
@@ -3608,9 +3608,9 @@ ret_ln107                                                                       
 
 <comp id="1279" class="1004" name="add_ln87_fu_1279">
 <pin_list>
-<pin id="1280" dir="0" index="0" bw="12" slack="2147483647"/>
+<pin id="1280" dir="0" index="0" bw="10" slack="2147483647"/>
 <pin id="1281" dir="0" index="1" bw="1" slack="0"/>
-<pin id="1282" dir="1" index="2" bw="12" slack="0"/>
+<pin id="1282" dir="1" index="2" bw="10" slack="0"/>
 </pin_list>
 <bind>
 <opcode="add(8) " fcode="add"/>
@@ -4556,8 +4556,8 @@ ret_ln107                                                                       
 
 <comp id="1695" class="1004" name="store_ln87_store_fu_1695">
 <pin_list>
-<pin id="1696" dir="0" index="0" bw="12" slack="0"/>
-<pin id="1697" dir="0" index="1" bw="12" slack="0"/>
+<pin id="1696" dir="0" index="0" bw="10" slack="0"/>
+<pin id="1697" dir="0" index="1" bw="10" slack="0"/>
 <pin id="1698" dir="1" index="2" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
@@ -6414,7 +6414,7 @@ ret_ln107                                                                       
 		xor_ln85_3 : 2
 		xor_ln85_4 : 2
 		crc : 1
-		write_ln102 : 2
+		write_ln104 : 2
 		write_ln27 : 1
 		trunc_ln36 : 1
 		tmp : 1
@@ -6433,7 +6433,7 @@ ret_ln107                                                                       
 		tmp_13 : 1
 		tmp_14 : 1
 	State 2
-		storemerge9591 : 1
+		storemerge9595 : 1
 		store_ln87 : 2
 
 
@@ -6634,10 +6634,10 @@ ret_ln107                                                                       
 |          |   xor_ln51_fu_1589  |    0    |    2    |
 |          |  xor_ln51_1_fu_1594 |    0    |    2    |
 |----------|---------------------|---------|---------|
-|   icmp   |   icmp_ln21_fu_329  |    0    |    19   |
-|          |   icmp_ln55_fu_399  |    0    |    19   |
+|   icmp   |   icmp_ln21_fu_329  |    0    |    17   |
+|          |   icmp_ln55_fu_399  |    0    |    17   |
 |----------|---------------------|---------|---------|
-|    add   |   add_ln87_fu_1279  |    0    |    19   |
+|    add   |   add_ln87_fu_1279  |    0    |    17   |
 |----------|---------------------|---------|---------|
 |   read   |   grp_read_fu_126   |    0    |    0    |
 |----------|---------------------|---------|---------|
@@ -6669,7 +6669,7 @@ ret_ln107                                                                       
 |----------|---------------------|---------|---------|
 |bitconcatenate|     crc_fu_1123     |    0    |    0    |
 |----------|---------------------|---------|---------|
-|   Total  |                     |    0    |   433   |
+|   Total  |                     |    0    |   427   |
 |----------|---------------------|---------|---------|
 
 Memories:
@@ -6687,7 +6687,7 @@ N/A
 |        reg_310       |   16   |
 |        reg_315       |    2   |
 |        reg_320       |    2   |
-|storemerge9591_reg_157|   12   |
+|storemerge9595_reg_157|   10   |
 |    tmp_10_reg_1927   |    1   |
 |    tmp_11_reg_1936   |    1   |
 |    tmp_12_reg_1942   |    1   |
@@ -6728,7 +6728,7 @@ N/A
 |  xor_ln84_3_reg_1822 |    1   |
 |  xor_ln85_4_reg_1827 |    1   |
 +----------------------+--------+
-|         Total        |   91   |
+|         Total        |   89   |
 +----------------------+--------+
 
 * Multiplexer (MUX) list: 
@@ -6749,10 +6749,10 @@ N/A
 +-----------+--------+--------+--------+
 |           |  Delay |   FF   |   LUT  |
 +-----------+--------+--------+--------+
-|  Function |    -   |    0   |   433  |
+|  Function |    -   |    0   |   427  |
 |   Memory  |    -   |    -   |    -   |
 |Multiplexer|    2   |    0   |   68   |
-|  Register |    -   |   91   |    -   |
+|  Register |    -   |   89   |    -   |
 +-----------+--------+--------+--------+
-|   Total   |    2   |   91   |   501  |
+|   Total   |    2   |   89   |   495  |
 +-----------+--------+--------+--------+

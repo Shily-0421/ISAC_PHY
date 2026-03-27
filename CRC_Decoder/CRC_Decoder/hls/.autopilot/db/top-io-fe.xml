@@ -6,7 +6,7 @@
           <constraint constraint_type="pragma interface" mode="axis" register_option="1" register_mode="both"/>
         </hw>
       </arg>
-      <arg id="1" access_type="w" src_name="M_AXI" src_type="stream&lt;hls::axis&lt;ap_uint&lt;16&gt;, 16UL, 0UL, 0UL, (unsigned char)&apos;8&apos;, false&gt;, 0&gt;&amp;" src_isptr="1" src_bitwidth="80" src_size_or_depth="1">
+      <arg id="1" access_type="w" src_name="M_AXI" src_type="stream&lt;hls::axis&lt;ap_uint&lt;16&gt;, 2UL, 0UL, 0UL, (unsigned char)&apos;8&apos;, false&gt;, 0&gt;&amp;" src_isptr="1" src_bitwidth="64" src_size_or_depth="1">
         <hw hw_usage="data" hw_interface="AXI-Stream" hw_name="M_AXI" hw_bitwidth="16" hw_size_or_depth="1" hw_kernel_support="true">
           <constraint constraint_type="pragma interface" mode="axis" register_option="1" register_mode="both"/>
         </hw>

@@ -52,7 +52,7 @@ void CRC_Encoder (
 
         cnt++;
     }
-    else if (cnt < FFT_SIZE-1) {
+    else if (cnt < FFT_SIZE / 4 - 1) {
 
         axis_data_t in;
         ap_uint<16> in_data;
@@ -97,6 +97,8 @@ void CRC_Encoder (
             crc[i] = lfsr_c[i];
         }
         out.data = crc;
+        out.keep = -1;
+        out.strb = -1;
         out.last = 1;
 
         M_AXI.write(out);

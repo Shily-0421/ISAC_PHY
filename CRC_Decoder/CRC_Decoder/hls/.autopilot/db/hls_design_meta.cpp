@@ -13,7 +13,7 @@ const Port_Property HLS_Design_Meta::port_props[]={
 	Port_Property("M_AXI_TREADY", 1, hls_in, 8, "axis", "out_acc", 1),
 	Port_Property("M_AXI_TKEEP", 2, hls_out, 5, "axis", "out_data", 1),
 	Port_Property("M_AXI_TSTRB", 2, hls_out, 6, "axis", "out_data", 1),
-	Port_Property("M_AXI_TUSER", 16, hls_out, 7, "axis", "out_data", 1),
+	Port_Property("M_AXI_TUSER", 2, hls_out, 7, "axis", "out_data", 1),
 	Port_Property("M_AXI_TLAST", 1, hls_out, 8, "axis", "out_data", 1),
 };
 const char* HLS_Design_Meta::dut_name = "CRC_Decoder";

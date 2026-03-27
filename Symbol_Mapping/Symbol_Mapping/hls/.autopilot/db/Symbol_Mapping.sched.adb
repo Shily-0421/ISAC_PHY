@@ -2604,7 +2604,7 @@
 					<bitwidth>1</bitwidth>
 				</Value>
 				<const_type>0</const_type>
-				<content>1</content>
+				<content>0</content>
 			</item>
 		</consts>
 		<blocks class_id="17" tracking_level="0" version="0">

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'Symbol_Demapping'
 ================================================================
-* Date:           Sun Jan 11 18:16:52 2026
+* Date:           Thu Mar 12 23:32:40 2026
 
 * Version:        2025.2 (Build 6295257 on Nov 14 2025)
 * Project:        Symbol_Demapping
@@ -154,7 +154,7 @@ The critical path consists of the following:
 The critical path consists of the following:
 	'select' operation 16 bit ('abs_real', Symbol_Demapping.cpp:38) [33]  (0.000 ns)
 	'icmp' operation 1 bit ('icmp_ln44', Symbol_Demapping.cpp:44) [37]  (0.853 ns)
-	'store' operation ('store_ln57', Symbol_Demapping.cpp:57) of variable 'p_s', Symbol_Demapping.cpp:57 16 bit on static variable 'pack_buffer' [59]  (0.525 ns)
+	'store' operation ('store_ln48', Symbol_Demapping.cpp:48) of variable 'tmp_1', Symbol_Demapping.cpp:48 16 bit on static variable 'pack_buffer' [55]  (0.525 ns)
 
  <State 3>: 0.453ns
 The critical path consists of the following:

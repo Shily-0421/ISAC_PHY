@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'Symbol_Mapping'
 ================================================================
-* Date:           Fri Jan  2 11:58:29 2026
+* Date:           Thu Mar 12 18:10:17 2026
 
 * Version:        2025.2 (Build 6295257 on Nov 14 2025)
 * Project:        Symbol_Mapping
@@ -129,7 +129,7 @@ ST_3 : Operation 44 [1/2] ( I:0.67ns O:0.67ns )   --->   "%imag_3 = load i4 %QAM
 ST_3 : Operation 45 [1/1] (0.00ns)   --->   "%sext_ln55 = sext i15 %imag_3" [Symbol_Mapping.cpp:55]   --->   Operation 45 'sext' 'sext_ln55' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 46 [1/1] (0.00ns)   --->   "%combined_data = bitconcatenate i127 @_ssdm_op_BitConcatenate.i127.i15.i16.i16.i16.i16.i16.i16.i16, i15 %real_3, i16 %sext_ln55, i16 %sext_ln52, i16 %sext_ln53, i16 %sext_ln50, i16 %sext_ln51, i16 %sext_ln48, i16 %sext_ln49" [Symbol_Mapping.cpp:75]   --->   Operation 46 'bitconcatenate' 'combined_data' <Predicate = true> <Delay = 0.00>
 ST_3 : Operation 47 [1/1] (0.00ns)   --->   "%sext_ln59 = sext i127 %combined_data" [Symbol_Mapping.cpp:59]   --->   Operation 47 'sext' 'sext_ln59' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 48 [2/2] (0.64ns)   --->   "%write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 1" [Symbol_Mapping.cpp:82]   --->   Operation 48 'write' 'write_ln82' <Predicate = true> <Delay = 0.64> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.76> <Adapter> <Opcode : 'read' 'write'>
+ST_3 : Operation 48 [2/2] (0.64ns)   --->   "%write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 0" [Symbol_Mapping.cpp:82]   --->   Operation 48 'write' 'write_ln82' <Predicate = true> <Delay = 0.64> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.76> <Adapter> <Opcode : 'read' 'write'>
 
 State 4 <SV = 3> <Delay = 0.64>
 ST_4 : Operation 49 [1/1] (0.00ns)   --->   "%specpipeline_ln36 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 2, i32 0, i32 0, i32 4294967295, void @empty_1" [Symbol_Mapping.cpp:36]   --->   Operation 49 'specpipeline' 'specpipeline_ln36' <Predicate = true> <Delay = 0.00>
@@ -145,7 +145,7 @@ ST_4 : Operation 58 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void
 ST_4 : Operation 59 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i16 %M_AXIS_V_keep_V"   --->   Operation 59 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 60 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i16 %M_AXIS_V_strb_V"   --->   Operation 60 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 61 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %M_AXIS_V_last_V"   --->   Operation 61 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
-ST_4 : Operation 62 [1/2] ( I:0.64ns O:0.64ns )   --->   "%write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 1" [Symbol_Mapping.cpp:82]   --->   Operation 62 'write' 'write_ln82' <Predicate = true> <Delay = 0.64> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.76> <Adapter> <Opcode : 'read' 'write'>
+ST_4 : Operation 62 [1/2] ( I:0.64ns O:0.64ns )   --->   "%write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 0" [Symbol_Mapping.cpp:82]   --->   Operation 62 'write' 'write_ln82' <Predicate = true> <Delay = 0.64> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.76> <Adapter> <Opcode : 'read' 'write'>
 ST_4 : Operation 63 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln84 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 0, i1 %M_AXIS_V_last_V, i1 0, i1 0, void @empty_2" [Symbol_Mapping.cpp:84]   --->   Operation 63 'specaxissidechannel' 'specaxissidechannel_ln84' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 64 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln84 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 0, i1 %S_AXIS_V_last_V, i1 0, i1 0, void @empty_3" [Symbol_Mapping.cpp:84]   --->   Operation 64 'specaxissidechannel' 'specaxissidechannel_ln84' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 65 [1/1] (0.00ns)   --->   "%ret_ln84 = ret" [Symbol_Mapping.cpp:84]   --->   Operation 65 'ret' 'ret_ln84' <Predicate = true> <Delay = 0.00>

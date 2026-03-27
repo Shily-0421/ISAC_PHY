@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write\\dma_write\\dma_write.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "02/04/26 17:39:10",
+ "timestampMillis": "1770197950236",
+ "buildStep": {
+  "cmdId": "6d816c24-3eaa-41a5-99d3-e489e0dad8ff",
+  "name": "vitis-run",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write\\dma_write\\logs\\dma_write.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Project\\2025_ISAC\\HLS_Repository\\dma_write\\hls_config.cfg --work_dir dma_write ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\dma_write\\hls_config.cfg",
+   "--work_dir",
+   "dma_write"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\dma_write"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "02/04/26 17:39:10",
+ "timestampMillis": "1770197950236",
+ "status": {
+  "cmdId": "6d816c24-3eaa-41a5-99d3-e489e0dad8ff",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "02/04/26 17:39:12",
+ "timestampMillis": "1770197952432",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "dma_write",
+     "file": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write\\dma_write\\dma_write.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write\\dma_write.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "02/04/26 17:39:12",
+ "timestampMillis": "1770197952433",
+ "buildStep": {
+  "cmdId": "224c86d0-04a8-4374-b175-b7b88680e7a8",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\dma_write\\dma_write\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\dma_write"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "02/04/26 17:39:12",
+ "timestampMillis": "1770197952433",
+ "status": {
+  "cmdId": "224c86d0-04a8-4374-b175-b7b88680e7a8",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "02/04/26 17:39:18",
+ "timestampMillis": "1770197958839",
+ "status": {
+  "cmdId": "224c86d0-04a8-4374-b175-b7b88680e7a8",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "02/04/26 17:39:18",
+ "timestampMillis": "1770197958918",
+ "status": {
+  "cmdId": "6d816c24-3eaa-41a5-99d3-e489e0dad8ff",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "02/04/26 17:39:18",
+ "timestampMillis": "1770197958918",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "02/04/26 17:39:18",
+ "timestampMillis": "1770197958918",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

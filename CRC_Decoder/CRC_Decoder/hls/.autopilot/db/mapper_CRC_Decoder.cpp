@@ -282,14 +282,14 @@ auto* sM_AXI_V_keep_V = createStream((hls::stream<char>*)__xlx_apatb_param_M_AXI
 auto* sM_AXI_V_strb_V = createStream((hls::stream<char>*)__xlx_apatb_param_M_AXI_V_strb_V);
   //Create input buffer for M_AXI_V_user_V
   ap_apatb_M_AXI_V_user_V_cap_bc = __xlx_M_AXI_V_user_V_V_size_Reader.read_size();
-  short* __xlx_M_AXI_V_user_V_input_buffer= new short[ap_apatb_M_AXI_V_user_V_cap_bc];
-auto* sM_AXI_V_user_V = createStream((hls::stream<short>*)__xlx_apatb_param_M_AXI_V_user_V);
+  char* __xlx_M_AXI_V_user_V_input_buffer= new char[ap_apatb_M_AXI_V_user_V_cap_bc];
+auto* sM_AXI_V_user_V = createStream((hls::stream<char>*)__xlx_apatb_param_M_AXI_V_user_V);
   //Create input buffer for M_AXI_V_last_V
   ap_apatb_M_AXI_V_last_V_cap_bc = __xlx_M_AXI_V_last_V_V_size_Reader.read_size();
   char* __xlx_M_AXI_V_last_V_input_buffer= new char[ap_apatb_M_AXI_V_last_V_cap_bc];
 auto* sM_AXI_V_last_V = createStream((hls::stream<char>*)__xlx_apatb_param_M_AXI_V_last_V);
   // DUT call
-  CRC_Decoder(sS_AXI_V_data_V->data<short>(), sS_AXI_V_keep_V->data<char>(), sS_AXI_V_strb_V->data<char>(), sS_AXI_V_last_V->data<char>(), sM_AXI_V_data_V->data<short>(), sM_AXI_V_keep_V->data<char>(), sM_AXI_V_strb_V->data<char>(), sM_AXI_V_user_V->data<short>(), sM_AXI_V_last_V->data<char>());
+  CRC_Decoder(sS_AXI_V_data_V->data<short>(), sS_AXI_V_keep_V->data<char>(), sS_AXI_V_strb_V->data<char>(), sS_AXI_V_last_V->data<char>(), sM_AXI_V_data_V->data<short>(), sM_AXI_V_keep_V->data<char>(), sM_AXI_V_strb_V->data<char>(), sM_AXI_V_user_V->data<char>(), sM_AXI_V_last_V->data<char>());
 sS_AXI_V_data_V->transfer((hls::stream<short>*)__xlx_apatb_param_S_AXI_V_data_V);
 sS_AXI_V_keep_V->transfer((hls::stream<char>*)__xlx_apatb_param_S_AXI_V_keep_V);
 sS_AXI_V_strb_V->transfer((hls::stream<char>*)__xlx_apatb_param_S_AXI_V_strb_V);
@@ -297,6 +297,6 @@ sS_AXI_V_last_V->transfer((hls::stream<char>*)__xlx_apatb_param_S_AXI_V_last_V);
 sM_AXI_V_data_V->transfer((hls::stream<short>*)__xlx_apatb_param_M_AXI_V_data_V);
 sM_AXI_V_keep_V->transfer((hls::stream<char>*)__xlx_apatb_param_M_AXI_V_keep_V);
 sM_AXI_V_strb_V->transfer((hls::stream<char>*)__xlx_apatb_param_M_AXI_V_strb_V);
-sM_AXI_V_user_V->transfer((hls::stream<short>*)__xlx_apatb_param_M_AXI_V_user_V);
+sM_AXI_V_user_V->transfer((hls::stream<char>*)__xlx_apatb_param_M_AXI_V_user_V);
 sM_AXI_V_last_V->transfer((hls::stream<char>*)__xlx_apatb_param_M_AXI_V_last_V);
 }

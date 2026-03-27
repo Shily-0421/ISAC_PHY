@@ -688,7 +688,7 @@ entry:47 %sext_ln59 = sext i127 %combined_data
 
 <Node id="59" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="16" op_3_bw="16" op_4_bw="1" op_5_bw="128" op_6_bw="16" op_7_bw="16" op_8_bw="1">
 <![CDATA[
-entry:48 %write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 1
+entry:48 %write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 0
 
 ]]></Node>
 <StgValue><ssdm name="write_ln82"/></StgValue>
@@ -901,7 +901,7 @@ entry:12 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %M_AXIS_V
 
 <Node id="59" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="16" op_3_bw="16" op_4_bw="1" op_5_bw="128" op_6_bw="16" op_7_bw="16" op_8_bw="1">
 <![CDATA[
-entry:48 %write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 1
+entry:48 %write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 0
 
 ]]></Node>
 <StgValue><ssdm name="write_ln82"/></StgValue>

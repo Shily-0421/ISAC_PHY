@@ -1,0 +1,160 @@
+
+
+================================================================
+== Synthesis Summary Report of 'Frame_Unpacker'
+================================================================
++ General Information: 
+    * Date:           Mon Mar 23 20:56:10 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        Frame_Unpacker
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: zynquplusRFSOC
+    * Target device:  xczu47dr-ffve1156-2-i
+    
+
+* Performance & Resource Estimates: 
++-----------------------------------------------+--------+---------------+----------+---------+------+----------+---------+-----------+-------+------+----+-----------+------------+-----+
+|                    Modules                    |  Issue |               | Iteration|         | Trip |          |       Latency       |       |      |    |           |            |     |
+|                    & Loops                    |  Type  | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|    (ns)   | Slack | BRAM | DSP|     FF    |     LUT    | URAM|
++-----------------------------------------------+--------+---------------+----------+---------+------+----------+---------+-----------+-------+------+----+-----------+------------+-----+
+|+ Frame_Unpacker                               |  Timing|              -|         -|   460612|     -|        no|   460611|  1.152e+06|  -0.01|     -|   -|  240 (~0%)|  1242 (~0%)|    -|
+| + Frame_Unpacker_Pipeline_VITIS_LOOP_113_1    |       -|              -|         -|        -|     -|       yes|     1025|  2.562e+03|   0.18|     -|   -|   58 (~0%)|   130 (~0%)|    -|
+|  o VITIS_LOOP_113_1                           |       -|              -|         2|        1|  1023|  yes(flp)|     1023|  2.558e+03|   1.82|     -|   -|          -|           -|    -|
+| o VITIS_LOOP_136_2                            |       -|              -|      1028|        -|     6|        no|     6168|  1.542e+04|   1.82|     -|   -|          -|           -|    -|
+|  + Frame_Unpacker_Pipeline_VITIS_LOOP_138_3   |       -|              -|         -|        -|     -|       yes|     1025|  2.562e+03|   0.18|     -|   -|   17 (~0%)|   127 (~0%)|    -|
+|   o VITIS_LOOP_138_3                          |       -|              -|         2|        1|  1023|  yes(flp)|     1023|  2.558e+03|   1.82|     -|   -|          -|           -|    -|
+| o VITIS_LOOP_150_4                            |       -|              -|      7197|        -|    63|        no|   453411|  1.134e+06|   1.82|     -|   -|          -|           -|    -|
+|  + Frame_Unpacker_Pipeline_VITIS_LOOP_153_5   |       -|              -|         -|        -|     -|       yes|     1025|  2.562e+03|   0.18|     -|   -|   14 (~0%)|   115 (~0%)|    -|
+|   o VITIS_LOOP_153_5                          |       -|              -|         2|        1|  1023|       yes|     1023|  2.558e+03|   1.82|     -|   -|          -|           -|    -|
+|  o VITIS_LOOP_165_6                           |       -|              -|      1028|        -|     6|        no|     6168|  1.542e+04|   1.82|     -|   -|          -|           -|    -|
+|   + Frame_Unpacker_Pipeline_VITIS_LOOP_167_7  |       -|              -|         -|        -|     -|       yes|     1025|  2.562e+03|   0.18|     -|   -|   17 (~0%)|   127 (~0%)|    -|
+|    o VITIS_LOOP_167_7                         |       -|              -|         2|        1|  1023|  yes(flp)|     1023|  2.558e+03|   1.82|     -|   -|          -|           -|    -|
++-----------------------------------------------+--------+---------------+----------+---------+------+----------+---------+-----------+-------+------+----+-----------+------------+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* AXIS
++-----------+-----------+---------------+-------+-------+-------+--------+-------+-------+--------+
+| Interface | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TUSER | TVALID |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+-------+--------+
+| M_AXIS    | out       | both          | 16    | 2     | 1     | 1      | 2     |       | 1      |
+| S_AXIS    | in        | both          | 16    | 2     | 1     | 1      | 2     | 2     | 1      |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+-------+--------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+----------+
+| Interface | Type         | Ports    |
++-----------+--------------+----------+
+| ap_clk    | clock        | ap_clk   |
+| ap_rst_n  | reset        | ap_rst_n |
+| ap_ctrl   | ap_ctrl_none |          |
++-----------+--------------+----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+-----------------------------------------------------------------------------+
+| Argument | Direction | Datatype                                                                    |
++----------+-----------+-----------------------------------------------------------------------------+
+| S_AXIS   | in        | stream<hls::axis<ap_int<16>, 2UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
+| M_AXIS   | out       | stream<hls::axis<ap_int<16>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
++----------+-----------+-----------------------------------------------------------------------------+
+
+* SW-to-HW Mapping
++----------+--------------+-----------+
+| Argument | HW Interface | HW Type   |
++----------+--------------+-----------+
+| S_AXIS   | S_AXIS       | interface |
+| M_AXIS   | M_AXIS       | interface |
++----------+--------------+-----------+
+
+
+================================================================
+== M_AXI Burst Information
+================================================================
+ Note: All burst requests might be further partitioned into multiple requests during RTL generation based on max_read_burst_length or max_write_burst_length settings.
+
+
+================================================================
+== Bind Op Report
+================================================================
++---------------------------------------------+-----+--------+----------------+--------+----------+---------+
+| Name                                        | DSP | Pragma | Variable       | Op     | Impl     | Latency |
++---------------------------------------------+-----+--------+----------------+--------+----------+---------+
+| + Frame_Unpacker                            | 0   |        |                |        |          |         |
+|   icmp_ln141_fu_240_p2                      |     |        | icmp_ln141     | seteq  | auto     | 0       |
+|   icmp_ln136_fu_249_p2                      |     |        | icmp_ln136     | seteq  | auto     | 0       |
+|   i_4_fu_255_p2                             |     |        | i_4            | add    | fabric   | 0       |
+|   icmp_ln142_fu_261_p2                      |     |        | icmp_ln142     | seteq  | auto     | 0       |
+|   add_ln170_fu_301_p2                       |     |        | add_ln170      | add    | fabric   | 0       |
+|   icmp_fu_282_p2                            |     |        | icmp           | setne  | auto     | 0       |
+|   sub_ln150_fu_288_p2                       |     |        | sub_ln150      | sub    | fabric   | 0       |
+|   select_ln150_fu_307_p3                    |     |        | select_ln150   | select | auto_sel | 0       |
+|   empty_29_fu_317_p2                        |     |        | empty_29       | setgt  | auto     | 0       |
+|   sub_ln150_1_fu_323_p2                     |     |        | sub_ln150_1    | sub    | fabric   | 0       |
+|   select_ln150_1_fu_329_p3                  |     |        | select_ln150_1 | select | auto_sel | 0       |
+|   icmp_ln150_fu_340_p2                      |     |        | icmp_ln150     | seteq  | auto     | 0       |
+|   icmp_ln170_fu_349_p2                      |     |        | icmp_ln170     | seteq  | auto     | 0       |
+|   icmp_ln170_1_fu_354_p2                    |     |        | icmp_ln170_1   | seteq  | auto     | 0       |
+|   or_ln170_fu_359_p2                        |     |        | or_ln170       | or     | auto     | 0       |
+|   icmp_ln165_fu_364_p2                      |     |        | icmp_ln165     | seteq  | auto     | 0       |
+|   j_fu_370_p2                               |     |        | j              | add    | fabric   | 0       |
+|   icmp_ln171_fu_376_p2                      |     |        | icmp_ln171     | seteq  | auto     | 0       |
+|   i_7_fu_383_p2                             |     |        | i_7            | add    | fabric   | 0       |
+|  + Frame_Unpacker_Pipeline_VITIS_LOOP_113_1 | 0   |        |                |        |          |         |
+|    icmp_ln113_fu_139_p2                     |     |        | icmp_ln113     | seteq  | auto     | 0       |
+|    i_2_fu_145_p2                            |     |        | i_2            | add    | fabric   | 0       |
+|  + Frame_Unpacker_Pipeline_VITIS_LOOP_138_3 | 0   |        |                |        |          |         |
+|    icmp_ln138_fu_127_p2                     |     |        | icmp_ln138     | seteq  | auto     | 0       |
+|    j_4_fu_133_p2                            |     |        | j_4            | add    | fabric   | 0       |
+|    icmp_ln143_fu_139_p2                     |     |        | icmp_ln143     | seteq  | auto     | 0       |
+|    and_ln141_1_fu_145_p2                    |     |        | and_ln141_1    | and    | auto     | 0       |
+|    and_ln141_fu_151_p2                      |     |        | and_ln141      | and    | auto     | 0       |
+|  + Frame_Unpacker_Pipeline_VITIS_LOOP_153_5 | 0   |        |                |        |          |         |
+|    icmp_ln153_fu_108_p2                     |     |        | icmp_ln153     | seteq  | auto     | 0       |
+|    j_2_fu_114_p2                            |     |        | j_2            | add    | fabric   | 0       |
+|    icmp_ln156_fu_120_p2                     |     |        | icmp_ln156     | seteq  | auto     | 0       |
+|  + Frame_Unpacker_Pipeline_VITIS_LOOP_167_7 | 0   |        |                |        |          |         |
+|    icmp_ln167_fu_127_p2                     |     |        | icmp_ln167     | seteq  | auto     | 0       |
+|    k_2_fu_133_p2                            |     |        | k_2            | add    | fabric   | 0       |
+|    icmp_ln172_fu_139_p2                     |     |        | icmp_ln172     | seteq  | auto     | 0       |
+|    and_ln171_fu_145_p2                      |     |        | and_ln171      | and    | auto     | 0       |
+|    empty_26_fu_151_p2                       |     |        | empty_26       | and    | auto     | 0       |
++---------------------------------------------+-----+--------+----------------+--------+----------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Inferred Pragmas
++--------------+---------+----------------------------------------------------------------------------------------------+---------------------------------+
+| Type         | Options | Location                                                                                     | Inferred From                   |
++--------------+---------+----------------------------------------------------------------------------------------------+---------------------------------+
+| LOOP_FLATTEN | off     | loop VITIS_LOOP_136_2 (Frame_Unpacker.cpp:136:23) in frame_unpacker (Frame_Unpacker.cpp:136) | pipeline Frame_Unpacker.cpp:139 |
+| LOOP_FLATTEN | off     | loop VITIS_LOOP_165_6 (Frame_Unpacker.cpp:165:27) in frame_unpacker (Frame_Unpacker.cpp:165) | pipeline Frame_Unpacker.cpp:168 |
+| PIPELINE     |         | loop VITIS_LOOP_153_5 (Frame_Unpacker.cpp:153:27) in frame_unpacker (Frame_Unpacker.cpp:153) | syn.compile.pipeline_loops=64   |
++--------------+---------+----------------------------------------------------------------------------------------------+---------------------------------+
+
+* Valid Pragma Syntax
++-----------+---------------------------------------------------+--------------------------------------------+
+| Type      | Options                                           | Location                                   |
++-----------+---------------------------------------------------+--------------------------------------------+
+| INTERFACE | mode=ap_ctrl_none port=return                     | in frame_unpacker (Frame_Unpacker.cpp:95)  |
+| INTERFACE | mode=axis register_mode=both port=S_AXIS register | in frame_unpacker (Frame_Unpacker.cpp:96)  |
+| INTERFACE | mode=axis register_mode=both port=M_AXIS register | in frame_unpacker (Frame_Unpacker.cpp:97)  |
+| PIPELINE  | ii=1 style=flp                                    | in frame_unpacker (Frame_Unpacker.cpp:114) |
+| PIPELINE  | ii=1 style=flp                                    | in frame_unpacker (Frame_Unpacker.cpp:139) |
+| PIPELINE  | ii=1 style=flp                                    | in frame_unpacker (Frame_Unpacker.cpp:168) |
++-----------+---------------------------------------------------+--------------------------------------------+
+
+

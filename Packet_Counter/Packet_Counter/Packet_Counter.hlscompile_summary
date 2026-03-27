@@ -1,0 +1,245 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\Packet_Counter.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "01/22/26 16:46:20",
+ "timestampMillis": "1769071580765",
+ "buildStep": {
+  "cmdId": "5199fdee-94a7-4bd1-a5af-d1ba79d76cbb",
+  "name": "v++",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\logs\\Packet_Counter.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\\Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\hls_config.cfg --work_dir Packet_Counter ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\hls_config.cfg",
+   "--work_dir",
+   "Packet_Counter"
+  ],
+  "iniFiles": [
+   {
+    "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\hls_config.cfg",
+    "content": "part=xczu47dr-ffve1156-2-i\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nclock=400MHz\nsyn.file=Packet_Counter.cpp\nsyn.top=Packet_Counter"
+   }
+  ],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Packet_Counter"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/22/26 16:46:20",
+ "timestampMillis": "1769071580765",
+ "status": {
+  "cmdId": "5199fdee-94a7-4bd1-a5af-d1ba79d76cbb",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "01/22/26 16:46:24",
+ "timestampMillis": "1769071584446",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "Packet_Counter",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "01/22/26 16:46:24",
+ "timestampMillis": "1769071584447",
+ "buildStep": {
+  "cmdId": "b549c767-d7fb-4090-b369-f7a94ece8480",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Packet_Counter"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/22/26 16:46:24",
+ "timestampMillis": "1769071584448",
+ "status": {
+  "cmdId": "b549c767-d7fb-4090-b369-f7a94ece8480",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/22/26 16:46:24",
+ "timestampMillis": "1769071584448",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\hls\\hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/22/26 16:46:24",
+ "timestampMillis": "1769071584448",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\hls\\syn\\report\\csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/22/26 16:46:24",
+ "timestampMillis": "1769071584448",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\hls\\syn\\report\\csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/22/26 16:46:42",
+ "timestampMillis": "1769071602610",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/22/26 16:46:42",
+ "timestampMillis": "1769071602610",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/22/26 16:46:42",
+ "timestampMillis": "1769071602611",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/22/26 16:46:42",
+ "timestampMillis": "1769071602611",
+ "status": {
+  "cmdId": "b549c767-d7fb-4090-b369-f7a94ece8480",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/22/26 16:46:42",
+ "timestampMillis": "1769071602706",
+ "status": {
+  "cmdId": "5199fdee-94a7-4bd1-a5af-d1ba79d76cbb",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/22/26 16:46:42",
+ "timestampMillis": "1769071602720",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\reports\\v++_compile_Packet_Counter_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/22/26 16:46:42",
+ "timestampMillis": "1769071602720",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\reports\\.db\\v++_compile_Packet_Counter_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

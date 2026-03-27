@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Unpacker\\Frame_Unpacker\\Frame_Unpacker.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "03/23/26 20:56:35",
+ "timestampMillis": "1774270595987",
+ "buildStep": {
+  "cmdId": "aa70a6f9-cef5-4456-a82a-b3f80c8a8d74",
+  "name": "vitis-run",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Unpacker\\Frame_Unpacker\\logs\\Frame_Unpacker.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Project\\2025_ISAC\\HLS_Repository\\Frame_Unpacker\\hls_config.cfg --work_dir Frame_Unpacker ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\Frame_Unpacker\\hls_config.cfg",
+   "--work_dir",
+   "Frame_Unpacker"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Frame_Unpacker"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "03/23/26 20:56:35",
+ "timestampMillis": "1774270595987",
+ "status": {
+  "cmdId": "aa70a6f9-cef5-4456-a82a-b3f80c8a8d74",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "03/23/26 20:56:38",
+ "timestampMillis": "1774270598220",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "Frame_Unpacker",
+     "file": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Unpacker\\Frame_Unpacker\\Frame_Unpacker.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Unpacker\\Frame_Unpacker.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "03/23/26 20:56:38",
+ "timestampMillis": "1774270598220",
+ "buildStep": {
+  "cmdId": "50810f88-9ccd-477c-a137-46e134e5013d",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Frame_Unpacker\\Frame_Unpacker\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Frame_Unpacker"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "03/23/26 20:56:38",
+ "timestampMillis": "1774270598221",
+ "status": {
+  "cmdId": "50810f88-9ccd-477c-a137-46e134e5013d",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "03/23/26 20:56:48",
+ "timestampMillis": "1774270608572",
+ "status": {
+  "cmdId": "50810f88-9ccd-477c-a137-46e134e5013d",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "03/23/26 20:56:48",
+ "timestampMillis": "1774270608659",
+ "status": {
+  "cmdId": "aa70a6f9-cef5-4456-a82a-b3f80c8a8d74",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "03/23/26 20:56:48",
+ "timestampMillis": "1774270608659",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "03/23/26 20:56:48",
+ "timestampMillis": "1774270608659",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

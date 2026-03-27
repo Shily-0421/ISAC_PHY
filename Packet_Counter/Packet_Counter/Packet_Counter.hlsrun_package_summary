@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\Packet_Counter.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "01/22/26 16:48:35",
+ "timestampMillis": "1769071715807",
+ "buildStep": {
+  "cmdId": "b948a80e-9925-4b2b-aaab-77c79050e48e",
+  "name": "vitis-run",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\logs\\Packet_Counter.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\hls_config.cfg --work_dir Packet_Counter ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\hls_config.cfg",
+   "--work_dir",
+   "Packet_Counter"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Packet_Counter"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/22/26 16:48:35",
+ "timestampMillis": "1769071715807",
+ "status": {
+  "cmdId": "b948a80e-9925-4b2b-aaab-77c79050e48e",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "01/22/26 16:48:38",
+ "timestampMillis": "1769071718055",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "Packet_Counter",
+     "file": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\Packet_Counter.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "01/22/26 16:48:38",
+ "timestampMillis": "1769071718056",
+ "buildStep": {
+  "cmdId": "1c6cb275-b233-44be-b7de-4d5a22b3d569",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Packet_Counter\\Packet_Counter\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Packet_Counter"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/22/26 16:48:38",
+ "timestampMillis": "1769071718056",
+ "status": {
+  "cmdId": "1c6cb275-b233-44be-b7de-4d5a22b3d569",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/22/26 16:48:44",
+ "timestampMillis": "1769071724563",
+ "status": {
+  "cmdId": "1c6cb275-b233-44be-b7de-4d5a22b3d569",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "01/22/26 16:48:44",
+ "timestampMillis": "1769071724659",
+ "status": {
+  "cmdId": "b948a80e-9925-4b2b-aaab-77c79050e48e",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/22/26 16:48:44",
+ "timestampMillis": "1769071724660",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "01/22/26 16:48:44",
+ "timestampMillis": "1769071724660",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

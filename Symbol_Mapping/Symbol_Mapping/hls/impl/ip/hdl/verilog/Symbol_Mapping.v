@@ -298,7 +298,7 @@ Symbol_Mapping_regslice_both #(
 regslice_both_M_AXIS_V_last_V_U(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_n_inv),
-    .data_in(1'd1),
+    .data_in(1'd0),
     .vld_in(M_AXIS_TVALID_int_regslice),
     .ack_in(regslice_both_M_AXIS_V_last_V_U_ack_in_dummy),
     .data_out(M_AXIS_TLAST),

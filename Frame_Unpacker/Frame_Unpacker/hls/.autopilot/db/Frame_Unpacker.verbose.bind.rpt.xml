@@ -1,0 +1,52 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'Frame_Unpacker'" level="0">
+<item name = "Date">Mon Mar 23 20:56:10 2026
+</item>
+<item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
+<item name = "Project">Frame_Unpacker</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynquplusRFSOC</item>
+<item name = "Target device">xczu47dr-ffve1156-2-i</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">2.50 ns, 1.825 ns, 0.68 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">7200, 460611, 18.000 us, 1.152 ms, 7201, 460612, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="grp_Frame_Unpacker_Pipeline_VITIS_LOOP_113_1_fu_139">Frame_Unpacker_Pipeline_VITIS_LOOP_113_1, 1025, 1025, 2.562 us, 2.562 us, 0, 0, loop pipeline flp</column>
+<column name="grp_Frame_Unpacker_Pipeline_VITIS_LOOP_138_3_fu_162">Frame_Unpacker_Pipeline_VITIS_LOOP_138_3, 1025, 1025, 2.562 us, 2.562 us, 0, 0, loop pipeline flp</column>
+<column name="grp_Frame_Unpacker_Pipeline_VITIS_LOOP_153_5_fu_186">Frame_Unpacker_Pipeline_VITIS_LOOP_153_5, 1025, 1025, 2.562 us, 2.562 us, 0, 0, loop pipeline stp</column>
+<column name="grp_Frame_Unpacker_Pipeline_VITIS_LOOP_167_7_fu_208">Frame_Unpacker_Pipeline_VITIS_LOOP_167_7, 1025, 1025, 2.562 us, 2.562 us, 0, 0, loop pipeline flp</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- VITIS_LOOP_136_2">6168, 6168, 1028, -, -, 6, no</column>
+<column name="- VITIS_LOOP_150_4">0, 453411, 7197, -, -, 0 ~ 63, no</column>
+<column name=" + VITIS_LOOP_165_6">6168, 6168, 1028, -, -, 6, no</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+</profile>

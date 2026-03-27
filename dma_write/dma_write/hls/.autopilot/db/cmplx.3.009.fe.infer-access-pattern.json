@@ -1,0 +1,21 @@
+{
+  "0": {
+    "basicblocks": 4,
+    "calls": "",
+    "control_depth": 1,
+    "def_use_depth": 2,
+    "file": "dma_write.cpp",
+    "fileloc": 13,
+    "instructions": 58,
+    "loads": {
+      "L": 4
+    },
+    "memory_accesses": 8,
+    "name": "dma_write",
+    "stores": {
+      "L": 2,
+      "T": 3
+    },
+    "total_instructions": 66
+  }
+}

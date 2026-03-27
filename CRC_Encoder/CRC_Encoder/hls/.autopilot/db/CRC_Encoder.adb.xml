@@ -203,9 +203,9 @@ entry:11 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %M_AXI_V_
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="38" bw="12" op_0_bw="12">
+<Node id="38" bw="10" op_0_bw="10">
 <![CDATA[
-entry:12 %cnt_load = load i12 %cnt
+entry:12 %cnt_load = load i10 %cnt
 
 ]]></Node>
 <StgValue><ssdm name="cnt_load"/></StgValue>
@@ -218,9 +218,9 @@ entry:12 %cnt_load = load i12 %cnt
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="39" bw="1" op_0_bw="12" op_1_bw="12">
+<Node id="39" bw="1" op_0_bw="10" op_1_bw="10">
 <![CDATA[
-entry:13 %icmp_ln21 = icmp_eq  i12 %cnt_load, i12 0
+entry:13 %icmp_ln21 = icmp_eq  i10 %cnt_load, i10 0
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln21"/></StgValue>
@@ -519,9 +519,9 @@ entry:32 %br_ln21 = br i1 %icmp_ln21, void %if.else, void %if.then
 </and_exp></or_exp>
 </condition>
 
-<Node id="60" bw="1" op_0_bw="12" op_1_bw="12">
+<Node id="60" bw="1" op_0_bw="10" op_1_bw="10">
 <![CDATA[
-if.else:0 %icmp_ln55 = icmp_eq  i12 %cnt_load, i12 4095
+if.else:0 %icmp_ln55 = icmp_eq  i10 %cnt_load, i10 1023
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln55"/></StgValue>
@@ -2968,10 +2968,10 @@ if.else520:0 %crc = bitconcatenate i16 @_ssdm_op_BitConcatenate.i16.i1.i1.i1.i1.
 
 <Node id="231" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1">
 <![CDATA[
-if.else520:1 %write_ln102 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXI_V_data_V, i2 %M_AXI_V_keep_V, i2 %M_AXI_V_strb_V, i1 %M_AXI_V_last_V, i16 %crc, i2 3, i2 3, i1 1
+if.else520:1 %write_ln104 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXI_V_data_V, i2 %M_AXI_V_keep_V, i2 %M_AXI_V_strb_V, i1 %M_AXI_V_last_V, i16 %crc, i2 3, i2 3, i1 1
 
 ]]></Node>
-<StgValue><ssdm name="write_ln102"/></StgValue>
+<StgValue><ssdm name="write_ln104"/></StgValue>
 </operation>
 
 <operation id="181" st_id="1" stage="1" lat="1">
@@ -3746,9 +3746,9 @@ if.then254:163 %store_ln85 = store i1 %xor_ln85_4, i1 %p_ZZ11CRC_EncoderRN3hls6s
 </and_exp></or_exp>
 </condition>
 
-<Node id="227" bw="12" op_0_bw="12" op_1_bw="12">
+<Node id="227" bw="10" op_0_bw="10" op_1_bw="10">
 <![CDATA[
-if.then254:164 %add_ln87 = add i12 %cnt_load, i12 1
+if.then254:164 %add_ln87 = add i10 %cnt_load, i10 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln87"/></StgValue>
@@ -3765,7 +3765,7 @@ if.then254:164 %add_ln87 = add i12 %cnt_load, i12 1
 
 <Node id="228" bw="0" op_0_bw="0">
 <![CDATA[
-if.then254:165 %br_ln89 = br void %if.end535
+if.then254:165 %br_ln89 = br void %if.end537
 
 ]]></Node>
 <StgValue><ssdm name="br_ln89"/></StgValue>
@@ -3782,10 +3782,10 @@ if.then254:165 %br_ln89 = br void %if.end535
 
 <Node id="231" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1">
 <![CDATA[
-if.else520:1 %write_ln102 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXI_V_data_V, i2 %M_AXI_V_keep_V, i2 %M_AXI_V_strb_V, i1 %M_AXI_V_last_V, i16 %crc, i2 3, i2 3, i1 1
+if.else520:1 %write_ln104 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXI_V_data_V, i2 %M_AXI_V_keep_V, i2 %M_AXI_V_strb_V, i1 %M_AXI_V_last_V, i16 %crc, i2 3, i2 3, i1 1
 
 ]]></Node>
-<StgValue><ssdm name="write_ln102"/></StgValue>
+<StgValue><ssdm name="write_ln104"/></StgValue>
 </operation>
 
 <operation id="230" st_id="2" stage="1" lat="1">
@@ -3799,7 +3799,7 @@ if.else520:1 %write_ln102 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0
 
 <Node id="232" bw="0" op_0_bw="0">
 <![CDATA[
-if.else520:2 %br_ln0 = br void %if.end535
+if.else520:2 %br_ln0 = br void %if.end537
 
 ]]></Node>
 <StgValue><ssdm name="br_ln0"/></StgValue>
@@ -5079,7 +5079,7 @@ if.then:99 %store_ln51 = store i1 %xor_ln51_1, i1 %p_ZZ11CRC_EncoderRN3hls6strea
 
 <Node id="334" bw="0" op_0_bw="0">
 <![CDATA[
-if.then:100 %br_ln54 = br void %if.end535
+if.then:100 %br_ln54 = br void %if.end537
 
 ]]></Node>
 <StgValue><ssdm name="br_ln54"/></StgValue>
@@ -5092,12 +5092,12 @@ if.then:100 %br_ln54 = br void %if.end535
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="336" bw="12" op_0_bw="12" op_1_bw="0" op_2_bw="12" op_3_bw="0" op_4_bw="12" op_5_bw="0">
+<Node id="336" bw="10" op_0_bw="10" op_1_bw="0" op_2_bw="10" op_3_bw="0" op_4_bw="10" op_5_bw="0">
 <![CDATA[
-if.end535:0 %storemerge9591 = phi i12 1, void %if.then, i12 0, void %if.else520, i12 %add_ln87, void %if.then254
+if.end537:0 %storemerge9595 = phi i10 1, void %if.then, i10 0, void %if.else520, i10 %add_ln87, void %if.then254
 
 ]]></Node>
-<StgValue><ssdm name="storemerge9591"/></StgValue>
+<StgValue><ssdm name="storemerge9595"/></StgValue>
 </operation>
 
 <operation id="312" st_id="2" stage="1" lat="1">
@@ -5107,9 +5107,9 @@ if.end535:0 %storemerge9591 = phi i12 1, void %if.then, i12 0, void %if.else520,
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="337" bw="0" op_0_bw="12" op_1_bw="12" op_2_bw="0">
+<Node id="337" bw="0" op_0_bw="10" op_1_bw="10" op_2_bw="0">
 <![CDATA[
-if.end535:1 %store_ln87 = store i12 %storemerge9591, i12 %cnt
+if.end537:1 %store_ln87 = store i10 %storemerge9595, i10 %cnt
 
 ]]></Node>
 <StgValue><ssdm name="store_ln87"/></StgValue>
@@ -5124,10 +5124,10 @@ if.end535:1 %store_ln87 = store i12 %storemerge9591, i12 %cnt
 
 <Node id="338" bw="0">
 <![CDATA[
-if.end535:2 %ret_ln107 = ret
+if.end537:2 %ret_ln109 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln107"/></StgValue>
+<StgValue><ssdm name="ret_ln109"/></StgValue>
 </operation>
 </state>
 </state_list>
@@ -6107,23 +6107,23 @@ if.end535:2 %ret_ln107 = ret
 </dataflow>
 <dataflow id="825" from="CRC_Encoder_stream_stream_axis_0_lfsr_c_9_load" to="crc" fromId="19" toId="179">
 </dataflow>
-<dataflow id="826" from="_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A" to="write_ln102" fromId="499" toId="180">
+<dataflow id="826" from="_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A" to="write_ln104" fromId="499" toId="180">
 </dataflow>
-<dataflow id="827" from="M_AXI_V_data_V" to="write_ln102" fromId="323" toId="180">
+<dataflow id="827" from="M_AXI_V_data_V" to="write_ln104" fromId="323" toId="180">
 </dataflow>
-<dataflow id="828" from="M_AXI_V_keep_V" to="write_ln102" fromId="324" toId="180">
+<dataflow id="828" from="M_AXI_V_keep_V" to="write_ln104" fromId="324" toId="180">
 </dataflow>
-<dataflow id="829" from="M_AXI_V_strb_V" to="write_ln102" fromId="325" toId="180">
+<dataflow id="829" from="M_AXI_V_strb_V" to="write_ln104" fromId="325" toId="180">
 </dataflow>
-<dataflow id="830" from="M_AXI_V_last_V" to="write_ln102" fromId="326" toId="180">
+<dataflow id="830" from="M_AXI_V_last_V" to="write_ln104" fromId="326" toId="180">
 </dataflow>
-<dataflow id="831" from="crc" to="write_ln102" fromId="179" toId="180">
+<dataflow id="831" from="crc" to="write_ln104" fromId="179" toId="180">
 </dataflow>
-<dataflow id="833" from="StgValue_832" to="write_ln102" fromId="832" toId="180">
+<dataflow id="833" from="StgValue_832" to="write_ln104" fromId="832" toId="180">
 </dataflow>
-<dataflow id="834" from="StgValue_832" to="write_ln102" fromId="832" toId="180">
+<dataflow id="834" from="StgValue_832" to="write_ln104" fromId="832" toId="180">
 </dataflow>
-<dataflow id="836" from="StgValue_835" to="write_ln102" fromId="835" toId="180">
+<dataflow id="836" from="StgValue_835" to="write_ln104" fromId="835" toId="180">
 </dataflow>
 <dataflow id="837" from="_ssdm_op_Read.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A" to="empty" fromId="489" toId="181">
 </dataflow>
@@ -6367,23 +6367,23 @@ if.end535:2 %ret_ln107 = ret
 </dataflow>
 <dataflow id="958" from="StgValue_957" to="add_ln87" fromId="957" toId="227">
 </dataflow>
-<dataflow id="959" from="_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A" to="write_ln102" fromId="499" toId="229">
+<dataflow id="959" from="_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A" to="write_ln104" fromId="499" toId="229">
 </dataflow>
-<dataflow id="960" from="M_AXI_V_data_V" to="write_ln102" fromId="323" toId="229">
+<dataflow id="960" from="M_AXI_V_data_V" to="write_ln104" fromId="323" toId="229">
 </dataflow>
-<dataflow id="961" from="M_AXI_V_keep_V" to="write_ln102" fromId="324" toId="229">
+<dataflow id="961" from="M_AXI_V_keep_V" to="write_ln104" fromId="324" toId="229">
 </dataflow>
-<dataflow id="962" from="M_AXI_V_strb_V" to="write_ln102" fromId="325" toId="229">
+<dataflow id="962" from="M_AXI_V_strb_V" to="write_ln104" fromId="325" toId="229">
 </dataflow>
-<dataflow id="963" from="M_AXI_V_last_V" to="write_ln102" fromId="326" toId="229">
+<dataflow id="963" from="M_AXI_V_last_V" to="write_ln104" fromId="326" toId="229">
 </dataflow>
-<dataflow id="964" from="crc" to="write_ln102" fromId="179" toId="229">
+<dataflow id="964" from="crc" to="write_ln104" fromId="179" toId="229">
 </dataflow>
-<dataflow id="965" from="StgValue_832" to="write_ln102" fromId="832" toId="229">
+<dataflow id="965" from="StgValue_832" to="write_ln104" fromId="832" toId="229">
 </dataflow>
-<dataflow id="966" from="StgValue_832" to="write_ln102" fromId="832" toId="229">
+<dataflow id="966" from="StgValue_832" to="write_ln104" fromId="832" toId="229">
 </dataflow>
-<dataflow id="967" from="StgValue_835" to="write_ln102" fromId="835" toId="229">
+<dataflow id="967" from="StgValue_835" to="write_ln104" fromId="835" toId="229">
 </dataflow>
 <dataflow id="968" from="_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A" to="write_ln27" fromId="499" toId="231">
 </dataflow>
@@ -6715,33 +6715,33 @@ if.end535:2 %ret_ln107 = ret
 </dataflow>
 <dataflow id="1132" from="p_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0" to="store_ln51" fromId="343" toId="309">
 </dataflow>
-<dataflow id="1133" from="StgValue_957" to="storemerge9591" fromId="957" toId="311">
+<dataflow id="1133" from="StgValue_957" to="storemerge9595" fromId="957" toId="311">
 <condition id="-1">
 <or_exp><and_exp><literal name="icmp_ln21" val="1"/>
 </and_exp></or_exp>
 </condition>
 </dataflow>
-<dataflow id="1134" from="br_ln54" to="storemerge9591" fromId="310" toId="311">
+<dataflow id="1134" from="br_ln54" to="storemerge9595" fromId="310" toId="311">
 </dataflow>
-<dataflow id="1135" from="StgValue_444" to="storemerge9591" fromId="444" toId="311">
+<dataflow id="1135" from="StgValue_444" to="storemerge9595" fromId="444" toId="311">
 <condition id="-1">
 <or_exp><and_exp><literal name="icmp_ln21" val="0"/>
 <literal name="icmp_ln55" val="1"/>
 </and_exp></or_exp>
 </condition>
 </dataflow>
-<dataflow id="1136" from="br_ln0" to="storemerge9591" fromId="230" toId="311">
+<dataflow id="1136" from="br_ln0" to="storemerge9595" fromId="230" toId="311">
 </dataflow>
-<dataflow id="1137" from="add_ln87" to="storemerge9591" fromId="227" toId="311">
+<dataflow id="1137" from="add_ln87" to="storemerge9595" fromId="227" toId="311">
 <condition id="-1">
 <or_exp><and_exp><literal name="icmp_ln21" val="0"/>
 <literal name="icmp_ln55" val="0"/>
 </and_exp></or_exp>
 </condition>
 </dataflow>
-<dataflow id="1138" from="br_ln89" to="storemerge9591" fromId="228" toId="311">
+<dataflow id="1138" from="br_ln89" to="storemerge9595" fromId="228" toId="311">
 </dataflow>
-<dataflow id="1139" from="storemerge9591" to="store_ln87" fromId="311" toId="312">
+<dataflow id="1139" from="storemerge9595" to="store_ln87" fromId="311" toId="312">
 </dataflow>
 <dataflow id="1140" from="cnt" to="store_ln87" fromId="327" toId="312">
 </dataflow>

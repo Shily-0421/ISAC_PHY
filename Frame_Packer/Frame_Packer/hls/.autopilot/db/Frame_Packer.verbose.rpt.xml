@@ -1,0 +1,166 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'Frame_Packer'" level="0">
+<item name = "Date">Thu Feb  5 14:36:38 2026
+</item>
+<item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
+<item name = "Project">Frame_Packer</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynquplusRFSOC</item>
+<item name = "Target device">xczu47dr-ffve1156-2-i</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">2.50 ns, 1.674 ns, 0.68 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">?, ?, ?, ?, ?, ?, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147">Frame_Packer_Pipeline_VITIS_LOOP_59_1, 7160, 7160, 17.900 us, 17.900 us, 0, 0, loop pipeline flp</column>
+<column name="grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167">Frame_Packer_Pipeline_VITIS_LOOP_72_3, 7162, 7162, 17.905 us, 17.905 us, 0, 0, loop pipeline flp</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- VITIS_LOOP_67_2">?, ?, 7166, -, -, ?, no</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 149, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">-, -, 38, 224, -</column>
+<column name="Memory">-, -, -, -, -</column>
+<column name="Multiplexer">-, -, 0, 312, -</column>
+<column name="Register">-, -, 178, -, -</column>
+<specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
+<specialColumn name="Utilization (%)">0, 0, ~0, ~0, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147">Frame_Packer_Pipeline_VITIS_LOOP_59_1, 0, 0, 19, 112, 0</column>
+<column name="grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167">Frame_Packer_Pipeline_VITIS_LOOP_72_3, 0, 0, 19, 112, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="add_ln67_fu_275_p2">+, 0, 0, 23, 16, 2</column>
+<column name="j_3_fu_242_p2">+, 0, 0, 39, 32, 1</column>
+<column name="ap_block_state7">and, 0, 0, 2, 1, 1</column>
+<column name="grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147_M_AXIS_TREADY">and, 0, 0, 2, 1, 1</column>
+<column name="grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167_M_AXIS_TREADY">and, 0, 0, 2, 1, 1</column>
+<column name="icmp_ln67_1_fu_269_p2">icmp, 0, 0, 38, 31, 1</column>
+<column name="icmp_ln67_fu_232_p2">icmp, 0, 0, 39, 32, 32</column>
+<column name="ap_block_state1">or, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state13">or, 0, 0, 2, 1, 1</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="M_AXIS_TDATA_blk_n">9, 2, 1, 2</column>
+<column name="M_AXIS_TDATA_int_regslice">37, 7, 16, 112</column>
+<column name="M_AXIS_TDATA_reg">9, 2, 16, 32</column>
+<column name="M_AXIS_TKEEP_int_regslice">31, 6, 2, 12</column>
+<column name="M_AXIS_TKEEP_reg">9, 2, 2, 4</column>
+<column name="M_AXIS_TLAST_int_regslice">31, 6, 1, 6</column>
+<column name="M_AXIS_TLAST_reg">9, 2, 1, 2</column>
+<column name="M_AXIS_TSTRB_int_regslice">31, 6, 2, 12</column>
+<column name="M_AXIS_TSTRB_reg">9, 2, 2, 4</column>
+<column name="M_AXIS_TVALID_int_regslice">20, 4, 1, 4</column>
+<column name="S_AXIS_TDATA_blk_n">9, 2, 1, 2</column>
+<column name="S_AXIS_TREADY_int_regslice">20, 4, 1, 4</column>
+<column name="ap_NS_fsm">65, 14, 1, 14</column>
+<column name="dbg_n_phy_frame_r_1_data_in">14, 3, 16, 48</column>
+<column name="j_fu_88">9, 2, 32, 64</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="M_AXIS_TDATA_reg">16, 0, 16, 0</column>
+<column name="M_AXIS_TKEEP_reg">2, 0, 2, 0</column>
+<column name="M_AXIS_TLAST_reg">1, 0, 1, 0</column>
+<column name="M_AXIS_TSTRB_reg">2, 0, 2, 0</column>
+<column name="N_phy_frame_high_data_reg_302">16, 0, 16, 0</column>
+<column name="N_phy_frame_low_data_reg_288">16, 0, 16, 0</column>
+<column name="N_phy_frame_low_last_reg_297">1, 0, 1, 0</column>
+<column name="N_phy_frame_reg_314">32, 0, 32, 0</column>
+<column name="ap_CS_fsm">13, 0, 13, 0</column>
+<column name="dbg_N_phy_frame_1_data_reg">16, 0, 16, 0</column>
+<column name="dbg_N_phy_frame_1_vld_reg">0, 0, 1, 1</column>
+<column name="dbg_cnt_1_data_reg">9, 0, 16, 7</column>
+<column name="dbg_cnt_1_vld_reg">0, 0, 1, 1</column>
+<column name="dbg_n_phy_frame_r_1_data_reg">16, 0, 16, 0</column>
+<column name="dbg_n_phy_frame_r_1_vld_reg">0, 0, 1, 1</column>
+<column name="grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147_ap_start_reg">1, 0, 1, 0</column>
+<column name="grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167_ap_start_reg">1, 0, 1, 0</column>
+<column name="j_fu_88">32, 0, 32, 0</column>
+<column name="reg_208">2, 0, 2, 0</column>
+<column name="reg_213">2, 0, 2, 0</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="ap_clk">in, 1, ap_ctrl_none, Frame_Packer, return value</column>
+<column name="ap_rst_n">in, 1, ap_ctrl_none, Frame_Packer, return value</column>
+<column name="S_AXIS_TDATA">in, 16, axis, S_AXIS_V_data_V, pointer</column>
+<column name="S_AXIS_TVALID">in, 1, axis, S_AXIS_V_last_V, pointer</column>
+<column name="S_AXIS_TREADY">out, 1, axis, S_AXIS_V_last_V, pointer</column>
+<column name="S_AXIS_TLAST">in, 1, axis, S_AXIS_V_last_V, pointer</column>
+<column name="S_AXIS_TKEEP">in, 2, axis, S_AXIS_V_keep_V, pointer</column>
+<column name="S_AXIS_TSTRB">in, 2, axis, S_AXIS_V_strb_V, pointer</column>
+<column name="M_AXIS_TDATA">out, 16, axis, M_AXIS_V_data_V, pointer</column>
+<column name="M_AXIS_TVALID">out, 1, axis, M_AXIS_V_last_V, pointer</column>
+<column name="M_AXIS_TREADY">in, 1, axis, M_AXIS_V_last_V, pointer</column>
+<column name="M_AXIS_TLAST">out, 1, axis, M_AXIS_V_last_V, pointer</column>
+<column name="M_AXIS_TKEEP">out, 2, axis, M_AXIS_V_keep_V, pointer</column>
+<column name="M_AXIS_TSTRB">out, 2, axis, M_AXIS_V_strb_V, pointer</column>
+<column name="dbg_N_phy_frame">out, 16, ap_none, dbg_N_phy_frame, pointer</column>
+<column name="dbg_n_phy_frame_r">out, 16, ap_none, dbg_n_phy_frame_r, pointer</column>
+<column name="dbg_cnt">out, 16, ap_none, dbg_cnt, pointer</column>
+</table>
+</item>
+</section>
+</profile>

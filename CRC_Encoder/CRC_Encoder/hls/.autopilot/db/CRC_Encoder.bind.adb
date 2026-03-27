@@ -343,7 +343,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>12</bitwidth>
+					<bitwidth>10</bitwidth>
 				</Value>
 				<oprand_edges>
 					<count>1</count>
@@ -412,7 +412,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>0.80</m_delay>
+				<m_delay>0.78</m_delay>
 				<m_topoIndex>2</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -1423,7 +1423,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>0.80</m_delay>
+				<m_delay>0.78</m_delay>
 				<m_topoIndex>20</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -10909,7 +10909,7 @@
 						<coreId>1</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>12</bitwidth>
+					<bitwidth>10</bitwidth>
 				</Value>
 				<oprand_edges>
 					<count>2</count>
@@ -10922,7 +10922,7 @@
 				<m_isOnCriticalPath>0</m_isOnCriticalPath>
 				<m_isLCDNode>0</m_isLCDNode>
 				<m_isStartOfPath>0</m_isStartOfPath>
-				<m_delay>0.80</m_delay>
+				<m_delay>0.78</m_delay>
 				<m_topoIndex>210</m_topoIndex>
 				<m_clusterGroupNumber>-1</m_clusterGroupNumber>
 			</item>
@@ -11059,10 +11059,10 @@
 					<Obj>
 						<type>0</type>
 						<id>231</id>
-						<name>M_AXI_V_data_V_write_ln102</name>
+						<name>M_AXI_V_data_V_write_ln104</name>
 						<fileName>CRC_Encoder.cpp</fileName>
 						<fileDirectory>C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder</fileDirectory>
-						<lineNumber>102</lineNumber>
+						<lineNumber>104</lineNumber>
 						<contextFuncName>CRC_Encoder</contextFuncName>
 						<contextNormFuncName>CRC_Encoder</contextNormFuncName>
 						<inlineStackInfo>
@@ -11078,7 +11078,7 @@
 											<first>CRC_Encoder.cpp</first>
 											<second>CRC_Encoder</second>
 										</first>
-										<second>102</second>
+										<second>104</second>
 									</item>
 								</second>
 							</item>
@@ -16957,7 +16957,7 @@
 					<Obj>
 						<type>0</type>
 						<id>336</id>
-						<name>storemerge9591</name>
+						<name>storemerge9595</name>
 						<fileName>CRC_Encoder.cpp</fileName>
 						<fileDirectory>C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder</fileDirectory>
 						<lineNumber>87</lineNumber>
@@ -16992,7 +16992,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>12</bitwidth>
+					<bitwidth>10</bitwidth>
 				</Value>
 				<oprand_edges>
 					<count>6</count>
@@ -17076,10 +17076,10 @@
 					<Obj>
 						<type>0</type>
 						<id>338</id>
-						<name>_ln107</name>
+						<name>_ln109</name>
 						<fileName>CRC_Encoder.cpp</fileName>
 						<fileDirectory>C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder</fileDirectory>
-						<lineNumber>107</lineNumber>
+						<lineNumber>109</lineNumber>
 						<contextFuncName>CRC_Encoder</contextFuncName>
 						<contextNormFuncName>CRC_Encoder</contextNormFuncName>
 						<inlineStackInfo>
@@ -17095,7 +17095,7 @@
 											<first>CRC_Encoder.cpp</first>
 											<second>CRC_Encoder</second>
 										</first>
-										<second>107</second>
+										<second>109</second>
 									</item>
 								</second>
 							</item>
@@ -17156,7 +17156,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>12</bitwidth>
+					<bitwidth>10</bitwidth>
 				</Value>
 				<const_type>0</const_type>
 				<content>0</content>
@@ -17683,10 +17683,10 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>12</bitwidth>
+					<bitwidth>10</bitwidth>
 				</Value>
 				<const_type>0</const_type>
-				<content>4095</content>
+				<content>1023</content>
 			</item>
 			<item class_id_reference="16" object_id="_321">
 				<Value>
@@ -17714,7 +17714,7 @@
 						<coreId>4294967295</coreId>
 						<rtlModuleName></rtlModuleName>
 					</Obj>
-					<bitwidth>12</bitwidth>
+					<bitwidth>10</bitwidth>
 				</Value>
 				<const_type>0</const_type>
 				<content>1</content>
@@ -18199,7 +18199,7 @@
 				<Obj>
 					<type>3</type>
 					<id>339</id>
-					<name>if.end535</name>
+					<name>if.end537</name>
 					<fileName></fileName>
 					<fileDirectory></fileDirectory>
 					<lineNumber>0</lineNumber>
@@ -28803,7 +28803,7 @@
 			</second>
 		</item>
 		<item>
-			<first>storemerge9591_phi_fu_160</first>
+			<first>storemerge9595_phi_fu_160</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -31231,7 +31231,7 @@
 			</second>
 		</item>
 		<item>
-			<first>storemerge9591_reg_157</first>
+			<first>storemerge9595_reg_157</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>
@@ -31567,7 +31567,7 @@
 		<count>1</count>
 		<item_version>0</item_version>
 		<item>
-			<first>storemerge9591_reg_157</first>
+			<first>storemerge9595_reg_157</first>
 			<second>
 				<count>1</count>
 				<item_version>0</item_version>

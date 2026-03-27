@@ -1,0 +1,300 @@
+02/04/26 16:54:40: Running xcd server. This server was built by gradle.
+02/04/26 16:54:40: Server was asked to start on port: '63518'
+02/04/26 16:54:40: Server is using token UUID: 'a455e1ec-de0a-48e0-9b91-a40f76d9c343'
+02/04/26 16:54:40: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+02/04/26 16:54:40: Attempting to start server on port '63518'
+02/04/26 16:54:40: Running Dispatch Server
+02/04/26 16:54:40: Version 2.2.0
+02/04/26 16:54:42: Dispatch Server: Accepted socket connection from client
+02/04/26 16:54:42: Starting Socket connection
+02/04/26 16:54:42: EXCHANGE_TOKEN received, server token: a455e1ec-de0a-48e0-9b91-a40f76d9c343, passed token: a455e1ec-de0a-48e0-9b91-a40f76d9c343
+02/04/26 16:54:42: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+02/04/26 16:54:42: SESSION_MGR: creating session with session uuid: '27cc0188-952e-454f-a982-1ddf856b1152' and name 'v++_compile_Frame_Unpacker'
+02/04/26 16:54:42: KERNEL_SVC: creating session with uuid: '27cc0188-952e-454f-a982-1ddf856b1152' and name 'v++_compile_Frame_Unpacker'
+02/04/26 16:54:42: GUIDANCE_SMGR: creating guidance session with uuid: '27cc0188-952e-454f-a982-1ddf856b1152' and name 'v++_compile_Frame_Unpacker'
+02/04/26 16:54:42: SYSTEM_DIAGRAM: creating session with uuid: '27cc0188-952e-454f-a982-1ddf856b1152' and name 'v++_compile_Frame_Unpacker'
+02/04/26 16:54:45: Dispatch Server: Accepted socket connection from client
+02/04/26 16:54:45: Starting Socket connection
+02/04/26 16:55:05: SESSION_MGR: closing session for UUID '27cc0188-952e-454f-a982-1ddf856b1152' with name 'v++_compile_Frame_Unpacker'
+02/04/26 16:55:05: KERNEL_SVC: closing session for UUID '27cc0188-952e-454f-a982-1ddf856b1152' with name 'v++_compile_Frame_Unpacker'
+02/04/26 16:55:05: GUIDANCE_SMGR: closing session for UUID '27cc0188-952e-454f-a982-1ddf856b1152' with name 'v++_compile_Frame_Unpacker'
+02/04/26 16:55:05: SYSTEM_DIAGRAM: closing session for UUID '27cc0188-952e-454f-a982-1ddf856b1152' with name 'v++_compile_Frame_Unpacker'
+02/04/26 16:55:05: STOP_SERVER received, server token: a455e1ec-de0a-48e0-9b91-a40f76d9c343, passed token: a455e1ec-de0a-48e0-9b91-a40f76d9c343
+02/04/26 16:55:05: Socket received request to stop server.
+02/04/26 16:55:05: Dispatch Server: do_await_stop
+02/04/26 16:55:05: SERVER: destructor for server bound to port 63518
+02/04/26 16:55:32: Running xcd server. This server was built by gradle.
+02/04/26 16:55:32: Server was asked to start on port: '62642'
+02/04/26 16:55:32: Server is using token UUID: '6d417032-97ac-4b0b-949d-377ff3529c07'
+02/04/26 16:55:32: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+02/04/26 16:55:32: Attempting to start server on port '62642'
+02/04/26 16:55:32: Running Dispatch Server
+02/04/26 16:55:32: Version 2.2.0
+02/04/26 16:55:34: Dispatch Server: Accepted socket connection from client
+02/04/26 16:55:34: Starting Socket connection
+02/04/26 16:55:34: EXCHANGE_TOKEN received, server token: 6d417032-97ac-4b0b-949d-377ff3529c07, passed token: 6d417032-97ac-4b0b-949d-377ff3529c07
+02/04/26 16:55:34: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+02/04/26 16:55:34: SESSION_MGR: creating session with session uuid: '045b8480-2a3e-4d63-a206-78f0981392b8' and name 'vitis-run_compile_Frame_Unpacker'
+02/04/26 16:55:34: KERNEL_SVC: creating session with uuid: '045b8480-2a3e-4d63-a206-78f0981392b8' and name 'vitis-run_compile_Frame_Unpacker'
+02/04/26 16:55:34: GUIDANCE_SMGR: creating guidance session with uuid: '045b8480-2a3e-4d63-a206-78f0981392b8' and name 'vitis-run_compile_Frame_Unpacker'
+02/04/26 16:55:34: SYSTEM_DIAGRAM: creating session with uuid: '045b8480-2a3e-4d63-a206-78f0981392b8' and name 'vitis-run_compile_Frame_Unpacker'
+02/04/26 16:55:36: Dispatch Server: Accepted socket connection from client
+02/04/26 16:55:36: Starting Socket connection
+02/04/26 16:55:43: SESSION_MGR: closing session for UUID '045b8480-2a3e-4d63-a206-78f0981392b8' with name 'vitis-run_compile_Frame_Unpacker'
+02/04/26 16:55:43: KERNEL_SVC: closing session for UUID '045b8480-2a3e-4d63-a206-78f0981392b8' with name 'vitis-run_compile_Frame_Unpacker'
+02/04/26 16:55:43: GUIDANCE_SMGR: closing session for UUID '045b8480-2a3e-4d63-a206-78f0981392b8' with name 'vitis-run_compile_Frame_Unpacker'
+02/04/26 16:55:43: SYSTEM_DIAGRAM: closing session for UUID '045b8480-2a3e-4d63-a206-78f0981392b8' with name 'vitis-run_compile_Frame_Unpacker'
+02/04/26 16:55:43: STOP_SERVER received, server token: 6d417032-97ac-4b0b-949d-377ff3529c07, passed token: 6d417032-97ac-4b0b-949d-377ff3529c07
+02/04/26 16:55:43: Socket received request to stop server.
+02/04/26 16:55:43: Dispatch Server: do_await_stop
+02/04/26 16:55:43: SERVER: destructor for server bound to port 62642
+03/12/26 23:33:25: Running xcd server. This server was built by gradle.
+03/12/26 23:33:25: Server was asked to start on port: '62807'
+03/12/26 23:33:25: Server is using token UUID: '4bf56674-686f-420b-8faf-f4aa9c793f51'
+03/12/26 23:33:25: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/12/26 23:33:25: Attempting to start server on port '62807'
+03/12/26 23:33:25: Running Dispatch Server
+03/12/26 23:33:25: Version 2.2.0
+03/12/26 23:33:27: Dispatch Server: Accepted socket connection from client
+03/12/26 23:33:27: Starting Socket connection
+03/12/26 23:33:27: EXCHANGE_TOKEN received, server token: 4bf56674-686f-420b-8faf-f4aa9c793f51, passed token: 4bf56674-686f-420b-8faf-f4aa9c793f51
+03/12/26 23:33:27: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/12/26 23:33:27: SESSION_MGR: creating session with session uuid: 'abd3312a-c207-45c3-a126-45f4919cd1c5' and name 'v++_compile_Frame_Unpacker'
+03/12/26 23:33:27: KERNEL_SVC: creating session with uuid: 'abd3312a-c207-45c3-a126-45f4919cd1c5' and name 'v++_compile_Frame_Unpacker'
+03/12/26 23:33:27: GUIDANCE_SMGR: creating guidance session with uuid: 'abd3312a-c207-45c3-a126-45f4919cd1c5' and name 'v++_compile_Frame_Unpacker'
+03/12/26 23:33:27: SYSTEM_DIAGRAM: creating session with uuid: 'abd3312a-c207-45c3-a126-45f4919cd1c5' and name 'v++_compile_Frame_Unpacker'
+03/12/26 23:33:29: Dispatch Server: Accepted socket connection from client
+03/12/26 23:33:29: Starting Socket connection
+03/12/26 23:33:49: SESSION_MGR: closing session for UUID 'abd3312a-c207-45c3-a126-45f4919cd1c5' with name 'v++_compile_Frame_Unpacker'
+03/12/26 23:33:49: KERNEL_SVC: closing session for UUID 'abd3312a-c207-45c3-a126-45f4919cd1c5' with name 'v++_compile_Frame_Unpacker'
+03/12/26 23:33:49: GUIDANCE_SMGR: closing session for UUID 'abd3312a-c207-45c3-a126-45f4919cd1c5' with name 'v++_compile_Frame_Unpacker'
+03/12/26 23:33:49: SYSTEM_DIAGRAM: closing session for UUID 'abd3312a-c207-45c3-a126-45f4919cd1c5' with name 'v++_compile_Frame_Unpacker'
+03/12/26 23:33:49: STOP_SERVER received, server token: 4bf56674-686f-420b-8faf-f4aa9c793f51, passed token: 4bf56674-686f-420b-8faf-f4aa9c793f51
+03/12/26 23:33:49: Socket received request to stop server.
+03/12/26 23:33:49: Dispatch Server: do_await_stop
+03/12/26 23:33:49: SERVER: destructor for server bound to port 62807
+03/12/26 23:34:05: Running xcd server. This server was built by gradle.
+03/12/26 23:34:05: Server was asked to start on port: '50956'
+03/12/26 23:34:05: Server is using token UUID: '6608f102-79d8-4bdd-850d-7d96bfc58178'
+03/12/26 23:34:05: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/12/26 23:34:05: Attempting to start server on port '50956'
+03/12/26 23:34:05: Running Dispatch Server
+03/12/26 23:34:05: Version 2.2.0
+03/12/26 23:34:08: Dispatch Server: Accepted socket connection from client
+03/12/26 23:34:08: Starting Socket connection
+03/12/26 23:34:08: EXCHANGE_TOKEN received, server token: 6608f102-79d8-4bdd-850d-7d96bfc58178, passed token: 6608f102-79d8-4bdd-850d-7d96bfc58178
+03/12/26 23:34:08: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/12/26 23:34:08: SESSION_MGR: creating session with session uuid: 'f4119d39-c169-4238-ae06-b1bcc3a834f8' and name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:34:08: KERNEL_SVC: creating session with uuid: 'f4119d39-c169-4238-ae06-b1bcc3a834f8' and name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:34:08: GUIDANCE_SMGR: creating guidance session with uuid: 'f4119d39-c169-4238-ae06-b1bcc3a834f8' and name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:34:08: SYSTEM_DIAGRAM: creating session with uuid: 'f4119d39-c169-4238-ae06-b1bcc3a834f8' and name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:34:10: Dispatch Server: Accepted socket connection from client
+03/12/26 23:34:10: Starting Socket connection
+03/12/26 23:34:16: SESSION_MGR: closing session for UUID 'f4119d39-c169-4238-ae06-b1bcc3a834f8' with name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:34:16: KERNEL_SVC: closing session for UUID 'f4119d39-c169-4238-ae06-b1bcc3a834f8' with name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:34:16: GUIDANCE_SMGR: closing session for UUID 'f4119d39-c169-4238-ae06-b1bcc3a834f8' with name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:34:16: SYSTEM_DIAGRAM: closing session for UUID 'f4119d39-c169-4238-ae06-b1bcc3a834f8' with name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:34:16: STOP_SERVER received, server token: 6608f102-79d8-4bdd-850d-7d96bfc58178, passed token: 6608f102-79d8-4bdd-850d-7d96bfc58178
+03/12/26 23:34:16: Socket received request to stop server.
+03/12/26 23:34:16: Dispatch Server: do_await_stop
+03/12/26 23:34:16: SERVER: destructor for server bound to port 50956
+03/12/26 23:46:31: Running xcd server. This server was built by gradle.
+03/12/26 23:46:31: Server was asked to start on port: '62996'
+03/12/26 23:46:31: Server is using token UUID: '5683ac2b-fb9f-4395-a26c-3b72e182e4bd'
+03/12/26 23:46:31: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/12/26 23:46:31: Attempting to start server on port '62996'
+03/12/26 23:46:31: Running Dispatch Server
+03/12/26 23:46:31: Version 2.2.0
+03/12/26 23:46:34: Dispatch Server: Accepted socket connection from client
+03/12/26 23:46:34: Starting Socket connection
+03/12/26 23:46:34: EXCHANGE_TOKEN received, server token: 5683ac2b-fb9f-4395-a26c-3b72e182e4bd, passed token: 5683ac2b-fb9f-4395-a26c-3b72e182e4bd
+03/12/26 23:46:34: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/12/26 23:46:34: SESSION_MGR: creating session with session uuid: '2af24745-fec1-4838-9187-7ca8a4428643' and name 'v++_compile_Frame_Unpacker'
+03/12/26 23:46:34: KERNEL_SVC: creating session with uuid: '2af24745-fec1-4838-9187-7ca8a4428643' and name 'v++_compile_Frame_Unpacker'
+03/12/26 23:46:34: GUIDANCE_SMGR: creating guidance session with uuid: '2af24745-fec1-4838-9187-7ca8a4428643' and name 'v++_compile_Frame_Unpacker'
+03/12/26 23:46:34: SYSTEM_DIAGRAM: creating session with uuid: '2af24745-fec1-4838-9187-7ca8a4428643' and name 'v++_compile_Frame_Unpacker'
+03/12/26 23:46:36: Dispatch Server: Accepted socket connection from client
+03/12/26 23:46:36: Starting Socket connection
+03/12/26 23:46:56: SESSION_MGR: closing session for UUID '2af24745-fec1-4838-9187-7ca8a4428643' with name 'v++_compile_Frame_Unpacker'
+03/12/26 23:46:56: KERNEL_SVC: closing session for UUID '2af24745-fec1-4838-9187-7ca8a4428643' with name 'v++_compile_Frame_Unpacker'
+03/12/26 23:46:56: GUIDANCE_SMGR: closing session for UUID '2af24745-fec1-4838-9187-7ca8a4428643' with name 'v++_compile_Frame_Unpacker'
+03/12/26 23:46:56: SYSTEM_DIAGRAM: closing session for UUID '2af24745-fec1-4838-9187-7ca8a4428643' with name 'v++_compile_Frame_Unpacker'
+03/12/26 23:46:56: STOP_SERVER received, server token: 5683ac2b-fb9f-4395-a26c-3b72e182e4bd, passed token: 5683ac2b-fb9f-4395-a26c-3b72e182e4bd
+03/12/26 23:46:56: Socket received request to stop server.
+03/12/26 23:46:56: Dispatch Server: do_await_stop
+03/12/26 23:46:56: SERVER: destructor for server bound to port 62996
+03/12/26 23:47:02: Running xcd server. This server was built by gradle.
+03/12/26 23:47:02: Server was asked to start on port: '63286'
+03/12/26 23:47:02: Server is using token UUID: 'ac0b309b-f794-4eb3-a8e6-fec988f54da9'
+03/12/26 23:47:02: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/12/26 23:47:02: Attempting to start server on port '63286'
+03/12/26 23:47:02: Running Dispatch Server
+03/12/26 23:47:02: Version 2.2.0
+03/12/26 23:47:04: Dispatch Server: Accepted socket connection from client
+03/12/26 23:47:04: Starting Socket connection
+03/12/26 23:47:04: EXCHANGE_TOKEN received, server token: ac0b309b-f794-4eb3-a8e6-fec988f54da9, passed token: ac0b309b-f794-4eb3-a8e6-fec988f54da9
+03/12/26 23:47:05: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/12/26 23:47:05: SESSION_MGR: creating session with session uuid: '161d7152-9a13-45f3-ab6e-0f78616f9167' and name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:47:05: KERNEL_SVC: creating session with uuid: '161d7152-9a13-45f3-ab6e-0f78616f9167' and name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:47:05: GUIDANCE_SMGR: creating guidance session with uuid: '161d7152-9a13-45f3-ab6e-0f78616f9167' and name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:47:05: SYSTEM_DIAGRAM: creating session with uuid: '161d7152-9a13-45f3-ab6e-0f78616f9167' and name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:47:07: Dispatch Server: Accepted socket connection from client
+03/12/26 23:47:07: Starting Socket connection
+03/12/26 23:47:14: SESSION_MGR: closing session for UUID '161d7152-9a13-45f3-ab6e-0f78616f9167' with name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:47:14: KERNEL_SVC: closing session for UUID '161d7152-9a13-45f3-ab6e-0f78616f9167' with name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:47:14: GUIDANCE_SMGR: closing session for UUID '161d7152-9a13-45f3-ab6e-0f78616f9167' with name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:47:14: SYSTEM_DIAGRAM: closing session for UUID '161d7152-9a13-45f3-ab6e-0f78616f9167' with name 'vitis-run_compile_Frame_Unpacker'
+03/12/26 23:47:14: STOP_SERVER received, server token: ac0b309b-f794-4eb3-a8e6-fec988f54da9, passed token: ac0b309b-f794-4eb3-a8e6-fec988f54da9
+03/12/26 23:47:14: Socket received request to stop server.
+03/12/26 23:47:14: Dispatch Server: do_await_stop
+03/12/26 23:47:14: SERVER: destructor for server bound to port 63286
+03/14/26 16:37:49: Running xcd server. This server was built by gradle.
+03/14/26 16:37:49: Server was asked to start on port: '5574'
+03/14/26 16:37:49: Server is using token UUID: 'c0d3e2ea-a98c-439b-a663-24612fb0d3d5'
+03/14/26 16:37:49: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/14/26 16:37:49: Attempting to start server on port '5574'
+03/14/26 16:37:49: Running Dispatch Server
+03/14/26 16:37:49: Version 2.2.0
+03/14/26 16:37:51: Dispatch Server: Accepted socket connection from client
+03/14/26 16:37:51: Starting Socket connection
+03/14/26 16:37:51: EXCHANGE_TOKEN received, server token: c0d3e2ea-a98c-439b-a663-24612fb0d3d5, passed token: c0d3e2ea-a98c-439b-a663-24612fb0d3d5
+03/14/26 16:37:52: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/14/26 16:37:52: SESSION_MGR: creating session with session uuid: 'f3245c10-aff5-4797-901f-933a26e80df4' and name 'v++_compile_Frame_Unpacker'
+03/14/26 16:37:52: KERNEL_SVC: creating session with uuid: 'f3245c10-aff5-4797-901f-933a26e80df4' and name 'v++_compile_Frame_Unpacker'
+03/14/26 16:37:52: GUIDANCE_SMGR: creating guidance session with uuid: 'f3245c10-aff5-4797-901f-933a26e80df4' and name 'v++_compile_Frame_Unpacker'
+03/14/26 16:37:52: SYSTEM_DIAGRAM: creating session with uuid: 'f3245c10-aff5-4797-901f-933a26e80df4' and name 'v++_compile_Frame_Unpacker'
+03/14/26 16:37:55: Dispatch Server: Accepted socket connection from client
+03/14/26 16:37:55: Starting Socket connection
+03/14/26 16:38:16: SESSION_MGR: closing session for UUID 'f3245c10-aff5-4797-901f-933a26e80df4' with name 'v++_compile_Frame_Unpacker'
+03/14/26 16:38:16: KERNEL_SVC: closing session for UUID 'f3245c10-aff5-4797-901f-933a26e80df4' with name 'v++_compile_Frame_Unpacker'
+03/14/26 16:38:16: GUIDANCE_SMGR: closing session for UUID 'f3245c10-aff5-4797-901f-933a26e80df4' with name 'v++_compile_Frame_Unpacker'
+03/14/26 16:38:16: SYSTEM_DIAGRAM: closing session for UUID 'f3245c10-aff5-4797-901f-933a26e80df4' with name 'v++_compile_Frame_Unpacker'
+03/14/26 16:38:16: STOP_SERVER received, server token: c0d3e2ea-a98c-439b-a663-24612fb0d3d5, passed token: c0d3e2ea-a98c-439b-a663-24612fb0d3d5
+03/14/26 16:38:16: Socket received request to stop server.
+03/14/26 16:38:16: Dispatch Server: do_await_stop
+03/14/26 16:38:16: SERVER: destructor for server bound to port 5574
+03/14/26 16:38:20: Running xcd server. This server was built by gradle.
+03/14/26 16:38:20: Server was asked to start on port: '2057'
+03/14/26 16:38:20: Server is using token UUID: '9f0f2c70-6319-446e-acf1-1035eaa852a9'
+03/14/26 16:38:20: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/14/26 16:38:20: Attempting to start server on port '2057'
+03/14/26 16:38:20: Running Dispatch Server
+03/14/26 16:38:20: Version 2.2.0
+03/14/26 16:38:23: Dispatch Server: Accepted socket connection from client
+03/14/26 16:38:23: Starting Socket connection
+03/14/26 16:38:23: EXCHANGE_TOKEN received, server token: 9f0f2c70-6319-446e-acf1-1035eaa852a9, passed token: 9f0f2c70-6319-446e-acf1-1035eaa852a9
+03/14/26 16:38:23: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/14/26 16:38:23: SESSION_MGR: creating session with session uuid: 'b53120c8-a3d3-4242-9c74-8b82031960dc' and name 'vitis-run_compile_Frame_Unpacker'
+03/14/26 16:38:23: KERNEL_SVC: creating session with uuid: 'b53120c8-a3d3-4242-9c74-8b82031960dc' and name 'vitis-run_compile_Frame_Unpacker'
+03/14/26 16:38:23: GUIDANCE_SMGR: creating guidance session with uuid: 'b53120c8-a3d3-4242-9c74-8b82031960dc' and name 'vitis-run_compile_Frame_Unpacker'
+03/14/26 16:38:23: SYSTEM_DIAGRAM: creating session with uuid: 'b53120c8-a3d3-4242-9c74-8b82031960dc' and name 'vitis-run_compile_Frame_Unpacker'
+03/14/26 16:38:25: Dispatch Server: Accepted socket connection from client
+03/14/26 16:38:25: Starting Socket connection
+03/14/26 16:38:31: SESSION_MGR: closing session for UUID 'b53120c8-a3d3-4242-9c74-8b82031960dc' with name 'vitis-run_compile_Frame_Unpacker'
+03/14/26 16:38:31: KERNEL_SVC: closing session for UUID 'b53120c8-a3d3-4242-9c74-8b82031960dc' with name 'vitis-run_compile_Frame_Unpacker'
+03/14/26 16:38:31: GUIDANCE_SMGR: closing session for UUID 'b53120c8-a3d3-4242-9c74-8b82031960dc' with name 'vitis-run_compile_Frame_Unpacker'
+03/14/26 16:38:31: SYSTEM_DIAGRAM: closing session for UUID 'b53120c8-a3d3-4242-9c74-8b82031960dc' with name 'vitis-run_compile_Frame_Unpacker'
+03/14/26 16:38:31: STOP_SERVER received, server token: 9f0f2c70-6319-446e-acf1-1035eaa852a9, passed token: 9f0f2c70-6319-446e-acf1-1035eaa852a9
+03/14/26 16:38:31: Socket received request to stop server.
+03/14/26 16:38:31: Dispatch Server: do_await_stop
+03/14/26 16:38:31: SERVER: destructor for server bound to port 2057
+03/20/26 14:54:01: Running xcd server. This server was built by gradle.
+03/20/26 14:54:01: Server was asked to start on port: '9078'
+03/20/26 14:54:01: Server is using token UUID: '47d65ba9-0e1e-45b1-9a5c-32fd04542f5f'
+03/20/26 14:54:01: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/20/26 14:54:01: Attempting to start server on port '9078'
+03/20/26 14:54:01: Running Dispatch Server
+03/20/26 14:54:01: Version 2.2.0
+03/20/26 14:54:04: Dispatch Server: Accepted socket connection from client
+03/20/26 14:54:04: Starting Socket connection
+03/20/26 14:54:04: EXCHANGE_TOKEN received, server token: 47d65ba9-0e1e-45b1-9a5c-32fd04542f5f, passed token: 47d65ba9-0e1e-45b1-9a5c-32fd04542f5f
+03/20/26 14:54:04: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/20/26 14:54:04: SESSION_MGR: creating session with session uuid: '6868348d-2d92-4fb3-b8c5-837dec4327fa' and name 'v++_compile_Frame_Unpacker'
+03/20/26 14:54:04: KERNEL_SVC: creating session with uuid: '6868348d-2d92-4fb3-b8c5-837dec4327fa' and name 'v++_compile_Frame_Unpacker'
+03/20/26 14:54:04: GUIDANCE_SMGR: creating guidance session with uuid: '6868348d-2d92-4fb3-b8c5-837dec4327fa' and name 'v++_compile_Frame_Unpacker'
+03/20/26 14:54:04: SYSTEM_DIAGRAM: creating session with uuid: '6868348d-2d92-4fb3-b8c5-837dec4327fa' and name 'v++_compile_Frame_Unpacker'
+03/20/26 14:54:08: Dispatch Server: Accepted socket connection from client
+03/20/26 14:54:08: Starting Socket connection
+03/20/26 14:54:28: SESSION_MGR: closing session for UUID '6868348d-2d92-4fb3-b8c5-837dec4327fa' with name 'v++_compile_Frame_Unpacker'
+03/20/26 14:54:28: KERNEL_SVC: closing session for UUID '6868348d-2d92-4fb3-b8c5-837dec4327fa' with name 'v++_compile_Frame_Unpacker'
+03/20/26 14:54:28: GUIDANCE_SMGR: closing session for UUID '6868348d-2d92-4fb3-b8c5-837dec4327fa' with name 'v++_compile_Frame_Unpacker'
+03/20/26 14:54:28: SYSTEM_DIAGRAM: closing session for UUID '6868348d-2d92-4fb3-b8c5-837dec4327fa' with name 'v++_compile_Frame_Unpacker'
+03/20/26 14:54:28: STOP_SERVER received, server token: 47d65ba9-0e1e-45b1-9a5c-32fd04542f5f, passed token: 47d65ba9-0e1e-45b1-9a5c-32fd04542f5f
+03/20/26 14:54:28: Socket received request to stop server.
+03/20/26 14:54:28: Dispatch Server: do_await_stop
+03/20/26 14:54:28: SERVER: destructor for server bound to port 9078
+03/20/26 14:54:54: Running xcd server. This server was built by gradle.
+03/20/26 14:54:54: Server was asked to start on port: '8478'
+03/20/26 14:54:54: Server is using token UUID: '7b6d3751-7523-4f41-9b68-7ad890493da1'
+03/20/26 14:54:54: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/20/26 14:54:54: Attempting to start server on port '8478'
+03/20/26 14:54:54: Running Dispatch Server
+03/20/26 14:54:54: Version 2.2.0
+03/20/26 14:54:56: Dispatch Server: Accepted socket connection from client
+03/20/26 14:54:56: Starting Socket connection
+03/20/26 14:54:56: EXCHANGE_TOKEN received, server token: 7b6d3751-7523-4f41-9b68-7ad890493da1, passed token: 7b6d3751-7523-4f41-9b68-7ad890493da1
+03/20/26 14:54:56: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/20/26 14:54:56: SESSION_MGR: creating session with session uuid: '58940f03-7f3b-435d-893e-daf53b3a525e' and name 'vitis-run_compile_Frame_Unpacker'
+03/20/26 14:54:56: KERNEL_SVC: creating session with uuid: '58940f03-7f3b-435d-893e-daf53b3a525e' and name 'vitis-run_compile_Frame_Unpacker'
+03/20/26 14:54:56: GUIDANCE_SMGR: creating guidance session with uuid: '58940f03-7f3b-435d-893e-daf53b3a525e' and name 'vitis-run_compile_Frame_Unpacker'
+03/20/26 14:54:56: SYSTEM_DIAGRAM: creating session with uuid: '58940f03-7f3b-435d-893e-daf53b3a525e' and name 'vitis-run_compile_Frame_Unpacker'
+03/20/26 14:54:58: Dispatch Server: Accepted socket connection from client
+03/20/26 14:54:58: Starting Socket connection
+03/20/26 14:55:07: SESSION_MGR: closing session for UUID '58940f03-7f3b-435d-893e-daf53b3a525e' with name 'vitis-run_compile_Frame_Unpacker'
+03/20/26 14:55:07: KERNEL_SVC: closing session for UUID '58940f03-7f3b-435d-893e-daf53b3a525e' with name 'vitis-run_compile_Frame_Unpacker'
+03/20/26 14:55:07: GUIDANCE_SMGR: closing session for UUID '58940f03-7f3b-435d-893e-daf53b3a525e' with name 'vitis-run_compile_Frame_Unpacker'
+03/20/26 14:55:07: SYSTEM_DIAGRAM: closing session for UUID '58940f03-7f3b-435d-893e-daf53b3a525e' with name 'vitis-run_compile_Frame_Unpacker'
+03/20/26 14:55:07: STOP_SERVER received, server token: 7b6d3751-7523-4f41-9b68-7ad890493da1, passed token: 7b6d3751-7523-4f41-9b68-7ad890493da1
+03/20/26 14:55:07: Socket received request to stop server.
+03/20/26 14:55:07: Dispatch Server: do_await_stop
+03/20/26 14:55:07: SERVER: destructor for server bound to port 8478
+03/23/26 20:55:44: Running xcd server. This server was built by gradle.
+03/23/26 20:55:44: Server was asked to start on port: '11186'
+03/23/26 20:55:44: Server is using token UUID: '4d822ac4-cfa8-4fb8-b747-2f64b3322c21'
+03/23/26 20:55:44: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/23/26 20:55:44: Attempting to start server on port '11186'
+03/23/26 20:55:44: Running Dispatch Server
+03/23/26 20:55:44: Version 2.2.0
+03/23/26 20:55:46: Dispatch Server: Accepted socket connection from client
+03/23/26 20:55:46: Starting Socket connection
+03/23/26 20:55:46: EXCHANGE_TOKEN received, server token: 4d822ac4-cfa8-4fb8-b747-2f64b3322c21, passed token: 4d822ac4-cfa8-4fb8-b747-2f64b3322c21
+03/23/26 20:55:46: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/23/26 20:55:46: SESSION_MGR: creating session with session uuid: '00ecb86f-b39b-4836-8e5a-02f86d26e2ad' and name 'v++_compile_Frame_Unpacker'
+03/23/26 20:55:46: KERNEL_SVC: creating session with uuid: '00ecb86f-b39b-4836-8e5a-02f86d26e2ad' and name 'v++_compile_Frame_Unpacker'
+03/23/26 20:55:46: GUIDANCE_SMGR: creating guidance session with uuid: '00ecb86f-b39b-4836-8e5a-02f86d26e2ad' and name 'v++_compile_Frame_Unpacker'
+03/23/26 20:55:46: SYSTEM_DIAGRAM: creating session with uuid: '00ecb86f-b39b-4836-8e5a-02f86d26e2ad' and name 'v++_compile_Frame_Unpacker'
+03/23/26 20:55:50: Dispatch Server: Accepted socket connection from client
+03/23/26 20:55:50: Starting Socket connection
+03/23/26 20:56:12: SESSION_MGR: closing session for UUID '00ecb86f-b39b-4836-8e5a-02f86d26e2ad' with name 'v++_compile_Frame_Unpacker'
+03/23/26 20:56:12: KERNEL_SVC: closing session for UUID '00ecb86f-b39b-4836-8e5a-02f86d26e2ad' with name 'v++_compile_Frame_Unpacker'
+03/23/26 20:56:12: GUIDANCE_SMGR: closing session for UUID '00ecb86f-b39b-4836-8e5a-02f86d26e2ad' with name 'v++_compile_Frame_Unpacker'
+03/23/26 20:56:12: SYSTEM_DIAGRAM: closing session for UUID '00ecb86f-b39b-4836-8e5a-02f86d26e2ad' with name 'v++_compile_Frame_Unpacker'
+03/23/26 20:56:12: STOP_SERVER received, server token: 4d822ac4-cfa8-4fb8-b747-2f64b3322c21, passed token: 4d822ac4-cfa8-4fb8-b747-2f64b3322c21
+03/23/26 20:56:12: Socket received request to stop server.
+03/23/26 20:56:12: Dispatch Server: do_await_stop
+03/23/26 20:56:12: SERVER: destructor for server bound to port 11186
+03/23/26 20:56:33: Running xcd server. This server was built by gradle.
+03/23/26 20:56:33: Server was asked to start on port: '6725'
+03/23/26 20:56:33: Server is using token UUID: 'ca0c578e-726d-46b9-91d7-473d0ee0c179'
+03/23/26 20:56:33: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/23/26 20:56:33: Attempting to start server on port '6725'
+03/23/26 20:56:33: Running Dispatch Server
+03/23/26 20:56:33: Version 2.2.0
+03/23/26 20:56:35: Dispatch Server: Accepted socket connection from client
+03/23/26 20:56:35: Starting Socket connection
+03/23/26 20:56:35: EXCHANGE_TOKEN received, server token: ca0c578e-726d-46b9-91d7-473d0ee0c179, passed token: ca0c578e-726d-46b9-91d7-473d0ee0c179
+03/23/26 20:56:36: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/23/26 20:56:36: SESSION_MGR: creating session with session uuid: 'c5c1d9c9-8f2d-48e6-a9a1-8e2340bb179a' and name 'vitis-run_compile_Frame_Unpacker'
+03/23/26 20:56:36: KERNEL_SVC: creating session with uuid: 'c5c1d9c9-8f2d-48e6-a9a1-8e2340bb179a' and name 'vitis-run_compile_Frame_Unpacker'
+03/23/26 20:56:36: GUIDANCE_SMGR: creating guidance session with uuid: 'c5c1d9c9-8f2d-48e6-a9a1-8e2340bb179a' and name 'vitis-run_compile_Frame_Unpacker'
+03/23/26 20:56:36: SYSTEM_DIAGRAM: creating session with uuid: 'c5c1d9c9-8f2d-48e6-a9a1-8e2340bb179a' and name 'vitis-run_compile_Frame_Unpacker'
+03/23/26 20:56:38: Dispatch Server: Accepted socket connection from client
+03/23/26 20:56:38: Starting Socket connection
+03/23/26 20:56:48: SESSION_MGR: closing session for UUID 'c5c1d9c9-8f2d-48e6-a9a1-8e2340bb179a' with name 'vitis-run_compile_Frame_Unpacker'
+03/23/26 20:56:48: KERNEL_SVC: closing session for UUID 'c5c1d9c9-8f2d-48e6-a9a1-8e2340bb179a' with name 'vitis-run_compile_Frame_Unpacker'
+03/23/26 20:56:48: GUIDANCE_SMGR: closing session for UUID 'c5c1d9c9-8f2d-48e6-a9a1-8e2340bb179a' with name 'vitis-run_compile_Frame_Unpacker'
+03/23/26 20:56:48: SYSTEM_DIAGRAM: closing session for UUID 'c5c1d9c9-8f2d-48e6-a9a1-8e2340bb179a' with name 'vitis-run_compile_Frame_Unpacker'
+03/23/26 20:56:48: STOP_SERVER received, server token: ca0c578e-726d-46b9-91d7-473d0ee0c179, passed token: ca0c578e-726d-46b9-91d7-473d0ee0c179
+03/23/26 20:56:48: Socket received request to stop server.
+03/23/26 20:56:48: Dispatch Server: do_await_stop
+03/23/26 20:56:48: SERVER: destructor for server bound to port 6725

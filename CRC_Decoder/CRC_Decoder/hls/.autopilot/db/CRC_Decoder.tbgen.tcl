@@ -27,7 +27,7 @@ set C_modelArgList {
 	{ M_AXI_V_data_V int 16 regular {axi_s 1 volatile  { M_AXI Data } }  }
 	{ M_AXI_V_keep_V int 2 regular {axi_s 1 volatile  { M_AXI Keep } }  }
 	{ M_AXI_V_strb_V int 2 regular {axi_s 1 volatile  { M_AXI Strb } }  }
-	{ M_AXI_V_user_V int 16 regular {axi_s 1 volatile  { M_AXI User } }  }
+	{ M_AXI_V_user_V int 2 regular {axi_s 1 volatile  { M_AXI User } }  }
 	{ M_AXI_V_last_V int 1 regular {axi_s 1 volatile  { M_AXI Last } }  }
 }
 set hasAXIMCache 0
@@ -41,7 +41,7 @@ set C_modelArgMapList {[
  	{ "Name" : "M_AXI_V_data_V", "interface" : "axis", "bitwidth" : 16, "direction" : "WRITEONLY"} , 
  	{ "Name" : "M_AXI_V_keep_V", "interface" : "axis", "bitwidth" : 2, "direction" : "WRITEONLY"} , 
  	{ "Name" : "M_AXI_V_strb_V", "interface" : "axis", "bitwidth" : 2, "direction" : "WRITEONLY"} , 
- 	{ "Name" : "M_AXI_V_user_V", "interface" : "axis", "bitwidth" : 16, "direction" : "WRITEONLY"} , 
+ 	{ "Name" : "M_AXI_V_user_V", "interface" : "axis", "bitwidth" : 2, "direction" : "WRITEONLY"} , 
  	{ "Name" : "M_AXI_V_last_V", "interface" : "axis", "bitwidth" : 1, "direction" : "WRITEONLY"} ]}
 # RTL Port declarations: 
 set portNum 15
@@ -59,7 +59,7 @@ set portList {
 	{ M_AXI_TREADY sc_in sc_logic 1 outacc 8 } 
 	{ M_AXI_TKEEP sc_out sc_lv 2 signal 5 } 
 	{ M_AXI_TSTRB sc_out sc_lv 2 signal 6 } 
-	{ M_AXI_TUSER sc_out sc_lv 16 signal 7 } 
+	{ M_AXI_TUSER sc_out sc_lv 2 signal 7 } 
 	{ M_AXI_TLAST sc_out sc_lv 1 signal 8 } 
 }
 set NewPortList {[ 
@@ -76,7 +76,7 @@ set NewPortList {[
  	{ "name": "M_AXI_TREADY", "direction": "in", "datatype": "sc_logic", "bitwidth":1, "type": "outacc", "bundle":{"name": "M_AXI_V_last_V", "role": "default" }} , 
  	{ "name": "M_AXI_TKEEP", "direction": "out", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "M_AXI_V_keep_V", "role": "default" }} , 
  	{ "name": "M_AXI_TSTRB", "direction": "out", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "M_AXI_V_strb_V", "role": "default" }} , 
- 	{ "name": "M_AXI_TUSER", "direction": "out", "datatype": "sc_lv", "bitwidth":16, "type": "signal", "bundle":{"name": "M_AXI_V_user_V", "role": "default" }} , 
+ 	{ "name": "M_AXI_TUSER", "direction": "out", "datatype": "sc_lv", "bitwidth":2, "type": "signal", "bundle":{"name": "M_AXI_V_user_V", "role": "default" }} , 
  	{ "name": "M_AXI_TLAST", "direction": "out", "datatype": "sc_lv", "bitwidth":1, "type": "signal", "bundle":{"name": "M_AXI_V_last_V", "role": "default" }}  ]}
 
 set ArgLastReadFirstWriteLatency {
@@ -126,7 +126,7 @@ set Spec2ImplPortList {
 	M_AXI_V_data_V { axis {  { M_AXI_TDATA out_data 1 16 } } }
 	M_AXI_V_keep_V { axis {  { M_AXI_TKEEP out_data 1 2 } } }
 	M_AXI_V_strb_V { axis {  { M_AXI_TSTRB out_data 1 2 } } }
-	M_AXI_V_user_V { axis {  { M_AXI_TUSER out_data 1 16 } } }
+	M_AXI_V_user_V { axis {  { M_AXI_TUSER out_data 1 2 } } }
 	M_AXI_V_last_V { axis {  { M_AXI_TVALID out_vld 1 1 }  { M_AXI_TREADY out_acc 0 1 }  { M_AXI_TLAST out_data 1 1 } } }
 }
 

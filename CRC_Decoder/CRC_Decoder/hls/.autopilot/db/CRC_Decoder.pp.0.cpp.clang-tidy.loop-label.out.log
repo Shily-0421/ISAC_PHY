@@ -18,18 +18,18 @@ C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CR
       ^
       VITIS_LOOP_1251_1: 
 C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:5801:7: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:50044:9: remark: Added loop label VITIS_LOOP_42_1:   [xilinx-label-all-loops]
+C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:50046:9: remark: Added loop label VITIS_LOOP_44_1:   [xilinx-label-all-loops]
         for (uint8_t j = 0; j < 16; j++) {
         ^
-        VITIS_LOOP_42_1: 
-C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:50044:9: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:50078:9: remark: Added loop label VITIS_LOOP_76_2:   [xilinx-label-all-loops]
+        VITIS_LOOP_44_1: 
+C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:50046:9: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:50080:9: remark: Added loop label VITIS_LOOP_78_2:   [xilinx-label-all-loops]
         for (uint8_t j = 0; j < 16; j++) {
         ^
-        VITIS_LOOP_76_2: 
-C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:50078:9: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:50113:9: remark: Added loop label VITIS_LOOP_111_3:   [xilinx-label-all-loops]
+        VITIS_LOOP_78_2: 
+C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:50080:9: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:50115:9: remark: Added loop label VITIS_LOOP_113_3:   [xilinx-label-all-loops]
         for (uint8_t i = 0; i < 16; i++) {
         ^
-        VITIS_LOOP_111_3: 
-C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:50113:9: note: FIX-IT applied suggested code changes
+        VITIS_LOOP_113_3: 
+C:\Project\2025_ISAC\HLS_Repository\CRC_Decoder\CRC_Decoder\hls\.autopilot\db\CRC_Decoder.pp.0.cpp:50115:9: note: FIX-IT applied suggested code changes

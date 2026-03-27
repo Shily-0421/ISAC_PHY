@@ -32,18 +32,18 @@ architecture behav of CRC_Encoder is
     attribute DowngradeIPIdentifiedWarnings of behav : architecture is "yes";
     attribute CORE_GENERATION_INFO : STRING;
     attribute CORE_GENERATION_INFO of behav : architecture is
-    "CRC_Encoder_CRC_Encoder,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=1.288000,HLS_SYN_LAT=1,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=71,HLS_SYN_LUT=697,HLS_VERSION=2025_2}";
+    "CRC_Encoder_CRC_Encoder,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=1.288000,HLS_SYN_LAT=1,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=69,HLS_SYN_LUT=691,HLS_VERSION=2025_2}";
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_logic_0 : STD_LOGIC := '0';
     constant ap_ST_fsm_state1 : STD_LOGIC_VECTOR (1 downto 0) := "01";
     constant ap_ST_fsm_state2 : STD_LOGIC_VECTOR (1 downto 0) := "10";
-    constant ap_const_lv12_0 : STD_LOGIC_VECTOR (11 downto 0) := "000000000000";
+    constant ap_const_lv10_0 : STD_LOGIC_VECTOR (9 downto 0) := "0000000000";
     constant ap_const_lv1_0 : STD_LOGIC_VECTOR (0 downto 0) := "0";
     constant ap_const_boolean_1 : BOOLEAN := true;
     constant ap_const_lv32_0 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
     constant ap_const_lv1_1 : STD_LOGIC_VECTOR (0 downto 0) := "1";
     constant ap_const_lv32_1 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000001";
-    constant ap_const_lv12_1 : STD_LOGIC_VECTOR (11 downto 0) := "000000000001";
+    constant ap_const_lv10_1 : STD_LOGIC_VECTOR (9 downto 0) := "0000000001";
     constant ap_const_boolean_0 : BOOLEAN := false;
     constant ap_const_lv2_3 : STD_LOGIC_VECTOR (1 downto 0) := "11";
     constant ap_const_lv32_4 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000100";
@@ -60,10 +60,10 @@ architecture behav of CRC_Encoder is
     constant ap_const_lv32_3 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000011";
     constant ap_const_lv32_7 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000111";
     constant ap_const_lv32_F : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000001111";
-    constant ap_const_lv12_FFF : STD_LOGIC_VECTOR (11 downto 0) := "111111111111";
+    constant ap_const_lv10_3FF : STD_LOGIC_VECTOR (9 downto 0) := "1111111111";
 
     signal ap_rst_n_inv : STD_LOGIC;
-    signal cnt : STD_LOGIC_VECTOR (11 downto 0) := "000000000000";
+    signal cnt : STD_LOGIC_VECTOR (9 downto 0) := "0000000000";
     signal CRC_Encoder_stream_stream_axis_0_lfsr_c_9 : STD_LOGIC_VECTOR (0 downto 0) := "0";
     signal CRC_Encoder_stream_stream_axis_0_lfsr_c_8 : STD_LOGIC_VECTOR (0 downto 0) := "0";
     signal CRC_Encoder_stream_stream_axis_0_lfsr_c_7 : STD_LOGIC_VECTOR (0 downto 0) := "0";
@@ -172,12 +172,12 @@ architecture behav of CRC_Encoder is
     signal tmp_13_reg_1948 : STD_LOGIC_VECTOR (0 downto 0);
     signal grp_fu_302_p3 : STD_LOGIC_VECTOR (0 downto 0);
     signal tmp_14_reg_1956 : STD_LOGIC_VECTOR (0 downto 0);
-    signal ap_phi_mux_storemerge9591_phi_fu_160_p6 : STD_LOGIC_VECTOR (11 downto 0);
+    signal ap_phi_mux_storemerge9595_phi_fu_160_p6 : STD_LOGIC_VECTOR (9 downto 0);
     signal ap_predicate_op203_write_state2 : BOOLEAN;
     signal ap_predicate_op229_write_state2 : BOOLEAN;
     signal regslice_both_M_AXI_V_data_V_U_apdone_blk : STD_LOGIC;
     signal ap_block_state2 : BOOLEAN;
-    signal add_ln87_fu_1279_p2 : STD_LOGIC_VECTOR (11 downto 0);
+    signal add_ln87_fu_1279_p2 : STD_LOGIC_VECTOR (9 downto 0);
     signal xor_ln36_4_fu_1304_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal xor_ln37_4_fu_1329_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal xor_ln38_4_fu_1354_p2 : STD_LOGIC_VECTOR (0 downto 0);
@@ -743,7 +743,7 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if (((ap_const_logic_1 = ap_CS_fsm_state2) and (ap_const_boolean_0 = ap_block_state2))) then
-                cnt <= ap_phi_mux_storemerge9591_phi_fu_160_p6;
+                cnt <= ap_phi_mux_storemerge9595_phi_fu_160_p6;
             end if;
         end if;
     end process;
@@ -905,7 +905,7 @@ begin
         end if; 
     end process;
 
-    add_ln87_fu_1279_p2 <= std_logic_vector(unsigned(cnt) + unsigned(ap_const_lv12_1));
+    add_ln87_fu_1279_p2 <= std_logic_vector(unsigned(cnt) + unsigned(ap_const_lv10_1));
     ap_CS_fsm_state1 <= ap_CS_fsm(0);
     ap_CS_fsm_state2 <= ap_CS_fsm(1);
 
@@ -941,20 +941,20 @@ begin
     end process;
 
 
-    ap_phi_mux_storemerge9591_phi_fu_160_p6_assign_proc : process(ap_CS_fsm_state2, icmp_ln21_reg_1704, icmp_ln55_reg_1708, add_ln87_fu_1279_p2)
+    ap_phi_mux_storemerge9595_phi_fu_160_p6_assign_proc : process(ap_CS_fsm_state2, icmp_ln21_reg_1704, icmp_ln55_reg_1708, add_ln87_fu_1279_p2)
     begin
         if ((ap_const_logic_1 = ap_CS_fsm_state2)) then
             if (((icmp_ln55_reg_1708 = ap_const_lv1_0) and (icmp_ln21_reg_1704 = ap_const_lv1_0))) then 
-                ap_phi_mux_storemerge9591_phi_fu_160_p6 <= add_ln87_fu_1279_p2;
+                ap_phi_mux_storemerge9595_phi_fu_160_p6 <= add_ln87_fu_1279_p2;
             elsif (((icmp_ln55_reg_1708 = ap_const_lv1_1) and (icmp_ln21_reg_1704 = ap_const_lv1_0))) then 
-                ap_phi_mux_storemerge9591_phi_fu_160_p6 <= ap_const_lv12_0;
+                ap_phi_mux_storemerge9595_phi_fu_160_p6 <= ap_const_lv10_0;
             elsif ((icmp_ln21_reg_1704 = ap_const_lv1_1)) then 
-                ap_phi_mux_storemerge9591_phi_fu_160_p6 <= ap_const_lv12_1;
+                ap_phi_mux_storemerge9595_phi_fu_160_p6 <= ap_const_lv10_1;
             else 
-                ap_phi_mux_storemerge9591_phi_fu_160_p6 <= "XXXXXXXXXXXX";
+                ap_phi_mux_storemerge9595_phi_fu_160_p6 <= "XXXXXXXXXX";
             end if;
         else 
-            ap_phi_mux_storemerge9591_phi_fu_160_p6 <= "XXXXXXXXXXXX";
+            ap_phi_mux_storemerge9595_phi_fu_160_p6 <= "XXXXXXXXXX";
         end if; 
     end process;
 
@@ -1010,8 +1010,8 @@ begin
     grp_fu_286_p3 <= S_AXI_TDATA_int_regslice(3 downto 3);
     grp_fu_294_p3 <= S_AXI_TDATA_int_regslice(7 downto 7);
     grp_fu_302_p3 <= S_AXI_TDATA_int_regslice(15 downto 15);
-    icmp_ln21_fu_329_p2 <= "1" when (cnt = ap_const_lv12_0) else "0";
-    icmp_ln55_fu_399_p2 <= "1" when (cnt = ap_const_lv12_FFF) else "0";
+    icmp_ln21_fu_329_p2 <= "1" when (cnt = ap_const_lv10_0) else "0";
+    icmp_ln55_fu_399_p2 <= "1" when (cnt = ap_const_lv10_3FF) else "0";
     trunc_ln36_fu_1160_p1 <= S_AXI_TDATA_int_regslice(1 - 1 downto 0);
     trunc_ln70_fu_411_p1 <= S_AXI_TDATA_int_regslice(1 - 1 downto 0);
     xor_ln36_1_fu_1289_p2 <= (xor_ln36_fu_1285_p2 xor ap_const_lv1_1);

@@ -1396,8 +1396,8 @@ void apatb_CRC_Decoder_hw(void* __xlx_apatb_param_S_AXI_V_data_V, void* __xlx_ap
   port6.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_M_AXI_V_strb_V;
   port6.hasWrite = true;
 
-  static hls::sim::Stream<hls::sim::Byte<2>> port7 {
-    .width = 16,
+  static hls::sim::Stream<hls::sim::Byte<1>> port7 {
+    .width = 2,
     .name = "M_AXI_V_user_V",
 #ifdef POST_CHECK
     .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_M_AXI_V_user_V),
@@ -1407,7 +1407,7 @@ void apatb_CRC_Decoder_hw(void* __xlx_apatb_param_S_AXI_V_data_V, void* __xlx_ap
     .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_M_AXI_V_user_V),
 #endif
   };
-  port7.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_M_AXI_V_user_V;
+  port7.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_M_AXI_V_user_V;
   port7.hasWrite = true;
 
   static hls::sim::Stream<hls::sim::Byte<1>> port8 {

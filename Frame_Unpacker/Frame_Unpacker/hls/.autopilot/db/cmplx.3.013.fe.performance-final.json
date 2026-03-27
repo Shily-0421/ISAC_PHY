@@ -1,0 +1,20 @@
+{
+  "0": {
+    "basicblocks": 25,
+    "calls": "",
+    "control_depth": 3,
+    "def_use_depth": 6,
+    "file": "Frame_Unpacker.cpp",
+    "fileloc": 91,
+    "instructions": 434,
+    "loads": {
+      "L": 8
+    },
+    "memory_accesses": 42,
+    "name": "Frame_Unpacker",
+    "stores": {
+      "L": 24
+    },
+    "total_instructions": 538
+  }
+}

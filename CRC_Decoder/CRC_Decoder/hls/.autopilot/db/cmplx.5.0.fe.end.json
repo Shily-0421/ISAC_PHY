@@ -2,9 +2,9 @@
     "0": {
         "name": "CRC_Decoder",
         "file": "CRC_Decoder.cpp",
-        "fileloc": "10",
-        "instructions": "308",
-        "total_instructions": "308",
+        "fileloc": "12",
+        "instructions": "309",
+        "total_instructions": "309",
         "calls": "",
         "basicblocks": "6",
         "memory_accesses": "0",

@@ -1,0 +1,147 @@
+
+
+================================================================
+== Vitis HLS Report for 'Packet_Counter'
+================================================================
+* Date:           Thu Jan 22 16:46:42 2026
+
+* Version:        2025.2 (Build 6295257 on Nov 14 2025)
+* Project:        Packet_Counter
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu47dr-ffve1156-2-i
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  2.50 ns|  1.498 ns|     0.68 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+----------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline |
+    |   min   |   max   |    min   |    max   | min | max |   Type   |
+    +---------+---------+----------+----------+-----+-----+----------+
+    |        2|        2|  5.000 ns|  5.000 ns|    1|    1|  yes(flp)|
+    +---------+---------+----------+----------+-----+-----+----------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|      70|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|     -|       -|       -|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|      46|    -|
+|Register         |        -|     -|     183|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|     0|     183|     116|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     0|      ~0|      ~0|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |add_ln44_fu_129_p2                |         +|   0|  0|  23|          16|           1|
+    |ap_block_state1_pp0_stage0_iter0  |       and|   0|  0|   2|           1|           1|
+    |ap_block_state2_pp0_stage0_iter1  |       and|   0|  0|   2|           1|           1|
+    |tmp_nbreadreq_fu_64_p6            |       and|   0|  0|   2|           1|           0|
+    |flag_fu_122_p2                    |      icmp|   0|  0|  23|          16|          10|
+    |ap_block_state3_pp0_stage0_iter2  |        or|   0|  0|   2|           1|           1|
+    |select_ln40_fu_135_p3             |    select|   0|  0|  16|           1|           1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |Total                             |          |   0|  0|  70|          37|          15|
+    +----------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +--------------------+----+-----------+-----+-----------+
+    |        Name        | LUT| Input Size| Bits| Total Bits|
+    +--------------------+----+-----------+-----+-----------+
+    |M_AXIS_TDATA_blk_n  |   9|          2|    1|          2|
+    |S_AXIS_TDATA_blk_n  |   9|          2|    1|          2|
+    |ap_NS_iter1_fsm     |  14|          3|    2|          6|
+    |ap_NS_iter2_fsm     |  14|          3|    2|          6|
+    +--------------------+----+-----------+-----+-----------+
+    |Total               |  46|         10|    6|         16|
+    +--------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +---------------------------+-----+----+-----+-----------+
+    |            Name           |  FF | LUT| Bits| Const Bits|
+    +---------------------------+-----+----+-----+-----------+
+    |ap_CS_iter0_fsm            |    1|   0|    1|          0|
+    |ap_CS_iter1_fsm            |    2|   0|    2|          0|
+    |ap_CS_iter2_fsm            |    2|   0|    2|          0|
+    |cnt                        |   16|   0|   16|          0|
+    |p_0_reg_153                |  128|   0|  128|          0|
+    |p_1_reg_163                |   16|   0|   16|          0|
+    |p_s_reg_158                |   16|   0|   16|          0|
+    |tmp_reg_149                |    1|   0|    1|          0|
+    |tmp_reg_149_pp0_iter1_reg  |    1|   0|    1|          0|
+    +---------------------------+-----+----+-----+-----------+
+    |Total                      |  183|   0|  183|          0|
+    +---------------------------+-----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------+-----+-----+--------------+-----------------+--------------+
+|   RTL Ports   | Dir | Bits|   Protocol   |  Source Object  |    C Type    |
++---------------+-----+-----+--------------+-----------------+--------------+
+|ap_clk         |   in|    1|  ap_ctrl_none|   Packet_Counter|  return value|
+|ap_rst_n       |   in|    1|  ap_ctrl_none|   Packet_Counter|  return value|
+|S_AXIS_TDATA   |   in|  128|          axis|  S_AXIS_V_data_V|       pointer|
+|S_AXIS_TVALID  |   in|    1|          axis|  S_AXIS_V_last_V|       pointer|
+|S_AXIS_TREADY  |  out|    1|          axis|  S_AXIS_V_last_V|       pointer|
+|S_AXIS_TLAST   |   in|    1|          axis|  S_AXIS_V_last_V|       pointer|
+|S_AXIS_TKEEP   |   in|   16|          axis|  S_AXIS_V_keep_V|       pointer|
+|S_AXIS_TSTRB   |   in|   16|          axis|  S_AXIS_V_strb_V|       pointer|
+|M_AXIS_TDATA   |  out|  128|          axis|  M_AXIS_V_data_V|       pointer|
+|M_AXIS_TVALID  |  out|    1|          axis|  M_AXIS_V_last_V|       pointer|
+|M_AXIS_TREADY  |   in|    1|          axis|  M_AXIS_V_last_V|       pointer|
+|M_AXIS_TLAST   |  out|    1|          axis|  M_AXIS_V_last_V|       pointer|
+|M_AXIS_TKEEP   |  out|   16|          axis|  M_AXIS_V_keep_V|       pointer|
+|M_AXIS_TSTRB   |  out|   16|          axis|  M_AXIS_V_strb_V|       pointer|
++---------------+-----+-----+--------------+-----------------+--------------+
+

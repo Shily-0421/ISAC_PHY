@@ -4,7 +4,7 @@
 == Synthesis Summary Report of 'CRC_Encoder'
 ================================================================
 + General Information: 
-    * Date:           Mon Jan 12 16:40:43 2026
+    * Date:           Thu Mar 12 18:09:23 2026
     * Version:        2025.2 (Build 6295257 on Nov 14 2025)
     * Project:        CRC_Encoder
     * Solution:       hls (Vivado IP Flow Target)
@@ -17,7 +17,7 @@
 |    Modules    | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |          |           |     |
 |    & Loops    | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP|    FF    |    LUT    | URAM|
 +---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
-|+ CRC_Encoder  |     -|              -|         -|        2|     -|        no|        1|  2.035|  0.20|     -|   -|  71 (~0%)|  697 (~0%)|    -|
+|+ CRC_Encoder  |     -|              -|         -|        2|     -|        no|        1|  2.035|  0.20|     -|   -|  69 (~0%)|  691 (~0%)|    -|
 +---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
     Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
 

@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"dma_write": {
+			"proto_instances": {
+			}
+		}
+	}
+}

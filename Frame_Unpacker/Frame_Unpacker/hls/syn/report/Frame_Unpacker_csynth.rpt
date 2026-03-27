@@ -1,0 +1,212 @@
+
+
+================================================================
+== Vitis HLS Report for 'Frame_Unpacker'
+================================================================
+* Date:           Mon Mar 23 20:56:10 2026
+
+* Version:        2025.2 (Build 6295257 on Nov 14 2025)
+* Project:        Frame_Unpacker
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu47dr-ffve1156-2-i
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  2.50 ns|  1.825 ns|     0.68 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+----------+------+--------+---------+
+    |  Latency (cycles) |  Latency (absolute)  |    Interval   | Pipeline|
+    |   min   |   max   |    min    |    max   |  min |   max  |   Type  |
+    +---------+---------+-----------+----------+------+--------+---------+
+    |     7200|   460611|  18.000 us|  1.152 ms|  7201|  460612|       no|
+    +---------+---------+-----------+----------+------+--------+---------+
+
+    + Detail: 
+        * Instance: 
+        +-----------------------------------------------------+------------------------------------------+---------+---------+----------+----------+-----+-----+-------------------+
+        |                                                     |                                          |  Latency (cycles) |  Latency (absolute) |  Interval |      Pipeline     |
+        |                       Instance                      |                  Module                  |   min   |   max   |    min   |    max   | min | max |        Type       |
+        +-----------------------------------------------------+------------------------------------------+---------+---------+----------+----------+-----+-----+-------------------+
+        |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_113_1_fu_139  |Frame_Unpacker_Pipeline_VITIS_LOOP_113_1  |     1025|     1025|  2.562 us|  2.562 us|    0|    0|  loop pipeline flp|
+        |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_138_3_fu_162  |Frame_Unpacker_Pipeline_VITIS_LOOP_138_3  |     1025|     1025|  2.562 us|  2.562 us|    0|    0|  loop pipeline flp|
+        |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_153_5_fu_186  |Frame_Unpacker_Pipeline_VITIS_LOOP_153_5  |     1025|     1025|  2.562 us|  2.562 us|    0|    0|  loop pipeline stp|
+        |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_167_7_fu_208  |Frame_Unpacker_Pipeline_VITIS_LOOP_167_7  |     1025|     1025|  2.562 us|  2.562 us|    0|    0|  loop pipeline flp|
+        +-----------------------------------------------------+------------------------------------------+---------+---------+----------+----------+-----+-----+-------------------+
+
+        * Loop: 
+        +---------------------+---------+---------+----------+-----------+-----------+--------+----------+
+        |                     |  Latency (cycles) | Iteration|  Initiation Interval  |  Trip  |          |
+        |      Loop Name      |   min   |   max   |  Latency |  achieved |   target  |  Count | Pipelined|
+        +---------------------+---------+---------+----------+-----------+-----------+--------+----------+
+        |- VITIS_LOOP_136_2   |     6168|     6168|      1028|          -|          -|       6|        no|
+        |- VITIS_LOOP_150_4   |        0|   453411|      7197|          -|          -|  0 ~ 63|        no|
+        | + VITIS_LOOP_165_6  |     6168|     6168|      1028|          -|          -|       6|        no|
+        +---------------------+---------+---------+----------+-----------+-----------+--------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|     401|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|     -|     106|     495|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|     342|    -|
+|Register         |        -|     -|     134|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|     0|     240|    1238|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     0|      ~0|      ~0|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +-----------------------------------------------------+------------------------------------------+---------+----+----+-----+-----+
+    |                       Instance                      |                  Module                  | BRAM_18K| DSP| FF | LUT | URAM|
+    +-----------------------------------------------------+------------------------------------------+---------+----+----+-----+-----+
+    |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_113_1_fu_139  |Frame_Unpacker_Pipeline_VITIS_LOOP_113_1  |        0|   0|  58|  130|    0|
+    |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_138_3_fu_162  |Frame_Unpacker_Pipeline_VITIS_LOOP_138_3  |        0|   0|  17|  127|    0|
+    |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_153_5_fu_186  |Frame_Unpacker_Pipeline_VITIS_LOOP_153_5  |        0|   0|  14|  111|    0|
+    |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_167_7_fu_208  |Frame_Unpacker_Pipeline_VITIS_LOOP_167_7  |        0|   0|  17|  127|    0|
+    +-----------------------------------------------------+------------------------------------------+---------+----+----+-----+-----+
+    |Total                                                |                                          |        0|   0| 106|  495|    0|
+    +-----------------------------------------------------+------------------------------------------+---------+----+----+-----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-------------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |                           Variable Name                           | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-------------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |add_ln170_fu_301_p2                                                |         +|   0|  0|  40|          33|           2|
+    |i_4_fu_255_p2                                                      |         +|   0|  0|  10|           3|           1|
+    |i_7_fu_383_p2                                                      |         +|   0|  0|  14|           7|           1|
+    |j_fu_370_p2                                                        |         +|   0|  0|  10|           3|           1|
+    |sub_ln150_1_fu_323_p2                                              |         -|   0|  0|  14|           1|           7|
+    |sub_ln150_fu_288_p2                                                |         -|   0|  0|  39|           1|          32|
+    |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_113_1_fu_139_M_AXIS_TREADY  |       and|   0|  0|   2|           1|           1|
+    |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_138_3_fu_162_M_AXIS_TREADY  |       and|   0|  0|   2|           1|           1|
+    |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_153_5_fu_186_M_AXIS_TREADY  |       and|   0|  0|   2|           1|           1|
+    |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_167_7_fu_208_M_AXIS_TREADY  |       and|   0|  0|   2|           1|           1|
+    |empty_29_fu_317_p2                                                 |      icmp|   0|  0|  39|          32|           8|
+    |icmp_fu_282_p2                                                     |      icmp|   0|  0|  38|          31|           1|
+    |icmp_ln136_fu_249_p2                                               |      icmp|   0|  0|  10|           3|           3|
+    |icmp_ln141_fu_240_p2                                               |      icmp|   0|  0|  39|          32|           1|
+    |icmp_ln142_fu_261_p2                                               |      icmp|   0|  0|  10|           3|           3|
+    |icmp_ln150_fu_340_p2                                               |      icmp|   0|  0|  14|           7|           7|
+    |icmp_ln165_fu_364_p2                                               |      icmp|   0|  0|  10|           3|           3|
+    |icmp_ln170_1_fu_354_p2                                             |      icmp|   0|  0|  14|           7|           6|
+    |icmp_ln170_fu_349_p2                                               |      icmp|   0|  0|  40|          33|          33|
+    |icmp_ln171_fu_376_p2                                               |      icmp|   0|  0|  10|           3|           3|
+    |or_ln170_fu_359_p2                                                 |        or|   0|  0|   2|           1|           1|
+    |select_ln150_1_fu_329_p3                                           |    select|   0|  0|   8|           1|           7|
+    |select_ln150_fu_307_p3                                             |    select|   0|  0|  32|           1|          32|
+    +-------------------------------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                                              |          |   0|  0| 401|         209|         156|
+    +-------------------------------------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------------+----+-----------+-----+-----------+
+    |            Name            | LUT| Input Size| Bits| Total Bits|
+    +----------------------------+----+-----------+-----+-----------+
+    |M_AXIS_TDATA_int_regslice   |  26|          5|   16|         80|
+    |M_AXIS_TDATA_reg            |  20|          4|   16|         64|
+    |M_AXIS_TKEEP_int_regslice   |  26|          5|    2|         10|
+    |M_AXIS_TKEEP_reg            |  20|          4|    2|          8|
+    |M_AXIS_TLAST_int_regslice   |  26|          5|    1|          5|
+    |M_AXIS_TLAST_reg            |  20|          4|    1|          4|
+    |M_AXIS_TSTRB_int_regslice   |  26|          5|    2|         10|
+    |M_AXIS_TSTRB_reg            |  20|          4|    2|          8|
+    |M_AXIS_TVALID_int_regslice  |  26|          5|    1|          5|
+    |S_AXIS_TDATA_blk_n          |   9|          2|    1|          2|
+    |S_AXIS_TREADY_int_regslice  |  31|          6|    1|          6|
+    |ap_NS_fsm                   |  65|         16|    1|         16|
+    |i_1_fu_102                  |   9|          2|    3|          6|
+    |i_fu_110                    |   9|          2|    7|         14|
+    |j_3_reg_128                 |   9|          2|    3|          6|
+    +----------------------------+----+-----------+-----+-----------+
+    |Total                       | 342|         71|   59|        244|
+    +----------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +------------------------------------------------------------------+----+----+-----+-----------+
+    |                               Name                               | FF | LUT| Bits| Const Bits|
+    +------------------------------------------------------------------+----+----+-----+-----------+
+    |M_AXIS_TDATA_reg                                                  |  16|   0|   16|          0|
+    |M_AXIS_TKEEP_reg                                                  |   2|   0|    2|          0|
+    |M_AXIS_TLAST_reg                                                  |   1|   0|    1|          0|
+    |M_AXIS_TSTRB_reg                                                  |   2|   0|    2|          0|
+    |add_ln170_reg_439                                                 |  33|   0|   33|          0|
+    |ap_CS_fsm                                                         |  15|   0|   15|          0|
+    |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_113_1_fu_139_ap_start_reg  |   1|   0|    1|          0|
+    |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_138_3_fu_162_ap_start_reg  |   1|   0|    1|          0|
+    |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_153_5_fu_186_ap_start_reg  |   1|   0|    1|          0|
+    |grp_Frame_Unpacker_Pipeline_VITIS_LOOP_167_7_fu_208_ap_start_reg  |   1|   0|    1|          0|
+    |i_1_fu_102                                                        |   3|   0|    3|          0|
+    |i_fu_110                                                          |   7|   0|    7|          0|
+    |icmp_ln141_reg_409                                                |   1|   0|    1|          0|
+    |icmp_ln142_reg_417                                                |   1|   0|    1|          0|
+    |icmp_ln170_reg_455                                                |   1|   0|    1|          0|
+    |icmp_ln171_reg_473                                                |   1|   0|    1|          0|
+    |icmp_reg_429                                                      |   1|   0|    1|          0|
+    |j_3_reg_128                                                       |   3|   0|    3|          0|
+    |j_reg_468                                                         |   3|   0|    3|          0|
+    |or_ln170_reg_460                                                  |   1|   0|    1|          0|
+    |select_ln150_1_reg_444                                            |   7|   0|    7|          0|
+    |sub_ln150_reg_434                                                 |  32|   0|   32|          0|
+    +------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                             | 134|   0|  134|          0|
+    +------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++---------------+-----+-----+--------------+-----------------+--------------+
+|   RTL Ports   | Dir | Bits|   Protocol   |  Source Object  |    C Type    |
++---------------+-----+-----+--------------+-----------------+--------------+
+|ap_clk         |   in|    1|  ap_ctrl_none|   Frame_Unpacker|  return value|
+|ap_rst_n       |   in|    1|  ap_ctrl_none|   Frame_Unpacker|  return value|
+|S_AXIS_TDATA   |   in|   16|          axis|  S_AXIS_V_data_V|       pointer|
+|S_AXIS_TVALID  |   in|    1|          axis|  S_AXIS_V_last_V|       pointer|
+|S_AXIS_TREADY  |  out|    1|          axis|  S_AXIS_V_last_V|       pointer|
+|S_AXIS_TLAST   |   in|    1|          axis|  S_AXIS_V_last_V|       pointer|
+|S_AXIS_TKEEP   |   in|    2|          axis|  S_AXIS_V_keep_V|       pointer|
+|S_AXIS_TSTRB   |   in|    2|          axis|  S_AXIS_V_strb_V|       pointer|
+|S_AXIS_TUSER   |   in|    2|          axis|  S_AXIS_V_user_V|       pointer|
+|M_AXIS_TDATA   |  out|   16|          axis|  M_AXIS_V_data_V|       pointer|
+|M_AXIS_TVALID  |  out|    1|          axis|  M_AXIS_V_last_V|       pointer|
+|M_AXIS_TREADY  |   in|    1|          axis|  M_AXIS_V_last_V|       pointer|
+|M_AXIS_TLAST   |  out|    1|          axis|  M_AXIS_V_last_V|       pointer|
+|M_AXIS_TKEEP   |  out|    2|          axis|  M_AXIS_V_keep_V|       pointer|
+|M_AXIS_TSTRB   |  out|    2|          axis|  M_AXIS_V_strb_V|       pointer|
++---------------+-----+-----+--------------+-----------------+--------------+
+

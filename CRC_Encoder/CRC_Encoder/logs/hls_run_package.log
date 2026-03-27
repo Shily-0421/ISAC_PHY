@@ -23,7 +23,7 @@ INFO: [IMPL 213-8] Exporting RTL as a Vivado IP.
   **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
   **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
   **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
-  **** Start of session at: Mon Jan 12 16:41:25 2026
+  **** Start of session at: Thu Mar 12 18:09:39 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 
@@ -45,7 +45,7 @@ INFO: Calling post_process_sysgen to specialize IP
 Generating sysgen info xml from json file
 INFO: Created IP C:/Project/2025_ISAC/HLS_Repository/CRC_Encoder/CRC_Encoder/hls/impl/ip/component.xml
 INFO: Created IP archive C:/Project/2025_ISAC/HLS_Repository/CRC_Encoder/CRC_Encoder/hls/impl/ip/xilinx_com_hls_CRC_Encoder_1_0.zip
-INFO: [Common 17-206] Exiting Vivado at Mon Jan 12 16:41:34 2026...
+INFO: [Common 17-206] Exiting Vivado at Thu Mar 12 18:09:43 2026...
 INFO: [HLS 200-802] Generated output file CRC_Encoder/CRC_Encoder.zip
-INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 11.021 seconds; peak allocated memory: 204.070 MB.
-INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 14s
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 7.187 seconds; peak allocated memory: 203.414 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 10s

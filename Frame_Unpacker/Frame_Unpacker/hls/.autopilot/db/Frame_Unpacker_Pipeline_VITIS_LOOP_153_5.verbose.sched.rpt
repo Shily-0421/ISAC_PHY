@@ -1,0 +1,156 @@
+
+
+================================================================
+== Vitis HLS Report for 'Frame_Unpacker_Pipeline_VITIS_LOOP_153_5'
+================================================================
+* Date:           Mon Mar 23 20:56:08 2026
+
+* Version:        2025.2 (Build 6295257 on Nov 14 2025)
+* Project:        Frame_Unpacker
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu47dr-ffve1156-2-i
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  2.50 ns|  1.641 ns|     0.68 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+-------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |      Pipeline     |
+    |   min   |   max   |    min   |    max   | min | max |        Type       |
+    +---------+---------+----------+----------+-----+-----+-------------------+
+    |     1025|     1025|  2.562 us|  2.562 us|    0|    0|  loop pipeline stp|
+    +---------+---------+----------+----------+-----+-----+-------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +--------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                    |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |      Loop Name     |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +--------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_153_5  |     1023|     1023|         2|          1|          1|  1023|       yes|
+        +--------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 2
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 2
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 2, States = { 1 2 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 1.64>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%j = alloca i32 1" [Frame_Unpacker.cpp:153]   --->   Operation 5 'alloca' 'j' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln0 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i2 %S_AXIS_V_user_V, i1 %S_AXIS_V_last_V, i1 0, i1 0, void @empty_2"   --->   Operation 6 'specaxissidechannel' 'specaxissidechannel_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln0 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 0, i1 %M_AXIS_V_last_V, i1 0, i1 0, void @empty_3"   --->   Operation 7 'specaxissidechannel' 'specaxissidechannel_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %M_AXIS_V_last_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0"   --->   Operation 8 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i2 %M_AXIS_V_strb_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0"   --->   Operation 9 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i2 %M_AXIS_V_keep_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0"   --->   Operation 10 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %M_AXIS_V_data_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0"   --->   Operation 11 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %S_AXIS_V_last_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0"   --->   Operation 12 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i2 %S_AXIS_V_user_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0"   --->   Operation 13 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i2 %S_AXIS_V_strb_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0"   --->   Operation 14 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i2 %S_AXIS_V_keep_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0"   --->   Operation 15 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %S_AXIS_V_data_V, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0"   --->   Operation 16 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.42ns)   --->   "%store_ln153 = store i10 0, i10 %j" [Frame_Unpacker.cpp:153]   --->   Operation 17 'store' 'store_ln153' <Predicate = true> <Delay = 0.42>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%br_ln153 = br void %for.body58" [Frame_Unpacker.cpp:153]   --->   Operation 18 'br' 'br_ln153' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%j_1 = load i10 %j" [Frame_Unpacker.cpp:153]   --->   Operation 19 'load' 'j_1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.78ns)   --->   "%icmp_ln153 = icmp_eq  i10 %j_1, i10 1023" [Frame_Unpacker.cpp:153]   --->   Operation 20 'icmp' 'icmp_ln153' <Predicate = true> <Delay = 0.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 21 [1/1] (0.78ns)   --->   "%j_2 = add i10 %j_1, i10 1" [Frame_Unpacker.cpp:153]   --->   Operation 21 'add' 'j_2' <Predicate = true> <Delay = 0.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%br_ln153 = br i1 %icmp_ln153, void %for.body58.split, void %VITIS_LOOP_165_6.exitStub" [Frame_Unpacker.cpp:153]   --->   Operation 22 'br' 'br_ln153' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.78ns)   --->   "%icmp_ln156 = icmp_eq  i10 %j_1, i10 0" [Frame_Unpacker.cpp:156]   --->   Operation 23 'icmp' 'icmp_ln156' <Predicate = (!icmp_ln153)> <Delay = 0.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%br_ln156 = br i1 %icmp_ln156, void %if.else66, void %for.inc71" [Frame_Unpacker.cpp:156]   --->   Operation 24 'br' 'br_ln156' <Predicate = (!icmp_ln153)> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.42ns)   --->   "%store_ln153 = store i10 %j_2, i10 %j" [Frame_Unpacker.cpp:153]   --->   Operation 25 'store' 'store_ln153' <Predicate = (!icmp_ln153)> <Delay = 0.42>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%br_ln153 = br void %for.body58" [Frame_Unpacker.cpp:153]   --->   Operation 26 'br' 'br_ln153' <Predicate = (!icmp_ln153)> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.42ns)   --->   "%ret_ln0 = ret"   --->   Operation 35 'ret' 'ret_ln0' <Predicate = (icmp_ln153)> <Delay = 0.42>
+
+State 2 <SV = 1> <Delay = 0.53>
+ST_2 : Operation 27 [1/1] (0.00ns)   --->   "%specpipeline_ln153 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, i32 4294967295, void @empty_1" [Frame_Unpacker.cpp:153]   --->   Operation 27 'specpipeline' 'specpipeline_ln153' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 28 [1/1] (0.00ns)   --->   "%speclooptripcount_ln153 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 1023, i64 1023, i64 1023" [Frame_Unpacker.cpp:153]   --->   Operation 28 'speclooptripcount' 'speclooptripcount_ln153' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 29 [1/1] (0.00ns)   --->   "%specloopname_ln153 = specloopname void @_ssdm_op_SpecLoopName, void @empty_6" [Frame_Unpacker.cpp:153]   --->   Operation 29 'specloopname' 'specloopname_ln153' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 30 [1/1] ( I:0.07ns O:0.07ns )   --->   "%empty = read i23 @_ssdm_op_Read.axis.volatile.i16P0A.i2P0A.i2P0A.i2P0A.i1P0A, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i2 %S_AXIS_V_user_V, i1 %S_AXIS_V_last_V" [Frame_Unpacker.cpp:155]   --->   Operation 30 'read' 'empty' <Predicate = true> <Delay = 0.07> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.59> <Adapter> <Opcode : 'read' 'write'>
+ST_2 : Operation 31 [1/1] (0.00ns)   --->   "%in_data = extractvalue i23 %empty" [Frame_Unpacker.cpp:155]   --->   Operation 31 'extractvalue' 'in_data' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 32 [1/1] (0.00ns)   --->   "%in_keep = extractvalue i23 %empty" [Frame_Unpacker.cpp:155]   --->   Operation 32 'extractvalue' 'in_keep' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 33 [1/1] ( I:0.45ns O:0.45ns )   --->   "%write_ln160 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i16 %in_data, i2 %in_keep, i2 3, i1 0" [Frame_Unpacker.cpp:160]   --->   Operation 33 'write' 'write_ln160' <Predicate = (!icmp_ln156)> <Delay = 0.45> <CoreInst = "regslice">   --->   Core 147 'regslice' <Latency = 0> <II = 1> <Delay = 0.59> <Adapter> <Opcode : 'read' 'write'>
+ST_2 : Operation 34 [1/1] (0.00ns)   --->   "%br_ln0 = br void %for.inc71"   --->   Operation 34 'br' 'br_ln0' <Predicate = (!icmp_ln156)> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 2.500ns, clock uncertainty: 0.675ns.
+
+ <State 1>: 1.641ns
+The critical path consists of the following:
+	'store' operation ('store_ln153', Frame_Unpacker.cpp:153) of constant 0 10 bit on local variable 'j', Frame_Unpacker.cpp:153 [22]  (0.427 ns)
+	'load' operation 10 bit ('j', Frame_Unpacker.cpp:153) on local variable 'j', Frame_Unpacker.cpp:153 [25]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln153', Frame_Unpacker.cpp:153) [26]  (0.787 ns)
+	'store' operation ('store_ln153', Frame_Unpacker.cpp:153) of variable 'j', Frame_Unpacker.cpp:153 10 bit on local variable 'j', Frame_Unpacker.cpp:153 [42]  (0.427 ns)
+
+ <State 2>: 0.532ns
+The critical path consists of the following:
+	axis read operation ('empty', Frame_Unpacker.cpp:155) on port 'S_AXIS_V_data_V' (Frame_Unpacker.cpp:155) [33]  (0.079 ns)
+	axis write operation ('write_ln160', Frame_Unpacker.cpp:160) on port 'M_AXIS_V_data_V' (Frame_Unpacker.cpp:160) [39]  (0.453 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

@@ -1,0 +1,128 @@
+
+
+set RtlHierarchyInfo {[
+	{"ID" : "0", "Level" : "0", "Path" : "`AUTOTB_DUT_INST", "Parent" : "", "Child" : ["1", "3", "5", "6", "7", "8", "9", "10", "11", "12"],
+		"CDFG" : "Frame_Packer",
+		"Protocol" : "ap_ctrl_none",
+		"ControlExist" : "0", "ap_start" : "0", "ap_ready" : "0", "ap_done" : "0", "ap_continue" : "0", "ap_idle" : "0", "real_start" : "0",
+		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
+		"II" : "0",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "-1", "EstimateLatencyMax" : "-1",
+		"Combinational" : "0",
+		"Datapath" : "0",
+		"ClockEnable" : "0",
+		"HasSubDataflow" : "0",
+		"InDataflowNetwork" : "0",
+		"HasNonBlockingOperation" : "0",
+		"IsBlackBox" : "0",
+		"Port" : [
+			{"Name" : "S_AXIS_V_data_V", "Type" : "Axis", "Direction" : "I", "BaseName" : "S_AXIS",
+				"BlockSignal" : [
+					{"Name" : "S_AXIS_TDATA_blk_n", "Type" : "RtlSignal"}],
+				"SubConnect" : [
+					{"ID" : "1", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147", "Port" : "S_AXIS_V_data_V", "Inst_start_state" : "5", "Inst_end_state" : "6"},
+					{"ID" : "3", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167", "Port" : "S_AXIS_V_data_V", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
+			{"Name" : "S_AXIS_V_keep_V", "Type" : "Axis", "Direction" : "I", "BaseName" : "S_AXIS",
+				"SubConnect" : [
+					{"ID" : "1", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147", "Port" : "S_AXIS_V_keep_V", "Inst_start_state" : "5", "Inst_end_state" : "6"},
+					{"ID" : "3", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167", "Port" : "S_AXIS_V_keep_V", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
+			{"Name" : "S_AXIS_V_strb_V", "Type" : "Axis", "Direction" : "I", "BaseName" : "S_AXIS",
+				"SubConnect" : [
+					{"ID" : "1", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147", "Port" : "S_AXIS_V_strb_V", "Inst_start_state" : "5", "Inst_end_state" : "6"},
+					{"ID" : "3", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167", "Port" : "S_AXIS_V_strb_V", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
+			{"Name" : "S_AXIS_V_last_V", "Type" : "Axis", "Direction" : "I", "BaseName" : "S_AXIS",
+				"SubConnect" : [
+					{"ID" : "1", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147", "Port" : "S_AXIS_V_last_V", "Inst_start_state" : "5", "Inst_end_state" : "6"},
+					{"ID" : "3", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167", "Port" : "S_AXIS_V_last_V", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
+			{"Name" : "M_AXIS_V_data_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS",
+				"BlockSignal" : [
+					{"Name" : "M_AXIS_TDATA_blk_n", "Type" : "RtlSignal"}],
+				"SubConnect" : [
+					{"ID" : "1", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147", "Port" : "M_AXIS_V_data_V", "Inst_start_state" : "5", "Inst_end_state" : "6"},
+					{"ID" : "3", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167", "Port" : "M_AXIS_V_data_V", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
+			{"Name" : "M_AXIS_V_keep_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS",
+				"SubConnect" : [
+					{"ID" : "1", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147", "Port" : "M_AXIS_V_keep_V", "Inst_start_state" : "5", "Inst_end_state" : "6"},
+					{"ID" : "3", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167", "Port" : "M_AXIS_V_keep_V", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
+			{"Name" : "M_AXIS_V_strb_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS",
+				"SubConnect" : [
+					{"ID" : "1", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147", "Port" : "M_AXIS_V_strb_V", "Inst_start_state" : "5", "Inst_end_state" : "6"},
+					{"ID" : "3", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167", "Port" : "M_AXIS_V_strb_V", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
+			{"Name" : "M_AXIS_V_last_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS",
+				"SubConnect" : [
+					{"ID" : "1", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147", "Port" : "M_AXIS_V_last_V", "Inst_start_state" : "5", "Inst_end_state" : "6"},
+					{"ID" : "3", "SubInstance" : "grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167", "Port" : "M_AXIS_V_last_V", "Inst_start_state" : "9", "Inst_end_state" : "10"}]},
+			{"Name" : "dbg_N_phy_frame", "Type" : "None", "Direction" : "O"},
+			{"Name" : "dbg_n_phy_frame_r", "Type" : "None", "Direction" : "O"},
+			{"Name" : "dbg_cnt", "Type" : "None", "Direction" : "O"}],
+		"Loop" : [
+			{"Name" : "VITIS_LOOP_67_2", "PipelineType" : "no",
+				"LoopDec" : {"FSMBitwidth" : "13", "FirstState" : "ap_ST_fsm_state7", "LastState" : ["ap_ST_fsm_state10"], "QuitState" : ["ap_ST_fsm_state7"], "PreState" : ["ap_ST_fsm_state6"], "PostState" : ["ap_ST_fsm_state11", "ap_ST_fsm_state12"], "OneDepthLoop" : "0", "OneStateBlock": ""}}]},
+	{"ID" : "1", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147", "Parent" : "0", "Child" : ["2"],
+		"CDFG" : "Frame_Packer_Pipeline_VITIS_LOOP_59_1",
+		"Protocol" : "ap_ctrl_hs",
+		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
+		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
+		"II" : "0",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "7160", "EstimateLatencyMax" : "7160",
+		"Combinational" : "0",
+		"Datapath" : "0",
+		"ClockEnable" : "0",
+		"HasSubDataflow" : "0",
+		"InDataflowNetwork" : "0",
+		"HasNonBlockingOperation" : "0",
+		"IsBlackBox" : "0",
+		"Port" : [
+			{"Name" : "S_AXIS_V_data_V", "Type" : "Axis", "Direction" : "I", "BaseName" : "S_AXIS",
+				"BlockSignal" : [
+					{"Name" : "S_AXIS_TDATA_blk_n", "Type" : "RtlSignal"}]},
+			{"Name" : "S_AXIS_V_keep_V", "Type" : "Axis", "Direction" : "I", "BaseName" : "S_AXIS"},
+			{"Name" : "S_AXIS_V_strb_V", "Type" : "Axis", "Direction" : "I", "BaseName" : "S_AXIS"},
+			{"Name" : "S_AXIS_V_last_V", "Type" : "Axis", "Direction" : "I", "BaseName" : "S_AXIS"},
+			{"Name" : "M_AXIS_V_data_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS",
+				"BlockSignal" : [
+					{"Name" : "M_AXIS_TDATA_blk_n", "Type" : "RtlSignal"}]},
+			{"Name" : "M_AXIS_V_keep_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS"},
+			{"Name" : "M_AXIS_V_strb_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS"},
+			{"Name" : "M_AXIS_V_last_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS"}],
+		"Loop" : [
+			{"Name" : "VITIS_LOOP_59_1", "PipelineType" : "NotSupport"}]},
+	{"ID" : "2", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_Frame_Packer_Pipeline_VITIS_LOOP_59_1_fu_147.flow_control_loop_pipe_sequential_init_U", "Parent" : "1"},
+	{"ID" : "3", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167", "Parent" : "0", "Child" : ["4"],
+		"CDFG" : "Frame_Packer_Pipeline_VITIS_LOOP_72_3",
+		"Protocol" : "ap_ctrl_hs",
+		"ControlExist" : "1", "ap_start" : "1", "ap_ready" : "1", "ap_done" : "1", "ap_continue" : "0", "ap_idle" : "1", "real_start" : "0",
+		"Pipeline" : "None", "UnalignedPipeline" : "0", "RewindPipeline" : "0", "ProcessNetwork" : "0",
+		"II" : "0",
+		"VariableLatency" : "1", "ExactLatency" : "-1", "EstimateLatencyMin" : "7162", "EstimateLatencyMax" : "7162",
+		"Combinational" : "0",
+		"Datapath" : "0",
+		"ClockEnable" : "0",
+		"HasSubDataflow" : "0",
+		"InDataflowNetwork" : "0",
+		"HasNonBlockingOperation" : "0",
+		"IsBlackBox" : "0",
+		"Port" : [
+			{"Name" : "S_AXIS_V_data_V", "Type" : "Axis", "Direction" : "I", "BaseName" : "S_AXIS",
+				"BlockSignal" : [
+					{"Name" : "S_AXIS_TDATA_blk_n", "Type" : "RtlSignal"}]},
+			{"Name" : "S_AXIS_V_keep_V", "Type" : "Axis", "Direction" : "I", "BaseName" : "S_AXIS"},
+			{"Name" : "S_AXIS_V_strb_V", "Type" : "Axis", "Direction" : "I", "BaseName" : "S_AXIS"},
+			{"Name" : "S_AXIS_V_last_V", "Type" : "Axis", "Direction" : "I", "BaseName" : "S_AXIS"},
+			{"Name" : "M_AXIS_V_data_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS",
+				"BlockSignal" : [
+					{"Name" : "M_AXIS_TDATA_blk_n", "Type" : "RtlSignal"}]},
+			{"Name" : "M_AXIS_V_keep_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS"},
+			{"Name" : "M_AXIS_V_strb_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS"},
+			{"Name" : "M_AXIS_V_last_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXIS"}],
+		"Loop" : [
+			{"Name" : "VITIS_LOOP_72_3", "PipelineType" : "NotSupport"}]},
+	{"ID" : "4", "Level" : "2", "Path" : "`AUTOTB_DUT_INST.grp_Frame_Packer_Pipeline_VITIS_LOOP_72_3_fu_167.flow_control_loop_pipe_sequential_init_U", "Parent" : "3"},
+	{"ID" : "5", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_S_AXIS_V_data_V_U", "Parent" : "0"},
+	{"ID" : "6", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_S_AXIS_V_keep_V_U", "Parent" : "0"},
+	{"ID" : "7", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_S_AXIS_V_strb_V_U", "Parent" : "0"},
+	{"ID" : "8", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_S_AXIS_V_last_V_U", "Parent" : "0"},
+	{"ID" : "9", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_M_AXIS_V_data_V_U", "Parent" : "0"},
+	{"ID" : "10", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_M_AXIS_V_keep_V_U", "Parent" : "0"},
+	{"ID" : "11", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_M_AXIS_V_strb_V_U", "Parent" : "0"},
+	{"ID" : "12", "Level" : "1", "Path" : "`AUTOTB_DUT_INST.regslice_both_M_AXIS_V_last_V_U", "Parent" : "0"}]}

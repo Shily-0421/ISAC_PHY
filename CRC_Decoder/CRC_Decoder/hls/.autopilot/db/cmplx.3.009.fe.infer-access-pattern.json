@@ -5,8 +5,8 @@
     "control_depth": 0,
     "def_use_depth": 16,
     "file": "CRC_Decoder.cpp",
-    "fileloc": 10,
-    "instructions": 675,
+    "fileloc": 12,
+    "instructions": 676,
     "loads": {
       "G": 33,
       "L": 33
@@ -17,6 +17,6 @@
       "G": 33,
       "L": 39
     },
-    "total_instructions": 771
+    "total_instructions": 772
   }
 }

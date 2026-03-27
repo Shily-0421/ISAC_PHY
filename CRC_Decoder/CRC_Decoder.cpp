@@ -5,7 +5,9 @@
 #define FFT_SIZE 4096
 
 typedef ap_axiu<16, 0, 0, 0> axis_data_t;
-typedef ap_axiu<16, 16, 0, 0> axis_crc_t;
+typedef ap_axiu<16, 2, 0, 0> axis_crc_t;
+// tuser: 0b00: Normal,   0b01: First data
+//        0b10: CRC True, 0b11: CRC False
 
 void CRC_Decoder (
 	hls::stream<axis_data_t> &S_AXI,
@@ -15,7 +17,7 @@ void CRC_Decoder (
 #pragma HLS INTERFACE mode=axis register_mode=both port=S_AXI register
 #pragma HLS INTERFACE mode=axis register_mode=both port=M_AXI register
 
-    auto data_to_crc = [](axis_data_t in, ap_uint<1> last, ap_uint<16> user) -> axis_crc_t {
+    auto data_to_crc = [](axis_data_t in, ap_uint<1> last, ap_uint<2> user) -> axis_crc_t {
         axis_crc_t out;
         out.data = in.data;
         out.keep = in.keep;
@@ -35,7 +37,7 @@ void CRC_Decoder (
         ap_uint<16> in_data;
 
         S_AXI.read(in);
-        M_AXI.write(data_to_crc(in, 0, 0));
+        M_AXI.write(data_to_crc(in, 0, 0b01)); // 0b01: First data
 
         in_data = in.data;
 
@@ -63,13 +65,13 @@ void CRC_Decoder (
 
         cnt++;
     }
-    else if (cnt < FFT_SIZE-1) {
+    else if (cnt < FFT_SIZE / 4 - 1) {
 
         axis_data_t in;
         ap_uint<16> in_data;
 
         S_AXI.read(in);
-        M_AXI.write(data_to_crc(in, 0, 0));
+        M_AXI.write(data_to_crc(in, 0, 0b00)); // 0b00: Normal
 
         in_data = in.data;
 
@@ -113,10 +115,10 @@ void CRC_Decoder (
             crc[i] = lfsr_c[i];
         }
 
-        ap_uint<16> crc_res;
-        crc_res = crc ^ in_crc;
+        ap_uint<2> crc_res;
+        crc_res = (crc == in_crc) ? 0b10 : 0b11;
 
-        M_AXI.write(data_to_crc(in, 1, crc_res));
+        M_AXI.write(data_to_crc(in, 1, crc_res)); // 0b10: CRC True, 0b11: CRC False
 
         cnt = 0;
 

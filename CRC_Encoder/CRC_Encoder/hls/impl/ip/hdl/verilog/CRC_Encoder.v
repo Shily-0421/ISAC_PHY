@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="CRC_Encoder_CRC_Encoder,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=1.288000,HLS_SYN_LAT=1,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=71,HLS_SYN_LUT=697,HLS_VERSION=2025_2}" *)
+(* CORE_GENERATION_INFO="CRC_Encoder_CRC_Encoder,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=1.288000,HLS_SYN_LAT=1,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=69,HLS_SYN_LUT=691,HLS_VERSION=2025_2}" *)
 
 (* DowngradeIPIdentifiedWarnings="yes" *)
 module CRC_Encoder (
@@ -45,7 +45,7 @@ output  [1:0] M_AXI_TSTRB;
 output  [0:0] M_AXI_TLAST;
 
  reg    ap_rst_n_inv;
-reg   [11:0] cnt;
+reg   [9:0] cnt;
 reg   [0:0] CRC_Encoder_stream_stream_axis_0_lfsr_c_9;
 reg   [0:0] CRC_Encoder_stream_stream_axis_0_lfsr_c_8;
 reg   [0:0] CRC_Encoder_stream_stream_axis_0_lfsr_c_7;
@@ -150,12 +150,12 @@ wire   [0:0] grp_fu_294_p3;
 reg   [0:0] tmp_13_reg_1948;
 wire   [0:0] grp_fu_302_p3;
 reg   [0:0] tmp_14_reg_1956;
-reg   [11:0] ap_phi_mux_storemerge9591_phi_fu_160_p6;
+reg   [9:0] ap_phi_mux_storemerge9595_phi_fu_160_p6;
 reg    ap_predicate_op203_write_state2;
 reg    ap_predicate_op229_write_state2;
 wire    regslice_both_M_AXI_V_data_V_U_apdone_blk;
 reg    ap_block_state2;
-wire   [11:0] add_ln87_fu_1279_p2;
+wire   [9:0] add_ln87_fu_1279_p2;
 wire   [0:0] xor_ln36_4_fu_1304_p2;
 wire   [0:0] xor_ln37_4_fu_1329_p2;
 wire   [0:0] xor_ln38_4_fu_1354_p2;
@@ -366,7 +366,7 @@ wire    ap_ce_reg;
 
 // power-on initialization
 initial begin
-#0 cnt = 12'd0;
+#0 cnt = 10'd0;
 #0 CRC_Encoder_stream_stream_axis_0_lfsr_c_9 = 1'd0;
 #0 CRC_Encoder_stream_stream_axis_0_lfsr_c_8 = 1'd0;
 #0 CRC_Encoder_stream_stream_axis_0_lfsr_c_7 = 1'd0;
@@ -668,7 +668,7 @@ end
 
 always @ (posedge ap_clk) begin
     if (((1'b1 == ap_CS_fsm_state2) & (1'b0 == ap_block_state2))) begin
-        cnt <= ap_phi_mux_storemerge9591_phi_fu_160_p6;
+        cnt <= ap_phi_mux_storemerge9595_phi_fu_160_p6;
     end
 end
 
@@ -809,16 +809,16 @@ end
 always @ (*) begin
     if ((1'b1 == ap_CS_fsm_state2)) begin
         if (((icmp_ln55_reg_1708 == 1'd0) & (icmp_ln21_reg_1704 == 1'd0))) begin
-            ap_phi_mux_storemerge9591_phi_fu_160_p6 = add_ln87_fu_1279_p2;
+            ap_phi_mux_storemerge9595_phi_fu_160_p6 = add_ln87_fu_1279_p2;
         end else if (((icmp_ln55_reg_1708 == 1'd1) & (icmp_ln21_reg_1704 == 1'd0))) begin
-            ap_phi_mux_storemerge9591_phi_fu_160_p6 = 12'd0;
+            ap_phi_mux_storemerge9595_phi_fu_160_p6 = 10'd0;
         end else if ((icmp_ln21_reg_1704 == 1'd1)) begin
-            ap_phi_mux_storemerge9591_phi_fu_160_p6 = 12'd1;
+            ap_phi_mux_storemerge9595_phi_fu_160_p6 = 10'd1;
         end else begin
-            ap_phi_mux_storemerge9591_phi_fu_160_p6 = 'bx;
+            ap_phi_mux_storemerge9595_phi_fu_160_p6 = 'bx;
         end
     end else begin
-        ap_phi_mux_storemerge9591_phi_fu_160_p6 = 'bx;
+        ap_phi_mux_storemerge9595_phi_fu_160_p6 = 'bx;
     end
 end
 
@@ -848,7 +848,7 @@ assign M_AXI_TVALID = regslice_both_M_AXI_V_data_V_U_vld_out;
 
 assign S_AXI_TREADY = regslice_both_S_AXI_V_data_V_U_ack_in;
 
-assign add_ln87_fu_1279_p2 = (cnt + 12'd1);
+assign add_ln87_fu_1279_p2 = (cnt + 10'd1);
 
 assign ap_CS_fsm_state1 = ap_CS_fsm[32'd0];
 
@@ -918,9 +918,9 @@ assign grp_fu_294_p3 = S_AXI_TDATA_int_regslice[32'd7];
 
 assign grp_fu_302_p3 = S_AXI_TDATA_int_regslice[32'd15];
 
-assign icmp_ln21_fu_329_p2 = ((cnt == 12'd0) ? 1'b1 : 1'b0);
+assign icmp_ln21_fu_329_p2 = ((cnt == 10'd0) ? 1'b1 : 1'b0);
 
-assign icmp_ln55_fu_399_p2 = ((cnt == 12'd4095) ? 1'b1 : 1'b0);
+assign icmp_ln55_fu_399_p2 = ((cnt == 10'd1023) ? 1'b1 : 1'b0);
 
 assign trunc_ln36_fu_1160_p1 = S_AXI_TDATA_int_regslice[0:0];
 

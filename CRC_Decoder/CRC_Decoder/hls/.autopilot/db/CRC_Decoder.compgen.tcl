@@ -152,7 +152,7 @@ eval "::AESL_LIB_XILADAPTER::native_axis_add { \
     corename {M_AXI} \
     metadata {  } \
     op interface \
-    ports { M_AXI_TUSER { O 16 vector } } \
+    ports { M_AXI_TUSER { O 2 vector } } \
 } "
 } else {
 puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'M_AXI_V_user_V'"

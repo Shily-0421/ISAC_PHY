@@ -77,7 +77,7 @@ void Symbol_Mapping(
     out.data = combined_data;
     out.keep = -1;
     out.strb = -1;
-    out.last = 1;
+    out.last = 0;
 
     M_AXIS.write(out);
 

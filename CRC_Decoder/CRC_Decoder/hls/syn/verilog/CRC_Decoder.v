@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="CRC_Decoder_CRC_Decoder,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=1.288000,HLS_SYN_LAT=2,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=99,HLS_SYN_LUT=743,HLS_VERSION=2025_2}" *)
+(* CORE_GENERATION_INFO="CRC_Decoder_CRC_Decoder,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=others,HLS_SYN_CLOCK=1.485000,HLS_SYN_LAT=2,HLS_SYN_TPT=none,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=95,HLS_SYN_LUT=753,HLS_VERSION=2025_2}" *)
 
 (* DowngradeIPIdentifiedWarnings="yes" *)
 module CRC_Decoder (
@@ -46,11 +46,11 @@ output   M_AXI_TVALID;
 input   M_AXI_TREADY;
 output  [1:0] M_AXI_TKEEP;
 output  [1:0] M_AXI_TSTRB;
-output  [15:0] M_AXI_TUSER;
+output  [1:0] M_AXI_TUSER;
 output  [0:0] M_AXI_TLAST;
 
  reg    ap_rst_n_inv;
-reg   [11:0] cnt;
+reg   [9:0] cnt;
 reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_9;
 reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_8;
 reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_7;
@@ -70,265 +70,266 @@ reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0EL
 reg    S_AXI_TDATA_blk_n;
 (* fsm_encoding = "none" *) reg   [4:0] ap_CS_fsm;
 wire    ap_CS_fsm_state1;
-wire   [0:0] icmp_ln32_fu_212_p2;
+wire   [0:0] icmp_ln34_fu_219_p2;
 reg    M_AXI_TDATA_blk_n;
 wire    ap_CS_fsm_state5;
-wire   [0:0] icmp_ln66_fu_282_p2;
+wire   [0:0] icmp_ln68_fu_289_p2;
 wire    ap_CS_fsm_state2;
 wire    ap_CS_fsm_state3;
 wire    ap_CS_fsm_state4;
-reg   [0:0] icmp_ln32_reg_1788;
-reg   [0:0] icmp_ln66_reg_1872;
-reg   [15:0] reg_193;
-reg   [1:0] reg_198;
-reg   [1:0] reg_203;
-reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_9_load_reg_1792;
-reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_8_load_reg_1797;
-reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_7_load_reg_1802;
-reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_6_load_reg_1807;
-reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_5_load_reg_1812;
-reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_4_load_reg_1817;
-reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_3_load_reg_1822;
-reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_2_load_reg_1827;
-reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_1_load_reg_1832;
-reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_load_reg_1837;
-reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_6_reg_1842;
-reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_7_reg_1847;
-reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_8_reg_1852;
-reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_9_reg_1857;
-reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_10_reg_1862;
-reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_11_reg_1867;
-wire   [0:0] trunc_ln47_fu_288_p1;
-reg   [0:0] trunc_ln47_reg_1876;
-reg   [0:0] tmp_reg_1882;
-reg   [0:0] tmp_1_reg_1888;
-reg   [0:0] tmp_2_reg_1897;
-reg   [0:0] tmp_3_reg_1906;
-reg   [0:0] tmp_4_reg_1914;
-reg   [0:0] tmp_5_reg_1920;
-reg   [0:0] tmp_6_reg_1928;
-reg   [0:0] tmp_7_reg_1939;
-reg   [0:0] tmp_8_reg_1947;
-reg   [0:0] tmp_9_reg_1953;
-reg   [0:0] tmp_10_reg_1961;
-reg   [0:0] tmp_11_reg_1970;
-reg   [0:0] tmp_12_reg_1976;
-reg   [0:0] tmp_13_reg_1982;
-reg   [0:0] tmp_14_reg_1990;
-wire   [11:0] add_ln98_fu_1337_p2;
-wire   [15:0] xor_ln117_fu_1362_p2;
-reg   [11:0] ap_phi_mux_storemerge9806_phi_fu_168_p6;
-reg   [11:0] storemerge9806_reg_164;
-reg    ap_predicate_op232_write_state4;
+reg   [0:0] icmp_ln34_reg_1803;
+reg   [0:0] icmp_ln68_reg_1887;
+reg   [15:0] reg_200;
+reg   [1:0] reg_205;
+reg   [1:0] reg_210;
+reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_9_load_reg_1807;
+reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_8_load_reg_1812;
+reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_7_load_reg_1817;
+reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_6_load_reg_1822;
+reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_5_load_reg_1827;
+reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_4_load_reg_1832;
+reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_3_load_reg_1837;
+reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_2_load_reg_1842;
+reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_1_load_reg_1847;
+reg   [0:0] CRC_Decoder_stream_stream_axis_0_lfsr_c_load_reg_1852;
+reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_6_reg_1857;
+reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_7_reg_1862;
+reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_8_reg_1867;
+reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_9_reg_1872;
+reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_10_reg_1877;
+reg   [0:0] p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_11_reg_1882;
+wire   [0:0] trunc_ln49_fu_295_p1;
+reg   [0:0] trunc_ln49_reg_1891;
+reg   [0:0] tmp_reg_1897;
+reg   [0:0] tmp_1_reg_1903;
+reg   [0:0] tmp_2_reg_1912;
+reg   [0:0] tmp_3_reg_1921;
+reg   [0:0] tmp_4_reg_1929;
+reg   [0:0] tmp_5_reg_1935;
+reg   [0:0] tmp_6_reg_1943;
+reg   [0:0] tmp_7_reg_1954;
+reg   [0:0] tmp_8_reg_1962;
+reg   [0:0] tmp_9_reg_1968;
+reg   [0:0] tmp_10_reg_1976;
+reg   [0:0] tmp_11_reg_1985;
+reg   [0:0] tmp_12_reg_1991;
+reg   [0:0] tmp_13_reg_1997;
+reg   [0:0] tmp_14_reg_2005;
+wire   [9:0] add_ln100_fu_1344_p2;
+wire   [1:0] select_ln119_fu_1375_p3;
+reg   [9:0] ap_phi_mux_storemerge9792_phi_fu_175_p6;
+reg   [9:0] storemerge9792_reg_171;
+reg    ap_predicate_op233_write_state4;
 wire    regslice_both_M_AXI_V_data_V_U_apdone_blk;
 reg    ap_block_state4;
-wire   [0:0] xor_ln47_4_fu_1394_p2;
-wire   [0:0] xor_ln81_8_fu_491_p2;
-wire   [0:0] xor_ln48_4_fu_1419_p2;
-wire   [0:0] xor_ln82_8_fu_572_p2;
-wire   [0:0] xor_ln49_4_fu_1444_p2;
-wire   [0:0] xor_ln83_8_fu_653_p2;
-wire   [0:0] xor_ln50_4_fu_1469_p2;
-wire   [0:0] xor_ln84_8_fu_726_p2;
-wire   [0:0] xor_ln51_2_fu_1484_p2;
-wire   [0:0] xor_ln85_5_fu_758_p2;
-wire   [0:0] xor_ln52_4_fu_1509_p2;
-wire   [0:0] xor_ln86_11_fu_826_p2;
-wire   [0:0] xor_ln53_5_fu_1539_p2;
-wire   [0:0] xor_ln87_11_fu_894_p2;
-wire   [0:0] xor_ln54_5_fu_1569_p2;
-wire   [0:0] xor_ln88_11_fu_962_p2;
-wire   [0:0] xor_ln55_2_fu_1586_p2;
-wire   [0:0] xor_ln89_6_fu_1003_p2;
-wire   [0:0] xor_ln56_2_fu_1601_p2;
-wire   [0:0] xor_ln90_6_fu_1044_p2;
-wire   [0:0] xor_ln57_2_fu_1617_p2;
-wire   [0:0] xor_ln91_7_fu_1087_p2;
-wire   [0:0] xor_ln58_3_fu_1638_p2;
-wire   [0:0] xor_ln92_6_fu_1126_p2;
-wire   [0:0] xor_ln59_2_fu_1653_p2;
-wire   [0:0] xor_ln93_5_fu_1161_p2;
-wire   [0:0] xor_ln60_1_fu_1663_p2;
-wire   [0:0] xor_ln94_3_fu_1185_p2;
-wire   [0:0] xor_ln61_1_fu_1673_p2;
-wire   [0:0] xor_ln95_3_fu_1207_p2;
-wire   [0:0] xor_ln62_1_fu_1684_p2;
-wire   [0:0] xor_ln96_4_fu_1235_p2;
+wire   [0:0] xor_ln49_4_fu_1409_p2;
+wire   [0:0] xor_ln83_8_fu_498_p2;
+wire   [0:0] xor_ln50_4_fu_1434_p2;
+wire   [0:0] xor_ln84_8_fu_579_p2;
+wire   [0:0] xor_ln51_4_fu_1459_p2;
+wire   [0:0] xor_ln85_8_fu_660_p2;
+wire   [0:0] xor_ln52_4_fu_1484_p2;
+wire   [0:0] xor_ln86_8_fu_733_p2;
+wire   [0:0] xor_ln53_2_fu_1499_p2;
+wire   [0:0] xor_ln87_5_fu_765_p2;
+wire   [0:0] xor_ln54_4_fu_1524_p2;
+wire   [0:0] xor_ln88_11_fu_833_p2;
+wire   [0:0] xor_ln55_5_fu_1554_p2;
+wire   [0:0] xor_ln89_11_fu_901_p2;
+wire   [0:0] xor_ln56_5_fu_1584_p2;
+wire   [0:0] xor_ln90_11_fu_969_p2;
+wire   [0:0] xor_ln57_2_fu_1601_p2;
+wire   [0:0] xor_ln91_6_fu_1010_p2;
+wire   [0:0] xor_ln58_2_fu_1616_p2;
+wire   [0:0] xor_ln92_6_fu_1051_p2;
+wire   [0:0] xor_ln59_2_fu_1632_p2;
+wire   [0:0] xor_ln93_7_fu_1094_p2;
+wire   [0:0] xor_ln60_3_fu_1653_p2;
+wire   [0:0] xor_ln94_6_fu_1133_p2;
+wire   [0:0] xor_ln61_2_fu_1668_p2;
+wire   [0:0] xor_ln95_5_fu_1168_p2;
+wire   [0:0] xor_ln62_1_fu_1678_p2;
+wire   [0:0] xor_ln96_3_fu_1192_p2;
+wire   [0:0] xor_ln63_1_fu_1688_p2;
+wire   [0:0] xor_ln97_3_fu_1214_p2;
+wire   [0:0] xor_ln64_1_fu_1699_p2;
+wire   [0:0] xor_ln98_4_fu_1242_p2;
 reg    ap_predicate_op46_write_state1;
 reg    ap_block_state1;
-wire   [0:0] tmp_18_fu_444_p3;
-wire   [0:0] tmp_17_fu_436_p3;
-wire   [0:0] trunc_ln81_fu_416_p1;
-wire   [0:0] xor_ln81_fu_412_p2;
-wire   [0:0] tmp_16_fu_428_p3;
-wire   [0:0] tmp_15_fu_420_p3;
-wire   [0:0] xor_ln81_2_fu_458_p2;
-wire   [0:0] xor_ln81_1_fu_452_p2;
-wire   [0:0] xor_ln81_4_fu_468_p2;
-wire   [0:0] xor_ln81_6_fu_479_p2;
-wire   [0:0] xor_ln81_3_fu_462_p2;
-wire   [0:0] xor_ln81_7_fu_485_p2;
-wire   [0:0] xor_ln81_5_fu_474_p2;
-wire   [0:0] tmp_22_fu_525_p3;
-wire   [0:0] tmp_21_fu_517_p3;
-wire   [0:0] tmp_20_fu_509_p3;
-wire   [0:0] xor_ln82_3_fu_543_p2;
-wire   [0:0] xor_ln82_fu_497_p2;
-wire   [0:0] tmp_19_fu_501_p3;
-wire   [0:0] xor_ln82_1_fu_533_p2;
-wire   [0:0] xor_ln82_2_fu_539_p2;
-wire   [0:0] xor_ln82_6_fu_560_p2;
-wire   [0:0] xor_ln82_5_fu_554_p2;
-wire   [0:0] xor_ln82_7_fu_566_p2;
-wire   [0:0] xor_ln82_4_fu_549_p2;
-wire   [0:0] tmp_26_fu_606_p3;
-wire   [0:0] tmp_25_fu_598_p3;
-wire   [0:0] tmp_24_fu_590_p3;
-wire   [0:0] xor_ln83_3_fu_624_p2;
-wire   [0:0] xor_ln83_fu_578_p2;
-wire   [0:0] tmp_23_fu_582_p3;
-wire   [0:0] xor_ln83_1_fu_614_p2;
-wire   [0:0] xor_ln83_2_fu_620_p2;
-wire   [0:0] xor_ln83_6_fu_641_p2;
-wire   [0:0] xor_ln83_5_fu_635_p2;
-wire   [0:0] xor_ln83_7_fu_647_p2;
-wire   [0:0] xor_ln83_4_fu_630_p2;
-wire   [0:0] tmp_29_fu_679_p3;
-wire   [0:0] tmp_27_fu_663_p3;
-wire   [0:0] xor_ln84_fu_659_p2;
-wire   [0:0] xor_ln84_1_fu_687_p2;
-wire   [0:0] xor_ln84_4_fu_703_p2;
-wire   [0:0] xor_ln84_2_fu_693_p2;
-wire   [0:0] tmp_28_fu_671_p3;
-wire   [0:0] xor_ln84_6_fu_714_p2;
-wire   [0:0] xor_ln84_3_fu_697_p2;
-wire   [0:0] xor_ln84_7_fu_720_p2;
-wire   [0:0] xor_ln84_5_fu_709_p2;
-wire   [0:0] xor_ln85_fu_732_p2;
-wire   [0:0] xor_ln85_1_fu_736_p2;
-wire   [0:0] xor_ln85_3_fu_746_p2;
-wire   [0:0] xor_ln85_4_fu_752_p2;
-wire   [0:0] xor_ln85_2_fu_741_p2;
-wire   [0:0] xor_ln86_1_fu_768_p2;
-wire   [0:0] xor_ln86_3_fu_778_p2;
-wire   [0:0] xor_ln86_4_fu_784_p2;
-wire   [0:0] xor_ln86_2_fu_773_p2;
-wire   [0:0] xor_ln86_6_fu_796_p2;
-wire   [0:0] xor_ln86_8_fu_808_p2;
-wire   [0:0] xor_ln86_fu_764_p2;
-wire   [0:0] xor_ln86_9_fu_814_p2;
-wire   [0:0] xor_ln86_7_fu_802_p2;
-wire   [0:0] xor_ln86_10_fu_820_p2;
-wire   [0:0] xor_ln86_5_fu_790_p2;
-wire   [0:0] xor_ln87_1_fu_838_p2;
-wire   [0:0] xor_ln87_3_fu_847_p2;
-wire   [0:0] xor_ln87_4_fu_853_p2;
-wire   [0:0] xor_ln87_2_fu_842_p2;
-wire   [0:0] xor_ln87_fu_832_p2;
-wire   [0:0] xor_ln87_6_fu_864_p2;
-wire   [0:0] xor_ln87_8_fu_876_p2;
-wire   [0:0] xor_ln87_9_fu_882_p2;
-wire   [0:0] xor_ln87_7_fu_870_p2;
-wire   [0:0] xor_ln87_10_fu_888_p2;
-wire   [0:0] xor_ln87_5_fu_858_p2;
-wire   [0:0] xor_ln88_1_fu_906_p2;
-wire   [0:0] xor_ln88_3_fu_915_p2;
-wire   [0:0] xor_ln88_4_fu_921_p2;
-wire   [0:0] xor_ln88_2_fu_910_p2;
-wire   [0:0] xor_ln88_fu_900_p2;
-wire   [0:0] xor_ln88_6_fu_932_p2;
-wire   [0:0] xor_ln88_8_fu_944_p2;
-wire   [0:0] xor_ln88_9_fu_950_p2;
-wire   [0:0] xor_ln88_7_fu_938_p2;
-wire   [0:0] xor_ln88_10_fu_956_p2;
-wire   [0:0] xor_ln88_5_fu_926_p2;
-wire   [0:0] xor_ln89_1_fu_973_p2;
-wire   [0:0] xor_ln89_fu_968_p2;
-wire   [0:0] xor_ln89_4_fu_991_p2;
-wire   [0:0] xor_ln89_3_fu_985_p2;
-wire   [0:0] xor_ln89_5_fu_997_p2;
-wire   [0:0] xor_ln89_2_fu_979_p2;
-wire   [0:0] xor_ln90_1_fu_1014_p2;
-wire   [0:0] xor_ln90_fu_1009_p2;
-wire   [0:0] xor_ln90_4_fu_1032_p2;
-wire   [0:0] xor_ln90_3_fu_1026_p2;
-wire   [0:0] xor_ln90_5_fu_1038_p2;
-wire   [0:0] xor_ln90_2_fu_1020_p2;
-wire   [0:0] xor_ln91_2_fu_1060_p2;
-wire   [0:0] xor_ln91_1_fu_1056_p2;
-wire   [0:0] xor_ln91_fu_1050_p2;
-wire   [0:0] xor_ln91_5_fu_1075_p2;
-wire   [0:0] xor_ln91_4_fu_1069_p2;
-wire   [0:0] xor_ln91_6_fu_1081_p2;
-wire   [0:0] xor_ln91_3_fu_1064_p2;
-wire   [0:0] xor_ln92_1_fu_1099_p2;
-wire   [0:0] xor_ln92_fu_1093_p2;
-wire   [0:0] xor_ln92_4_fu_1114_p2;
-wire   [0:0] xor_ln92_3_fu_1108_p2;
-wire   [0:0] xor_ln92_5_fu_1120_p2;
-wire   [0:0] xor_ln92_2_fu_1103_p2;
-wire   [0:0] xor_ln93_fu_1132_p2;
-wire   [0:0] xor_ln93_3_fu_1149_p2;
-wire   [0:0] xor_ln93_2_fu_1143_p2;
-wire   [0:0] xor_ln93_4_fu_1155_p2;
-wire   [0:0] xor_ln93_1_fu_1137_p2;
-wire   [0:0] xor_ln94_1_fu_1173_p2;
-wire   [0:0] xor_ln94_2_fu_1179_p2;
-wire   [0:0] xor_ln94_fu_1167_p2;
-wire   [0:0] xor_ln95_1_fu_1195_p2;
-wire   [0:0] xor_ln95_2_fu_1201_p2;
-wire   [0:0] xor_ln95_fu_1191_p2;
-wire   [0:0] xor_ln96_fu_1213_p2;
-wire   [0:0] xor_ln96_2_fu_1223_p2;
-wire   [0:0] xor_ln96_3_fu_1229_p2;
-wire   [0:0] xor_ln96_1_fu_1218_p2;
-wire   [15:0] crc_fu_1342_p17;
-wire   [0:0] xor_ln47_fu_1375_p2;
-wire   [0:0] xor_ln47_2_fu_1385_p2;
-wire   [0:0] xor_ln47_3_fu_1389_p2;
-wire   [0:0] xor_ln47_1_fu_1379_p2;
-wire   [0:0] xor_ln48_fu_1400_p2;
-wire   [0:0] xor_ln48_2_fu_1410_p2;
-wire   [0:0] xor_ln48_3_fu_1414_p2;
-wire   [0:0] xor_ln48_1_fu_1404_p2;
-wire   [0:0] xor_ln49_fu_1425_p2;
-wire   [0:0] xor_ln49_1_fu_1429_p2;
-wire   [0:0] xor_ln49_3_fu_1439_p2;
-wire   [0:0] xor_ln49_2_fu_1434_p2;
-wire   [0:0] xor_ln50_fu_1450_p2;
-wire   [0:0] xor_ln50_2_fu_1460_p2;
-wire   [0:0] xor_ln50_3_fu_1464_p2;
-wire   [0:0] xor_ln50_1_fu_1454_p2;
-wire   [0:0] xor_ln51_fu_1475_p2;
-wire   [0:0] xor_ln51_1_fu_1479_p2;
-wire   [0:0] xor_ln52_fu_1489_p2;
-wire   [0:0] xor_ln52_2_fu_1499_p2;
-wire   [0:0] xor_ln52_3_fu_1504_p2;
-wire   [0:0] xor_ln52_1_fu_1494_p2;
-wire   [0:0] xor_ln53_fu_1515_p2;
-wire   [0:0] xor_ln53_1_fu_1519_p2;
-wire   [0:0] xor_ln53_3_fu_1530_p2;
-wire   [0:0] xor_ln53_4_fu_1534_p2;
-wire   [0:0] xor_ln53_2_fu_1525_p2;
-wire   [0:0] xor_ln54_fu_1545_p2;
-wire   [0:0] xor_ln54_1_fu_1549_p2;
-wire   [0:0] xor_ln54_3_fu_1560_p2;
-wire   [0:0] xor_ln54_4_fu_1564_p2;
-wire   [0:0] xor_ln54_2_fu_1555_p2;
-wire   [0:0] xor_ln55_1_fu_1580_p2;
-wire   [0:0] xor_ln55_fu_1575_p2;
-wire   [0:0] xor_ln56_1_fu_1596_p2;
-wire   [0:0] xor_ln56_fu_1592_p2;
-wire   [0:0] xor_ln57_1_fu_1612_p2;
-wire   [0:0] xor_ln57_fu_1607_p2;
-wire   [0:0] xor_ln58_fu_1623_p2;
-wire   [0:0] xor_ln58_2_fu_1633_p2;
-wire   [0:0] xor_ln58_1_fu_1627_p2;
-wire   [0:0] xor_ln59_1_fu_1648_p2;
-wire   [0:0] xor_ln59_fu_1644_p2;
-wire   [0:0] xor_ln60_fu_1659_p2;
-wire   [0:0] xor_ln61_fu_1669_p2;
-wire   [0:0] xor_ln62_fu_1679_p2;
+wire   [0:0] tmp_18_fu_451_p3;
+wire   [0:0] tmp_17_fu_443_p3;
+wire   [0:0] trunc_ln83_fu_423_p1;
+wire   [0:0] xor_ln83_fu_419_p2;
+wire   [0:0] tmp_16_fu_435_p3;
+wire   [0:0] tmp_15_fu_427_p3;
+wire   [0:0] xor_ln83_2_fu_465_p2;
+wire   [0:0] xor_ln83_1_fu_459_p2;
+wire   [0:0] xor_ln83_4_fu_475_p2;
+wire   [0:0] xor_ln83_6_fu_486_p2;
+wire   [0:0] xor_ln83_3_fu_469_p2;
+wire   [0:0] xor_ln83_7_fu_492_p2;
+wire   [0:0] xor_ln83_5_fu_481_p2;
+wire   [0:0] tmp_22_fu_532_p3;
+wire   [0:0] tmp_21_fu_524_p3;
+wire   [0:0] tmp_20_fu_516_p3;
+wire   [0:0] xor_ln84_3_fu_550_p2;
+wire   [0:0] xor_ln84_fu_504_p2;
+wire   [0:0] tmp_19_fu_508_p3;
+wire   [0:0] xor_ln84_1_fu_540_p2;
+wire   [0:0] xor_ln84_2_fu_546_p2;
+wire   [0:0] xor_ln84_6_fu_567_p2;
+wire   [0:0] xor_ln84_5_fu_561_p2;
+wire   [0:0] xor_ln84_7_fu_573_p2;
+wire   [0:0] xor_ln84_4_fu_556_p2;
+wire   [0:0] tmp_26_fu_613_p3;
+wire   [0:0] tmp_25_fu_605_p3;
+wire   [0:0] tmp_24_fu_597_p3;
+wire   [0:0] xor_ln85_3_fu_631_p2;
+wire   [0:0] xor_ln85_fu_585_p2;
+wire   [0:0] tmp_23_fu_589_p3;
+wire   [0:0] xor_ln85_1_fu_621_p2;
+wire   [0:0] xor_ln85_2_fu_627_p2;
+wire   [0:0] xor_ln85_6_fu_648_p2;
+wire   [0:0] xor_ln85_5_fu_642_p2;
+wire   [0:0] xor_ln85_7_fu_654_p2;
+wire   [0:0] xor_ln85_4_fu_637_p2;
+wire   [0:0] tmp_29_fu_686_p3;
+wire   [0:0] tmp_27_fu_670_p3;
+wire   [0:0] xor_ln86_fu_666_p2;
+wire   [0:0] xor_ln86_1_fu_694_p2;
+wire   [0:0] xor_ln86_4_fu_710_p2;
+wire   [0:0] xor_ln86_2_fu_700_p2;
+wire   [0:0] tmp_28_fu_678_p3;
+wire   [0:0] xor_ln86_6_fu_721_p2;
+wire   [0:0] xor_ln86_3_fu_704_p2;
+wire   [0:0] xor_ln86_7_fu_727_p2;
+wire   [0:0] xor_ln86_5_fu_716_p2;
+wire   [0:0] xor_ln87_fu_739_p2;
+wire   [0:0] xor_ln87_1_fu_743_p2;
+wire   [0:0] xor_ln87_3_fu_753_p2;
+wire   [0:0] xor_ln87_4_fu_759_p2;
+wire   [0:0] xor_ln87_2_fu_748_p2;
+wire   [0:0] xor_ln88_1_fu_775_p2;
+wire   [0:0] xor_ln88_3_fu_785_p2;
+wire   [0:0] xor_ln88_4_fu_791_p2;
+wire   [0:0] xor_ln88_2_fu_780_p2;
+wire   [0:0] xor_ln88_6_fu_803_p2;
+wire   [0:0] xor_ln88_8_fu_815_p2;
+wire   [0:0] xor_ln88_fu_771_p2;
+wire   [0:0] xor_ln88_9_fu_821_p2;
+wire   [0:0] xor_ln88_7_fu_809_p2;
+wire   [0:0] xor_ln88_10_fu_827_p2;
+wire   [0:0] xor_ln88_5_fu_797_p2;
+wire   [0:0] xor_ln89_1_fu_845_p2;
+wire   [0:0] xor_ln89_3_fu_854_p2;
+wire   [0:0] xor_ln89_4_fu_860_p2;
+wire   [0:0] xor_ln89_2_fu_849_p2;
+wire   [0:0] xor_ln89_fu_839_p2;
+wire   [0:0] xor_ln89_6_fu_871_p2;
+wire   [0:0] xor_ln89_8_fu_883_p2;
+wire   [0:0] xor_ln89_9_fu_889_p2;
+wire   [0:0] xor_ln89_7_fu_877_p2;
+wire   [0:0] xor_ln89_10_fu_895_p2;
+wire   [0:0] xor_ln89_5_fu_865_p2;
+wire   [0:0] xor_ln90_1_fu_913_p2;
+wire   [0:0] xor_ln90_3_fu_922_p2;
+wire   [0:0] xor_ln90_4_fu_928_p2;
+wire   [0:0] xor_ln90_2_fu_917_p2;
+wire   [0:0] xor_ln90_fu_907_p2;
+wire   [0:0] xor_ln90_6_fu_939_p2;
+wire   [0:0] xor_ln90_8_fu_951_p2;
+wire   [0:0] xor_ln90_9_fu_957_p2;
+wire   [0:0] xor_ln90_7_fu_945_p2;
+wire   [0:0] xor_ln90_10_fu_963_p2;
+wire   [0:0] xor_ln90_5_fu_933_p2;
+wire   [0:0] xor_ln91_1_fu_980_p2;
+wire   [0:0] xor_ln91_fu_975_p2;
+wire   [0:0] xor_ln91_4_fu_998_p2;
+wire   [0:0] xor_ln91_3_fu_992_p2;
+wire   [0:0] xor_ln91_5_fu_1004_p2;
+wire   [0:0] xor_ln91_2_fu_986_p2;
+wire   [0:0] xor_ln92_1_fu_1021_p2;
+wire   [0:0] xor_ln92_fu_1016_p2;
+wire   [0:0] xor_ln92_4_fu_1039_p2;
+wire   [0:0] xor_ln92_3_fu_1033_p2;
+wire   [0:0] xor_ln92_5_fu_1045_p2;
+wire   [0:0] xor_ln92_2_fu_1027_p2;
+wire   [0:0] xor_ln93_2_fu_1067_p2;
+wire   [0:0] xor_ln93_1_fu_1063_p2;
+wire   [0:0] xor_ln93_fu_1057_p2;
+wire   [0:0] xor_ln93_5_fu_1082_p2;
+wire   [0:0] xor_ln93_4_fu_1076_p2;
+wire   [0:0] xor_ln93_6_fu_1088_p2;
+wire   [0:0] xor_ln93_3_fu_1071_p2;
+wire   [0:0] xor_ln94_1_fu_1106_p2;
+wire   [0:0] xor_ln94_fu_1100_p2;
+wire   [0:0] xor_ln94_4_fu_1121_p2;
+wire   [0:0] xor_ln94_3_fu_1115_p2;
+wire   [0:0] xor_ln94_5_fu_1127_p2;
+wire   [0:0] xor_ln94_2_fu_1110_p2;
+wire   [0:0] xor_ln95_fu_1139_p2;
+wire   [0:0] xor_ln95_3_fu_1156_p2;
+wire   [0:0] xor_ln95_2_fu_1150_p2;
+wire   [0:0] xor_ln95_4_fu_1162_p2;
+wire   [0:0] xor_ln95_1_fu_1144_p2;
+wire   [0:0] xor_ln96_1_fu_1180_p2;
+wire   [0:0] xor_ln96_2_fu_1186_p2;
+wire   [0:0] xor_ln96_fu_1174_p2;
+wire   [0:0] xor_ln97_1_fu_1202_p2;
+wire   [0:0] xor_ln97_2_fu_1208_p2;
+wire   [0:0] xor_ln97_fu_1198_p2;
+wire   [0:0] xor_ln98_fu_1220_p2;
+wire   [0:0] xor_ln98_2_fu_1230_p2;
+wire   [0:0] xor_ln98_3_fu_1236_p2;
+wire   [0:0] xor_ln98_1_fu_1225_p2;
+wire   [15:0] crc_fu_1349_p17;
+wire   [0:0] icmp_ln119_fu_1369_p2;
+wire   [0:0] xor_ln49_fu_1390_p2;
+wire   [0:0] xor_ln49_2_fu_1400_p2;
+wire   [0:0] xor_ln49_3_fu_1404_p2;
+wire   [0:0] xor_ln49_1_fu_1394_p2;
+wire   [0:0] xor_ln50_fu_1415_p2;
+wire   [0:0] xor_ln50_2_fu_1425_p2;
+wire   [0:0] xor_ln50_3_fu_1429_p2;
+wire   [0:0] xor_ln50_1_fu_1419_p2;
+wire   [0:0] xor_ln51_fu_1440_p2;
+wire   [0:0] xor_ln51_1_fu_1444_p2;
+wire   [0:0] xor_ln51_3_fu_1454_p2;
+wire   [0:0] xor_ln51_2_fu_1449_p2;
+wire   [0:0] xor_ln52_fu_1465_p2;
+wire   [0:0] xor_ln52_2_fu_1475_p2;
+wire   [0:0] xor_ln52_3_fu_1479_p2;
+wire   [0:0] xor_ln52_1_fu_1469_p2;
+wire   [0:0] xor_ln53_fu_1490_p2;
+wire   [0:0] xor_ln53_1_fu_1494_p2;
+wire   [0:0] xor_ln54_fu_1504_p2;
+wire   [0:0] xor_ln54_2_fu_1514_p2;
+wire   [0:0] xor_ln54_3_fu_1519_p2;
+wire   [0:0] xor_ln54_1_fu_1509_p2;
+wire   [0:0] xor_ln55_fu_1530_p2;
+wire   [0:0] xor_ln55_1_fu_1534_p2;
+wire   [0:0] xor_ln55_3_fu_1545_p2;
+wire   [0:0] xor_ln55_4_fu_1549_p2;
+wire   [0:0] xor_ln55_2_fu_1540_p2;
+wire   [0:0] xor_ln56_fu_1560_p2;
+wire   [0:0] xor_ln56_1_fu_1564_p2;
+wire   [0:0] xor_ln56_3_fu_1575_p2;
+wire   [0:0] xor_ln56_4_fu_1579_p2;
+wire   [0:0] xor_ln56_2_fu_1570_p2;
+wire   [0:0] xor_ln57_1_fu_1595_p2;
+wire   [0:0] xor_ln57_fu_1590_p2;
+wire   [0:0] xor_ln58_1_fu_1611_p2;
+wire   [0:0] xor_ln58_fu_1607_p2;
+wire   [0:0] xor_ln59_1_fu_1627_p2;
+wire   [0:0] xor_ln59_fu_1622_p2;
+wire   [0:0] xor_ln60_fu_1638_p2;
+wire   [0:0] xor_ln60_2_fu_1648_p2;
+wire   [0:0] xor_ln60_1_fu_1642_p2;
+wire   [0:0] xor_ln61_1_fu_1663_p2;
+wire   [0:0] xor_ln61_fu_1659_p2;
+wire   [0:0] xor_ln62_fu_1674_p2;
+wire   [0:0] xor_ln63_fu_1684_p2;
+wire   [0:0] xor_ln64_fu_1694_p2;
 reg   [4:0] ap_NS_fsm;
 reg    ap_ST_fsm_state1_blk;
 reg    ap_ST_fsm_state2_blk;
@@ -365,7 +366,7 @@ reg   [1:0] M_AXI_TSTRB_int_regslice;
 wire    regslice_both_M_AXI_V_strb_V_U_ack_in_dummy;
 wire    regslice_both_M_AXI_V_strb_V_U_vld_out;
 wire    regslice_both_M_AXI_V_user_V_U_apdone_blk;
-reg   [15:0] M_AXI_TUSER_int_regslice;
+reg   [1:0] M_AXI_TUSER_int_regslice;
 wire    regslice_both_M_AXI_V_user_V_U_ack_in_dummy;
 wire    regslice_both_M_AXI_V_user_V_U_vld_out;
 wire    regslice_both_M_AXI_V_last_V_U_apdone_blk;
@@ -376,7 +377,7 @@ wire    ap_ce_reg;
 
 // power-on initialization
 initial begin
-#0 cnt = 12'd0;
+#0 cnt = 10'd0;
 #0 CRC_Decoder_stream_stream_axis_0_lfsr_c_9 = 1'd0;
 #0 CRC_Decoder_stream_stream_axis_0_lfsr_c_8 = 1'd0;
 #0 CRC_Decoder_stream_stream_axis_0_lfsr_c_7 = 1'd0;
@@ -495,7 +496,7 @@ regslice_both_M_AXI_V_strb_V_U(
 );
 
 CRC_Decoder_regslice_both #(
-    .DataWidth( 16 ))
+    .DataWidth( 2 ))
 regslice_both_M_AXI_V_user_V_U(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_n_inv),
@@ -533,9 +534,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c <= xor_ln90_6_fu_1044_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c <= xor_ln92_6_fu_1051_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c <= xor_ln56_2_fu_1601_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c <= xor_ln58_2_fu_1616_p2;
         end
     end
 end
@@ -543,9 +544,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_1 <= xor_ln89_6_fu_1003_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_1 <= xor_ln91_6_fu_1010_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_1 <= xor_ln55_2_fu_1586_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_1 <= xor_ln57_2_fu_1601_p2;
         end
     end
 end
@@ -553,9 +554,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_2 <= xor_ln88_11_fu_962_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_2 <= xor_ln90_11_fu_969_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_2 <= xor_ln54_5_fu_1569_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_2 <= xor_ln56_5_fu_1584_p2;
         end
     end
 end
@@ -563,9 +564,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_3 <= xor_ln87_11_fu_894_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_3 <= xor_ln89_11_fu_901_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_3 <= xor_ln53_5_fu_1539_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_3 <= xor_ln55_5_fu_1554_p2;
         end
     end
 end
@@ -573,9 +574,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_4 <= xor_ln86_11_fu_826_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_4 <= xor_ln88_11_fu_833_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_4 <= xor_ln52_4_fu_1509_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_4 <= xor_ln54_4_fu_1524_p2;
         end
     end
 end
@@ -583,9 +584,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_5 <= xor_ln85_5_fu_758_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_5 <= xor_ln87_5_fu_765_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_5 <= xor_ln51_2_fu_1484_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_5 <= xor_ln53_2_fu_1499_p2;
         end
     end
 end
@@ -593,9 +594,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_6 <= xor_ln84_8_fu_726_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_6 <= xor_ln86_8_fu_733_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_6 <= xor_ln50_4_fu_1469_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_6 <= xor_ln52_4_fu_1484_p2;
         end
     end
 end
@@ -603,9 +604,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_7 <= xor_ln83_8_fu_653_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_7 <= xor_ln85_8_fu_660_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_7 <= xor_ln49_4_fu_1444_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_7 <= xor_ln51_4_fu_1459_p2;
         end
     end
 end
@@ -613,9 +614,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_8 <= xor_ln82_8_fu_572_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_8 <= xor_ln84_8_fu_579_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_8 <= xor_ln48_4_fu_1419_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_8 <= xor_ln50_4_fu_1434_p2;
         end
     end
 end
@@ -623,9 +624,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_9 <= xor_ln81_8_fu_491_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_9 <= xor_ln83_8_fu_498_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            CRC_Decoder_stream_stream_axis_0_lfsr_c_9 <= xor_ln47_4_fu_1394_p2;
+            CRC_Decoder_stream_stream_axis_0_lfsr_c_9 <= xor_ln49_4_fu_1409_p2;
         end
     end
 end
@@ -633,9 +634,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0 <= xor_ln96_4_fu_1235_p2;
+            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0 <= xor_ln98_4_fu_1242_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0 <= xor_ln62_1_fu_1684_p2;
+            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0 <= xor_ln64_1_fu_1699_p2;
         end
     end
 end
@@ -643,9 +644,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1 <= xor_ln95_3_fu_1207_p2;
+            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1 <= xor_ln97_3_fu_1214_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1 <= xor_ln61_1_fu_1673_p2;
+            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1 <= xor_ln63_1_fu_1688_p2;
         end
     end
 end
@@ -653,9 +654,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2 <= xor_ln94_3_fu_1185_p2;
+            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2 <= xor_ln96_3_fu_1192_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2 <= xor_ln60_1_fu_1663_p2;
+            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2 <= xor_ln62_1_fu_1678_p2;
         end
     end
 end
@@ -663,9 +664,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_3 <= xor_ln93_5_fu_1161_p2;
+            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_3 <= xor_ln95_5_fu_1168_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_3 <= xor_ln59_2_fu_1653_p2;
+            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_3 <= xor_ln61_2_fu_1668_p2;
         end
     end
 end
@@ -673,9 +674,9 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4 <= xor_ln92_6_fu_1126_p2;
+            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4 <= xor_ln94_6_fu_1133_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4 <= xor_ln58_3_fu_1638_p2;
+            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4 <= xor_ln60_3_fu_1653_p2;
         end
     end
 end
@@ -683,78 +684,78 @@ end
 always @ (posedge ap_clk) begin
     if ((1'b1 == M_AXI_TREADY_int_regslice)) begin
         if ((1'b1 == ap_CS_fsm_state2)) begin
-            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5 <= xor_ln91_7_fu_1087_p2;
+            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5 <= xor_ln93_7_fu_1094_p2;
         end else if ((1'b1 == ap_CS_fsm_state5)) begin
-            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5 <= xor_ln57_2_fu_1617_p2;
+            p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5 <= xor_ln59_2_fu_1632_p2;
         end
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b1 == ap_CS_fsm_state2) & (1'b1 == M_AXI_TREADY_int_regslice))) begin
-        storemerge9806_reg_164 <= add_ln98_fu_1337_p2;
-    end else if (((icmp_ln66_reg_1872 == 1'd1) & (icmp_ln32_reg_1788 == 1'd0) & (1'b1 == ap_CS_fsm_state4) & (1'b0 == ap_block_state4))) begin
-        storemerge9806_reg_164 <= 12'd0;
+        storemerge9792_reg_171 <= add_ln100_fu_1344_p2;
+    end else if (((icmp_ln68_reg_1887 == 1'd1) & (icmp_ln34_reg_1803 == 1'd0) & (1'b1 == ap_CS_fsm_state4) & (1'b0 == ap_block_state4))) begin
+        storemerge9792_reg_171 <= 10'd0;
     end else if (((1'b1 == ap_CS_fsm_state5) & (1'b1 == M_AXI_TREADY_int_regslice))) begin
-        storemerge9806_reg_164 <= 12'd1;
+        storemerge9792_reg_171 <= 10'd1;
     end
 end
 
 always @ (posedge ap_clk) begin
     if ((1'b1 == ap_CS_fsm_state1)) begin
-        CRC_Decoder_stream_stream_axis_0_lfsr_c_1_load_reg_1832 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_1;
-        CRC_Decoder_stream_stream_axis_0_lfsr_c_2_load_reg_1827 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_2;
-        CRC_Decoder_stream_stream_axis_0_lfsr_c_3_load_reg_1822 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_3;
-        CRC_Decoder_stream_stream_axis_0_lfsr_c_4_load_reg_1817 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_4;
-        CRC_Decoder_stream_stream_axis_0_lfsr_c_5_load_reg_1812 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_5;
-        CRC_Decoder_stream_stream_axis_0_lfsr_c_6_load_reg_1807 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_6;
-        CRC_Decoder_stream_stream_axis_0_lfsr_c_7_load_reg_1802 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_7;
-        CRC_Decoder_stream_stream_axis_0_lfsr_c_8_load_reg_1797 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_8;
-        CRC_Decoder_stream_stream_axis_0_lfsr_c_9_load_reg_1792 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_9;
-        CRC_Decoder_stream_stream_axis_0_lfsr_c_load_reg_1837 <= CRC_Decoder_stream_stream_axis_0_lfsr_c;
-        icmp_ln32_reg_1788 <= icmp_ln32_fu_212_p2;
-        icmp_ln66_reg_1872 <= icmp_ln66_fu_282_p2;
-        p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_10_reg_1862 <= p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1;
-        p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_11_reg_1867 <= p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0;
-        p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_6_reg_1842 <= p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5;
-        p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_7_reg_1847 <= p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4;
-        p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_8_reg_1852 <= p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_3;
-        p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_9_reg_1857 <= p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2;
-        tmp_10_reg_1961 <= S_AXI_TDATA_int_regslice[32'd10];
-        tmp_11_reg_1970 <= S_AXI_TDATA_int_regslice[32'd14];
-        tmp_12_reg_1976 <= S_AXI_TDATA_int_regslice[32'd3];
-        tmp_13_reg_1982 <= S_AXI_TDATA_int_regslice[32'd7];
-        tmp_14_reg_1990 <= S_AXI_TDATA_int_regslice[32'd15];
-        tmp_1_reg_1888 <= S_AXI_TDATA_int_regslice[32'd8];
-        tmp_2_reg_1897 <= S_AXI_TDATA_int_regslice[32'd11];
-        tmp_3_reg_1906 <= S_AXI_TDATA_int_regslice[32'd12];
-        tmp_4_reg_1914 <= S_AXI_TDATA_int_regslice[32'd1];
-        tmp_5_reg_1920 <= S_AXI_TDATA_int_regslice[32'd5];
-        tmp_6_reg_1928 <= S_AXI_TDATA_int_regslice[32'd9];
-        tmp_7_reg_1939 <= S_AXI_TDATA_int_regslice[32'd13];
-        tmp_8_reg_1947 <= S_AXI_TDATA_int_regslice[32'd2];
-        tmp_9_reg_1953 <= S_AXI_TDATA_int_regslice[32'd6];
-        tmp_reg_1882 <= S_AXI_TDATA_int_regslice[32'd4];
-        trunc_ln47_reg_1876 <= trunc_ln47_fu_288_p1;
+        CRC_Decoder_stream_stream_axis_0_lfsr_c_1_load_reg_1847 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_1;
+        CRC_Decoder_stream_stream_axis_0_lfsr_c_2_load_reg_1842 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_2;
+        CRC_Decoder_stream_stream_axis_0_lfsr_c_3_load_reg_1837 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_3;
+        CRC_Decoder_stream_stream_axis_0_lfsr_c_4_load_reg_1832 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_4;
+        CRC_Decoder_stream_stream_axis_0_lfsr_c_5_load_reg_1827 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_5;
+        CRC_Decoder_stream_stream_axis_0_lfsr_c_6_load_reg_1822 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_6;
+        CRC_Decoder_stream_stream_axis_0_lfsr_c_7_load_reg_1817 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_7;
+        CRC_Decoder_stream_stream_axis_0_lfsr_c_8_load_reg_1812 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_8;
+        CRC_Decoder_stream_stream_axis_0_lfsr_c_9_load_reg_1807 <= CRC_Decoder_stream_stream_axis_0_lfsr_c_9;
+        CRC_Decoder_stream_stream_axis_0_lfsr_c_load_reg_1852 <= CRC_Decoder_stream_stream_axis_0_lfsr_c;
+        icmp_ln34_reg_1803 <= icmp_ln34_fu_219_p2;
+        icmp_ln68_reg_1887 <= icmp_ln68_fu_289_p2;
+        p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_10_reg_1877 <= p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1;
+        p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_11_reg_1882 <= p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0;
+        p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_6_reg_1857 <= p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5;
+        p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_7_reg_1862 <= p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4;
+        p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_8_reg_1867 <= p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_3;
+        p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_9_reg_1872 <= p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2;
+        tmp_10_reg_1976 <= S_AXI_TDATA_int_regslice[32'd10];
+        tmp_11_reg_1985 <= S_AXI_TDATA_int_regslice[32'd14];
+        tmp_12_reg_1991 <= S_AXI_TDATA_int_regslice[32'd3];
+        tmp_13_reg_1997 <= S_AXI_TDATA_int_regslice[32'd7];
+        tmp_14_reg_2005 <= S_AXI_TDATA_int_regslice[32'd15];
+        tmp_1_reg_1903 <= S_AXI_TDATA_int_regslice[32'd8];
+        tmp_2_reg_1912 <= S_AXI_TDATA_int_regslice[32'd11];
+        tmp_3_reg_1921 <= S_AXI_TDATA_int_regslice[32'd12];
+        tmp_4_reg_1929 <= S_AXI_TDATA_int_regslice[32'd1];
+        tmp_5_reg_1935 <= S_AXI_TDATA_int_regslice[32'd5];
+        tmp_6_reg_1943 <= S_AXI_TDATA_int_regslice[32'd9];
+        tmp_7_reg_1954 <= S_AXI_TDATA_int_regslice[32'd13];
+        tmp_8_reg_1962 <= S_AXI_TDATA_int_regslice[32'd2];
+        tmp_9_reg_1968 <= S_AXI_TDATA_int_regslice[32'd6];
+        tmp_reg_1897 <= S_AXI_TDATA_int_regslice[32'd4];
+        trunc_ln49_reg_1891 <= trunc_ln49_fu_295_p1;
     end
 end
 
 always @ (posedge ap_clk) begin
     if (((1'b1 == ap_CS_fsm_state4) & (1'b0 == ap_block_state4))) begin
-        cnt <= ap_phi_mux_storemerge9806_phi_fu_168_p6;
+        cnt <= ap_phi_mux_storemerge9792_phi_fu_175_p6;
     end
 end
 
 always @ (posedge ap_clk) begin
-    if ((((icmp_ln32_fu_212_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state1)) | ((icmp_ln32_fu_212_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1)))) begin
-        reg_193 <= S_AXI_TDATA_int_regslice;
-        reg_198 <= S_AXI_TKEEP_int_regslice;
-        reg_203 <= S_AXI_TSTRB_int_regslice;
+    if ((((icmp_ln34_fu_219_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state1)) | ((icmp_ln34_fu_219_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1)))) begin
+        reg_200 <= S_AXI_TDATA_int_regslice;
+        reg_205 <= S_AXI_TKEEP_int_regslice;
+        reg_210 <= S_AXI_TSTRB_int_regslice;
     end
 end
 
 always @ (*) begin
-    if (((1'b1 == ap_CS_fsm_state3) | (1'b1 == ap_CS_fsm_state2) | (1'b1 == ap_CS_fsm_state5) | ((icmp_ln66_reg_1872 == 1'd1) & (icmp_ln32_reg_1788 == 1'd0) & (1'b1 == ap_CS_fsm_state4)) | ((icmp_ln66_fu_282_p2 == 1'd0) & (icmp_ln32_fu_212_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state1)) | ((icmp_ln32_fu_212_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1)))) begin
+    if (((1'b1 == ap_CS_fsm_state3) | (1'b1 == ap_CS_fsm_state2) | (1'b1 == ap_CS_fsm_state5) | ((icmp_ln68_reg_1887 == 1'd1) & (icmp_ln34_reg_1803 == 1'd0) & (1'b1 == ap_CS_fsm_state4)) | ((icmp_ln68_fu_289_p2 == 1'd0) & (icmp_ln34_fu_219_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state1)) | ((icmp_ln34_fu_219_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1)))) begin
         M_AXI_TDATA_blk_n = M_AXI_TREADY_int_regslice;
     end else begin
         M_AXI_TDATA_blk_n = 1'b1;
@@ -763,8 +764,8 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state3) & (1'b1 == M_AXI_TREADY_int_regslice))) begin
-        M_AXI_TDATA_int_regslice = reg_193;
-    end else if ((((icmp_ln32_fu_212_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((ap_predicate_op46_write_state1 == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
+        M_AXI_TDATA_int_regslice = reg_200;
+    end else if ((((icmp_ln34_fu_219_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((ap_predicate_op46_write_state1 == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
         M_AXI_TDATA_int_regslice = S_AXI_TDATA_int_regslice;
     end else begin
         M_AXI_TDATA_int_regslice = 'bx;
@@ -773,8 +774,8 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state3) & (1'b1 == M_AXI_TREADY_int_regslice))) begin
-        M_AXI_TKEEP_int_regslice = reg_198;
-    end else if ((((icmp_ln32_fu_212_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((ap_predicate_op46_write_state1 == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
+        M_AXI_TKEEP_int_regslice = reg_205;
+    end else if ((((icmp_ln34_fu_219_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((ap_predicate_op46_write_state1 == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
         M_AXI_TKEEP_int_regslice = S_AXI_TKEEP_int_regslice;
     end else begin
         M_AXI_TKEEP_int_regslice = 'bx;
@@ -784,7 +785,7 @@ end
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state3) & (1'b1 == M_AXI_TREADY_int_regslice))) begin
         M_AXI_TLAST_int_regslice = 1'd1;
-    end else if ((((icmp_ln32_fu_212_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((ap_predicate_op46_write_state1 == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
+    end else if ((((icmp_ln34_fu_219_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((ap_predicate_op46_write_state1 == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
         M_AXI_TLAST_int_regslice = 1'd0;
     end else begin
         M_AXI_TLAST_int_regslice = 'bx;
@@ -793,8 +794,8 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state3) & (1'b1 == M_AXI_TREADY_int_regslice))) begin
-        M_AXI_TSTRB_int_regslice = reg_203;
-    end else if ((((icmp_ln32_fu_212_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((ap_predicate_op46_write_state1 == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
+        M_AXI_TSTRB_int_regslice = reg_210;
+    end else if ((((icmp_ln34_fu_219_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((ap_predicate_op46_write_state1 == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
         M_AXI_TSTRB_int_regslice = S_AXI_TSTRB_int_regslice;
     end else begin
         M_AXI_TSTRB_int_regslice = 'bx;
@@ -803,16 +804,18 @@ end
 
 always @ (*) begin
     if (((1'b1 == ap_CS_fsm_state3) & (1'b1 == M_AXI_TREADY_int_regslice))) begin
-        M_AXI_TUSER_int_regslice = xor_ln117_fu_1362_p2;
-    end else if ((((icmp_ln32_fu_212_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((ap_predicate_op46_write_state1 == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
-        M_AXI_TUSER_int_regslice = 16'd0;
+        M_AXI_TUSER_int_regslice = select_ln119_fu_1375_p3;
+    end else if (((icmp_ln34_fu_219_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1))) begin
+        M_AXI_TUSER_int_regslice = 2'd1;
+    end else if (((ap_predicate_op46_write_state1 == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1))) begin
+        M_AXI_TUSER_int_regslice = 2'd0;
     end else begin
         M_AXI_TUSER_int_regslice = 'bx;
     end
 end
 
 always @ (*) begin
-    if ((((1'b1 == ap_CS_fsm_state3) & (1'b1 == M_AXI_TREADY_int_regslice)) | ((icmp_ln32_fu_212_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((ap_predicate_op46_write_state1 == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
+    if ((((1'b1 == ap_CS_fsm_state3) & (1'b1 == M_AXI_TREADY_int_regslice)) | ((icmp_ln34_fu_219_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((ap_predicate_op46_write_state1 == 1'b1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
         M_AXI_TVALID_int_regslice = 1'b1;
     end else begin
         M_AXI_TVALID_int_regslice = 1'b0;
@@ -820,7 +823,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((((icmp_ln32_fu_212_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state1)) | ((icmp_ln32_fu_212_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1)))) begin
+    if ((((icmp_ln34_fu_219_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state1)) | ((icmp_ln34_fu_219_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1)))) begin
         S_AXI_TDATA_blk_n = S_AXI_TVALID_int_regslice;
     end else begin
         S_AXI_TDATA_blk_n = 1'b1;
@@ -828,7 +831,7 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if ((((icmp_ln32_fu_212_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((icmp_ln32_fu_212_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
+    if ((((icmp_ln34_fu_219_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)) | ((icmp_ln34_fu_219_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1)))) begin
         S_AXI_TREADY_int_regslice = 1'b1;
     end else begin
         S_AXI_TREADY_int_regslice = 1'b0;
@@ -876,21 +879,21 @@ always @ (*) begin
 end
 
 always @ (*) begin
-    if (((icmp_ln66_reg_1872 == 1'd1) & (icmp_ln32_reg_1788 == 1'd0) & (1'b1 == ap_CS_fsm_state4))) begin
-        ap_phi_mux_storemerge9806_phi_fu_168_p6 = 12'd0;
+    if (((icmp_ln68_reg_1887 == 1'd1) & (icmp_ln34_reg_1803 == 1'd0) & (1'b1 == ap_CS_fsm_state4))) begin
+        ap_phi_mux_storemerge9792_phi_fu_175_p6 = 10'd0;
     end else begin
-        ap_phi_mux_storemerge9806_phi_fu_168_p6 = storemerge9806_reg_164;
+        ap_phi_mux_storemerge9792_phi_fu_175_p6 = storemerge9792_reg_171;
     end
 end
 
 always @ (*) begin
     case (ap_CS_fsm)
         ap_ST_fsm_state1 : begin
-            if (((icmp_ln66_fu_282_p2 == 1'd1) & (icmp_ln32_fu_212_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1))) begin
+            if (((icmp_ln68_fu_289_p2 == 1'd1) & (icmp_ln34_fu_219_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1))) begin
                 ap_NS_fsm = ap_ST_fsm_state3;
-            end else if (((icmp_ln66_fu_282_p2 == 1'd0) & (icmp_ln32_fu_212_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1))) begin
+            end else if (((icmp_ln68_fu_289_p2 == 1'd0) & (icmp_ln34_fu_219_p2 == 1'd0) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1))) begin
                 ap_NS_fsm = ap_ST_fsm_state2;
-            end else if (((icmp_ln32_fu_212_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1))) begin
+            end else if (((icmp_ln34_fu_219_p2 == 1'd1) & (1'b1 == ap_CS_fsm_state1) & (1'b0 == ap_block_state1))) begin
                 ap_NS_fsm = ap_ST_fsm_state5;
             end else begin
                 ap_NS_fsm = ap_ST_fsm_state1;
@@ -934,7 +937,7 @@ assign M_AXI_TVALID = regslice_both_M_AXI_V_data_V_U_vld_out;
 
 assign S_AXI_TREADY = regslice_both_S_AXI_V_data_V_U_ack_in;
 
-assign add_ln98_fu_1337_p2 = (cnt + 12'd1);
+assign add_ln100_fu_1344_p2 = (cnt + 10'd1);
 
 assign ap_CS_fsm_state1 = ap_CS_fsm[32'd0];
 
@@ -947,442 +950,444 @@ assign ap_CS_fsm_state4 = ap_CS_fsm[32'd3];
 assign ap_CS_fsm_state5 = ap_CS_fsm[32'd4];
 
 always @ (*) begin
-    ap_block_state1 = (((icmp_ln32_fu_212_p2 == 1'd0) & (1'b0 == S_AXI_TVALID_int_regslice)) | ((icmp_ln32_fu_212_p2 == 1'd1) & (1'b0 == M_AXI_TREADY_int_regslice)) | ((icmp_ln32_fu_212_p2 == 1'd1) & (1'b0 == S_AXI_TVALID_int_regslice)) | ((1'b0 == M_AXI_TREADY_int_regslice) & (ap_predicate_op46_write_state1 == 1'b1)));
+    ap_block_state1 = (((icmp_ln34_fu_219_p2 == 1'd0) & (1'b0 == S_AXI_TVALID_int_regslice)) | ((icmp_ln34_fu_219_p2 == 1'd1) & (1'b0 == M_AXI_TREADY_int_regslice)) | ((icmp_ln34_fu_219_p2 == 1'd1) & (1'b0 == S_AXI_TVALID_int_regslice)) | ((1'b0 == M_AXI_TREADY_int_regslice) & (ap_predicate_op46_write_state1 == 1'b1)));
 end
 
 always @ (*) begin
-    ap_block_state4 = ((regslice_both_M_AXI_V_data_V_U_apdone_blk == 1'b1) | ((1'b0 == M_AXI_TREADY_int_regslice) & (ap_predicate_op232_write_state4 == 1'b1)));
+    ap_block_state4 = ((regslice_both_M_AXI_V_data_V_U_apdone_blk == 1'b1) | ((1'b0 == M_AXI_TREADY_int_regslice) & (ap_predicate_op233_write_state4 == 1'b1)));
 end
 
 always @ (*) begin
-    ap_predicate_op232_write_state4 = ((icmp_ln66_reg_1872 == 1'd1) & (icmp_ln32_reg_1788 == 1'd0));
+    ap_predicate_op233_write_state4 = ((icmp_ln68_reg_1887 == 1'd1) & (icmp_ln34_reg_1803 == 1'd0));
 end
 
 always @ (*) begin
-    ap_predicate_op46_write_state1 = ((icmp_ln66_fu_282_p2 == 1'd0) & (icmp_ln32_fu_212_p2 == 1'd0));
+    ap_predicate_op46_write_state1 = ((icmp_ln68_fu_289_p2 == 1'd0) & (icmp_ln34_fu_219_p2 == 1'd0));
 end
 
 always @ (*) begin
     ap_rst_n_inv = ~ap_rst_n;
 end
 
-assign crc_fu_1342_p17 = {{{{{{{{{{{{{{{{p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_11_reg_1867}, {p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_10_reg_1862}}, {p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_9_reg_1857}}, {p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_8_reg_1852}}, {p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_7_reg_1847}}, {p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_6_reg_1842}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_load_reg_1837}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_1_load_reg_1832}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_2_load_reg_1827}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_3_load_reg_1822}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_4_load_reg_1817}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_5_load_reg_1812}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_6_load_reg_1807}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_7_load_reg_1802}}, 
-    {CRC_Decoder_stream_stream_axis_0_lfsr_c_8_load_reg_1797}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_9_load_reg_1792}};
+assign crc_fu_1349_p17 = {{{{{{{{{{{{{{{{p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_11_reg_1882}, {p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_10_reg_1877}}, {p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_9_reg_1872}}, {p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_8_reg_1867}}, {p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_7_reg_1862}}, {p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_6_reg_1857}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_load_reg_1852}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_1_load_reg_1847}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_2_load_reg_1842}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_3_load_reg_1837}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_4_load_reg_1832}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_5_load_reg_1827}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_6_load_reg_1822}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_7_load_reg_1817}}, 
+    {CRC_Decoder_stream_stream_axis_0_lfsr_c_8_load_reg_1812}}, {CRC_Decoder_stream_stream_axis_0_lfsr_c_9_load_reg_1807}};
 
-assign icmp_ln32_fu_212_p2 = ((cnt == 12'd0) ? 1'b1 : 1'b0);
+assign icmp_ln119_fu_1369_p2 = ((crc_fu_1349_p17 == reg_200) ? 1'b1 : 1'b0);
 
-assign icmp_ln66_fu_282_p2 = ((cnt == 12'd4095) ? 1'b1 : 1'b0);
+assign icmp_ln34_fu_219_p2 = ((cnt == 10'd0) ? 1'b1 : 1'b0);
 
-assign tmp_15_fu_420_p3 = reg_193[32'd4];
+assign icmp_ln68_fu_289_p2 = ((cnt == 10'd1023) ? 1'b1 : 1'b0);
 
-assign tmp_16_fu_428_p3 = reg_193[32'd8];
+assign select_ln119_fu_1375_p3 = ((icmp_ln119_fu_1369_p2[0:0] == 1'b1) ? 2'd2 : 2'd3);
 
-assign tmp_17_fu_436_p3 = reg_193[32'd11];
+assign tmp_15_fu_427_p3 = reg_200[32'd4];
 
-assign tmp_18_fu_444_p3 = reg_193[32'd12];
+assign tmp_16_fu_435_p3 = reg_200[32'd8];
 
-assign tmp_19_fu_501_p3 = reg_193[32'd1];
+assign tmp_17_fu_443_p3 = reg_200[32'd11];
 
-assign tmp_20_fu_509_p3 = reg_193[32'd5];
+assign tmp_18_fu_451_p3 = reg_200[32'd12];
 
-assign tmp_21_fu_517_p3 = reg_193[32'd9];
+assign tmp_19_fu_508_p3 = reg_200[32'd1];
 
-assign tmp_22_fu_525_p3 = reg_193[32'd13];
+assign tmp_20_fu_516_p3 = reg_200[32'd5];
 
-assign tmp_23_fu_582_p3 = reg_193[32'd2];
+assign tmp_21_fu_524_p3 = reg_200[32'd9];
 
-assign tmp_24_fu_590_p3 = reg_193[32'd6];
+assign tmp_22_fu_532_p3 = reg_200[32'd13];
 
-assign tmp_25_fu_598_p3 = reg_193[32'd10];
+assign tmp_23_fu_589_p3 = reg_200[32'd2];
 
-assign tmp_26_fu_606_p3 = reg_193[32'd14];
+assign tmp_24_fu_597_p3 = reg_200[32'd6];
 
-assign tmp_27_fu_663_p3 = reg_193[32'd3];
+assign tmp_25_fu_605_p3 = reg_200[32'd10];
 
-assign tmp_28_fu_671_p3 = reg_193[32'd7];
+assign tmp_26_fu_613_p3 = reg_200[32'd14];
 
-assign tmp_29_fu_679_p3 = reg_193[32'd15];
+assign tmp_27_fu_670_p3 = reg_200[32'd3];
 
-assign trunc_ln47_fu_288_p1 = S_AXI_TDATA_int_regslice[0:0];
+assign tmp_28_fu_678_p3 = reg_200[32'd7];
 
-assign trunc_ln81_fu_416_p1 = reg_193[0:0];
+assign tmp_29_fu_686_p3 = reg_200[32'd15];
 
-assign xor_ln117_fu_1362_p2 = (reg_193 ^ crc_fu_1342_p17);
+assign trunc_ln49_fu_295_p1 = S_AXI_TDATA_int_regslice[0:0];
 
-assign xor_ln47_1_fu_1379_p2 = (xor_ln47_fu_1375_p2 ^ 1'd1);
+assign trunc_ln83_fu_423_p1 = reg_200[0:0];
 
-assign xor_ln47_2_fu_1385_p2 = (tmp_3_reg_1906 ^ tmp_2_reg_1897);
+assign xor_ln49_1_fu_1394_p2 = (xor_ln49_fu_1390_p2 ^ 1'd1);
 
-assign xor_ln47_3_fu_1389_p2 = (xor_ln47_2_fu_1385_p2 ^ tmp_1_reg_1888);
+assign xor_ln49_2_fu_1400_p2 = (tmp_3_reg_1921 ^ tmp_2_reg_1912);
 
-assign xor_ln47_4_fu_1394_p2 = (xor_ln47_3_fu_1389_p2 ^ xor_ln47_1_fu_1379_p2);
+assign xor_ln49_3_fu_1404_p2 = (xor_ln49_2_fu_1400_p2 ^ tmp_1_reg_1903);
 
-assign xor_ln47_fu_1375_p2 = (trunc_ln47_reg_1876 ^ tmp_reg_1882);
+assign xor_ln49_4_fu_1409_p2 = (xor_ln49_3_fu_1404_p2 ^ xor_ln49_1_fu_1394_p2);
 
-assign xor_ln48_1_fu_1404_p2 = (xor_ln48_fu_1400_p2 ^ 1'd1);
+assign xor_ln49_fu_1390_p2 = (trunc_ln49_reg_1891 ^ tmp_reg_1897);
 
-assign xor_ln48_2_fu_1410_p2 = (tmp_6_reg_1928 ^ tmp_5_reg_1920);
+assign xor_ln50_1_fu_1419_p2 = (xor_ln50_fu_1415_p2 ^ 1'd1);
 
-assign xor_ln48_3_fu_1414_p2 = (xor_ln48_2_fu_1410_p2 ^ tmp_4_reg_1914);
+assign xor_ln50_2_fu_1425_p2 = (tmp_6_reg_1943 ^ tmp_5_reg_1935);
 
-assign xor_ln48_4_fu_1419_p2 = (xor_ln48_3_fu_1414_p2 ^ xor_ln48_1_fu_1404_p2);
+assign xor_ln50_3_fu_1429_p2 = (xor_ln50_2_fu_1425_p2 ^ tmp_4_reg_1929);
 
-assign xor_ln48_fu_1400_p2 = (tmp_7_reg_1939 ^ tmp_3_reg_1906);
+assign xor_ln50_4_fu_1434_p2 = (xor_ln50_3_fu_1429_p2 ^ xor_ln50_1_fu_1419_p2);
 
-assign xor_ln49_1_fu_1429_p2 = (tmp_10_reg_1961 ^ 1'd1);
+assign xor_ln50_fu_1415_p2 = (tmp_7_reg_1954 ^ tmp_3_reg_1921);
 
-assign xor_ln49_2_fu_1434_p2 = (xor_ln49_fu_1425_p2 ^ tmp_8_reg_1947);
+assign xor_ln51_1_fu_1444_p2 = (tmp_10_reg_1976 ^ 1'd1);
 
-assign xor_ln49_3_fu_1439_p2 = (xor_ln49_1_fu_1429_p2 ^ tmp_9_reg_1953);
+assign xor_ln51_2_fu_1449_p2 = (xor_ln51_fu_1440_p2 ^ tmp_8_reg_1962);
 
-assign xor_ln49_4_fu_1444_p2 = (xor_ln49_3_fu_1439_p2 ^ xor_ln49_2_fu_1434_p2);
+assign xor_ln51_3_fu_1454_p2 = (xor_ln51_1_fu_1444_p2 ^ tmp_9_reg_1968);
 
-assign xor_ln49_fu_1425_p2 = (tmp_7_reg_1939 ^ tmp_11_reg_1970);
+assign xor_ln51_4_fu_1459_p2 = (xor_ln51_3_fu_1454_p2 ^ xor_ln51_2_fu_1449_p2);
 
-assign xor_ln50_1_fu_1454_p2 = (xor_ln50_fu_1450_p2 ^ 1'd1);
+assign xor_ln51_fu_1440_p2 = (tmp_7_reg_1954 ^ tmp_11_reg_1985);
 
-assign xor_ln50_2_fu_1460_p2 = (tmp_14_reg_1990 ^ tmp_11_reg_1970);
+assign xor_ln52_1_fu_1469_p2 = (xor_ln52_fu_1465_p2 ^ 1'd1);
 
-assign xor_ln50_3_fu_1464_p2 = (xor_ln50_2_fu_1460_p2 ^ tmp_2_reg_1897);
+assign xor_ln52_2_fu_1475_p2 = (tmp_14_reg_2005 ^ tmp_11_reg_1985);
 
-assign xor_ln50_4_fu_1469_p2 = (xor_ln50_3_fu_1464_p2 ^ xor_ln50_1_fu_1454_p2);
+assign xor_ln52_3_fu_1479_p2 = (xor_ln52_2_fu_1475_p2 ^ tmp_2_reg_1912);
 
-assign xor_ln50_fu_1450_p2 = (tmp_13_reg_1982 ^ tmp_12_reg_1976);
+assign xor_ln52_4_fu_1484_p2 = (xor_ln52_3_fu_1479_p2 ^ xor_ln52_1_fu_1469_p2);
 
-assign xor_ln51_1_fu_1479_p2 = (xor_ln51_fu_1475_p2 ^ tmp_3_reg_1906);
+assign xor_ln52_fu_1465_p2 = (tmp_13_reg_1997 ^ tmp_12_reg_1991);
 
-assign xor_ln51_2_fu_1484_p2 = (xor_ln51_1_fu_1479_p2 ^ tmp_14_reg_1990);
+assign xor_ln53_1_fu_1494_p2 = (xor_ln53_fu_1490_p2 ^ tmp_3_reg_1921);
 
-assign xor_ln51_fu_1475_p2 = (tmp_reg_1882 ^ tmp_1_reg_1888);
+assign xor_ln53_2_fu_1499_p2 = (xor_ln53_1_fu_1494_p2 ^ tmp_14_reg_2005);
 
-assign xor_ln52_1_fu_1494_p2 = (xor_ln52_fu_1489_p2 ^ tmp_5_reg_1920);
+assign xor_ln53_fu_1490_p2 = (tmp_reg_1897 ^ tmp_1_reg_1903);
 
-assign xor_ln52_2_fu_1499_p2 = (xor_ln48_fu_1400_p2 ^ tmp_6_reg_1928);
+assign xor_ln54_1_fu_1509_p2 = (xor_ln54_fu_1504_p2 ^ tmp_5_reg_1935);
 
-assign xor_ln52_3_fu_1504_p2 = (xor_ln52_2_fu_1499_p2 ^ trunc_ln47_reg_1876);
+assign xor_ln54_2_fu_1514_p2 = (xor_ln50_fu_1415_p2 ^ tmp_6_reg_1943);
 
-assign xor_ln52_4_fu_1509_p2 = (xor_ln52_3_fu_1504_p2 ^ xor_ln52_1_fu_1494_p2);
+assign xor_ln54_3_fu_1519_p2 = (xor_ln54_2_fu_1514_p2 ^ trunc_ln49_reg_1891);
 
-assign xor_ln52_fu_1489_p2 = (xor_ln51_fu_1475_p2 ^ tmp_2_reg_1897);
+assign xor_ln54_4_fu_1524_p2 = (xor_ln54_3_fu_1519_p2 ^ xor_ln54_1_fu_1509_p2);
 
-assign xor_ln53_1_fu_1519_p2 = (xor_ln53_fu_1515_p2 ^ xor_ln49_fu_1425_p2);
+assign xor_ln54_fu_1504_p2 = (xor_ln53_fu_1490_p2 ^ tmp_2_reg_1912);
 
-assign xor_ln53_2_fu_1525_p2 = (xor_ln53_1_fu_1519_p2 ^ tmp_6_reg_1928);
+assign xor_ln55_1_fu_1534_p2 = (xor_ln55_fu_1530_p2 ^ xor_ln51_fu_1440_p2);
 
-assign xor_ln53_3_fu_1530_p2 = (tmp_3_reg_1906 ^ tmp_10_reg_1961);
+assign xor_ln55_2_fu_1540_p2 = (xor_ln55_1_fu_1534_p2 ^ tmp_6_reg_1943);
 
-assign xor_ln53_4_fu_1534_p2 = (xor_ln53_3_fu_1530_p2 ^ tmp_9_reg_1953);
+assign xor_ln55_3_fu_1545_p2 = (tmp_3_reg_1921 ^ tmp_10_reg_1976);
 
-assign xor_ln53_5_fu_1539_p2 = (xor_ln53_4_fu_1534_p2 ^ xor_ln53_2_fu_1525_p2);
+assign xor_ln55_4_fu_1549_p2 = (xor_ln55_3_fu_1545_p2 ^ tmp_9_reg_1968);
 
-assign xor_ln53_fu_1515_p2 = (tmp_5_reg_1920 ^ tmp_4_reg_1914);
+assign xor_ln55_5_fu_1554_p2 = (xor_ln55_4_fu_1549_p2 ^ xor_ln55_2_fu_1540_p2);
 
-assign xor_ln54_1_fu_1549_p2 = (xor_ln54_fu_1545_p2 ^ xor_ln50_2_fu_1460_p2);
+assign xor_ln55_fu_1530_p2 = (tmp_5_reg_1935 ^ tmp_4_reg_1929);
 
-assign xor_ln54_2_fu_1555_p2 = (xor_ln54_1_fu_1549_p2 ^ tmp_10_reg_1961);
+assign xor_ln56_1_fu_1564_p2 = (xor_ln56_fu_1560_p2 ^ xor_ln52_2_fu_1475_p2);
 
-assign xor_ln54_3_fu_1560_p2 = (tmp_7_reg_1939 ^ tmp_2_reg_1897);
+assign xor_ln56_2_fu_1570_p2 = (xor_ln56_1_fu_1564_p2 ^ tmp_10_reg_1976);
 
-assign xor_ln54_4_fu_1564_p2 = (xor_ln54_3_fu_1560_p2 ^ tmp_13_reg_1982);
+assign xor_ln56_3_fu_1575_p2 = (tmp_7_reg_1954 ^ tmp_2_reg_1912);
 
-assign xor_ln54_5_fu_1569_p2 = (xor_ln54_4_fu_1564_p2 ^ xor_ln54_2_fu_1555_p2);
+assign xor_ln56_4_fu_1579_p2 = (xor_ln56_3_fu_1575_p2 ^ tmp_13_reg_1997);
 
-assign xor_ln54_fu_1545_p2 = (tmp_9_reg_1953 ^ tmp_8_reg_1947);
+assign xor_ln56_5_fu_1584_p2 = (xor_ln56_4_fu_1579_p2 ^ xor_ln56_2_fu_1570_p2);
 
-assign xor_ln55_1_fu_1580_p2 = (xor_ln50_2_fu_1460_p2 ^ xor_ln47_2_fu_1385_p2);
+assign xor_ln56_fu_1560_p2 = (tmp_9_reg_1968 ^ tmp_8_reg_1962);
 
-assign xor_ln55_2_fu_1586_p2 = (xor_ln55_fu_1575_p2 ^ xor_ln55_1_fu_1580_p2);
+assign xor_ln57_1_fu_1595_p2 = (xor_ln52_2_fu_1475_p2 ^ xor_ln49_2_fu_1400_p2);
 
-assign xor_ln55_fu_1575_p2 = (xor_ln50_1_fu_1454_p2 ^ tmp_1_reg_1888);
+assign xor_ln57_2_fu_1601_p2 = (xor_ln57_fu_1590_p2 ^ xor_ln57_1_fu_1595_p2);
 
-assign xor_ln56_1_fu_1596_p2 = (xor_ln51_1_fu_1479_p2 ^ tmp_6_reg_1928);
+assign xor_ln57_fu_1590_p2 = (xor_ln52_1_fu_1469_p2 ^ tmp_1_reg_1903);
 
-assign xor_ln56_2_fu_1601_p2 = (xor_ln56_fu_1592_p2 ^ xor_ln56_1_fu_1596_p2);
+assign xor_ln58_1_fu_1611_p2 = (xor_ln53_1_fu_1494_p2 ^ tmp_6_reg_1943);
 
-assign xor_ln56_fu_1592_p2 = (tmp_7_reg_1939 ^ tmp_14_reg_1990);
+assign xor_ln58_2_fu_1616_p2 = (xor_ln58_fu_1607_p2 ^ xor_ln58_1_fu_1611_p2);
 
-assign xor_ln57_1_fu_1612_p2 = (xor_ln49_1_fu_1429_p2 ^ tmp_6_reg_1928);
+assign xor_ln58_fu_1607_p2 = (tmp_7_reg_1954 ^ tmp_14_reg_2005);
 
-assign xor_ln57_2_fu_1617_p2 = (xor_ln57_fu_1607_p2 ^ xor_ln57_1_fu_1612_p2);
+assign xor_ln59_1_fu_1627_p2 = (xor_ln51_1_fu_1444_p2 ^ tmp_6_reg_1943);
 
-assign xor_ln57_fu_1607_p2 = (xor_ln49_fu_1425_p2 ^ tmp_5_reg_1920);
+assign xor_ln59_2_fu_1632_p2 = (xor_ln59_fu_1622_p2 ^ xor_ln59_1_fu_1627_p2);
 
-assign xor_ln58_1_fu_1627_p2 = (xor_ln58_fu_1623_p2 ^ 1'd1);
+assign xor_ln59_fu_1622_p2 = (xor_ln51_fu_1440_p2 ^ tmp_5_reg_1935);
 
-assign xor_ln58_2_fu_1633_p2 = (xor_ln50_2_fu_1460_p2 ^ tmp_9_reg_1953);
+assign xor_ln60_1_fu_1642_p2 = (xor_ln60_fu_1638_p2 ^ 1'd1);
 
-assign xor_ln58_3_fu_1638_p2 = (xor_ln58_2_fu_1633_p2 ^ xor_ln58_1_fu_1627_p2);
+assign xor_ln60_2_fu_1648_p2 = (xor_ln52_2_fu_1475_p2 ^ tmp_9_reg_1968);
 
-assign xor_ln58_fu_1623_p2 = (tmp_2_reg_1897 ^ tmp_10_reg_1961);
+assign xor_ln60_3_fu_1653_p2 = (xor_ln60_2_fu_1648_p2 ^ xor_ln60_1_fu_1642_p2);
 
-assign xor_ln59_1_fu_1648_p2 = (xor_ln47_1_fu_1379_p2 ^ tmp_13_reg_1982);
+assign xor_ln60_fu_1638_p2 = (tmp_2_reg_1912 ^ tmp_10_reg_1976);
 
-assign xor_ln59_2_fu_1653_p2 = (xor_ln59_fu_1644_p2 ^ xor_ln59_1_fu_1648_p2);
+assign xor_ln61_1_fu_1663_p2 = (xor_ln49_1_fu_1394_p2 ^ tmp_13_reg_1997);
 
-assign xor_ln59_fu_1644_p2 = (tmp_1_reg_1888 ^ tmp_14_reg_1990);
+assign xor_ln61_2_fu_1668_p2 = (xor_ln61_fu_1659_p2 ^ xor_ln61_1_fu_1663_p2);
 
-assign xor_ln60_1_fu_1663_p2 = (xor_ln60_fu_1659_p2 ^ xor_ln53_fu_1515_p2);
+assign xor_ln61_fu_1659_p2 = (tmp_1_reg_1903 ^ tmp_14_reg_2005);
 
-assign xor_ln60_fu_1659_p2 = (tmp_6_reg_1928 ^ tmp_1_reg_1888);
+assign xor_ln62_1_fu_1678_p2 = (xor_ln62_fu_1674_p2 ^ xor_ln55_fu_1530_p2);
 
-assign xor_ln61_1_fu_1673_p2 = (xor_ln61_fu_1669_p2 ^ xor_ln54_fu_1545_p2);
+assign xor_ln62_fu_1674_p2 = (tmp_6_reg_1943 ^ tmp_1_reg_1903);
 
-assign xor_ln61_fu_1669_p2 = (tmp_6_reg_1928 ^ tmp_10_reg_1961);
+assign xor_ln63_1_fu_1688_p2 = (xor_ln63_fu_1684_p2 ^ xor_ln56_fu_1560_p2);
 
-assign xor_ln62_1_fu_1684_p2 = (xor_ln62_fu_1679_p2 ^ tmp_12_reg_1976);
+assign xor_ln63_fu_1684_p2 = (tmp_6_reg_1943 ^ tmp_10_reg_1976);
 
-assign xor_ln62_fu_1679_p2 = (xor_ln58_fu_1623_p2 ^ tmp_13_reg_1982);
+assign xor_ln64_1_fu_1699_p2 = (xor_ln64_fu_1694_p2 ^ tmp_12_reg_1991);
 
-assign xor_ln81_1_fu_452_p2 = (tmp_18_fu_444_p3 ^ tmp_17_fu_436_p3);
+assign xor_ln64_fu_1694_p2 = (xor_ln60_fu_1638_p2 ^ tmp_13_reg_1997);
 
-assign xor_ln81_2_fu_458_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_3);
+assign xor_ln83_1_fu_459_p2 = (tmp_18_fu_451_p3 ^ tmp_17_fu_443_p3);
 
-assign xor_ln81_3_fu_462_p2 = (xor_ln81_fu_412_p2 ^ trunc_ln81_fu_416_p1);
+assign xor_ln83_2_fu_465_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_3);
 
-assign xor_ln81_4_fu_468_p2 = (tmp_16_fu_428_p3 ^ tmp_15_fu_420_p3);
+assign xor_ln83_3_fu_469_p2 = (xor_ln83_fu_419_p2 ^ trunc_ln83_fu_423_p1);
 
-assign xor_ln81_5_fu_474_p2 = (xor_ln81_2_fu_458_p2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_1);
+assign xor_ln83_4_fu_475_p2 = (tmp_16_fu_435_p3 ^ tmp_15_fu_427_p3);
 
-assign xor_ln81_6_fu_479_p2 = (xor_ln81_4_fu_468_p2 ^ xor_ln81_1_fu_452_p2);
+assign xor_ln83_5_fu_481_p2 = (xor_ln83_2_fu_465_p2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_1);
 
-assign xor_ln81_7_fu_485_p2 = (xor_ln81_6_fu_479_p2 ^ xor_ln81_3_fu_462_p2);
+assign xor_ln83_6_fu_486_p2 = (xor_ln83_4_fu_475_p2 ^ xor_ln83_1_fu_459_p2);
 
-assign xor_ln81_8_fu_491_p2 = (xor_ln81_7_fu_485_p2 ^ xor_ln81_5_fu_474_p2);
+assign xor_ln83_7_fu_492_p2 = (xor_ln83_6_fu_486_p2 ^ xor_ln83_3_fu_469_p2);
 
-assign xor_ln81_fu_412_p2 = (CRC_Decoder_stream_stream_axis_0_lfsr_c_9 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_5);
+assign xor_ln83_8_fu_498_p2 = (xor_ln83_7_fu_492_p2 ^ xor_ln83_5_fu_481_p2);
 
-assign xor_ln82_1_fu_533_p2 = (tmp_22_fu_525_p3 ^ tmp_18_fu_444_p3);
+assign xor_ln83_fu_419_p2 = (CRC_Decoder_stream_stream_axis_0_lfsr_c_9 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_5);
 
-assign xor_ln82_2_fu_539_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_3 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2);
+assign xor_ln84_1_fu_540_p2 = (tmp_22_fu_532_p3 ^ tmp_18_fu_451_p3);
 
-assign xor_ln82_3_fu_543_p2 = (tmp_21_fu_517_p3 ^ tmp_20_fu_509_p3);
+assign xor_ln84_2_fu_546_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_3 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2);
 
-assign xor_ln82_4_fu_549_p2 = (xor_ln82_3_fu_543_p2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c);
+assign xor_ln84_3_fu_550_p2 = (tmp_21_fu_524_p3 ^ tmp_20_fu_516_p3);
 
-assign xor_ln82_5_fu_554_p2 = (xor_ln82_fu_497_p2 ^ tmp_19_fu_501_p3);
+assign xor_ln84_4_fu_556_p2 = (xor_ln84_3_fu_550_p2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c);
 
-assign xor_ln82_6_fu_560_p2 = (xor_ln82_2_fu_539_p2 ^ xor_ln82_1_fu_533_p2);
+assign xor_ln84_5_fu_561_p2 = (xor_ln84_fu_504_p2 ^ tmp_19_fu_508_p3);
 
-assign xor_ln82_7_fu_566_p2 = (xor_ln82_6_fu_560_p2 ^ xor_ln82_5_fu_554_p2);
+assign xor_ln84_6_fu_567_p2 = (xor_ln84_2_fu_546_p2 ^ xor_ln84_1_fu_540_p2);
 
-assign xor_ln82_8_fu_572_p2 = (xor_ln82_7_fu_566_p2 ^ xor_ln82_4_fu_549_p2);
+assign xor_ln84_7_fu_573_p2 = (xor_ln84_6_fu_567_p2 ^ xor_ln84_5_fu_561_p2);
 
-assign xor_ln82_fu_497_p2 = (CRC_Decoder_stream_stream_axis_0_lfsr_c_8 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_4);
+assign xor_ln84_8_fu_579_p2 = (xor_ln84_7_fu_573_p2 ^ xor_ln84_4_fu_556_p2);
 
-assign xor_ln83_1_fu_614_p2 = (tmp_26_fu_606_p3 ^ tmp_22_fu_525_p3);
+assign xor_ln84_fu_504_p2 = (CRC_Decoder_stream_stream_axis_0_lfsr_c_8 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_4);
 
-assign xor_ln83_2_fu_620_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1);
+assign xor_ln85_1_fu_621_p2 = (tmp_26_fu_613_p3 ^ tmp_22_fu_532_p3);
 
-assign xor_ln83_3_fu_624_p2 = (tmp_25_fu_598_p3 ^ tmp_24_fu_590_p3);
+assign xor_ln85_2_fu_627_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1);
 
-assign xor_ln83_4_fu_630_p2 = (xor_ln83_3_fu_624_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5);
+assign xor_ln85_3_fu_631_p2 = (tmp_25_fu_605_p3 ^ tmp_24_fu_597_p3);
 
-assign xor_ln83_5_fu_635_p2 = (xor_ln83_fu_578_p2 ^ tmp_23_fu_582_p3);
+assign xor_ln85_4_fu_637_p2 = (xor_ln85_3_fu_631_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5);
 
-assign xor_ln83_6_fu_641_p2 = (xor_ln83_2_fu_620_p2 ^ xor_ln83_1_fu_614_p2);
+assign xor_ln85_5_fu_642_p2 = (xor_ln85_fu_585_p2 ^ tmp_23_fu_589_p3);
 
-assign xor_ln83_7_fu_647_p2 = (xor_ln83_6_fu_641_p2 ^ xor_ln83_5_fu_635_p2);
+assign xor_ln85_6_fu_648_p2 = (xor_ln85_2_fu_627_p2 ^ xor_ln85_1_fu_621_p2);
 
-assign xor_ln83_8_fu_653_p2 = (xor_ln83_7_fu_647_p2 ^ xor_ln83_4_fu_630_p2);
+assign xor_ln85_7_fu_654_p2 = (xor_ln85_6_fu_648_p2 ^ xor_ln85_5_fu_642_p2);
 
-assign xor_ln83_fu_578_p2 = (CRC_Decoder_stream_stream_axis_0_lfsr_c_7 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_3);
+assign xor_ln85_8_fu_660_p2 = (xor_ln85_7_fu_654_p2 ^ xor_ln85_4_fu_637_p2);
 
-assign xor_ln84_1_fu_687_p2 = (tmp_29_fu_679_p3 ^ tmp_26_fu_606_p3);
+assign xor_ln85_fu_585_p2 = (CRC_Decoder_stream_stream_axis_0_lfsr_c_7 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_3);
 
-assign xor_ln84_2_fu_693_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0);
+assign xor_ln86_1_fu_694_p2 = (tmp_29_fu_686_p3 ^ tmp_26_fu_613_p3);
 
-assign xor_ln84_3_fu_697_p2 = (xor_ln84_fu_659_p2 ^ tmp_27_fu_663_p3);
+assign xor_ln86_2_fu_700_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0);
 
-assign xor_ln84_4_fu_703_p2 = (xor_ln84_1_fu_687_p2 ^ tmp_17_fu_436_p3);
+assign xor_ln86_3_fu_704_p2 = (xor_ln86_fu_666_p2 ^ tmp_27_fu_670_p3);
 
-assign xor_ln84_5_fu_709_p2 = (xor_ln84_4_fu_703_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4);
+assign xor_ln86_4_fu_710_p2 = (xor_ln86_1_fu_694_p2 ^ tmp_17_fu_443_p3);
 
-assign xor_ln84_6_fu_714_p2 = (xor_ln84_2_fu_693_p2 ^ tmp_28_fu_671_p3);
+assign xor_ln86_5_fu_716_p2 = (xor_ln86_4_fu_710_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4);
 
-assign xor_ln84_7_fu_720_p2 = (xor_ln84_6_fu_714_p2 ^ xor_ln84_3_fu_697_p2);
+assign xor_ln86_6_fu_721_p2 = (xor_ln86_2_fu_700_p2 ^ tmp_28_fu_678_p3);
 
-assign xor_ln84_8_fu_726_p2 = (xor_ln84_7_fu_720_p2 ^ xor_ln84_5_fu_709_p2);
+assign xor_ln86_7_fu_727_p2 = (xor_ln86_6_fu_721_p2 ^ xor_ln86_3_fu_704_p2);
 
-assign xor_ln84_fu_659_p2 = (CRC_Decoder_stream_stream_axis_0_lfsr_c_6 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_2);
+assign xor_ln86_8_fu_733_p2 = (xor_ln86_7_fu_727_p2 ^ xor_ln86_5_fu_716_p2);
 
-assign xor_ln85_1_fu_736_p2 = (xor_ln85_fu_732_p2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_5);
+assign xor_ln86_fu_666_p2 = (CRC_Decoder_stream_stream_axis_0_lfsr_c_6 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_2);
 
-assign xor_ln85_2_fu_741_p2 = (xor_ln85_1_fu_736_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_3);
+assign xor_ln87_1_fu_743_p2 = (xor_ln87_fu_739_p2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_5);
 
-assign xor_ln85_3_fu_746_p2 = (tmp_29_fu_679_p3 ^ tmp_18_fu_444_p3);
+assign xor_ln87_2_fu_748_p2 = (xor_ln87_1_fu_743_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_3);
 
-assign xor_ln85_4_fu_752_p2 = (xor_ln85_3_fu_746_p2 ^ xor_ln81_4_fu_468_p2);
+assign xor_ln87_3_fu_753_p2 = (tmp_29_fu_686_p3 ^ tmp_18_fu_451_p3);
 
-assign xor_ln85_5_fu_758_p2 = (xor_ln85_4_fu_752_p2 ^ xor_ln85_2_fu_741_p2);
+assign xor_ln87_4_fu_759_p2 = (xor_ln87_3_fu_753_p2 ^ xor_ln83_4_fu_475_p2);
 
-assign xor_ln85_fu_732_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_1);
+assign xor_ln87_5_fu_765_p2 = (xor_ln87_4_fu_759_p2 ^ xor_ln87_2_fu_748_p2);
 
-assign xor_ln86_10_fu_820_p2 = (xor_ln86_9_fu_814_p2 ^ xor_ln86_7_fu_802_p2);
+assign xor_ln87_fu_739_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_1);
 
-assign xor_ln86_11_fu_826_p2 = (xor_ln86_5_fu_790_p2 ^ xor_ln86_10_fu_820_p2);
+assign xor_ln88_10_fu_827_p2 = (xor_ln88_9_fu_821_p2 ^ xor_ln88_7_fu_809_p2);
 
-assign xor_ln86_1_fu_768_p2 = (tmp_21_fu_517_p3 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2);
+assign xor_ln88_11_fu_833_p2 = (xor_ln88_5_fu_797_p2 ^ xor_ln88_10_fu_827_p2);
 
-assign xor_ln86_2_fu_773_p2 = (xor_ln86_1_fu_768_p2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_4);
+assign xor_ln88_1_fu_775_p2 = (tmp_21_fu_524_p3 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2);
 
-assign xor_ln86_3_fu_778_p2 = (tmp_20_fu_509_p3 ^ tmp_15_fu_420_p3);
+assign xor_ln88_2_fu_780_p2 = (xor_ln88_1_fu_775_p2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_4);
 
-assign xor_ln86_4_fu_784_p2 = (xor_ln86_3_fu_778_p2 ^ tmp_17_fu_436_p3);
+assign xor_ln88_3_fu_785_p2 = (tmp_20_fu_516_p3 ^ tmp_15_fu_427_p3);
 
-assign xor_ln86_5_fu_790_p2 = (xor_ln86_4_fu_784_p2 ^ xor_ln86_2_fu_773_p2);
+assign xor_ln88_4_fu_791_p2 = (xor_ln88_3_fu_785_p2 ^ tmp_17_fu_443_p3);
 
-assign xor_ln86_6_fu_796_p2 = (trunc_ln81_fu_416_p1 ^ tmp_16_fu_428_p3);
+assign xor_ln88_5_fu_797_p2 = (xor_ln88_4_fu_791_p2 ^ xor_ln88_2_fu_780_p2);
 
-assign xor_ln86_7_fu_802_p2 = (xor_ln86_6_fu_796_p2 ^ xor_ln81_fu_412_p2);
+assign xor_ln88_6_fu_803_p2 = (trunc_ln83_fu_423_p1 ^ tmp_16_fu_435_p3);
 
-assign xor_ln86_8_fu_808_p2 = (xor_ln82_1_fu_533_p2 ^ xor_ln81_2_fu_458_p2);
+assign xor_ln88_7_fu_809_p2 = (xor_ln88_6_fu_803_p2 ^ xor_ln83_fu_419_p2);
 
-assign xor_ln86_9_fu_814_p2 = (xor_ln86_fu_764_p2 ^ xor_ln86_8_fu_808_p2);
+assign xor_ln88_8_fu_815_p2 = (xor_ln84_1_fu_540_p2 ^ xor_ln83_2_fu_465_p2);
 
-assign xor_ln86_fu_764_p2 = (CRC_Decoder_stream_stream_axis_0_lfsr_c_1 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c);
+assign xor_ln88_9_fu_821_p2 = (xor_ln88_fu_771_p2 ^ xor_ln88_8_fu_815_p2);
 
-assign xor_ln87_10_fu_888_p2 = (xor_ln87_9_fu_882_p2 ^ xor_ln87_7_fu_870_p2);
+assign xor_ln88_fu_771_p2 = (CRC_Decoder_stream_stream_axis_0_lfsr_c_1 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c);
 
-assign xor_ln87_11_fu_894_p2 = (xor_ln87_5_fu_858_p2 ^ xor_ln87_10_fu_888_p2);
+assign xor_ln89_10_fu_895_p2 = (xor_ln89_9_fu_889_p2 ^ xor_ln89_7_fu_877_p2);
 
-assign xor_ln87_1_fu_838_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_3);
+assign xor_ln89_11_fu_901_p2 = (xor_ln89_5_fu_865_p2 ^ xor_ln89_10_fu_895_p2);
 
-assign xor_ln87_2_fu_842_p2 = (xor_ln87_1_fu_838_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5);
+assign xor_ln89_1_fu_845_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_3);
 
-assign xor_ln87_3_fu_847_p2 = (tmp_25_fu_598_p3 ^ tmp_18_fu_444_p3);
+assign xor_ln89_2_fu_849_p2 = (xor_ln89_1_fu_845_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5);
 
-assign xor_ln87_4_fu_853_p2 = (xor_ln87_3_fu_847_p2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c);
+assign xor_ln89_3_fu_854_p2 = (tmp_25_fu_605_p3 ^ tmp_18_fu_451_p3);
 
-assign xor_ln87_5_fu_858_p2 = (xor_ln87_4_fu_853_p2 ^ xor_ln87_2_fu_842_p2);
+assign xor_ln89_4_fu_860_p2 = (xor_ln89_3_fu_854_p2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c);
 
-assign xor_ln87_6_fu_864_p2 = (xor_ln87_fu_832_p2 ^ tmp_21_fu_517_p3);
+assign xor_ln89_5_fu_865_p2 = (xor_ln89_4_fu_860_p2 ^ xor_ln89_2_fu_849_p2);
 
-assign xor_ln87_7_fu_870_p2 = (xor_ln87_6_fu_864_p2 ^ tmp_24_fu_590_p3);
+assign xor_ln89_6_fu_871_p2 = (xor_ln89_fu_839_p2 ^ tmp_21_fu_524_p3);
 
-assign xor_ln87_8_fu_876_p2 = (xor_ln83_1_fu_614_p2 ^ xor_ln82_fu_497_p2);
+assign xor_ln89_7_fu_877_p2 = (xor_ln89_6_fu_871_p2 ^ tmp_24_fu_597_p3);
 
-assign xor_ln87_9_fu_882_p2 = (xor_ln87_8_fu_876_p2 ^ xor_ln82_2_fu_539_p2);
+assign xor_ln89_8_fu_883_p2 = (xor_ln85_1_fu_621_p2 ^ xor_ln84_fu_504_p2);
 
-assign xor_ln87_fu_832_p2 = (tmp_20_fu_509_p3 ^ tmp_19_fu_501_p3);
+assign xor_ln89_9_fu_889_p2 = (xor_ln89_8_fu_883_p2 ^ xor_ln84_2_fu_546_p2);
 
-assign xor_ln88_10_fu_956_p2 = (xor_ln88_9_fu_950_p2 ^ xor_ln88_7_fu_938_p2);
+assign xor_ln89_fu_839_p2 = (tmp_20_fu_516_p3 ^ tmp_19_fu_508_p3);
 
-assign xor_ln88_11_fu_962_p2 = (xor_ln88_5_fu_926_p2 ^ xor_ln88_10_fu_956_p2);
+assign xor_ln90_10_fu_963_p2 = (xor_ln90_9_fu_957_p2 ^ xor_ln90_7_fu_945_p2);
 
-assign xor_ln88_1_fu_906_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_2);
+assign xor_ln90_11_fu_969_p2 = (xor_ln90_5_fu_933_p2 ^ xor_ln90_10_fu_963_p2);
 
-assign xor_ln88_2_fu_910_p2 = (xor_ln88_1_fu_906_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4);
+assign xor_ln90_1_fu_913_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_2);
 
-assign xor_ln88_3_fu_915_p2 = (tmp_22_fu_525_p3 ^ tmp_17_fu_436_p3);
+assign xor_ln90_2_fu_917_p2 = (xor_ln90_1_fu_913_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4);
 
-assign xor_ln88_4_fu_921_p2 = (xor_ln88_3_fu_915_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5);
+assign xor_ln90_3_fu_922_p2 = (tmp_22_fu_532_p3 ^ tmp_17_fu_443_p3);
 
-assign xor_ln88_5_fu_926_p2 = (xor_ln88_4_fu_921_p2 ^ xor_ln88_2_fu_910_p2);
+assign xor_ln90_4_fu_928_p2 = (xor_ln90_3_fu_922_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5);
 
-assign xor_ln88_6_fu_932_p2 = (xor_ln88_fu_900_p2 ^ tmp_25_fu_598_p3);
+assign xor_ln90_5_fu_933_p2 = (xor_ln90_4_fu_928_p2 ^ xor_ln90_2_fu_917_p2);
 
-assign xor_ln88_7_fu_938_p2 = (xor_ln88_6_fu_932_p2 ^ tmp_28_fu_671_p3);
+assign xor_ln90_6_fu_939_p2 = (xor_ln90_fu_907_p2 ^ tmp_25_fu_605_p3);
 
-assign xor_ln88_8_fu_944_p2 = (xor_ln84_1_fu_687_p2 ^ xor_ln83_fu_578_p2);
+assign xor_ln90_7_fu_945_p2 = (xor_ln90_6_fu_939_p2 ^ tmp_28_fu_678_p3);
 
-assign xor_ln88_9_fu_950_p2 = (xor_ln88_8_fu_944_p2 ^ xor_ln83_2_fu_620_p2);
+assign xor_ln90_8_fu_951_p2 = (xor_ln86_1_fu_694_p2 ^ xor_ln85_fu_585_p2);
 
-assign xor_ln88_fu_900_p2 = (tmp_24_fu_590_p3 ^ tmp_23_fu_582_p3);
+assign xor_ln90_9_fu_957_p2 = (xor_ln90_8_fu_951_p2 ^ xor_ln85_2_fu_627_p2);
 
-assign xor_ln89_1_fu_973_p2 = (xor_ln84_1_fu_687_p2 ^ tmp_16_fu_428_p3);
+assign xor_ln90_fu_907_p2 = (tmp_24_fu_597_p3 ^ tmp_23_fu_589_p3);
 
-assign xor_ln89_2_fu_979_p2 = (xor_ln89_fu_968_p2 ^ xor_ln89_1_fu_973_p2);
+assign xor_ln91_1_fu_980_p2 = (xor_ln86_1_fu_694_p2 ^ tmp_16_fu_435_p3);
 
-assign xor_ln89_3_fu_985_p2 = (xor_ln84_2_fu_693_p2 ^ xor_ln81_2_fu_458_p2);
+assign xor_ln91_2_fu_986_p2 = (xor_ln91_fu_975_p2 ^ xor_ln91_1_fu_980_p2);
 
-assign xor_ln89_4_fu_991_p2 = (xor_ln84_3_fu_697_p2 ^ xor_ln81_1_fu_452_p2);
+assign xor_ln91_3_fu_992_p2 = (xor_ln86_2_fu_700_p2 ^ xor_ln83_2_fu_465_p2);
 
-assign xor_ln89_5_fu_997_p2 = (xor_ln89_4_fu_991_p2 ^ xor_ln89_3_fu_985_p2);
+assign xor_ln91_4_fu_998_p2 = (xor_ln86_3_fu_704_p2 ^ xor_ln83_1_fu_459_p2);
 
-assign xor_ln89_6_fu_1003_p2 = (xor_ln89_5_fu_997_p2 ^ xor_ln89_2_fu_979_p2);
+assign xor_ln91_5_fu_1004_p2 = (xor_ln91_4_fu_998_p2 ^ xor_ln91_3_fu_992_p2);
 
-assign xor_ln89_fu_968_p2 = (tmp_28_fu_671_p3 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_1);
+assign xor_ln91_6_fu_1010_p2 = (xor_ln91_5_fu_1004_p2 ^ xor_ln91_2_fu_986_p2);
 
-assign xor_ln90_1_fu_1014_p2 = (tmp_29_fu_679_p3 ^ tmp_21_fu_517_p3);
+assign xor_ln91_fu_975_p2 = (tmp_28_fu_678_p3 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_1);
 
-assign xor_ln90_2_fu_1020_p2 = (xor_ln90_fu_1009_p2 ^ xor_ln90_1_fu_1014_p2);
+assign xor_ln92_1_fu_1021_p2 = (tmp_29_fu_686_p3 ^ tmp_21_fu_524_p3);
 
-assign xor_ln90_3_fu_1026_p2 = (xor_ln85_1_fu_736_p2 ^ xor_ln82_2_fu_539_p2);
+assign xor_ln92_2_fu_1027_p2 = (xor_ln92_fu_1016_p2 ^ xor_ln92_1_fu_1021_p2);
 
-assign xor_ln90_4_fu_1032_p2 = (xor_ln81_4_fu_468_p2 ^ tmp_18_fu_444_p3);
+assign xor_ln92_3_fu_1033_p2 = (xor_ln87_1_fu_743_p2 ^ xor_ln84_2_fu_546_p2);
 
-assign xor_ln90_5_fu_1038_p2 = (xor_ln90_4_fu_1032_p2 ^ xor_ln90_3_fu_1026_p2);
+assign xor_ln92_4_fu_1039_p2 = (xor_ln83_4_fu_475_p2 ^ tmp_18_fu_451_p3);
 
-assign xor_ln90_6_fu_1044_p2 = (xor_ln90_5_fu_1038_p2 ^ xor_ln90_2_fu_1020_p2);
+assign xor_ln92_5_fu_1045_p2 = (xor_ln92_4_fu_1039_p2 ^ xor_ln92_3_fu_1033_p2);
 
-assign xor_ln90_fu_1009_p2 = (tmp_22_fu_525_p3 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c);
+assign xor_ln92_6_fu_1051_p2 = (xor_ln92_5_fu_1045_p2 ^ xor_ln92_2_fu_1027_p2);
 
-assign xor_ln91_1_fu_1056_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1);
+assign xor_ln92_fu_1016_p2 = (tmp_22_fu_532_p3 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c);
 
-assign xor_ln91_2_fu_1060_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_4);
+assign xor_ln93_1_fu_1063_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_1);
 
-assign xor_ln91_3_fu_1064_p2 = (xor_ln91_2_fu_1060_p2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c);
+assign xor_ln93_2_fu_1067_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_4);
 
-assign xor_ln91_4_fu_1069_p2 = (xor_ln91_1_fu_1056_p2 ^ xor_ln83_1_fu_614_p2);
+assign xor_ln93_3_fu_1071_p2 = (xor_ln93_2_fu_1067_p2 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c);
 
-assign xor_ln91_5_fu_1075_p2 = (xor_ln91_fu_1050_p2 ^ tmp_20_fu_509_p3);
+assign xor_ln93_4_fu_1076_p2 = (xor_ln93_1_fu_1063_p2 ^ xor_ln85_1_fu_621_p2);
 
-assign xor_ln91_6_fu_1081_p2 = (xor_ln91_5_fu_1075_p2 ^ xor_ln91_4_fu_1069_p2);
+assign xor_ln93_5_fu_1082_p2 = (xor_ln93_fu_1057_p2 ^ tmp_20_fu_516_p3);
 
-assign xor_ln91_7_fu_1087_p2 = (xor_ln91_6_fu_1081_p2 ^ xor_ln91_3_fu_1064_p2);
+assign xor_ln93_6_fu_1088_p2 = (xor_ln93_5_fu_1082_p2 ^ xor_ln93_4_fu_1076_p2);
 
-assign xor_ln91_fu_1050_p2 = (tmp_25_fu_598_p3 ^ tmp_21_fu_517_p3);
+assign xor_ln93_7_fu_1094_p2 = (xor_ln93_6_fu_1088_p2 ^ xor_ln93_3_fu_1071_p2);
 
-assign xor_ln92_1_fu_1099_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_3);
+assign xor_ln93_fu_1057_p2 = (tmp_25_fu_605_p3 ^ tmp_21_fu_524_p3);
 
-assign xor_ln92_2_fu_1103_p2 = (xor_ln92_1_fu_1099_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4);
+assign xor_ln94_1_fu_1106_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_3);
 
-assign xor_ln92_3_fu_1108_p2 = (xor_ln91_1_fu_1056_p2 ^ xor_ln84_1_fu_687_p2);
+assign xor_ln94_2_fu_1110_p2 = (xor_ln94_1_fu_1106_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4);
 
-assign xor_ln92_4_fu_1114_p2 = (xor_ln92_fu_1093_p2 ^ tmp_24_fu_590_p3);
+assign xor_ln94_3_fu_1115_p2 = (xor_ln93_1_fu_1063_p2 ^ xor_ln86_1_fu_694_p2);
 
-assign xor_ln92_5_fu_1120_p2 = (xor_ln92_4_fu_1114_p2 ^ xor_ln92_3_fu_1108_p2);
+assign xor_ln94_4_fu_1121_p2 = (xor_ln94_fu_1100_p2 ^ tmp_24_fu_597_p3);
 
-assign xor_ln92_6_fu_1126_p2 = (xor_ln92_5_fu_1120_p2 ^ xor_ln92_2_fu_1103_p2);
+assign xor_ln94_5_fu_1127_p2 = (xor_ln94_4_fu_1121_p2 ^ xor_ln94_3_fu_1115_p2);
 
-assign xor_ln92_fu_1093_p2 = (tmp_25_fu_598_p3 ^ tmp_17_fu_436_p3);
+assign xor_ln94_6_fu_1133_p2 = (xor_ln94_5_fu_1127_p2 ^ xor_ln94_2_fu_1110_p2);
 
-assign xor_ln93_1_fu_1137_p2 = (xor_ln93_fu_1132_p2 ^ xor_ln85_fu_732_p2);
+assign xor_ln94_fu_1100_p2 = (tmp_25_fu_605_p3 ^ tmp_17_fu_443_p3);
 
-assign xor_ln93_2_fu_1143_p2 = (xor_ln81_3_fu_462_p2 ^ tmp_28_fu_671_p3);
+assign xor_ln95_1_fu_1144_p2 = (xor_ln95_fu_1139_p2 ^ xor_ln87_fu_739_p2);
 
-assign xor_ln93_3_fu_1149_p2 = (tmp_29_fu_679_p3 ^ tmp_15_fu_420_p3);
+assign xor_ln95_2_fu_1150_p2 = (xor_ln83_3_fu_469_p2 ^ tmp_28_fu_678_p3);
 
-assign xor_ln93_4_fu_1155_p2 = (xor_ln93_3_fu_1149_p2 ^ xor_ln93_2_fu_1143_p2);
+assign xor_ln95_3_fu_1156_p2 = (tmp_29_fu_686_p3 ^ tmp_15_fu_427_p3);
 
-assign xor_ln93_5_fu_1161_p2 = (xor_ln93_4_fu_1155_p2 ^ xor_ln93_1_fu_1137_p2);
+assign xor_ln95_4_fu_1162_p2 = (xor_ln95_3_fu_1156_p2 ^ xor_ln95_2_fu_1150_p2);
 
-assign xor_ln93_fu_1132_p2 = (tmp_16_fu_428_p3 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_2);
+assign xor_ln95_5_fu_1168_p2 = (xor_ln95_4_fu_1162_p2 ^ xor_ln95_1_fu_1144_p2);
 
-assign xor_ln94_1_fu_1173_p2 = (xor_ln87_fu_832_p2 ^ xor_ln86_fu_764_p2);
+assign xor_ln95_fu_1139_p2 = (tmp_16_fu_435_p3 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c_2);
 
-assign xor_ln94_2_fu_1179_p2 = (xor_ln94_1_fu_1173_p2 ^ xor_ln82_fu_497_p2);
+assign xor_ln96_1_fu_1180_p2 = (xor_ln89_fu_839_p2 ^ xor_ln88_fu_771_p2);
 
-assign xor_ln94_3_fu_1185_p2 = (xor_ln94_fu_1167_p2 ^ xor_ln94_2_fu_1179_p2);
+assign xor_ln96_2_fu_1186_p2 = (xor_ln96_1_fu_1180_p2 ^ xor_ln84_fu_504_p2);
 
-assign xor_ln94_fu_1167_p2 = (tmp_21_fu_517_p3 ^ tmp_16_fu_428_p3);
+assign xor_ln96_3_fu_1192_p2 = (xor_ln96_fu_1174_p2 ^ xor_ln96_2_fu_1186_p2);
 
-assign xor_ln95_1_fu_1195_p2 = (xor_ln91_fu_1050_p2 ^ xor_ln83_fu_578_p2);
+assign xor_ln96_fu_1174_p2 = (tmp_21_fu_524_p3 ^ tmp_16_fu_435_p3);
 
-assign xor_ln95_2_fu_1201_p2 = (xor_ln95_1_fu_1195_p2 ^ xor_ln88_fu_900_p2);
+assign xor_ln97_1_fu_1202_p2 = (xor_ln93_fu_1057_p2 ^ xor_ln85_fu_585_p2);
 
-assign xor_ln95_3_fu_1207_p2 = (xor_ln95_fu_1191_p2 ^ xor_ln95_2_fu_1201_p2);
+assign xor_ln97_2_fu_1208_p2 = (xor_ln97_1_fu_1202_p2 ^ xor_ln90_fu_907_p2);
 
-assign xor_ln95_fu_1191_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c);
+assign xor_ln97_3_fu_1214_p2 = (xor_ln97_fu_1198_p2 ^ xor_ln97_2_fu_1208_p2);
 
-assign xor_ln96_1_fu_1218_p2 = (xor_ln96_fu_1213_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4);
+assign xor_ln97_fu_1198_p2 = (p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5 ^ CRC_Decoder_stream_stream_axis_0_lfsr_c);
 
-assign xor_ln96_2_fu_1223_p2 = (xor_ln92_fu_1093_p2 ^ xor_ln84_fu_659_p2);
+assign xor_ln98_1_fu_1225_p2 = (xor_ln98_fu_1220_p2 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_4);
 
-assign xor_ln96_3_fu_1229_p2 = (xor_ln96_2_fu_1223_p2 ^ tmp_27_fu_663_p3);
+assign xor_ln98_2_fu_1230_p2 = (xor_ln94_fu_1100_p2 ^ xor_ln86_fu_666_p2);
 
-assign xor_ln96_4_fu_1235_p2 = (xor_ln96_3_fu_1229_p2 ^ xor_ln96_1_fu_1218_p2);
+assign xor_ln98_3_fu_1236_p2 = (xor_ln98_2_fu_1230_p2 ^ tmp_27_fu_670_p3);
 
-assign xor_ln96_fu_1213_p2 = (tmp_28_fu_671_p3 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5);
+assign xor_ln98_4_fu_1242_p2 = (xor_ln98_3_fu_1236_p2 ^ xor_ln98_1_fu_1225_p2);
+
+assign xor_ln98_fu_1220_p2 = (tmp_28_fu_678_p3 ^ p_ZZ11CRC_DecoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0_5);
 
 endmodule //CRC_Decoder

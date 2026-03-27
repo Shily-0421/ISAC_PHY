@@ -50003,7 +50003,9 @@ private:
 
 
 typedef ap_axiu<16, 0, 0, 0> axis_data_t;
-typedef ap_axiu<16, 16, 0, 0> axis_crc_t;
+typedef ap_axiu<16, 2, 0, 0> axis_crc_t;
+
+
 
 __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
  hls::stream<axis_data_t> &S_AXI,
@@ -50011,13 +50013,13 @@ __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
 ) {
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=CRC_Decoder
-# 13 "CRC_Decoder.cpp"
+# 15 "CRC_Decoder.cpp"
 
 #pragma HLS INTERFACE mode=ap_ctrl_none port=return
 #pragma HLS INTERFACE mode=axis register_mode=both port=S_AXI register
 #pragma HLS INTERFACE mode=axis register_mode=both port=M_AXI register
 
-    auto data_to_crc = [](axis_data_t in, ap_uint<1> last, ap_uint<16> user) -> axis_crc_t {
+    auto data_to_crc = [](axis_data_t in, ap_uint<1> last, ap_uint<2> user) -> axis_crc_t {
         axis_crc_t out;
         out.data = in.data;
         out.keep = in.keep;
@@ -50037,11 +50039,11 @@ __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
         ap_uint<16> in_data;
 
         S_AXI.read(in);
-        M_AXI.write(data_to_crc(in, 0, 0));
+        M_AXI.write(data_to_crc(in, 0, 0b01));
 
         in_data = in.data;
 
-        VITIS_LOOP_42_1: for (uint8_t j = 0; j < 16; j++) {
+        VITIS_LOOP_44_1: for (uint8_t j = 0; j < 16; j++) {
 #pragma HLS UNROLL
             lfsr_q[j] = ap_uint<1>(1);
         }
@@ -50065,17 +50067,17 @@ __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
 
         cnt++;
     }
-    else if (cnt < 4096 -1) {
+    else if (cnt < 4096 / 4 - 1) {
 
         axis_data_t in;
         ap_uint<16> in_data;
 
         S_AXI.read(in);
-        M_AXI.write(data_to_crc(in, 0, 0));
+        M_AXI.write(data_to_crc(in, 0, 0b00));
 
         in_data = in.data;
 
-        VITIS_LOOP_76_2: for (uint8_t j = 0; j < 16; j++) {
+        VITIS_LOOP_78_2: for (uint8_t j = 0; j < 16; j++) {
 #pragma HLS UNROLL
             lfsr_q[j] = lfsr_c[j];
         }
@@ -50110,13 +50112,13 @@ __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
 
         ap_uint<16> crc;
 
-        VITIS_LOOP_111_3: for (uint8_t i = 0; i < 16; i++) {
+        VITIS_LOOP_113_3: for (uint8_t i = 0; i < 16; i++) {
 #pragma HLS UNROLL
             crc[i] = lfsr_c[i];
         }
 
-        ap_uint<16> crc_res;
-        crc_res = crc ^ in_crc;
+        ap_uint<2> crc_res;
+        crc_res = (crc == in_crc) ? 0b10 : 0b11;
 
         M_AXI.write(data_to_crc(in, 1, crc_res));
 

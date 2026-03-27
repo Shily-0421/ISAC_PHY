@@ -37,8 +37,8 @@
     </PerformanceEstimates>
     <AreaEstimates>
         <Resources>
-            <FF>71</FF>
-            <LUT>697</LUT>
+            <FF>69</FF>
+            <LUT>691</LUT>
             <BRAM_18K>0</BRAM_18K>
             <DSP>0</DSP>
             <URAM>0</URAM>
@@ -253,10 +253,10 @@
             </PerformanceEstimates>
             <AreaEstimates>
                 <Resources>
-                    <FF>71</FF>
+                    <FF>69</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
-                    <LUT>697</LUT>
+                    <LUT>691</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
                     <UTIL_LUT>~0</UTIL_LUT>
                     <BRAM_18K>0</BRAM_18K>

@@ -148,3 +148,128 @@
 01/14/26 21:04:30: Socket received request to stop server.
 01/14/26 21:04:30: Dispatch Server: do_await_stop
 01/14/26 21:04:30: SERVER: destructor for server bound to port 50618
+02/03/26 21:29:51: Running xcd server. This server was built by gradle.
+02/03/26 21:29:51: Server was asked to start on port: '57580'
+02/03/26 21:29:51: Server is using token UUID: '33d5ad16-85ba-489f-b6e6-fd9e669bdbf5'
+02/03/26 21:29:51: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+02/03/26 21:29:51: Attempting to start server on port '57580'
+02/03/26 21:29:51: Running Dispatch Server
+02/03/26 21:29:51: Version 2.2.0
+02/03/26 21:29:54: Dispatch Server: Accepted socket connection from client
+02/03/26 21:29:54: Starting Socket connection
+02/03/26 21:29:54: EXCHANGE_TOKEN received, server token: 33d5ad16-85ba-489f-b6e6-fd9e669bdbf5, passed token: 33d5ad16-85ba-489f-b6e6-fd9e669bdbf5
+02/03/26 21:29:54: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+02/03/26 21:29:54: SESSION_MGR: creating session with session uuid: '21e04494-1ebd-4f40-8df5-aa51e750c29c' and name 'v++_compile_CRC_Decoder'
+02/03/26 21:29:54: KERNEL_SVC: creating session with uuid: '21e04494-1ebd-4f40-8df5-aa51e750c29c' and name 'v++_compile_CRC_Decoder'
+02/03/26 21:29:54: GUIDANCE_SMGR: creating guidance session with uuid: '21e04494-1ebd-4f40-8df5-aa51e750c29c' and name 'v++_compile_CRC_Decoder'
+02/03/26 21:29:54: SYSTEM_DIAGRAM: creating session with uuid: '21e04494-1ebd-4f40-8df5-aa51e750c29c' and name 'v++_compile_CRC_Decoder'
+02/03/26 21:29:56: Dispatch Server: Accepted socket connection from client
+02/03/26 21:29:56: Starting Socket connection
+02/03/26 21:30:16: SESSION_MGR: closing session for UUID '21e04494-1ebd-4f40-8df5-aa51e750c29c' with name 'v++_compile_CRC_Decoder'
+02/03/26 21:30:16: KERNEL_SVC: closing session for UUID '21e04494-1ebd-4f40-8df5-aa51e750c29c' with name 'v++_compile_CRC_Decoder'
+02/03/26 21:30:16: GUIDANCE_SMGR: closing session for UUID '21e04494-1ebd-4f40-8df5-aa51e750c29c' with name 'v++_compile_CRC_Decoder'
+02/03/26 21:30:16: SYSTEM_DIAGRAM: closing session for UUID '21e04494-1ebd-4f40-8df5-aa51e750c29c' with name 'v++_compile_CRC_Decoder'
+02/03/26 21:30:16: STOP_SERVER received, server token: 33d5ad16-85ba-489f-b6e6-fd9e669bdbf5, passed token: 33d5ad16-85ba-489f-b6e6-fd9e669bdbf5
+02/03/26 21:30:16: Socket received request to stop server.
+02/03/26 21:30:16: Dispatch Server: do_await_stop
+02/03/26 21:30:16: SERVER: destructor for server bound to port 57580
+02/04/26 16:11:09: Running xcd server. This server was built by gradle.
+02/04/26 16:11:09: Server was asked to start on port: '50246'
+02/04/26 16:11:09: Server is using token UUID: '02cc4348-16a7-4af9-b69d-b8643b15663a'
+02/04/26 16:11:09: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+02/04/26 16:11:09: Attempting to start server on port '50246'
+02/04/26 16:11:09: Running Dispatch Server
+02/04/26 16:11:09: Version 2.2.0
+02/04/26 16:11:11: Dispatch Server: Accepted socket connection from client
+02/04/26 16:11:11: Starting Socket connection
+02/04/26 16:11:11: EXCHANGE_TOKEN received, server token: 02cc4348-16a7-4af9-b69d-b8643b15663a, passed token: 02cc4348-16a7-4af9-b69d-b8643b15663a
+02/04/26 16:11:11: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+02/04/26 16:11:11: SESSION_MGR: creating session with session uuid: '73de7cad-2688-4a9c-846b-1b4a0579f0ff' and name 'v++_compile_CRC_Decoder'
+02/04/26 16:11:11: KERNEL_SVC: creating session with uuid: '73de7cad-2688-4a9c-846b-1b4a0579f0ff' and name 'v++_compile_CRC_Decoder'
+02/04/26 16:11:11: GUIDANCE_SMGR: creating guidance session with uuid: '73de7cad-2688-4a9c-846b-1b4a0579f0ff' and name 'v++_compile_CRC_Decoder'
+02/04/26 16:11:11: SYSTEM_DIAGRAM: creating session with uuid: '73de7cad-2688-4a9c-846b-1b4a0579f0ff' and name 'v++_compile_CRC_Decoder'
+02/04/26 16:11:15: Dispatch Server: Accepted socket connection from client
+02/04/26 16:11:15: Starting Socket connection
+02/04/26 16:11:35: SESSION_MGR: closing session for UUID '73de7cad-2688-4a9c-846b-1b4a0579f0ff' with name 'v++_compile_CRC_Decoder'
+02/04/26 16:11:35: KERNEL_SVC: closing session for UUID '73de7cad-2688-4a9c-846b-1b4a0579f0ff' with name 'v++_compile_CRC_Decoder'
+02/04/26 16:11:35: GUIDANCE_SMGR: closing session for UUID '73de7cad-2688-4a9c-846b-1b4a0579f0ff' with name 'v++_compile_CRC_Decoder'
+02/04/26 16:11:35: SYSTEM_DIAGRAM: closing session for UUID '73de7cad-2688-4a9c-846b-1b4a0579f0ff' with name 'v++_compile_CRC_Decoder'
+02/04/26 16:11:35: STOP_SERVER received, server token: 02cc4348-16a7-4af9-b69d-b8643b15663a, passed token: 02cc4348-16a7-4af9-b69d-b8643b15663a
+02/04/26 16:11:35: Socket received request to stop server.
+02/04/26 16:11:35: Dispatch Server: do_await_stop
+02/04/26 16:11:35: SERVER: destructor for server bound to port 50246
+02/04/26 16:12:44: Running xcd server. This server was built by gradle.
+02/04/26 16:12:44: Server was asked to start on port: '60493'
+02/04/26 16:12:44: Server is using token UUID: '32b032a5-b8bf-40f9-952b-1c970f378a6d'
+02/04/26 16:12:44: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+02/04/26 16:12:44: Attempting to start server on port '60493'
+02/04/26 16:12:44: Running Dispatch Server
+02/04/26 16:12:44: Version 2.2.0
+02/04/26 16:12:47: Dispatch Server: Accepted socket connection from client
+02/04/26 16:12:47: Starting Socket connection
+02/04/26 16:12:47: EXCHANGE_TOKEN received, server token: 32b032a5-b8bf-40f9-952b-1c970f378a6d, passed token: 32b032a5-b8bf-40f9-952b-1c970f378a6d
+02/04/26 16:12:47: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+02/04/26 16:12:47: SESSION_MGR: creating session with session uuid: '68058f10-836b-486a-9f76-b838c99443a9' and name 'vitis-run_compile_CRC_Decoder'
+02/04/26 16:12:47: KERNEL_SVC: creating session with uuid: '68058f10-836b-486a-9f76-b838c99443a9' and name 'vitis-run_compile_CRC_Decoder'
+02/04/26 16:12:47: GUIDANCE_SMGR: creating guidance session with uuid: '68058f10-836b-486a-9f76-b838c99443a9' and name 'vitis-run_compile_CRC_Decoder'
+02/04/26 16:12:47: SYSTEM_DIAGRAM: creating session with uuid: '68058f10-836b-486a-9f76-b838c99443a9' and name 'vitis-run_compile_CRC_Decoder'
+02/04/26 16:12:50: Dispatch Server: Accepted socket connection from client
+02/04/26 16:12:50: Starting Socket connection
+02/04/26 16:13:03: SESSION_MGR: closing session for UUID '68058f10-836b-486a-9f76-b838c99443a9' with name 'vitis-run_compile_CRC_Decoder'
+02/04/26 16:13:03: KERNEL_SVC: closing session for UUID '68058f10-836b-486a-9f76-b838c99443a9' with name 'vitis-run_compile_CRC_Decoder'
+02/04/26 16:13:03: GUIDANCE_SMGR: closing session for UUID '68058f10-836b-486a-9f76-b838c99443a9' with name 'vitis-run_compile_CRC_Decoder'
+02/04/26 16:13:03: SYSTEM_DIAGRAM: closing session for UUID '68058f10-836b-486a-9f76-b838c99443a9' with name 'vitis-run_compile_CRC_Decoder'
+02/04/26 16:13:03: STOP_SERVER received, server token: 32b032a5-b8bf-40f9-952b-1c970f378a6d, passed token: 32b032a5-b8bf-40f9-952b-1c970f378a6d
+02/04/26 16:13:03: Socket received request to stop server.
+02/04/26 16:13:03: Dispatch Server: do_await_stop
+02/04/26 16:13:03: SERVER: destructor for server bound to port 60493
+03/12/26 23:31:10: Running xcd server. This server was built by gradle.
+03/12/26 23:31:10: Server was asked to start on port: '55554'
+03/12/26 23:31:10: Server is using token UUID: '967c36ee-326e-4037-a1d7-b057683900b0'
+03/12/26 23:31:10: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/12/26 23:31:10: Attempting to start server on port '55554'
+03/12/26 23:31:10: Running Dispatch Server
+03/12/26 23:31:10: Version 2.2.0
+03/12/26 23:31:12: Dispatch Server: Accepted socket connection from client
+03/12/26 23:31:12: Starting Socket connection
+03/12/26 23:31:12: EXCHANGE_TOKEN received, server token: 967c36ee-326e-4037-a1d7-b057683900b0, passed token: 967c36ee-326e-4037-a1d7-b057683900b0
+03/12/26 23:31:13: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/12/26 23:31:13: SESSION_MGR: creating session with session uuid: 'b5e75514-c6a0-4b80-a0b7-24c2e5f22ad9' and name 'v++_compile_CRC_Decoder'
+03/12/26 23:31:13: KERNEL_SVC: creating session with uuid: 'b5e75514-c6a0-4b80-a0b7-24c2e5f22ad9' and name 'v++_compile_CRC_Decoder'
+03/12/26 23:31:13: GUIDANCE_SMGR: creating guidance session with uuid: 'b5e75514-c6a0-4b80-a0b7-24c2e5f22ad9' and name 'v++_compile_CRC_Decoder'
+03/12/26 23:31:13: SYSTEM_DIAGRAM: creating session with uuid: 'b5e75514-c6a0-4b80-a0b7-24c2e5f22ad9' and name 'v++_compile_CRC_Decoder'
+03/12/26 23:31:15: Dispatch Server: Accepted socket connection from client
+03/12/26 23:31:15: Starting Socket connection
+03/12/26 23:31:33: SESSION_MGR: closing session for UUID 'b5e75514-c6a0-4b80-a0b7-24c2e5f22ad9' with name 'v++_compile_CRC_Decoder'
+03/12/26 23:31:33: KERNEL_SVC: closing session for UUID 'b5e75514-c6a0-4b80-a0b7-24c2e5f22ad9' with name 'v++_compile_CRC_Decoder'
+03/12/26 23:31:33: GUIDANCE_SMGR: closing session for UUID 'b5e75514-c6a0-4b80-a0b7-24c2e5f22ad9' with name 'v++_compile_CRC_Decoder'
+03/12/26 23:31:33: SYSTEM_DIAGRAM: closing session for UUID 'b5e75514-c6a0-4b80-a0b7-24c2e5f22ad9' with name 'v++_compile_CRC_Decoder'
+03/12/26 23:31:33: STOP_SERVER received, server token: 967c36ee-326e-4037-a1d7-b057683900b0, passed token: 967c36ee-326e-4037-a1d7-b057683900b0
+03/12/26 23:31:33: Socket received request to stop server.
+03/12/26 23:31:33: Dispatch Server: do_await_stop
+03/12/26 23:31:33: SERVER: destructor for server bound to port 55554
+03/12/26 23:31:45: Running xcd server. This server was built by gradle.
+03/12/26 23:31:45: Server was asked to start on port: '59508'
+03/12/26 23:31:45: Server is using token UUID: '2e5aab8c-f215-43d9-ad0f-4d216fbb1ffe'
+03/12/26 23:31:45: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/12/26 23:31:45: Attempting to start server on port '59508'
+03/12/26 23:31:45: Running Dispatch Server
+03/12/26 23:31:45: Version 2.2.0
+03/12/26 23:31:47: Dispatch Server: Accepted socket connection from client
+03/12/26 23:31:47: Starting Socket connection
+03/12/26 23:31:47: EXCHANGE_TOKEN received, server token: 2e5aab8c-f215-43d9-ad0f-4d216fbb1ffe, passed token: 2e5aab8c-f215-43d9-ad0f-4d216fbb1ffe
+03/12/26 23:31:47: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/12/26 23:31:47: SESSION_MGR: creating session with session uuid: '2ac009c0-6edc-46ad-92cb-07073ea584bb' and name 'vitis-run_compile_CRC_Decoder'
+03/12/26 23:31:47: KERNEL_SVC: creating session with uuid: '2ac009c0-6edc-46ad-92cb-07073ea584bb' and name 'vitis-run_compile_CRC_Decoder'
+03/12/26 23:31:47: GUIDANCE_SMGR: creating guidance session with uuid: '2ac009c0-6edc-46ad-92cb-07073ea584bb' and name 'vitis-run_compile_CRC_Decoder'
+03/12/26 23:31:47: SYSTEM_DIAGRAM: creating session with uuid: '2ac009c0-6edc-46ad-92cb-07073ea584bb' and name 'vitis-run_compile_CRC_Decoder'
+03/12/26 23:31:50: Dispatch Server: Accepted socket connection from client
+03/12/26 23:31:50: Starting Socket connection
+03/12/26 23:31:56: SESSION_MGR: closing session for UUID '2ac009c0-6edc-46ad-92cb-07073ea584bb' with name 'vitis-run_compile_CRC_Decoder'
+03/12/26 23:31:56: KERNEL_SVC: closing session for UUID '2ac009c0-6edc-46ad-92cb-07073ea584bb' with name 'vitis-run_compile_CRC_Decoder'
+03/12/26 23:31:56: GUIDANCE_SMGR: closing session for UUID '2ac009c0-6edc-46ad-92cb-07073ea584bb' with name 'vitis-run_compile_CRC_Decoder'
+03/12/26 23:31:56: SYSTEM_DIAGRAM: closing session for UUID '2ac009c0-6edc-46ad-92cb-07073ea584bb' with name 'vitis-run_compile_CRC_Decoder'
+03/12/26 23:31:56: STOP_SERVER received, server token: 2e5aab8c-f215-43d9-ad0f-4d216fbb1ffe, passed token: 2e5aab8c-f215-43d9-ad0f-4d216fbb1ffe
+03/12/26 23:31:56: Socket received request to stop server.
+03/12/26 23:31:56: Dispatch Server: do_await_stop
+03/12/26 23:31:56: SERVER: destructor for server bound to port 59508

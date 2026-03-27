@@ -6,17 +6,17 @@
     "def_use_depth": 2,
     "file": "CRC_Encoder.cpp",
     "fileloc": 9,
-    "instructions": 3642,
+    "instructions": 3660,
     "loads": {
       "G": 5,
-      "L": 37
+      "L": 39
     },
     "memory_accesses": 7,
     "name": "CRC_Encoder",
     "stores": {
       "G": 37,
-      "L": 4
+      "L": 6
     },
-    "total_instructions": 26036
+    "total_instructions": 26088
   }
 }

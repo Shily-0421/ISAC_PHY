@@ -1,0 +1,135 @@
+
+
+================================================================
+== Synthesis Summary Report of 'Frame_Packer'
+================================================================
++ General Information: 
+    * Date:           Thu Feb  5 14:36:38 2026
+    * Version:        2025.2 (Build 6295257 on Nov 14 2025)
+    * Project:        Frame_Packer
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: zynquplusRFSOC
+    * Target device:  xczu47dr-ffve1156-2-i
+    
+
+* Performance & Resource Estimates: 
++-------------------------------------------+------+---------------+----------+---------+------+----------+---------+-----------+------+------+----+-----------+-----------+-----+
+|                  Modules                  | Issue|               | Iteration|         | Trip |          |       Latency       |      |      |    |           |           |     |
+|                  & Loops                  | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|    (ns)   | Slack| BRAM | DSP|     FF    |    LUT    | URAM|
++-------------------------------------------+------+---------------+----------+---------+------+----------+---------+-----------+------+------+----+-----------+-----------+-----+
+|+ Frame_Packer                             |     -|              -|         -|        -|     -|        no|        -|          -|  0.15|     -|   -|  216 (~0%)|  685 (~0%)|    -|
+| + Frame_Packer_Pipeline_VITIS_LOOP_59_1   |     -|              -|         -|        -|     -|       yes|     7160|  1.790e+04|  0.15|     -|   -|   19 (~0%)|  112 (~0%)|    -|
+|  o VITIS_LOOP_59_1                        |     -|              -|         2|        1|  7158|  yes(flp)|     7158|  1.790e+04|  1.82|     -|   -|          -|          -|    -|
+| o VITIS_LOOP_67_2                         |     -|              -|      7166|        -|     -|        no|        -|          -|  1.82|     -|   -|          -|          -|    -|
+|  + Frame_Packer_Pipeline_VITIS_LOOP_72_3  |     -|              -|         -|        -|     -|       yes|     7162|  1.790e+04|  0.15|     -|   -|   19 (~0%)|  112 (~0%)|    -|
+|   o VITIS_LOOP_72_3                       |     -|              -|         2|        1|  7160|  yes(flp)|     7160|  1.790e+04|  1.82|     -|   -|          -|          -|    -|
++-------------------------------------------+------+---------------+----------+---------+------+----------+---------+-----------+------+------+----+-----------+-----------+-----+
+    Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
+
+
+================================================================
+== HW Interfaces
+================================================================
+* AXIS
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| Interface | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TVALID |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| M_AXIS    | out       | both          | 16    | 2     | 1     | 1      | 2     | 1      |
+| S_AXIS    | in        | both          | 16    | 2     | 1     | 1      | 2     | 1      |
++-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+
+* Other Ports
++-------------------+---------+-----------+----------+
+| Port              | Mode    | Direction | Bitwidth |
++-------------------+---------+-----------+----------+
+| dbg_N_phy_frame   | ap_none | out       | 16       |
+| dbg_cnt           | ap_none | out       | 16       |
+| dbg_n_phy_frame_r | ap_none | out       | 16       |
++-------------------+---------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+--------------+----------+
+| Interface | Type         | Ports    |
++-----------+--------------+----------+
+| ap_clk    | clock        | ap_clk   |
+| ap_rst_n  | reset        | ap_rst_n |
+| ap_ctrl   | ap_ctrl_none |          |
++-----------+--------------+----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++-----------------+-----------+-----------------------------------------------------------------------------+
+| Argument        | Direction | Datatype                                                                    |
++-----------------+-----------+-----------------------------------------------------------------------------+
+| S_AXIS          | in        | stream<hls::axis<ap_int<16>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
+| M_AXIS          | out       | stream<hls::axis<ap_int<16>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
+| dbg_N_phy_frame | out       | ap_uint<16>&                                                                |
+| dbg_n_phy_frame | out       | ap_uint<16>&                                                                |
+| dbg_cnt         | out       | ap_uint<16>&                                                                |
++-----------------+-----------+-----------------------------------------------------------------------------+
+
+* SW-to-HW Mapping
++-----------------+-------------------+-----------+
+| Argument        | HW Interface      | HW Type   |
++-----------------+-------------------+-----------+
+| S_AXIS          | S_AXIS            | interface |
+| M_AXIS          | M_AXIS            | interface |
+| dbg_N_phy_frame | dbg_N_phy_frame   | port      |
+| dbg_n_phy_frame | dbg_n_phy_frame_r | port      |
+| dbg_cnt         | dbg_cnt           | port      |
++-----------------+-------------------+-----------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++------------------------------------------+-----+--------+-------------+-------+--------+---------+
+| Name                                     | DSP | Pragma | Variable    | Op    | Impl   | Latency |
++------------------------------------------+-----+--------+-------------+-------+--------+---------+
+| + Frame_Packer                           | 0   |        |             |       |        |         |
+|   icmp_ln67_fu_232_p2                    |     |        | icmp_ln67   | setlt | auto   | 0       |
+|   j_3_fu_242_p2                          |     |        | j_3         | add   | fabric | 0       |
+|   icmp_ln67_1_fu_269_p2                  |     |        | icmp_ln67_1 | seteq | auto   | 0       |
+|   add_ln67_fu_275_p2                     |     |        | add_ln67    | add   | fabric | 0       |
+|  + Frame_Packer_Pipeline_VITIS_LOOP_59_1 | 0   |        |             |       |        |         |
+|    icmp_ln59_fu_100_p2                   |     |        | icmp_ln59   | seteq | auto   | 0       |
+|    i_4_fu_106_p2                         |     |        | i_4         | add   | fabric | 0       |
+|  + Frame_Packer_Pipeline_VITIS_LOOP_72_3 | 0   |        |             |       |        |         |
+|    icmp_ln72_fu_98_p2                    |     |        | icmp_ln72   | seteq | auto   | 0       |
+|    i_2_fu_104_p2                         |     |        | i_2         | add   | fabric | 0       |
++------------------------------------------+-----+--------+-------------+-------+--------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Inferred Pragmas
++--------------+---------+-------------------------------------------------------------------------------------+------------------------------+
+| Type         | Options | Location                                                                            | Inferred From                |
++--------------+---------+-------------------------------------------------------------------------------------+------------------------------+
+| LOOP_FLATTEN | off     | loop VITIS_LOOP_67_2 (Frame_Packer.cpp:67:22) in frame_packer (Frame_Packer.cpp:67) | pipeline Frame_Packer.cpp:73 |
++--------------+---------+-------------------------------------------------------------------------------------+------------------------------+
+
+* Valid Pragma Syntax
++-----------+---------------------------------------------------+---------------------------------------+
+| Type      | Options                                           | Location                              |
++-----------+---------------------------------------------------+---------------------------------------+
+| INTERFACE | mode=ap_ctrl_none port=return                     | in frame_packer (Frame_Packer.cpp:23) |
+| INTERFACE | mode=axis register_mode=both port=S_AXIS register | in frame_packer (Frame_Packer.cpp:24) |
+| INTERFACE | mode=axis register_mode=both port=M_AXIS register | in frame_packer (Frame_Packer.cpp:25) |
+| INTERFACE | mode=ap_none port=dbg_N_phy_frame register        | in frame_packer (Frame_Packer.cpp:26) |
+| INTERFACE | mode=ap_none port=dbg_n_phy_frame register        | in frame_packer (Frame_Packer.cpp:27) |
+| INTERFACE | mode=ap_none port=dbg_cnt register                | in frame_packer (Frame_Packer.cpp:28) |
+| PIPELINE  | ii=1 style=flp                                    | in frame_packer (Frame_Packer.cpp:60) |
+| PIPELINE  | ii=1 style=flp                                    | in frame_packer (Frame_Packer.cpp:73) |
++-----------+---------------------------------------------------+---------------------------------------+
+
+

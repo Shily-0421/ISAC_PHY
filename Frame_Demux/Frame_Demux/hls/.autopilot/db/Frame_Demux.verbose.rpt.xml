@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'Frame_Demux'" level="0">
-<item name = "Date">Sat Jan 10 21:31:18 2026
+<item name = "Date">Sun Mar 29 15:57:39 2026
 </item>
 <item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
 <item name = "Project">Frame_Demux</item>
@@ -47,12 +47,12 @@
 <item name = "Summary"><table name="" hasTotal="1">
 <keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="DSP">-, -, -, -, -</column>
-<column name="Expression">-, -, 0, 102, -</column>
+<column name="Expression">-, -, 0, 108, -</column>
 <column name="FIFO">-, -, -, -, -</column>
 <column name="Instance">-, -, -, -, -</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 84, -</column>
-<column name="Register">-, -, 76, -, -</column>
+<column name="Register">-, -, 79, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
 <specialColumn name="Utilization (%)">0, 0, ~0, ~0, 0</specialColumn>
 </table>
@@ -77,12 +77,12 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln41_fu_192_p2">+, 0, 0, 10, 3, 1</column>
+<column name="add_ln41_fu_192_p2">+, 0, 0, 13, 6, 1</column>
 <column name="add_ln46_fu_170_p2">+, 0, 0, 19, 12, 1</column>
 <column name="add_ln60_fu_215_p2">+, 0, 0, 19, 12, 1</column>
 <column name="ap_condition_209">and, 0, 0, 2, 1, 1</column>
 <column name="icmp_ln34_fu_164_p2">icmp, 0, 0, 19, 12, 2</column>
-<column name="icmp_ln36_fu_198_p2">icmp, 0, 0, 10, 3, 2</column>
+<column name="icmp_ln36_fu_198_p2">icmp, 0, 0, 13, 6, 2</column>
 <column name="icmp_ln55_fu_221_p2">icmp, 0, 0, 19, 12, 2</column>
 <column name="ap_block_state2_pp0_stage0_iter1">or, 0, 0, 2, 1, 1</column>
 <column name="ap_block_state3_pp0_stage0_iter2">or, 0, 0, 2, 1, 1</column>
@@ -104,7 +104,7 @@
 <column name="ap_CS_iter0_fsm">1, 0, 1, 0</column>
 <column name="ap_CS_iter1_fsm">2, 0, 2, 0</column>
 <column name="ap_CS_iter2_fsm">2, 0, 2, 0</column>
-<column name="cnt_loop">3, 0, 3, 0</column>
+<column name="cnt_loop">6, 0, 6, 0</column>
 <column name="cnt_s1">12, 0, 12, 0</column>
 <column name="cnt_s2">12, 0, 12, 0</column>
 <column name="p_0_reg_244">32, 0, 32, 0</column>

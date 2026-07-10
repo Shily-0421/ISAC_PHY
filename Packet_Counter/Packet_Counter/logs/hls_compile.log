@@ -7,6 +7,8 @@ Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?
 INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
 INFO: [HLS 200-1465] Applying config ini 'syn.file=Packet_Counter.cpp' from hls_config.cfg(8)
 INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/Packet_Counter.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=tb.cpp' from hls_config.cfg(10)
+INFO: [HLS 200-10] Adding test bench file 'C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/tb.cpp' to the project
 INFO: [HLS 200-1465] Applying config ini 'syn.top=Packet_Counter' from hls_config.cfg(9)
 INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from hls_config.cfg(4)
 INFO: [HLS 200-1505] Using flow_target 'vivado'
@@ -17,10 +19,10 @@ INFO: [HLS 200-1465] Applying config ini 'clock=400MHz' from hls_config.cfg(7)
 INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.5ns.
 INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
 INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/Packet_Counter/vitis-comp.json
-INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 4.352 seconds; current allocated memory: 137.219 MB.
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 2.099 seconds; current allocated memory: 138.156 MB.
 INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
 INFO: [HLS 200-10] Analyzing design file 'Packet_Counter.cpp' ... 
-INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 4.911 seconds; current allocated memory: 139.504 MB.
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 4.332 seconds; current allocated memory: 140.582 MB.
 INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
 INFO: [HLS 200-1995] There were 459 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/Packet_Counter/hls/syn/report/csynth_design_size.rpt:2)
 INFO: [HLS 200-1995] There were 189 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/Packet_Counter/hls/syn/report/csynth_design_size.rpt:2)
@@ -38,15 +40,15 @@ INFO: [HLS 200-1995] There were 97 instructions in the design after the 'Perform
 INFO: [HLS 200-1995] There were 97 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/Packet_Counter/hls/syn/report/csynth_design_size.rpt:2)
 INFO: [HLS 200-1995] There were 71 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/Packet_Counter/hls/syn/report/csynth_design_size.rpt:2)
 INFO: [HLS 200-1995] There were 42 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/Packet_Counter/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 214-178] Inlining function 'hls::axis<ap_int<128>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'Packet_Counter(hls::stream<hls::axis<ap_int<128>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_int<128>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (Packet_Counter.cpp:18:0)
-INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 8.584 seconds; current allocated memory: 141.230 MB.
-INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.002 seconds; current allocated memory: 141.230 MB.
+INFO: [HLS 214-178] Inlining function 'hls::axis<ap_int<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'Packet_Counter(hls::stream<hls::axis<ap_int<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_int<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (Packet_Counter.cpp:19:0)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 9.515 seconds; current allocated memory: 142.391 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.003 seconds; current allocated memory: 142.391 MB.
 INFO: [HLS 200-10] Starting code transformations ...
-INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.023 seconds; current allocated memory: 144.988 MB.
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.024 seconds; current allocated memory: 146.391 MB.
 INFO: [HLS 200-10] Checking synthesizability ...
-INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.017 seconds; current allocated memory: 146.945 MB.
-INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.031 seconds; current allocated memory: 167.672 MB.
-INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 167.758 MB.
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.015 seconds; current allocated memory: 147.977 MB.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.032 seconds; current allocated memory: 168.676 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.025 seconds; current allocated memory: 168.680 MB.
 INFO: [HLS 200-10] Starting hardware synthesis ...
 INFO: [HLS 200-10] Synthesizing 'Packet_Counter' ...
 INFO: [HLS 200-10] ----------------------------------------------------------------
@@ -56,13 +58,13 @@ INFO: [SCHED 204-11] Starting scheduling ...
 INFO: [SCHED 204-61] Pipelining function 'Packet_Counter'.
 INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 3, function 'Packet_Counter'
 INFO: [SCHED 204-11] Finished scheduling.
-INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.121 seconds; current allocated memory: 167.758 MB.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.149 seconds; current allocated memory: 168.680 MB.
 INFO: [BIND 205-100] Starting micro-architecture generation ...
 INFO: [BIND 205-101] Performing variable lifetime analysis.
 INFO: [BIND 205-101] Exploring resource sharing.
 INFO: [BIND 205-101] Binding ...
 INFO: [BIND 205-100] Finished micro-architecture generation.
-INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.014 seconds; current allocated memory: 167.758 MB.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.017 seconds; current allocated memory: 168.680 MB.
 INFO: [HLS 200-10] ----------------------------------------------------------------
 INFO: [HLS 200-10] -- Generating RTL for module 'Packet_Counter' 
 INFO: [HLS 200-10] ----------------------------------------------------------------
@@ -78,12 +80,12 @@ INFO: [RTGEN 206-500] Setting interface mode on port 'Packet_Counter/M_AXIS_V_la
 INFO: [RTGEN 206-500] Setting interface mode on function 'Packet_Counter' to 'ap_ctrl_none'.
 WARNING: [RTGEN 206-101] Register 'cnt' is power-on initialization.
 INFO: [RTGEN 206-100] Finished creating RTL model for 'Packet_Counter'.
-INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.765 seconds; current allocated memory: 168.109 MB.
-INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.191 seconds; current allocated memory: 171.285 MB.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 1.724 seconds; current allocated memory: 169.566 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.176 seconds; current allocated memory: 172.551 MB.
 INFO: [HLS 200-2225] Wrote inferred directives to file C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/Packet_Counter/hls/syn/inferred_directives.ini
-INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.353 seconds; current allocated memory: 172.457 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.469 seconds; current allocated memory: 173.668 MB.
 INFO: [VHDL 208-304] Generating VHDL RTL for Packet_Counter.
 INFO: [VLOG 209-307] Generating Verilog RTL for Packet_Counter.
-INFO: [HLS 200-789] **** Estimated Fmax: 667.56 MHz
-INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 20.418 seconds; peak allocated memory: 172.578 MB.
-INFO: [v++ 60-791] Total elapsed time: 0h 0m 24s
+INFO: [HLS 200-789] **** Estimated Fmax: 765.70 MHz
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 2 seconds. Total elapsed time: 18.601 seconds; peak allocated memory: 173.750 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 22s

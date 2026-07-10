@@ -398,9 +398,9 @@ entry:42 %real_3 = load i4 %QAM16_REAL_addr_3
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="54" bw="4" op_0_bw="15" op_1_bw="64" op_2_bw="64">
+<Node id="55" bw="4" op_0_bw="15" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-entry:43 %QAM16_IMAG_addr_3 = getelementptr i15 %QAM16_IMAG, i64 0, i64 %zext_ln54
+entry:44 %QAM16_IMAG_addr_3 = getelementptr i15 %QAM16_IMAG, i64 0, i64 %zext_ln54
 
 ]]></Node>
 <StgValue><ssdm name="QAM16_IMAG_addr_3"/></StgValue>
@@ -413,9 +413,9 @@ entry:43 %QAM16_IMAG_addr_3 = getelementptr i15 %QAM16_IMAG, i64 0, i64 %zext_ln
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="55" bw="15" op_0_bw="4">
+<Node id="56" bw="15" op_0_bw="4">
 <![CDATA[
-entry:44 %imag_3 = load i4 %QAM16_IMAG_addr_3
+entry:45 %imag_3 = load i4 %QAM16_IMAG_addr_3
 
 ]]></Node>
 <StgValue><ssdm name="imag_3"/></StgValue>
@@ -619,34 +619,34 @@ entry:42 %real_3 = load i4 %QAM16_REAL_addr_3
 <StgValue><ssdm name="real_3"/></StgValue>
 </operation>
 
-<operation id="44" st_id="3" stage="1" lat="2">
-<core>ROM</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="55" bw="15" op_0_bw="4">
-<![CDATA[
-entry:44 %imag_3 = load i4 %QAM16_IMAG_addr_3
-
-]]></Node>
-<StgValue><ssdm name="imag_3"/></StgValue>
-</operation>
-
-<operation id="45" st_id="3" stage="1" lat="1">
+<operation id="44" st_id="3" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="56" bw="16" op_0_bw="15">
+<Node id="54" bw="16" op_0_bw="15">
 <![CDATA[
-entry:45 %sext_ln55 = sext i15 %imag_3
+entry:43 %sext_ln54 = sext i15 %real_3
 
 ]]></Node>
-<StgValue><ssdm name="sext_ln55"/></StgValue>
+<StgValue><ssdm name="sext_ln54"/></StgValue>
+</operation>
+
+<operation id="45" st_id="3" stage="1" lat="2">
+<core>ROM</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="56" bw="15" op_0_bw="4">
+<![CDATA[
+entry:45 %imag_3 = load i4 %QAM16_IMAG_addr_3
+
+]]></Node>
+<StgValue><ssdm name="imag_3"/></StgValue>
 </operation>
 
 <operation id="46" st_id="3" stage="1" lat="1">
@@ -658,7 +658,7 @@ entry:45 %sext_ln55 = sext i15 %imag_3
 
 <Node id="57" bw="127" op_0_bw="127" op_1_bw="15" op_2_bw="16" op_3_bw="16" op_4_bw="16" op_5_bw="16" op_6_bw="16" op_7_bw="16" op_8_bw="16">
 <![CDATA[
-entry:46 %combined_data = bitconcatenate i127 @_ssdm_op_BitConcatenate.i127.i15.i16.i16.i16.i16.i16.i16.i16, i15 %real_3, i16 %sext_ln55, i16 %sext_ln52, i16 %sext_ln53, i16 %sext_ln50, i16 %sext_ln51, i16 %sext_ln48, i16 %sext_ln49
+entry:46 %combined_data = bitconcatenate i127 @_ssdm_op_BitConcatenate.i127.i15.i16.i16.i16.i16.i16.i16.i16, i15 %imag_3, i16 %sext_ln54, i16 %sext_ln53, i16 %sext_ln52, i16 %sext_ln51, i16 %sext_ln50, i16 %sext_ln49, i16 %sext_ln48
 
 ]]></Node>
 <StgValue><ssdm name="combined_data"/></StgValue>
@@ -688,10 +688,10 @@ entry:47 %sext_ln59 = sext i127 %combined_data
 
 <Node id="59" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="16" op_3_bw="16" op_4_bw="1" op_5_bw="128" op_6_bw="16" op_7_bw="16" op_8_bw="1">
 <![CDATA[
-entry:48 %write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 0
+entry:48 %write_ln78 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 0
 
 ]]></Node>
-<StgValue><ssdm name="write_ln82"/></StgValue>
+<StgValue><ssdm name="write_ln78"/></StgValue>
 </operation>
 </state>
 
@@ -901,10 +901,10 @@ entry:12 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %M_AXIS_V
 
 <Node id="59" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="16" op_3_bw="16" op_4_bw="1" op_5_bw="128" op_6_bw="16" op_7_bw="16" op_8_bw="1">
 <![CDATA[
-entry:48 %write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 0
+entry:48 %write_ln78 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 0
 
 ]]></Node>
-<StgValue><ssdm name="write_ln82"/></StgValue>
+<StgValue><ssdm name="write_ln78"/></StgValue>
 </operation>
 
 <operation id="63" st_id="4" stage="1" lat="1">
@@ -916,10 +916,10 @@ entry:48 %write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i
 
 <Node id="60" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="16" op_3_bw="16" op_4_bw="1" op_5_bw="1" op_6_bw="1" op_7_bw="1" op_8_bw="0">
 <![CDATA[
-entry:49 %specaxissidechannel_ln84 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 0, i1 %M_AXIS_V_last_V, i1 0, i1 0, void @empty_2
+entry:49 %specaxissidechannel_ln80 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 0, i1 %M_AXIS_V_last_V, i1 0, i1 0, void @empty_2
 
 ]]></Node>
-<StgValue><ssdm name="specaxissidechannel_ln84"/></StgValue>
+<StgValue><ssdm name="specaxissidechannel_ln80"/></StgValue>
 </operation>
 
 <operation id="64" st_id="4" stage="1" lat="1">
@@ -931,10 +931,10 @@ entry:49 %specaxissidechannel_ln84 = specaxissidechannel void @_ssdm_op_SpecAXIS
 
 <Node id="61" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="1" op_6_bw="1" op_7_bw="1" op_8_bw="0">
 <![CDATA[
-entry:50 %specaxissidechannel_ln84 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 0, i1 %S_AXIS_V_last_V, i1 0, i1 0, void @empty_3
+entry:50 %specaxissidechannel_ln80 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 0, i1 %S_AXIS_V_last_V, i1 0, i1 0, void @empty_3
 
 ]]></Node>
-<StgValue><ssdm name="specaxissidechannel_ln84"/></StgValue>
+<StgValue><ssdm name="specaxissidechannel_ln80"/></StgValue>
 </operation>
 
 <operation id="65" st_id="4" stage="1" lat="1">
@@ -946,10 +946,10 @@ entry:50 %specaxissidechannel_ln84 = specaxissidechannel void @_ssdm_op_SpecAXIS
 
 <Node id="62" bw="0">
 <![CDATA[
-entry:51 %ret_ln84 = ret
+entry:51 %ret_ln80 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln84"/></StgValue>
+<StgValue><ssdm name="ret_ln80"/></StgValue>
 </operation>
 </state>
 </state_list>

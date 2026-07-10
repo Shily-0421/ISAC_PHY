@@ -50001,72 +50001,111 @@ private:
 
 
 typedef ap_axiu<32, 0, 0, 0> axis_complex_t;
-typedef ap_axiu<16, 0, 0, 0> axis_data_t;
+typedef ap_axiu<8*4, 0, 0, 0> axis_llr_t;
+# 15 "Symbol_Demapping.cpp"
+ap_uint<32> LLR_Calculation (
+ ap_uint<32> symbol
+) {
+
+ uint16_t tmp_r, tmp_i;
+ ap_fixed<16, 2> symbol_r, symbol_i;
+ ap_fixed<16, 3> tmp_llr[4];
+ ap_fixed<16, 5> scale_llr[4];
+ ap_fixed<8, 6> llr[4];
+ ap_uint<32> para_llr;
+
+ tmp_r = symbol.range(15, 0);
+ tmp_i = symbol.range(31, 16);
+
+ symbol_r.V = tmp_r;
+ symbol_i.V = tmp_i;
+
+ if (symbol_r >= ((ap_fixed<16, 1>)0.632455532033676)) {
+  tmp_llr[3] = ((ap_fixed<16, 1>)-0.632455532033676) + 2 * symbol_r;
+ }
+ else if (symbol_r > ((ap_fixed<16, 1>)-0.632455532033676)) {
+  tmp_llr[3] = symbol_r;
+ }
+ else {
+  tmp_llr[3] = ((ap_fixed<16, 1>)0.632455532033676) + 2 * symbol_r;
+ }
 
 
-const ap_fixed<16, 2> THRESHOLD = 0.6325;
+ if (symbol_i >= ((ap_fixed<16, 1>)0.632455532033676)) {
+  tmp_llr[2] = ((ap_fixed<16, 1>)-0.632455532033676) + 2 * symbol_i;
+ }
+ else if (symbol_i > ((ap_fixed<16, 1>)-0.632455532033676)) {
+  tmp_llr[2] = symbol_i;
+ }
+ else {
+  tmp_llr[2] = ((ap_fixed<16, 1>)0.632455532033676) + 2 * symbol_i;
+ }
+
+    if (symbol_i < 0) {
+  tmp_llr[1] = symbol_i + ((ap_fixed<16, 1>)0.632455532033676);
+ }
+ else {
+  tmp_llr[1] = -symbol_i + ((ap_fixed<16, 1>)0.632455532033676);
+ }
+
+ if (symbol_r < 0) {
+  tmp_llr[0] = symbol_r + ((ap_fixed<16, 1>)0.632455532033676);
+ }
+ else {
+  tmp_llr[0] = -symbol_r + ((ap_fixed<16, 1>)0.632455532033676);
+ }
+
+ VITIS_LOOP_67_1: for (uint8_t i = 0; i < 4; i++) {
+#pragma HLS UNROLL
+  scale_llr[i] = 4*tmp_llr[i];
+
+  if (scale_llr[i] > (ap_fixed<16, 5>)7.75) {
+   llr[i] = (ap_fixed<8, 6>)7.75;
+  }
+  else if (tmp_llr[i] < (ap_fixed<16, 5>)-7.75) {
+   llr[i] = (ap_fixed<8, 6>)-7.75;
+  }
+  else {
+   llr[i] = scale_llr[i];
+  }
+ }
+
+ para_llr.range( 7, 0) = llr[0].V;
+ para_llr.range(15, 8) = llr[1].V;
+ para_llr.range(23, 16) = llr[2].V;
+ para_llr.range(31, 24) = llr[3].V;
+
+ return para_llr;
+}
 
 __attribute__((sdx_kernel("Symbol_Demapping", 0))) void Symbol_Demapping(
     hls::stream<axis_complex_t> &S_AXIS,
-    hls::stream<axis_data_t> &M_AXIS
+    hls::stream<axis_llr_t> &M_AXIS
 ) {
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=Symbol_Demapping
-# 14 "Symbol_Demapping.cpp"
+# 93 "Symbol_Demapping.cpp"
 
 #pragma HLS INTERFACE mode=ap_ctrl_none port=return
 #pragma HLS INTERFACE mode=axis register_mode=both port=S_AXIS register
 #pragma HLS INTERFACE mode=axis register_mode=both port=M_AXIS register
 #pragma HLS PIPELINE II=1 style=flp
 
-    static ap_uint<2> cnt = 0;
-    static ap_uint<16> pack_buffer;
+
 
     axis_complex_t in;
+    axis_llr_t out;
     S_AXIS.read(in);
 
-    ap_fixed<16, 2> real, imag;
-    real.range(15, 0) = in.data.range(31, 16);
-    imag.range(15, 0) = in.data.range(15, 0);
+    ap_uint<32> symbol;
+    symbol = in.data;
 
-    ap_uint<4> demod_bits;
+    out.data = LLR_Calculation(symbol);
 
-    if (real > 0) demod_bits[3] = 1;
-    else demod_bits[3] = 0;
+    out.last = 0;
+    out.keep = -1;
+    out.strb = -1;
 
-    if (imag > 0) demod_bits[2] = 1;
-    else demod_bits[2] = 0;
-
-    ap_fixed<16, 2> abs_real = (real > 0) ? real : (ap_fixed<16, 2>)(-real);
-    ap_fixed<16, 2> abs_imag = (imag > 0) ? imag : (ap_fixed<16, 2>)(-imag);
-
-    if (abs_imag < THRESHOLD) demod_bits[1] = 1;
-    else demod_bits[1] = 0;
-
-    if (abs_real < THRESHOLD) demod_bits[0] = 1;
-    else demod_bits[0] = 0;
-
-    if (cnt == 0) {
-        pack_buffer.range(3, 0) = demod_bits;
-    }
-    else if (cnt == 1) {
-        pack_buffer.range(7, 4) = demod_bits;
-    }
-    else if (cnt == 2) {
-        pack_buffer.range(11, 8) = demod_bits;
-    }
-    else {
-        pack_buffer.range(15, 12) = demod_bits;
-
-        axis_data_t out;
-        out.data = pack_buffer;
-
-        out.last = in.last;
-        out.keep = -1;
-        out.strb = -1;
-
-        M_AXIS.write(out);
-    }
-    cnt++;
+    M_AXIS.write(out);
 
 }

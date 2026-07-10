@@ -450,9 +450,9 @@ if.then8210:0 %store_ln65 = store i12 0, i12 %cnt_s1
 </and_exp></or_exp>
 </condition>
 
-<Node id="53" bw="3" op_0_bw="3">
+<Node id="53" bw="6" op_0_bw="6">
 <![CDATA[
-if.then8210:1 %cnt_loop_load = load i3 %cnt_loop
+if.then8210:1 %cnt_loop_load = load i6 %cnt_loop
 
 ]]></Node>
 <StgValue><ssdm name="cnt_loop_load"/></StgValue>
@@ -467,9 +467,9 @@ if.then8210:1 %cnt_loop_load = load i3 %cnt_loop
 </and_exp></or_exp>
 </condition>
 
-<Node id="54" bw="1" op_0_bw="3" op_1_bw="3">
+<Node id="54" bw="1" op_0_bw="6" op_1_bw="6">
 <![CDATA[
-if.then8210:2 %icmp_ln66 = icmp_eq  i3 %cnt_loop_load, i3 7
+if.then8210:2 %icmp_ln66 = icmp_eq  i6 %cnt_loop_load, i6 63
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln66"/></StgValue>
@@ -484,9 +484,9 @@ if.then8210:2 %icmp_ln66 = icmp_eq  i3 %cnt_loop_load, i3 7
 </and_exp></or_exp>
 </condition>
 
-<Node id="55" bw="3" op_0_bw="3" op_1_bw="3">
+<Node id="55" bw="6" op_0_bw="6" op_1_bw="6">
 <![CDATA[
-if.then8210:3 %add_ln71 = add i3 %cnt_loop_load, i3 1
+if.then8210:3 %add_ln71 = add i6 %cnt_loop_load, i6 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln71"/></StgValue>
@@ -501,9 +501,9 @@ if.then8210:3 %add_ln71 = add i3 %cnt_loop_load, i3 1
 </and_exp></or_exp>
 </condition>
 
-<Node id="57" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0">
+<Node id="57" bw="0" op_0_bw="6" op_1_bw="6" op_2_bw="0">
 <![CDATA[
-if.then8210:5 %store_ln71 = store i3 %add_ln71, i3 %cnt_loop
+if.then8210:5 %store_ln71 = store i6 %add_ln71, i6 %cnt_loop
 
 ]]></Node>
 <StgValue><ssdm name="store_ln71"/></StgValue>

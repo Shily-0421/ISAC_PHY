@@ -587,7 +587,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.74</m_delay>
+          <m_delay>0.91</m_delay>
           <m_topoIndex>22</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -928,7 +928,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.74</m_delay>
+          <m_delay>0.91</m_delay>
           <m_topoIndex>23</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -1032,7 +1032,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>right_abs</originalName>
-              <rtlName>right_abs_fu_260_p1</rtlName>
+              <rtlName>right_abs_fu_252_p1</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -1055,7 +1055,7 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
-          <m_topoIndex>28</m_topoIndex>
+          <m_topoIndex>25</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
         <item class_id_reference="9" object_id="_22">
@@ -1095,7 +1095,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>zext_ln25_fu_263_p1</rtlName>
+              <rtlName>zext_ln25_fu_255_p1</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -1118,7 +1118,7 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
-          <m_topoIndex>29</m_topoIndex>
+          <m_topoIndex>26</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
         <item class_id_reference="9" object_id="_23">
@@ -1158,7 +1158,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>zext_ln25_1_fu_266_p1</rtlName>
+              <rtlName>zext_ln25_1_fu_259_p1</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -1181,7 +1181,7 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
-          <m_topoIndex>30</m_topoIndex>
+          <m_topoIndex>27</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
         <item class_id_reference="9" object_id="_24">
@@ -1221,7 +1221,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>add_ln25_fu_270_p2</rtlName>
+              <rtlName>add_ln25_fu_263_p2</rtlName>
               <control>auto</control>
               <opType>add</opType>
               <implIndex>fabric</implIndex>
@@ -1245,7 +1245,7 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.85</m_delay>
-          <m_topoIndex>31</m_topoIndex>
+          <m_topoIndex>28</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
         <item class_id_reference="9" object_id="_25">
@@ -1285,7 +1285,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>middle_abs</originalName>
-              <rtlName>middle_abs_reg_411</rtlName>
+              <rtlName>middle_abs_reg_405</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -1311,7 +1311,7 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
-          <m_topoIndex>32</m_topoIndex>
+          <m_topoIndex>29</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
         <item class_id_reference="9" object_id="_26">
@@ -1351,7 +1351,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>left_phase</originalName>
-              <rtlName>left_phase_reg_405</rtlName>
+              <rtlName>left_phase_reg_410</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -1376,7 +1376,7 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
-          <m_topoIndex>25</m_topoIndex>
+          <m_topoIndex>30</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
         <item class_id_reference="9" object_id="_27">
@@ -1416,7 +1416,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>right_phase</originalName>
-              <rtlName>right_phase_fu_286_p3</rtlName>
+              <rtlName>right_phase_fu_287_p3</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -1441,7 +1441,7 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
-          <m_topoIndex>33</m_topoIndex>
+          <m_topoIndex>31</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
         <item class_id_reference="9" object_id="_28">
@@ -1481,7 +1481,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>sext_ln36_fu_293_p1</rtlName>
+              <rtlName>sext_ln36_fu_294_p1</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -1504,7 +1504,7 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
-          <m_topoIndex>34</m_topoIndex>
+          <m_topoIndex>32</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
         <item class_id_reference="9" object_id="_29">
@@ -1544,7 +1544,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>sext_ln36_1_fu_297_p1</rtlName>
+              <rtlName>sext_ln36_1_fu_298_p1</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -1567,7 +1567,7 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
-          <m_topoIndex>35</m_topoIndex>
+          <m_topoIndex>33</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
         <item class_id_reference="9" object_id="_30">
@@ -1607,7 +1607,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>diff</originalName>
-              <rtlName>diff_fu_300_p2</rtlName>
+              <rtlName>diff_fu_302_p2</rtlName>
               <control>auto</control>
               <opType>sub</opType>
               <implIndex>fabric</implIndex>
@@ -1631,7 +1631,7 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.85</m_delay>
-          <m_topoIndex>36</m_topoIndex>
+          <m_topoIndex>34</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
         <item class_id_reference="9" object_id="_31">
@@ -1671,7 +1671,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>icmp_ln38_fu_306_p2</rtlName>
+              <rtlName>icmp_ln38_fu_308_p2</rtlName>
               <control>auto</control>
               <opType>setgt</opType>
               <implIndex>auto</implIndex>
@@ -1735,7 +1735,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>diff_wrapped</originalName>
-              <rtlName>diff_wrapped_fu_311_p2</rtlName>
+              <rtlName>diff_wrapped_fu_313_p2</rtlName>
               <control>auto</control>
               <opType>add</opType>
               <implIndex>fabric</implIndex>
@@ -1799,7 +1799,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>icmp_ln41_fu_316_p2</rtlName>
+              <rtlName>icmp_ln41_fu_318_p2</rtlName>
               <control>auto</control>
               <opType>setlt</opType>
               <implIndex>auto</implIndex>
@@ -1863,7 +1863,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>add_ln42_fu_321_p2</rtlName>
+              <rtlName>add_ln42_fu_323_p2</rtlName>
               <control>auto</control>
               <opType>add</opType>
               <implIndex>fabric</implIndex>
@@ -1927,7 +1927,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>tmp_fu_326_p4</rtlName>
+              <rtlName>tmp_fu_328_p4</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -1993,7 +1993,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>tmp_1_fu_335_p4</rtlName>
+              <rtlName>tmp_1_fu_338_p4</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -2059,7 +2059,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>tmp_2_fu_344_p4</rtlName>
+              <rtlName>tmp_2_fu_348_p4</rtlName>
               <control></control>
               <opType></opType>
               <implIndex></implIndex>
@@ -2125,7 +2125,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>select_ln41_fu_353_p3</rtlName>
+              <rtlName>select_ln41_fu_357_p3</rtlName>
               <control>auto</control>
               <opType>select</opType>
               <implIndex>auto_sel</implIndex>
@@ -2190,7 +2190,7 @@
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>empty_23_fu_360_p3</rtlName>
+              <rtlName>empty_23_fu_365_p3</rtlName>
               <control>auto</control>
               <opType>select</opType>
               <implIndex>auto_sel</implIndex>
@@ -2255,7 +2255,7 @@
                 </item>
               </inlineStackInfo>
               <originalName>middle_phase</originalName>
-              <rtlName>middle_phase_fu_367_p2</rtlName>
+              <rtlName>middle_phase_fu_373_p2</rtlName>
               <control>auto</control>
               <opType>add</opType>
               <implIndex>fabric</implIndex>
@@ -2387,7 +2387,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>15</bitwidth>
+            <bitwidth>18</bitwidth>
           </Value>
           <oprand_edges>
             <count>1</count>
@@ -2396,9 +2396,9 @@
           </oprand_edges>
           <opcode>load</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>1</m_isOnCriticalPath>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
-          <m_isStartOfPath>1</m_isStartOfPath>
+          <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
           <m_topoIndex>10</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
@@ -2456,7 +2456,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.84</m_delay>
+          <m_delay>0.87</m_delay>
           <m_topoIndex>11</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -2577,7 +2577,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.84</m_delay>
+          <m_delay>0.87</m_delay>
           <m_topoIndex>12</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -2694,8 +2694,8 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.74</m_delay>
-          <m_topoIndex>26</m_topoIndex>
+          <m_delay>0.91</m_delay>
+          <m_topoIndex>35</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
         <item class_id_reference="9" object_id="_48">
@@ -2751,7 +2751,7 @@
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
-          <m_topoIndex>27</m_topoIndex>
+          <m_topoIndex>36</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
         <item class_id_reference="9" object_id="_49">
@@ -2804,10 +2804,10 @@
           </oprand_edges>
           <opcode>icmp</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>1</m_isOnCriticalPath>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.84</m_delay>
+          <m_delay>0.87</m_delay>
           <m_topoIndex>14</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -2851,7 +2851,7 @@
               <coreId>1</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>15</bitwidth>
+            <bitwidth>18</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
@@ -2864,7 +2864,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.84</m_delay>
+          <m_delay>0.87</m_delay>
           <m_topoIndex>15</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -2908,7 +2908,7 @@
               <coreId>73</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>15</bitwidth>
+            <bitwidth>18</bitwidth>
           </Value>
           <oprand_edges>
             <count>3</count>
@@ -2922,7 +2922,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.29</m_delay>
+          <m_delay>0.36</m_delay>
           <m_topoIndex>16</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -2976,7 +2976,7 @@
           </oprand_edges>
           <opcode>xor</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>1</m_isOnCriticalPath>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.28</m_delay>
@@ -3135,7 +3135,7 @@
           </oprand_edges>
           <opcode>phi</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>1</m_isOnCriticalPath>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
@@ -3533,10 +3533,10 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>15</bitwidth>
+            <bitwidth>18</bitwidth>
           </Value>
           <const_type>0</const_type>
-          <content>28671</content>
+          <content>258047</content>
         </item>
         <item class_id_reference="16" object_id="_67">
           <Value>
@@ -3595,10 +3595,10 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>15</bitwidth>
+            <bitwidth>18</bitwidth>
           </Value>
           <const_type>0</const_type>
-          <content>24576</content>
+          <content>253952</content>
         </item>
         <item class_id_reference="16" object_id="_69">
           <Value>
@@ -3626,10 +3626,10 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>15</bitwidth>
+            <bitwidth>18</bitwidth>
           </Value>
           <const_type>0</const_type>
-          <content>28670</content>
+          <content>258046</content>
         </item>
         <item class_id_reference="16" object_id="_70">
           <Value>
@@ -3657,7 +3657,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>15</bitwidth>
+            <bitwidth>18</bitwidth>
           </Value>
           <const_type>0</const_type>
           <content>1</content>
@@ -3688,7 +3688,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>15</bitwidth>
+            <bitwidth>18</bitwidth>
           </Value>
           <const_type>0</const_type>
           <content>0</content>
@@ -3860,7 +3860,7 @@
           <Obj>
             <type>3</type>
             <id>73</id>
-            <name>if.then13</name>
+            <name>if.then11</name>
             <fileName></fileName>
             <fileDirectory></fileDirectory>
             <lineNumber>0</lineNumber>
@@ -3892,7 +3892,7 @@
           <Obj>
             <type>3</type>
             <id>80</id>
-            <name>if.end15</name>
+            <name>if.end13</name>
             <fileName></fileName>
             <fileDirectory></fileDirectory>
             <lineNumber>0</lineNumber>
@@ -4770,18 +4770,18 @@
           <item>84</item>
         </basic_blocks>
         <mII>1</mII>
-        <mDepth>6</mDepth>
+        <mDepth>5</mDepth>
         <mMinTripCount>-1</mMinTripCount>
         <mMaxTripCount>-1</mMaxTripCount>
-        <mMinLatency>5</mMinLatency>
-        <mMaxLatency>5</mMaxLatency>
+        <mMinLatency>4</mMinLatency>
+        <mMaxLatency>4</mMaxLatency>
         <mIsDfPipe>0</mIsDfPipe>
         <mDfPipe class_id="-1"></mDfPipe>
       </item>
     </cdfg_regions>
     <fsm class_id="24" tracking_level="1" version="0" object_id="_192">
       <states class_id="25" tracking_level="0" version="0">
-        <count>6</count>
+        <count>5</count>
         <item_version>0</item_version>
         <item class_id="26" tracking_level="1" version="0" object_id="_193">
           <id>1</id>
@@ -4983,7 +4983,7 @@
         <item class_id_reference="26" object_id="_232">
           <id>2</id>
           <operations>
-            <count>6</count>
+            <count>15</count>
             <item_version>0</item_version>
             <item class_id_reference="28" object_id="_233">
               <id>35</id>
@@ -5001,159 +5001,152 @@
               <latency>1</latency>
             </item>
             <item class_id_reference="28" object_id="_236">
-              <id>49</id>
+              <id>44</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
             <item class_id_reference="28" object_id="_237">
-              <id>71</id>
+              <id>45</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
             <item class_id_reference="28" object_id="_238">
+              <id>46</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_239">
+              <id>47</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_240">
+              <id>48</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_241">
+              <id>49</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_242">
+              <id>50</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_243">
+              <id>51</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_244">
+              <id>52</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_245">
+              <id>53</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_246">
+              <id>71</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_247">
               <id>72</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
           </operations>
         </item>
-        <item class_id_reference="26" object_id="_239">
+        <item class_id_reference="26" object_id="_248">
           <id>3</id>
           <operations>
-            <count>9</count>
+            <count>10</count>
             <item_version>0</item_version>
-            <item class_id_reference="28" object_id="_240">
-              <id>44</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_241">
-              <id>45</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_242">
-              <id>46</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_243">
-              <id>47</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_244">
-              <id>48</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_245">
-              <id>50</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_246">
-              <id>51</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_247">
-              <id>52</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_248">
-              <id>53</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-          </operations>
-        </item>
-        <item class_id_reference="26" object_id="_249">
-          <id>4</id>
-          <operations>
-            <count>4</count>
-            <item_version>0</item_version>
-            <item class_id_reference="28" object_id="_250">
+            <item class_id_reference="28" object_id="_249">
               <id>54</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_251">
+            <item class_id_reference="28" object_id="_250">
               <id>55</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_252">
+            <item class_id_reference="28" object_id="_251">
               <id>56</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_253">
+            <item class_id_reference="28" object_id="_252">
               <id>57</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_253">
+              <id>58</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_254">
+              <id>59</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_255">
+              <id>60</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_256">
+              <id>61</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_257">
+              <id>62</id>
+              <stage>1</stage>
+              <latency>1</latency>
+            </item>
+            <item class_id_reference="28" object_id="_258">
+              <id>63</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
           </operations>
         </item>
-        <item class_id_reference="26" object_id="_254">
-          <id>5</id>
+        <item class_id_reference="26" object_id="_259">
+          <id>4</id>
           <operations>
-            <count>8</count>
+            <count>2</count>
             <item_version>0</item_version>
-            <item class_id_reference="28" object_id="_255">
-              <id>58</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_256">
-              <id>59</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_257">
-              <id>60</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_258">
-              <id>61</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_259">
-              <id>62</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
             <item class_id_reference="28" object_id="_260">
-              <id>63</id>
-              <stage>1</stage>
-              <latency>1</latency>
-            </item>
-            <item class_id_reference="28" object_id="_261">
               <id>64</id>
               <stage>1</stage>
               <latency>1</latency>
             </item>
-            <item class_id_reference="28" object_id="_262">
+            <item class_id_reference="28" object_id="_261">
               <id>67</id>
               <stage>2</stage>
               <latency>2</latency>
             </item>
           </operations>
         </item>
-        <item class_id_reference="26" object_id="_263">
-          <id>6</id>
+        <item class_id_reference="26" object_id="_262">
+          <id>5</id>
           <operations>
             <count>2</count>
             <item_version>0</item_version>
-            <item class_id_reference="28" object_id="_264">
+            <item class_id_reference="28" object_id="_263">
               <id>67</id>
               <stage>1</stage>
               <latency>2</latency>
             </item>
-            <item class_id_reference="28" object_id="_265">
+            <item class_id_reference="28" object_id="_264">
               <id>83</id>
               <stage>1</stage>
               <latency>1</latency>
@@ -5162,9 +5155,9 @@
         </item>
       </states>
       <transitions class_id="29" tracking_level="0" version="0">
-        <count>5</count>
+        <count>4</count>
         <item_version>0</item_version>
-        <item class_id="30" tracking_level="1" version="0" object_id="_266">
+        <item class_id="30" tracking_level="1" version="0" object_id="_265">
           <inState>1</inState>
           <outState>2</outState>
           <condition class_id="31" tracking_level="0" version="0">
@@ -5179,7 +5172,7 @@
             </sop>
           </condition>
         </item>
-        <item class_id_reference="30" object_id="_267">
+        <item class_id_reference="30" object_id="_266">
           <inState>2</inState>
           <outState>3</outState>
           <condition>
@@ -5194,7 +5187,7 @@
             </sop>
           </condition>
         </item>
-        <item class_id_reference="30" object_id="_268">
+        <item class_id_reference="30" object_id="_267">
           <inState>3</inState>
           <outState>4</outState>
           <condition>
@@ -5209,7 +5202,7 @@
             </sop>
           </condition>
         </item>
-        <item class_id_reference="30" object_id="_269">
+        <item class_id_reference="30" object_id="_268">
           <inState>4</inState>
           <outState>5</outState>
           <condition>
@@ -5224,24 +5217,9 @@
             </sop>
           </condition>
         </item>
-        <item class_id_reference="30" object_id="_270">
-          <inState>5</inState>
-          <outState>6</outState>
-          <condition>
-            <id>-1</id>
-            <sop>
-              <count>1</count>
-              <item_version>0</item_version>
-              <item>
-                <count>0</count>
-                <item_version>0</item_version>
-              </item>
-            </sop>
-          </condition>
-        </item>
       </transitions>
     </fsm>
-    <res class_id="34" tracking_level="1" version="0" object_id="_271">
+    <res class_id="34" tracking_level="1" version="0" object_id="_269">
       <dp_component_resource class_id="35" tracking_level="0" version="0">
         <count>8</count>
         <item_version>0</item_version>
@@ -5312,7 +5290,7 @@
             <item_version>0</item_version>
             <item class_id="38" tracking_level="0" version="0">
               <first>(0P0)</first>
-              <second>15</second>
+              <second>18</second>
             </item>
             <item>
               <first>(1P1)</first>
@@ -5324,12 +5302,12 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>22</second>
+              <second>25</second>
             </item>
           </second>
         </item>
         <item>
-          <first>add_ln25_fu_270_p2 ( + ) </first>
+          <first>add_ln25_fu_263_p2 ( + ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5352,7 +5330,7 @@
           </second>
         </item>
         <item>
-          <first>add_ln42_fu_321_p2 ( + ) </first>
+          <first>add_ln42_fu_323_p2 ( + ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5421,7 +5399,7 @@
           </second>
         </item>
         <item>
-          <first>ap_block_state5_pp0_stage0_iter4 ( and ) </first>
+          <first>ap_block_state4_pp0_stage0_iter3 ( and ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5444,7 +5422,7 @@
           </second>
         </item>
         <item>
-          <first>ap_block_state6_pp0_stage0_iter5 ( or ) </first>
+          <first>ap_block_state5_pp0_stage0_iter4 ( or ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5467,7 +5445,7 @@
           </second>
         </item>
         <item>
-          <first>ap_predicate_op49_write_state2 ( and ) </first>
+          <first>ap_predicate_op57_write_state2 ( and ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5490,7 +5468,7 @@
           </second>
         </item>
         <item>
-          <first>diff_fu_300_p2 ( - ) </first>
+          <first>diff_fu_302_p2 ( - ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5513,7 +5491,7 @@
           </second>
         </item>
         <item>
-          <first>diff_wrapped_fu_311_p2 ( + ) </first>
+          <first>diff_wrapped_fu_313_p2 ( + ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5536,7 +5514,7 @@
           </second>
         </item>
         <item>
-          <first>empty_23_fu_360_p3 ( select ) </first>
+          <first>empty_23_fu_365_p3 ( select ) </first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -5569,7 +5547,7 @@
             <item_version>0</item_version>
             <item>
               <first>(0P0)</first>
-              <second>15</second>
+              <second>18</second>
             </item>
             <item>
               <first>(1P1)</first>
@@ -5581,7 +5559,7 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>22</second>
+              <second>25</second>
             </item>
           </second>
         </item>
@@ -5592,7 +5570,7 @@
             <item_version>0</item_version>
             <item>
               <first>(0P0)</first>
-              <second>15</second>
+              <second>18</second>
             </item>
             <item>
               <first>(1P1)</first>
@@ -5604,12 +5582,12 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>22</second>
+              <second>25</second>
             </item>
           </second>
         </item>
         <item>
-          <first>icmp_ln38_fu_306_p2 ( icmp ) </first>
+          <first>icmp_ln38_fu_308_p2 ( icmp ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5632,7 +5610,7 @@
           </second>
         </item>
         <item>
-          <first>icmp_ln41_fu_316_p2 ( icmp ) </first>
+          <first>icmp_ln41_fu_318_p2 ( icmp ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5678,7 +5656,7 @@
           </second>
         </item>
         <item>
-          <first>middle_phase_fu_367_p2 ( + ) </first>
+          <first>middle_phase_fu_373_p2 ( + ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -5707,7 +5685,7 @@
             <item_version>0</item_version>
             <item>
               <first>(0P0)</first>
-              <second>15</second>
+              <second>18</second>
             </item>
             <item>
               <first>(1P1)</first>
@@ -5719,7 +5697,7 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>22</second>
+              <second>25</second>
             </item>
           </second>
         </item>
@@ -5738,7 +5716,7 @@
             </item>
             <item>
               <first>(2P2)</first>
-              <second>15</second>
+              <second>18</second>
             </item>
             <item>
               <first>FF</first>
@@ -5746,12 +5724,12 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>15</second>
+              <second>17</second>
             </item>
           </second>
         </item>
         <item>
-          <first>select_ln41_fu_353_p3 ( select ) </first>
+          <first>select_ln41_fu_357_p3 ( select ) </first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -5841,7 +5819,7 @@
         <item_version>0</item_version>
       </dp_memory_resource>
       <dp_multiplexer_resource>
-        <count>8</count>
+        <count>7</count>
         <item_version>0</item_version>
         <item>
           <first>M_AXIS_TDATA_blk_n</first>
@@ -6006,33 +5984,6 @@
           </second>
         </item>
         <item>
-          <first>ap_NS_iter5_fsm</first>
-          <second>
-            <count>5</count>
-            <item_version>0</item_version>
-            <item>
-              <first>(0Size)</first>
-              <second>3</second>
-            </item>
-            <item>
-              <first>(1Bits)</first>
-              <second>2</second>
-            </item>
-            <item>
-              <first>(2Count)</first>
-              <second>6</second>
-            </item>
-            <item>
-              <first>FF</first>
-              <second>0</second>
-            </item>
-            <item>
-              <first>LUT</first>
-              <second>14</second>
-            </item>
-          </second>
-        </item>
-        <item>
           <first>ap_phi_mux_storemerge_phi_fu_156_p4</first>
           <second>
             <count>5</count>
@@ -6061,27 +6012,8 @@
         </item>
       </dp_multiplexer_resource>
       <dp_register_resource>
-        <count>33</count>
+        <count>22</count>
         <item_version>0</item_version>
-        <item>
-          <first>add_ln42_reg_440</first>
-          <second>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>
-              <first>(Bits)</first>
-              <second>17</second>
-            </item>
-            <item>
-              <first>(Consts)</first>
-              <second>0</second>
-            </item>
-            <item>
-              <first>FF</first>
-              <second>17</second>
-            </item>
-          </second>
-        </item>
         <item>
           <first>ap_CS_iter0_fsm</first>
           <second>
@@ -6178,25 +6110,6 @@
           </second>
         </item>
         <item>
-          <first>ap_CS_iter5_fsm</first>
-          <second>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>
-              <first>(Bits)</first>
-              <second>2</second>
-            </item>
-            <item>
-              <first>(Consts)</first>
-              <second>0</second>
-            </item>
-            <item>
-              <first>FF</first>
-              <second>2</second>
-            </item>
-          </second>
-        </item>
-        <item>
           <first>cnt_s0</first>
           <second>
             <count>3</count>
@@ -6222,7 +6135,7 @@
             <item_version>0</item_version>
             <item>
               <first>(Bits)</first>
-              <second>15</second>
+              <second>18</second>
             </item>
             <item>
               <first>(Consts)</first>
@@ -6230,12 +6143,12 @@
             </item>
             <item>
               <first>FF</first>
-              <second>15</second>
+              <second>18</second>
             </item>
           </second>
         </item>
         <item>
-          <first>diff_reg_416</first>
+          <first>diff_reg_415</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6254,45 +6167,7 @@
           </second>
         </item>
         <item>
-          <first>diff_reg_416_pp0_iter3_reg</first>
-          <second>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>
-              <first>(Bits)</first>
-              <second>17</second>
-            </item>
-            <item>
-              <first>(Consts)</first>
-              <second>0</second>
-            </item>
-            <item>
-              <first>FF</first>
-              <second>17</second>
-            </item>
-          </second>
-        </item>
-        <item>
-          <first>diff_wrapped_reg_430</first>
-          <second>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>
-              <first>(Bits)</first>
-              <second>17</second>
-            </item>
-            <item>
-              <first>(Consts)</first>
-              <second>0</second>
-            </item>
-            <item>
-              <first>FF</first>
-              <second>17</second>
-            </item>
-          </second>
-        </item>
-        <item>
-          <first>icmp_ln107_reg_396</first>
+          <first>icmp_ln107_reg_401</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6311,45 +6186,7 @@
           </second>
         </item>
         <item>
-          <first>icmp_ln38_reg_425</first>
-          <second>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>
-              <first>(Bits)</first>
-              <second>1</second>
-            </item>
-            <item>
-              <first>(Consts)</first>
-              <second>0</second>
-            </item>
-            <item>
-              <first>FF</first>
-              <second>1</second>
-            </item>
-          </second>
-        </item>
-        <item>
-          <first>icmp_ln41_reg_435</first>
-          <second>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>
-              <first>(Bits)</first>
-              <second>1</second>
-            </item>
-            <item>
-              <first>(Consts)</first>
-              <second>0</second>
-            </item>
-            <item>
-              <first>FF</first>
-              <second>1</second>
-            </item>
-          </second>
-        </item>
-        <item>
-          <first>in_data_reg_384</first>
+          <first>in_data_reg_389</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6368,26 +6205,7 @@
           </second>
         </item>
         <item>
-          <first>in_data_reg_384_pp0_iter1_reg</first>
-          <second>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>
-              <first>(Bits)</first>
-              <second>32</second>
-            </item>
-            <item>
-              <first>(Consts)</first>
-              <second>0</second>
-            </item>
-            <item>
-              <first>FF</first>
-              <second>32</second>
-            </item>
-          </second>
-        </item>
-        <item>
-          <first>left_abs_reg_400</first>
+          <first>left_phase_reg_410</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6406,7 +6224,7 @@
           </second>
         </item>
         <item>
-          <first>left_phase_reg_405</first>
+          <first>middle_abs_reg_405</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6425,7 +6243,7 @@
           </second>
         </item>
         <item>
-          <first>left_phase_reg_405_pp0_iter2_reg</first>
+          <first>middle_abs_reg_405_pp0_iter2_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6444,7 +6262,7 @@
           </second>
         </item>
         <item>
-          <first>left_phase_reg_405_pp0_iter3_reg</first>
+          <first>middle_phase_reg_424</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6463,45 +6281,7 @@
           </second>
         </item>
         <item>
-          <first>middle_abs_reg_411</first>
-          <second>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>
-              <first>(Bits)</first>
-              <second>16</second>
-            </item>
-            <item>
-              <first>(Consts)</first>
-              <second>0</second>
-            </item>
-            <item>
-              <first>FF</first>
-              <second>16</second>
-            </item>
-          </second>
-        </item>
-        <item>
-          <first>middle_abs_reg_411_pp0_iter3_reg</first>
-          <second>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>
-              <first>(Bits)</first>
-              <second>16</second>
-            </item>
-            <item>
-              <first>(Consts)</first>
-              <second>0</second>
-            </item>
-            <item>
-              <first>FF</first>
-              <second>16</second>
-            </item>
-          </second>
-        </item>
-        <item>
-          <first>out_last_reg_391</first>
+          <first>out_last_reg_396</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6520,7 +6300,7 @@
           </second>
         </item>
         <item>
-          <first>out_last_reg_391_pp0_iter1_reg</first>
+          <first>out_last_reg_396_pp0_iter1_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6539,26 +6319,7 @@
           </second>
         </item>
         <item>
-          <first>out_last_reg_391_pp0_iter2_reg</first>
-          <second>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>
-              <first>(Bits)</first>
-              <second>1</second>
-            </item>
-            <item>
-              <first>(Consts)</first>
-              <second>0</second>
-            </item>
-            <item>
-              <first>FF</first>
-              <second>1</second>
-            </item>
-          </second>
-        </item>
-        <item>
-          <first>out_last_reg_391_pp0_iter3_reg</first>
+          <first>out_last_reg_396_pp0_iter2_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6596,7 +6357,7 @@
           </second>
         </item>
         <item>
-          <first>state_load_reg_380</first>
+          <first>state_load_reg_385</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6615,7 +6376,7 @@
           </second>
         </item>
         <item>
-          <first>state_load_reg_380_pp0_iter1_reg</first>
+          <first>state_load_reg_385_pp0_iter1_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6634,7 +6395,7 @@
           </second>
         </item>
         <item>
-          <first>state_load_reg_380_pp0_iter2_reg</first>
+          <first>state_load_reg_385_pp0_iter2_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6653,26 +6414,7 @@
           </second>
         </item>
         <item>
-          <first>state_load_reg_380_pp0_iter3_reg</first>
-          <second>
-            <count>3</count>
-            <item_version>0</item_version>
-            <item>
-              <first>(Bits)</first>
-              <second>1</second>
-            </item>
-            <item>
-              <first>(Consts)</first>
-              <second>0</second>
-            </item>
-            <item>
-              <first>FF</first>
-              <second>1</second>
-            </item>
-          </second>
-        </item>
-        <item>
-          <first>state_load_reg_380_pp0_iter4_reg</first>
+          <first>state_load_reg_385_pp0_iter3_reg</first>
           <second>
             <count>3</count>
             <item_version>0</item_version>
@@ -6767,7 +6509,7 @@
           </second>
         </item>
         <item>
-          <first>add_ln25_fu_270_p2 ( + ) </first>
+          <first>add_ln25_fu_263_p2 ( + ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6775,7 +6517,7 @@
           </second>
         </item>
         <item>
-          <first>add_ln42_fu_321_p2 ( + ) </first>
+          <first>add_ln42_fu_323_p2 ( + ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6791,7 +6533,7 @@
           </second>
         </item>
         <item>
-          <first>diff_fu_300_p2 ( - ) </first>
+          <first>diff_fu_302_p2 ( - ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6799,7 +6541,7 @@
           </second>
         </item>
         <item>
-          <first>diff_wrapped_fu_311_p2 ( + ) </first>
+          <first>diff_wrapped_fu_313_p2 ( + ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6807,7 +6549,7 @@
           </second>
         </item>
         <item>
-          <first>empty_23_fu_360_p3 ( select ) </first>
+          <first>empty_23_fu_365_p3 ( select ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6831,7 +6573,7 @@
           </second>
         </item>
         <item>
-          <first>icmp_ln38_fu_306_p2 ( icmp ) </first>
+          <first>icmp_ln38_fu_308_p2 ( icmp ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6839,7 +6581,7 @@
           </second>
         </item>
         <item>
-          <first>icmp_ln41_fu_316_p2 ( icmp ) </first>
+          <first>icmp_ln41_fu_318_p2 ( icmp ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6855,7 +6597,7 @@
           </second>
         </item>
         <item>
-          <first>middle_phase_fu_367_p2 ( + ) </first>
+          <first>middle_phase_fu_373_p2 ( + ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6879,7 +6621,7 @@
           </second>
         </item>
         <item>
-          <first>select_ln41_fu_353_p3 ( select ) </first>
+          <first>select_ln41_fu_357_p3 ( select ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -6903,7 +6645,7 @@
           <second>
             <count>1</count>
             <item_version>0</item_version>
-            <item>435</item>
+            <item>398</item>
           </second>
         </item>
       </dp_fifo_map>
@@ -7002,35 +6744,35 @@
       <item>
         <first>44</first>
         <second>
-          <first>2</first>
+          <first>1</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>45</first>
         <second>
-          <first>2</first>
+          <first>1</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>46</first>
         <second>
-          <first>2</first>
+          <first>1</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>47</first>
         <second>
-          <first>2</first>
+          <first>1</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>48</first>
         <second>
-          <first>2</first>
+          <first>1</first>
           <second>0</second>
         </second>
       </item>
@@ -7044,105 +6786,105 @@
       <item>
         <first>50</first>
         <second>
-          <first>2</first>
+          <first>1</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>51</first>
         <second>
-          <first>2</first>
+          <first>1</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>52</first>
         <second>
-          <first>2</first>
+          <first>1</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>53</first>
         <second>
-          <first>2</first>
+          <first>1</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>54</first>
         <second>
-          <first>3</first>
+          <first>2</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>55</first>
         <second>
-          <first>3</first>
+          <first>2</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>56</first>
         <second>
-          <first>3</first>
+          <first>2</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>57</first>
         <second>
-          <first>3</first>
+          <first>2</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>58</first>
         <second>
-          <first>4</first>
+          <first>2</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>59</first>
         <second>
-          <first>4</first>
+          <first>2</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>60</first>
         <second>
-          <first>4</first>
+          <first>2</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>61</first>
         <second>
-          <first>4</first>
+          <first>2</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>62</first>
         <second>
-          <first>4</first>
+          <first>2</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>63</first>
         <second>
-          <first>4</first>
+          <first>2</first>
           <second>0</second>
         </second>
       </item>
       <item>
         <first>64</first>
         <second>
-          <first>4</first>
+          <first>3</first>
           <second>0</second>
         </second>
       </item>
@@ -7163,7 +6905,7 @@
       <item>
         <first>67</first>
         <second>
-          <first>4</first>
+          <first>3</first>
           <second>1</second>
         </second>
       </item>
@@ -7254,7 +6996,7 @@
       <item>
         <first>83</first>
         <second>
-          <first>5</first>
+          <first>4</first>
           <second>0</second>
         </second>
       </item>
@@ -7280,7 +7022,7 @@
         <first>70</first>
         <second>
           <first>0</first>
-          <second>5</second>
+          <second>4</second>
         </second>
       </item>
       <item>
@@ -7301,14 +7043,14 @@
         <first>84</first>
         <second>
           <first>0</first>
-          <second>5</second>
+          <second>4</second>
         </second>
       </item>
     </bblk_ent_exit>
     <regions class_id="47" tracking_level="0" version="0">
       <count>1</count>
       <item_version>0</item_version>
-      <item class_id="48" tracking_level="1" version="0" object_id="_272">
+      <item class_id="48" tracking_level="1" version="0" object_id="_270">
         <region_name>Channel_Interpolator</region_name>
         <basic_blocks>
           <count>6</count>
@@ -7327,7 +7069,7 @@
         <anchor_node>-1</anchor_node>
         <region_type>8</region_type>
         <interval>1</interval>
-        <pipe_depth>6</pipe_depth>
+        <pipe_depth>5</pipe_depth>
         <mDBIIViolationVec class_id="49" tracking_level="0" version="0">
           <count>0</count>
           <item_version>0</item_version>
@@ -7512,19 +7254,11 @@
         <second>
           <count>1</count>
           <item_version>0</item_version>
-          <item>49</item>
-        </second>
-      </item>
-      <item>
-        <first>260</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
           <item>44</item>
         </second>
       </item>
       <item>
-        <first>263</first>
+        <first>255</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7532,7 +7266,7 @@
         </second>
       </item>
       <item>
-        <first>266</first>
+        <first>259</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7540,7 +7274,7 @@
         </second>
       </item>
       <item>
-        <first>270</first>
+        <first>263</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7548,7 +7282,7 @@
         </second>
       </item>
       <item>
-        <first>276</first>
+        <first>269</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7556,7 +7290,15 @@
         </second>
       </item>
       <item>
-        <first>286</first>
+        <first>279</first>
+        <second>
+          <count>1</count>
+          <item_version>0</item_version>
+          <item>49</item>
+        </second>
+      </item>
+      <item>
+        <first>287</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7564,7 +7306,7 @@
         </second>
       </item>
       <item>
-        <first>293</first>
+        <first>294</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7572,7 +7314,7 @@
         </second>
       </item>
       <item>
-        <first>297</first>
+        <first>298</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7580,7 +7322,7 @@
         </second>
       </item>
       <item>
-        <first>300</first>
+        <first>302</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7588,7 +7330,7 @@
         </second>
       </item>
       <item>
-        <first>306</first>
+        <first>308</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7596,7 +7338,7 @@
         </second>
       </item>
       <item>
-        <first>311</first>
+        <first>313</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7604,7 +7346,7 @@
         </second>
       </item>
       <item>
-        <first>316</first>
+        <first>318</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7612,7 +7354,7 @@
         </second>
       </item>
       <item>
-        <first>321</first>
+        <first>323</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7620,7 +7362,7 @@
         </second>
       </item>
       <item>
-        <first>326</first>
+        <first>328</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7628,7 +7370,7 @@
         </second>
       </item>
       <item>
-        <first>335</first>
+        <first>338</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7636,7 +7378,7 @@
         </second>
       </item>
       <item>
-        <first>344</first>
+        <first>348</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7644,7 +7386,7 @@
         </second>
       </item>
       <item>
-        <first>353</first>
+        <first>357</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7652,7 +7394,7 @@
         </second>
       </item>
       <item>
-        <first>360</first>
+        <first>365</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7660,7 +7402,7 @@
         </second>
       </item>
       <item>
-        <first>367</first>
+        <first>373</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7668,7 +7410,7 @@
         </second>
       </item>
       <item>
-        <first>372</first>
+        <first>378</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7688,7 +7430,7 @@
         </second>
       </item>
       <item>
-        <first>add_ln25_fu_270</first>
+        <first>add_ln25_fu_263</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7696,7 +7438,7 @@
         </second>
       </item>
       <item>
-        <first>add_ln42_fu_321</first>
+        <first>add_ln42_fu_323</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7712,7 +7454,7 @@
         </second>
       </item>
       <item>
-        <first>diff_fu_300</first>
+        <first>diff_fu_302</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7720,7 +7462,7 @@
         </second>
       </item>
       <item>
-        <first>diff_wrapped_fu_311</first>
+        <first>diff_wrapped_fu_313</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7728,7 +7470,7 @@
         </second>
       </item>
       <item>
-        <first>empty_23_fu_360</first>
+        <first>empty_23_fu_365</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7752,7 +7494,7 @@
         </second>
       </item>
       <item>
-        <first>icmp_ln38_fu_306</first>
+        <first>icmp_ln38_fu_308</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7760,7 +7502,7 @@
         </second>
       </item>
       <item>
-        <first>icmp_ln41_fu_316</first>
+        <first>icmp_ln41_fu_318</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7792,7 +7534,7 @@
         </second>
       </item>
       <item>
-        <first>left_phase_fu_252</first>
+        <first>left_phase_fu_279</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7800,7 +7542,7 @@
         </second>
       </item>
       <item>
-        <first>middle_abs_fu_276</first>
+        <first>middle_abs_fu_269</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7808,7 +7550,7 @@
         </second>
       </item>
       <item>
-        <first>middle_fu_372</first>
+        <first>middle_fu_378</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7816,7 +7558,7 @@
         </second>
       </item>
       <item>
-        <first>middle_phase_fu_367</first>
+        <first>middle_phase_fu_373</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7832,7 +7574,7 @@
         </second>
       </item>
       <item>
-        <first>right_abs_fu_260</first>
+        <first>right_abs_fu_252</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7840,7 +7582,7 @@
         </second>
       </item>
       <item>
-        <first>right_phase_fu_286</first>
+        <first>right_phase_fu_287</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7856,7 +7598,7 @@
         </second>
       </item>
       <item>
-        <first>select_ln41_fu_353</first>
+        <first>select_ln41_fu_357</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7864,7 +7606,7 @@
         </second>
       </item>
       <item>
-        <first>sext_ln36_1_fu_297</first>
+        <first>sext_ln36_1_fu_298</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7872,7 +7614,7 @@
         </second>
       </item>
       <item>
-        <first>sext_ln36_fu_293</first>
+        <first>sext_ln36_fu_294</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7888,7 +7630,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_1_fu_335</first>
+        <first>tmp_1_fu_338</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7896,7 +7638,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_2_fu_344</first>
+        <first>tmp_2_fu_348</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7904,7 +7646,7 @@
         </second>
       </item>
       <item>
-        <first>tmp_fu_326</first>
+        <first>tmp_fu_328</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7920,7 +7662,7 @@
         </second>
       </item>
       <item>
-        <first>zext_ln25_1_fu_266</first>
+        <first>zext_ln25_1_fu_259</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -7928,7 +7670,7 @@
         </second>
       </item>
       <item>
-        <first>zext_ln25_fu_263</first>
+        <first>zext_ln25_fu_255</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8035,7 +7777,7 @@
       <item_version>0</item_version>
     </dp_mem_port_nodes>
     <dp_reg_nodes>
-      <count>14</count>
+      <count>10</count>
       <item_version>0</item_version>
       <item>
         <first>153</first>
@@ -8046,7 +7788,7 @@
         </second>
       </item>
       <item>
-        <first>380</first>
+        <first>385</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8054,7 +7796,7 @@
         </second>
       </item>
       <item>
-        <first>384</first>
+        <first>389</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8062,7 +7804,7 @@
         </second>
       </item>
       <item>
-        <first>391</first>
+        <first>396</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8070,7 +7812,7 @@
         </second>
       </item>
       <item>
-        <first>396</first>
+        <first>401</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8078,23 +7820,7 @@
         </second>
       </item>
       <item>
-        <first>400</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>43</item>
-        </second>
-      </item>
-      <item>
         <first>405</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>49</item>
-        </second>
-      </item>
-      <item>
-        <first>411</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8102,7 +7828,15 @@
         </second>
       </item>
       <item>
-        <first>416</first>
+        <first>410</first>
+        <second>
+          <count>1</count>
+          <item_version>0</item_version>
+          <item>49</item>
+        </second>
+      </item>
+      <item>
+        <first>415</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8110,39 +7844,15 @@
         </second>
       </item>
       <item>
-        <first>425</first>
+        <first>424</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
-          <item>54</item>
+          <item>63</item>
         </second>
       </item>
       <item>
-        <first>430</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>55</item>
-        </second>
-      </item>
-      <item>
-        <first>435</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>56</item>
-        </second>
-      </item>
-      <item>
-        <first>440</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>57</item>
-        </second>
-      </item>
-      <item>
-        <first>445</first>
+        <first>429</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8151,18 +7861,10 @@
       </item>
     </dp_reg_nodes>
     <dp_regname_nodes>
-      <count>14</count>
+      <count>10</count>
       <item_version>0</item_version>
       <item>
-        <first>add_ln42_reg_440</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>57</item>
-        </second>
-      </item>
-      <item>
-        <first>diff_reg_416</first>
+        <first>diff_reg_415</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8170,15 +7872,7 @@
         </second>
       </item>
       <item>
-        <first>diff_wrapped_reg_430</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>55</item>
-        </second>
-      </item>
-      <item>
-        <first>icmp_ln107_reg_396</first>
+        <first>icmp_ln107_reg_401</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8186,23 +7880,7 @@
         </second>
       </item>
       <item>
-        <first>icmp_ln38_reg_425</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>54</item>
-        </second>
-      </item>
-      <item>
-        <first>icmp_ln41_reg_435</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>56</item>
-        </second>
-      </item>
-      <item>
-        <first>in_data_reg_384</first>
+        <first>in_data_reg_389</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8210,15 +7888,7 @@
         </second>
       </item>
       <item>
-        <first>left_abs_reg_400</first>
-        <second>
-          <count>1</count>
-          <item_version>0</item_version>
-          <item>43</item>
-        </second>
-      </item>
-      <item>
-        <first>left_phase_reg_405</first>
+        <first>left_phase_reg_410</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8226,7 +7896,7 @@
         </second>
       </item>
       <item>
-        <first>middle_abs_reg_411</first>
+        <first>middle_abs_reg_405</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8234,7 +7904,15 @@
         </second>
       </item>
       <item>
-        <first>middle_reg_445</first>
+        <first>middle_phase_reg_424</first>
+        <second>
+          <count>1</count>
+          <item_version>0</item_version>
+          <item>63</item>
+        </second>
+      </item>
+      <item>
+        <first>middle_reg_429</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8242,7 +7920,7 @@
         </second>
       </item>
       <item>
-        <first>out_last_reg_391</first>
+        <first>out_last_reg_396</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8250,7 +7928,7 @@
         </second>
       </item>
       <item>
-        <first>state_load_reg_380</first>
+        <first>state_load_reg_385</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -8576,7 +8254,7 @@
         </second>
       </item>
     </node2core>
-    <sched_res class_id="58" tracking_level="1" version="0" object_id="_273">
+    <sched_res class_id="58" tracking_level="1" version="0" object_id="_271">
       <ResourceTableActual class_id="59" tracking_level="0" version="0">
         <II>1</II>
       </ResourceTableActual>

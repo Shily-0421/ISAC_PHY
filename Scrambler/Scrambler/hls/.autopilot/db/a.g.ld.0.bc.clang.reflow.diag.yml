@@ -13,7 +13,7 @@ Args:
 --- !Missed
 Pass:            inline
 Name:            NeverInline
-DebugLoc:        { File: Scrambler.cpp, Line: 34, Column: 21 }
+DebugLoc:        { File: Scrambler.cpp, Line: 38, Column: 21 }
 Function:        _Z9ScramblerRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - Callee:          'hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
@@ -21,39 +21,39 @@ Args:
                        Line: 217, Column: 0 }
   - String:          ' not inlined into '
   - Caller:          'Scrambler(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
-    DebugLoc:        { File: Scrambler.cpp, Line: 19, Column: 0 }
+    DebugLoc:        { File: Scrambler.cpp, Line: 22, Column: 0 }
   - String:          ' because it should never be inlined (cost=never)'
 ...
 --- !Passed
 Pass:            reflow-infer-unroll
 Name:            ImplicitUnroll
-DebugLoc:        { File: Scrambler.cpp, Line: 74, Column: 30 }
+DebugLoc:        { File: Scrambler.cpp, Line: 78, Column: 30 }
 Function:        _Z9ScramblerRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - String:          'Loop '''
-  - LoopName:        VITIS_LOOP_74_2
+  - LoopName:        VITIS_LOOP_78_2
   - String:          ''' is marked as complete unroll implied by the pipeline pragma'
 ...
 --- !Passed
 Pass:            reflow-infer-unroll
 Name:            ImplicitUnroll
-DebugLoc:        { File: Scrambler.cpp, Line: 81, Column: 26 }
+DebugLoc:        { File: Scrambler.cpp, Line: 85, Column: 26 }
 Function:        _Z9ScramblerRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - String:          'Loop '''
-  - LoopName:        VITIS_LOOP_81_3
+  - LoopName:        VITIS_LOOP_85_3
   - String:          ''' is marked as complete unroll implied by the pipeline pragma'
 ...
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: Scrambler.cpp, Line: 19, Column: 0 }
+DebugLoc:        { File: Scrambler.cpp, Line: 22, Column: 0 }
 Function:        _Z9ScramblerRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_74_2
+  - LoopName:        VITIS_LOOP_78_2
   - String:          ''' ('
-  - LoopLoc:         'Scrambler.cpp:74:30'
+  - LoopLoc:         'Scrambler.cpp:78:30'
   - String:          ') '
   - String:          'in function '''
   - String:          Scrambler
@@ -63,13 +63,13 @@ Args:
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: Scrambler.cpp, Line: 19, Column: 0 }
+DebugLoc:        { File: Scrambler.cpp, Line: 22, Column: 0 }
 Function:        _Z9ScramblerRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_81_3
+  - LoopName:        VITIS_LOOP_85_3
   - String:          ''' ('
-  - LoopLoc:         'Scrambler.cpp:81:26'
+  - LoopLoc:         'Scrambler.cpp:85:26'
   - String:          ') '
   - String:          'in function '''
   - String:          Scrambler
@@ -79,7 +79,7 @@ Args:
 --- !Missed
 Pass:            inline
 Name:            NeverInline
-DebugLoc:        { File: Scrambler.cpp, Line: 34, Column: 21 }
+DebugLoc:        { File: Scrambler.cpp, Line: 38, Column: 21 }
 Function:        _Z9ScramblerRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - Callee:          'hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
@@ -87,7 +87,7 @@ Args:
                        Line: 217, Column: 0 }
   - String:          ' not inlined into '
   - Caller:          'Scrambler(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
-    DebugLoc:        { File: Scrambler.cpp, Line: 19, Column: 0 }
+    DebugLoc:        { File: Scrambler.cpp, Line: 22, Column: 0 }
   - String:          ' because it should never be inlined (cost=never)'
 ...
 --- !Missed
@@ -96,7 +96,7 @@ Name:            NeverInline
 Function:        apatb_Scrambler_ir
 Args:            
   - Callee:          'Scrambler(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
-    DebugLoc:        { File: Scrambler.cpp, Line: 19, Column: 0 }
+    DebugLoc:        { File: Scrambler.cpp, Line: 22, Column: 0 }
   - String:          ' not inlined into '
   - Caller:          apatb_Scrambler_ir
   - String:          ' because it should never be inlined (cost=never)'
@@ -104,7 +104,7 @@ Args:
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: Scrambler.cpp, Line: 19, Column: 0 }
+DebugLoc:        { File: Scrambler.cpp, Line: 22, Column: 0 }
 Function:        _Z9ScramblerRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - String:          'Inlining function '''
@@ -113,6 +113,6 @@ Args:
                        Line: 217, Column: 0 }
   - String:          ''' into '''
   - Caller:          'Scrambler(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
-    DebugLoc:        { File: Scrambler.cpp, Line: 19, Column: 0 }
+    DebugLoc:        { File: Scrambler.cpp, Line: 22, Column: 0 }
   - String:          ''''
 ...

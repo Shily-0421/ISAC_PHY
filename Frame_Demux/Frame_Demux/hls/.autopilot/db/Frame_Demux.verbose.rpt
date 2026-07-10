@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'Frame_Demux'
 ================================================================
-* Date:           Sat Jan 10 21:31:18 2026
+* Date:           Sun Mar 29 15:57:39 2026
 
 * Version:        2025.2 (Build 6295257 on Nov 14 2025)
 * Project:        Frame_Demux
@@ -49,14 +49,14 @@
 |       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
 +-----------------+---------+------+--------+--------+-----+
 |DSP              |        -|     -|       -|       -|    -|
-|Expression       |        -|     -|       0|     102|    -|
+|Expression       |        -|     -|       0|     108|    -|
 |FIFO             |        -|     -|       -|       -|    -|
 |Instance         |        -|     -|       -|       -|    -|
 |Memory           |        -|     -|       -|       -|    -|
 |Multiplexer      |        -|     -|       0|      84|    -|
-|Register         |        -|     -|      76|       -|    -|
+|Register         |        -|     -|      79|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|     0|      76|     186|    0|
+|Total            |        0|     0|      79|     192|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -80,17 +80,17 @@
     +----------------------------------+----------+----+---+----+------------+------------+
     |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
     +----------------------------------+----------+----+---+----+------------+------------+
-    |add_ln41_fu_192_p2                |         +|   0|  0|  10|           3|           1|
+    |add_ln41_fu_192_p2                |         +|   0|  0|  13|           6|           1|
     |add_ln46_fu_170_p2                |         +|   0|  0|  19|          12|           1|
     |add_ln60_fu_215_p2                |         +|   0|  0|  19|          12|           1|
     |ap_condition_209                  |       and|   0|  0|   2|           1|           1|
     |icmp_ln34_fu_164_p2               |      icmp|   0|  0|  19|          12|           2|
-    |icmp_ln36_fu_198_p2               |      icmp|   0|  0|  10|           3|           2|
+    |icmp_ln36_fu_198_p2               |      icmp|   0|  0|  13|           6|           2|
     |icmp_ln55_fu_221_p2               |      icmp|   0|  0|  19|          12|           2|
     |ap_block_state2_pp0_stage0_iter1  |        or|   0|  0|   2|           1|           1|
     |ap_block_state3_pp0_stage0_iter2  |        or|   0|  0|   2|           1|           1|
     +----------------------------------+----------+----+---+----+------------+------------+
-    |Total                             |          |   0|  0| 102|          57|          12|
+    |Total                             |          |   0|  0| 108|          63|          12|
     +----------------------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
@@ -115,7 +115,7 @@
     |ap_CS_iter0_fsm                   |   1|   0|    1|          0|
     |ap_CS_iter1_fsm                   |   2|   0|    2|          0|
     |ap_CS_iter2_fsm                   |   2|   0|    2|          0|
-    |cnt_loop                          |   3|   0|    3|          0|
+    |cnt_loop                          |   6|   0|    6|          0|
     |cnt_s1                            |  12|   0|   12|          0|
     |cnt_s2                            |  12|   0|   12|          0|
     |p_0_reg_244                       |  32|   0|   32|          0|
@@ -126,7 +126,7 @@
     |state_load_reg_240                |   1|   0|    1|          0|
     |state_load_reg_240_pp0_iter1_reg  |   1|   0|    1|          0|
     +----------------------------------+----+----+-----+-----------+
-    |Total                             |  76|   0|   76|          0|
+    |Total                             |  79|   0|   79|          0|
     +----------------------------------+----+----+-----+-----------+
 
 
@@ -237,10 +237,10 @@ ST_1 : Operation 35 [1/1] (0.80ns)   --->   "%add_ln46 = add i12 %cnt_s1_load, i
 ST_1 : Operation 36 [1/1] (0.42ns)   --->   "%store_ln46 = store i12 %add_ln46, i12 %cnt_s1" [Frame_Demux.cpp:46]   --->   Operation 36 'store' 'store_ln46' <Predicate = (!state_load & !icmp_ln34)> <Delay = 0.42>
 ST_1 : Operation 37 [1/1] (0.47ns)   --->   "%br_ln0 = br void %sw.epilog"   --->   Operation 37 'br' 'br_ln0' <Predicate = (!state_load & !icmp_ln34)> <Delay = 0.47>
 ST_1 : Operation 38 [1/1] (0.42ns)   --->   "%store_ln35 = store i12 0, i12 %cnt_s1" [Frame_Demux.cpp:35]   --->   Operation 38 'store' 'store_ln35' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.42>
-ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%cnt_loop_load = load i3 %cnt_loop" [Frame_Demux.cpp:36]   --->   Operation 39 'load' 'cnt_loop_load' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.00>
-ST_1 : Operation 40 [1/1] (0.67ns)   --->   "%add_ln41 = add i3 %cnt_loop_load, i3 1" [Frame_Demux.cpp:41]   --->   Operation 40 'add' 'add_ln41' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.67> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 41 [1/1] (0.67ns)   --->   "%icmp_ln36 = icmp_ne  i3 %cnt_loop_load, i3 7" [Frame_Demux.cpp:36]   --->   Operation 41 'icmp' 'icmp_ln36' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.67> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%store_ln41 = store i3 %add_ln41, i3 %cnt_loop" [Frame_Demux.cpp:41]   --->   Operation 42 'store' 'store_ln41' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.00>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%cnt_loop_load = load i6 %cnt_loop" [Frame_Demux.cpp:36]   --->   Operation 39 'load' 'cnt_loop_load' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.00>
+ST_1 : Operation 40 [1/1] (0.78ns)   --->   "%add_ln41 = add i6 %cnt_loop_load, i6 1" [Frame_Demux.cpp:41]   --->   Operation 40 'add' 'add_ln41' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 41 [1/1] (0.78ns)   --->   "%icmp_ln36 = icmp_ne  i6 %cnt_loop_load, i6 63" [Frame_Demux.cpp:36]   --->   Operation 41 'icmp' 'icmp_ln36' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%store_ln41 = store i6 %add_ln41, i6 %cnt_loop" [Frame_Demux.cpp:41]   --->   Operation 42 'store' 'store_ln41' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.00>
 ST_1 : Operation 43 [1/1] (0.47ns)   --->   "%br_ln44 = br void %sw.epilog" [Frame_Demux.cpp:44]   --->   Operation 43 'br' 'br_ln44' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.47>
 ST_1 : Operation 44 [1/1] (0.00ns)   --->   "%cnt_s2_load = load i12 %cnt_s2" [Frame_Demux.cpp:55]   --->   Operation 44 'load' 'cnt_s2_load' <Predicate = (state_load)> <Delay = 0.00>
 ST_1 : Operation 45 [1/1] (0.80ns)   --->   "%add_ln60 = add i12 %cnt_s2_load, i12 1" [Frame_Demux.cpp:60]   --->   Operation 45 'add' 'add_ln60' <Predicate = (state_load)> <Delay = 0.80> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
@@ -921,8 +921,8 @@ ret_ln74                 (ret                ) [ 0000]
 
 <comp id="188" class="1004" name="cnt_loop_load_load_fu_188">
 <pin_list>
-<pin id="189" dir="0" index="0" bw="3" slack="0"/>
-<pin id="190" dir="1" index="1" bw="3" slack="0"/>
+<pin id="189" dir="0" index="0" bw="6" slack="0"/>
+<pin id="190" dir="1" index="1" bw="6" slack="0"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
@@ -932,9 +932,9 @@ ret_ln74                 (ret                ) [ 0000]
 
 <comp id="192" class="1004" name="add_ln41_fu_192">
 <pin_list>
-<pin id="193" dir="0" index="0" bw="3" slack="0"/>
+<pin id="193" dir="0" index="0" bw="6" slack="0"/>
 <pin id="194" dir="0" index="1" bw="1" slack="0"/>
-<pin id="195" dir="1" index="2" bw="3" slack="0"/>
+<pin id="195" dir="1" index="2" bw="6" slack="0"/>
 </pin_list>
 <bind>
 <opcode="add(8) " fcode="add"/>
@@ -944,8 +944,8 @@ ret_ln74                 (ret                ) [ 0000]
 
 <comp id="198" class="1004" name="icmp_ln36_fu_198">
 <pin_list>
-<pin id="199" dir="0" index="0" bw="3" slack="0"/>
-<pin id="200" dir="0" index="1" bw="3" slack="0"/>
+<pin id="199" dir="0" index="0" bw="6" slack="0"/>
+<pin id="200" dir="0" index="1" bw="6" slack="0"/>
 <pin id="201" dir="1" index="2" bw="1" slack="0"/>
 </pin_list>
 <bind>
@@ -956,8 +956,8 @@ ret_ln74                 (ret                ) [ 0000]
 
 <comp id="205" class="1004" name="store_ln41_store_fu_205">
 <pin_list>
-<pin id="206" dir="0" index="0" bw="3" slack="0"/>
-<pin id="207" dir="0" index="1" bw="3" slack="0"/>
+<pin id="206" dir="0" index="0" bw="6" slack="0"/>
+<pin id="207" dir="0" index="1" bw="6" slack="0"/>
 <pin id="208" dir="1" index="2" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
@@ -1256,11 +1256,11 @@ ret_ln74                 (ret                ) [ 0000]
 | Operation|  Functional Unit |    FF   |   LUT   |
 |----------|------------------|---------|---------|
 |          | icmp_ln34_fu_164 |    0    |    19   |
-|   icmp   | icmp_ln36_fu_198 |    0    |    10   |
+|   icmp   | icmp_ln36_fu_198 |    0    |    13   |
 |          | icmp_ln55_fu_221 |    0    |    19   |
 |----------|------------------|---------|---------|
 |          |  add_ln46_fu_170 |    0    |    19   |
-|    add   |  add_ln41_fu_192 |    0    |    10   |
+|    add   |  add_ln41_fu_192 |    0    |    13   |
 |          |  add_ln60_fu_215 |    0    |    19   |
 |----------|------------------|---------|---------|
 |   read   | empty_read_fu_84 |    0    |    0    |
@@ -1273,7 +1273,7 @@ ret_ln74                 (ret                ) [ 0000]
 |          |    p_1_fu_152    |    0    |    0    |
 |          |    p_2_fu_156    |    0    |    0    |
 |----------|------------------|---------|---------|
-|   Total  |                  |    0    |    96   |
+|   Total  |                  |    0    |   102   |
 |----------|------------------|---------|---------|
 
 Memories:
@@ -1306,10 +1306,10 @@ N/A
 +-----------+--------+--------+
 |           |   FF   |   LUT  |
 +-----------+--------+--------+
-|  Function |    0   |   96   |
+|  Function |    0   |   102  |
 |   Memory  |    -   |    -   |
 |Multiplexer|    -   |    -   |
 |  Register |   43   |    -   |
 +-----------+--------+--------+
-|   Total   |   43   |   96   |
+|   Total   |   43   |   102  |
 +-----------+--------+--------+

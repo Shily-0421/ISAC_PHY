@@ -1,12 +1,12 @@
 {
   "0": {
     "basicblocks": 25,
-    "calls": "",
+    "calls": "1 1 1",
     "control_depth": 1,
     "def_use_depth": 2,
     "file": "CRC_Encoder.cpp",
-    "fileloc": 9,
-    "instructions": 3660,
+    "fileloc": 11,
+    "instructions": 3670,
     "loads": {
       "G": 5,
       "L": 39
@@ -17,6 +17,24 @@
       "G": 37,
       "L": 6
     },
-    "total_instructions": 26088
+    "total_instructions": 26539
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 2,
+    "file": "CRC_Encoder.cpp",
+    "fileloc": 21,
+    "instructions": 27,
+    "loads": {
+      "L": 4
+    },
+    "memory_accesses": 0,
+    "name": "operator()",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 147
   }
 }

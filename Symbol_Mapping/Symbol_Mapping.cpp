@@ -58,21 +58,17 @@ void Symbol_Mapping(
     axis_symbols_t out;
     ap_uint<128> combined_data;
     
-    // 符号0: 位[31:16] = 实部, 位[15:0] = 虚部
-    combined_data.range(31, 16)   = real_0.V;
-    combined_data.range(15, 0)    = imag_0.V;
+    combined_data.range(31, 16)   = imag_0.V;
+    combined_data.range(15, 0)    = real_0.V;
     
-    // 符号1: 位[63:48] = 实部, 位[47:32] = 虚部
-    combined_data.range(63, 48)   = real_1.V;
-    combined_data.range(47, 32)   = imag_1.V;
+    combined_data.range(63, 48)   = imag_1.V;
+    combined_data.range(47, 32)   = real_1.V;
     
-    // 符号2: 位[95:80] = 实部, 位[79:64] = 虚部
-    combined_data.range(95, 80)   = real_2.V;
-    combined_data.range(79, 64)   = imag_2.V;
+    combined_data.range(95, 80)   = imag_2.V;
+    combined_data.range(79, 64)   = real_2.V;
     
-    // 符号3: 位[127:112] = 实部, 位[111:96] = 虚部
-    combined_data.range(127, 112) = real_3.V;
-    combined_data.range(111, 96)  = imag_3.V;
+    combined_data.range(127, 112) = imag_3.V;
+    combined_data.range(111, 96)  = real_3.V;
 
     out.data = combined_data;
     out.keep = -1;

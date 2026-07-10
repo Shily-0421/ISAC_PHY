@@ -1,0 +1,578 @@
+<profile>
+    <ReportVersion>
+        <Version>2025.2</Version>
+    </ReportVersion>
+    <UserAssignments>
+        <unit>ns</unit>
+        <ProductFamily>zynquplusRFSOC</ProductFamily>
+        <Part>xczu47dr-ffve1156-2-i</Part>
+        <TopModelName>Descrambler</TopModelName>
+        <TargetClockPeriod>2.50</TargetClockPeriod>
+        <ClockUncertainty>0.68</ClockUncertainty>
+        <FlowTarget>vivado</FlowTarget>
+    </UserAssignments>
+    <PerformanceEstimates>
+        <PipelineType>loop auto-rewind flp (delay=0 cycles)</PipelineType>
+        <SummaryOfTimingAnalysis>
+            <unit>ns</unit>
+            <EstimatedClockPeriod>1.803</EstimatedClockPeriod>
+        </SummaryOfTimingAnalysis>
+        <SummaryOfOverallLatency>
+            <unit>clock cycles</unit>
+            <Best-caseLatency>56451</Best-caseLatency>
+            <Average-caseLatency>56451</Average-caseLatency>
+            <Worst-caseLatency>56451</Worst-caseLatency>
+            <Best-caseRealTimeLatency>0.141 ms</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>0.141 ms</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>0.141 ms</Worst-caseRealTimeLatency>
+            <Interval-min>56448</Interval-min>
+            <Interval-max>56448</Interval-max>
+            <PerformancePragma>-</PerformancePragma>
+        </SummaryOfOverallLatency>
+        <SummaryOfLoopLatency>
+            <VITIS_LOOP_35_1>
+                <Slack>1.82</Slack>
+                <TripCount>56448</TripCount>
+                <isPerfectNested>0</isPerfectNested>
+                <Latency>56449</Latency>
+                <AbsoluteTimeLatency>141122</AbsoluteTimeLatency>
+                <PipelineII>1</PipelineII>
+                <PipelineDepth>3</PipelineDepth>
+                <PerformancePragma>-</PerformancePragma>
+                <InstanceList/>
+            </VITIS_LOOP_35_1>
+        </SummaryOfLoopLatency>
+        <SummaryOfViolations>
+            <IssueType>-</IssueType>
+            <ViolationType>-</ViolationType>
+            <SourceLocation>Descrambler.cpp:35</SourceLocation>
+            <SummaryOfLoopViolations>
+                <VITIS_LOOP_35_1>
+                    <Name>VITIS_LOOP_35_1</Name>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>Descrambler.cpp:44</SourceLocation>
+                </VITIS_LOOP_35_1>
+            </SummaryOfLoopViolations>
+        </SummaryOfViolations>
+    </PerformanceEstimates>
+    <AreaEstimates>
+        <Resources>
+            <FF>216</FF>
+            <LUT>711</LUT>
+            <BRAM_18K>0</BRAM_18K>
+            <DSP>0</DSP>
+            <URAM>0</URAM>
+        </Resources>
+        <AvailableResources>
+            <BRAM_18K>2160</BRAM_18K>
+            <DSP>4272</DSP>
+            <FF>850560</FF>
+            <LUT>425280</LUT>
+            <URAM>80</URAM>
+        </AvailableResources>
+    </AreaEstimates>
+    <InterfaceSummary>
+        <RtlPorts>
+            <name>ap_clk</name>
+            <Object>Descrambler</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_rst_n</name>
+            <Object>Descrambler</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TVALID</name>
+            <Object>S_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TREADY</name>
+            <Object>S_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TLAST</name>
+            <Object>S_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TREADY</name>
+            <Object>M_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TVALID</name>
+            <Object>M_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TLAST</name>
+            <Object>M_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TDATA</name>
+            <Object>S_AXIS_V_data_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>128</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TKEEP</name>
+            <Object>S_AXIS_V_keep_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>16</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>S_AXIS_TSTRB</name>
+            <Object>S_AXIS_V_strb_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>16</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TDATA</name>
+            <Object>M_AXIS_V_data_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>128</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TKEEP</name>
+            <Object>M_AXIS_V_keep_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>16</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TSTRB</name>
+            <Object>M_AXIS_V_strb_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>16</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+    </InterfaceSummary>
+    <RTLDesignHierarchy>
+        <TopModule MAX_DEPTH="2">
+            <ModuleName>Descrambler</ModuleName>
+            <BindInstances>icmp_ln44_fu_289_p2 xor_ln44_fu_532_p2 and_ln44_fu_537_p2 and_ln44_1_fu_543_p2 and_ln44_2_fu_549_p2 and_ln44_3_fu_555_p2 and_ln44_4_fu_561_p2 and_ln44_5_fu_567_p2 and_ln44_6_fu_573_p2 and_ln44_7_fu_579_p2 and_ln44_8_fu_585_p2 and_ln44_9_fu_591_p2 and_ln44_10_fu_597_p2 or_ln44_fu_603_p2 and_ln44_11_fu_608_p2 and_ln44_12_fu_614_p2 and_ln44_13_fu_620_p2 and_ln44_14_fu_626_p2 and_ln44_15_fu_632_p2 and_ln44_16_fu_638_p2 and_ln44_17_fu_644_p2 or_ln44_1_fu_650_p2 and_ln44_18_fu_655_p2 and_ln44_19_fu_661_p2 and_ln44_20_fu_667_p2 and_ln44_21_fu_673_p2 and_ln44_22_fu_679_p2 and_ln44_23_fu_685_p2 and_ln44_24_fu_691_p2 and_ln44_25_fu_697_p2 and_ln44_26_fu_703_p2 or_ln44_2_fu_709_p2 or_ln44_3_fu_714_p2 and_ln44_27_fu_719_p2 xor_ln88_fu_725_p2 xor_ln89_fu_731_p2 xor_ln90_fu_737_p2 xor_ln91_fu_743_p2 xor_ln92_fu_749_p2 xor_ln93_fu_755_p2 xor_ln94_fu_761_p2 xor_ln95_fu_767_p2 xor_ln96_fu_773_p2 xor_ln97_fu_779_p2 xor_ln98_fu_785_p2 xor_ln99_fu_791_p2 xor_ln100_fu_797_p2 xor_ln101_fu_803_p2 xor_ln102_fu_809_p2 xor_ln103_fu_815_p2 xor_ln106_fu_821_p2 xor_ln106_1_fu_827_p2 xor_ln106_2_fu_833_p2 xor_ln107_fu_839_p2 xor_ln107_1_fu_845_p2 xor_ln107_2_fu_851_p2 xor_ln108_fu_857_p2 xor_ln108_1_fu_863_p2 xor_ln109_fu_869_p2 xor_ln109_1_fu_875_p2 xor_ln110_fu_881_p2 xor_ln110_1_fu_887_p2 xor_ln111_fu_893_p2 xor_ln111_1_fu_899_p2 xor_ln112_fu_905_p2 xor_ln112_1_fu_911_p2 xor_ln113_fu_917_p2 xor_ln113_1_fu_923_p2 xor_ln114_fu_929_p2 xor_ln114_1_fu_935_p2 xor_ln115_fu_941_p2 xor_ln115_1_fu_947_p2 xor_ln116_fu_953_p2 xor_ln116_1_fu_959_p2 xor_ln117_fu_965_p2 xor_ln117_1_fu_971_p2 xor_ln118_fu_977_p2 xor_ln118_1_fu_983_p2 xor_ln119_fu_989_p2 xor_ln119_1_fu_995_p2 xor_ln119_2_fu_1001_p2 xor_ln119_3_fu_1007_p2 xor_ln120_fu_1013_p2 xor_ln120_1_fu_1019_p2 xor_ln121_fu_1025_p2 xor_ln121_1_fu_1031_p2 xor_ln121_2_fu_1037_p2 xor_ln121_3_fu_1043_p2 scramble_bit_fu_1049_p2 scramble_bit_1_fu_1055_p2 scramble_bit_2_fu_1061_p2 scramble_bit_3_fu_1067_p2 scramble_bit_4_fu_1073_p2 scramble_bit_5_fu_1079_p2 scramble_bit_6_fu_1085_p2 scramble_bit_7_fu_1091_p2 scramble_bit_8_fu_1097_p2 scramble_bit_9_fu_1103_p2 scramble_bit_10_fu_1109_p2 scramble_bit_11_fu_1115_p2 scramble_bit_12_fu_1121_p2 scramble_bit_13_fu_1127_p2 scramble_bit_14_fu_1133_p2 scramble_bit_15_fu_1139_p2 sub_ln134_fu_1145_p2 select_ln133_fu_1150_p3 sub_ln134_1_fu_1157_p2 select_ln133_1_fu_1162_p3 sub_ln134_2_fu_1169_p2 select_ln133_2_fu_1174_p3 sub_ln134_3_fu_1181_p2 select_ln133_3_fu_1186_p3 sub_ln134_4_fu_1193_p2 select_ln133_4_fu_1198_p3 sub_ln134_5_fu_1205_p2 select_ln133_5_fu_1210_p3 sub_ln134_6_fu_1217_p2 select_ln133_6_fu_1222_p3 sub_ln134_7_fu_1229_p2 select_ln133_7_fu_1234_p3 sub_ln134_8_fu_1241_p2 select_ln133_8_fu_1246_p3 sub_ln134_9_fu_1253_p2 select_ln133_9_fu_1258_p3 sub_ln134_10_fu_1265_p2 select_ln133_10_fu_1270_p3 sub_ln134_11_fu_1277_p2 select_ln133_11_fu_1282_p3 sub_ln134_12_fu_1289_p2 select_ln133_12_fu_1294_p3 sub_ln134_13_fu_1301_p2 select_ln133_13_fu_1306_p3 sub_ln134_14_fu_1313_p2 select_ln133_14_fu_1318_p3 sub_ln134_15_fu_1325_p2 select_ln133_15_fu_1330_p3 i_3_fu_419_p2 icmp_ln35_fu_425_p2</BindInstances>
+        </TopModule>
+    </RTLDesignHierarchy>
+    <ModuleInformation>
+        <Module>
+            <Name>Descrambler</Name>
+            <Loops>
+                <VITIS_LOOP_35_1/>
+            </Loops>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>2.50</TargetClockPeriod>
+                    <ClockUncertainty>0.68</ClockUncertainty>
+                    <EstimatedClockPeriod>1.803</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>56451</Best-caseLatency>
+                    <Average-caseLatency>56451</Average-caseLatency>
+                    <Worst-caseLatency>56451</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0.141 ms</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0.141 ms</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0.141 ms</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>56448</PipelineInitiationInterval>
+                    <PipelineType>loop auto-rewind flp (delay=0 clock cycles(s))flp (delay=0 clock cycles(s))</PipelineType>
+                    <PerformancePragma>-</PerformancePragma>
+                </SummaryOfOverallLatency>
+                <SummaryOfLoopLatency>
+                    <VITIS_LOOP_35_1>
+                        <Name>VITIS_LOOP_35_1</Name>
+                        <Slack>1.82</Slack>
+                        <TripCount>56448</TripCount>
+                        <isPerfectNested>0</isPerfectNested>
+                        <Latency>56449</Latency>
+                        <AbsoluteTimeLatency>0.141 ms</AbsoluteTimeLatency>
+                        <PipelineII>1</PipelineII>
+                        <PipelineDepth>3</PipelineDepth>
+                        <PipelineType>yes(flp)</PipelineType>
+                        <PerformancePragma>-</PerformancePragma>
+                        <InstanceList/>
+                    </VITIS_LOOP_35_1>
+                </SummaryOfLoopLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>Descrambler.cpp:35</SourceLocation>
+                    <SummaryOfLoopViolations>
+                        <VITIS_LOOP_35_1>
+                            <Name>VITIS_LOOP_35_1</Name>
+                            <IssueType>-</IssueType>
+                            <ViolationType>-</ViolationType>
+                            <SourceLocation>Descrambler.cpp:44</SourceLocation>
+                        </VITIS_LOOP_35_1>
+                    </SummaryOfLoopViolations>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <FF>216</FF>
+                    <AVAIL_FF>850560</AVAIL_FF>
+                    <UTIL_FF>~0</UTIL_FF>
+                    <LUT>711</LUT>
+                    <AVAIL_LUT>425280</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>2160</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>4272</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>80</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln44_fu_289_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln44" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln44_fu_532_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln44" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_fu_537_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_1_fu_543_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_2_fu_549_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_3_fu_555_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_4_fu_561_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_5_fu_567_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_6_fu_573_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_7_fu_579_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_8_fu_585_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_8" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_9_fu_591_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_9" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_10_fu_597_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_10" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="or" PRAGMA="" RTLNAME="or_ln44_fu_603_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln44" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_11_fu_608_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_11" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_12_fu_614_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_12" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_13_fu_620_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_13" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_14_fu_626_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_14" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_15_fu_632_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_15" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_16_fu_638_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_16" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_17_fu_644_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_17" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="or" PRAGMA="" RTLNAME="or_ln44_1_fu_650_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln44_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_18_fu_655_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_18" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_19_fu_661_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_19" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_20_fu_667_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_20" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_21_fu_673_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_21" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_22_fu_679_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_22" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_23_fu_685_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_23" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_24_fu_691_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_24" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_25_fu_697_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_25" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_26_fu_703_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_26" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="or" PRAGMA="" RTLNAME="or_ln44_2_fu_709_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln44_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="or" PRAGMA="" RTLNAME="or_ln44_3_fu_714_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="or_ln44_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="and" PRAGMA="" RTLNAME="and_ln44_27_fu_719_p2" SOURCE="Descrambler.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="and_ln44_27" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln88_fu_725_p2" SOURCE="Descrambler.cpp:88" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln88" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln89_fu_731_p2" SOURCE="Descrambler.cpp:89" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln89" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln90_fu_737_p2" SOURCE="Descrambler.cpp:90" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln90" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln91_fu_743_p2" SOURCE="Descrambler.cpp:91" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln91" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln92_fu_749_p2" SOURCE="Descrambler.cpp:92" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln92" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln93_fu_755_p2" SOURCE="Descrambler.cpp:93" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln93" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln94_fu_761_p2" SOURCE="Descrambler.cpp:94" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln94" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln95_fu_767_p2" SOURCE="Descrambler.cpp:95" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln95" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln96_fu_773_p2" SOURCE="Descrambler.cpp:96" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln96" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln97_fu_779_p2" SOURCE="Descrambler.cpp:97" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln97" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln98_fu_785_p2" SOURCE="Descrambler.cpp:98" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln98" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln99_fu_791_p2" SOURCE="Descrambler.cpp:99" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln99" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln100_fu_797_p2" SOURCE="Descrambler.cpp:100" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln100" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln101_fu_803_p2" SOURCE="Descrambler.cpp:101" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln101" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln102_fu_809_p2" SOURCE="Descrambler.cpp:102" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln102" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln103_fu_815_p2" SOURCE="Descrambler.cpp:103" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln103" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln106_fu_821_p2" SOURCE="Descrambler.cpp:106" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln106" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln106_1_fu_827_p2" SOURCE="Descrambler.cpp:106" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln106_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln106_2_fu_833_p2" SOURCE="Descrambler.cpp:106" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln106_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln107_fu_839_p2" SOURCE="Descrambler.cpp:107" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln107" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln107_1_fu_845_p2" SOURCE="Descrambler.cpp:107" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln107_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln107_2_fu_851_p2" SOURCE="Descrambler.cpp:107" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln107_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln108_fu_857_p2" SOURCE="Descrambler.cpp:108" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln108" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln108_1_fu_863_p2" SOURCE="Descrambler.cpp:108" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln108_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln109_fu_869_p2" SOURCE="Descrambler.cpp:109" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln109" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln109_1_fu_875_p2" SOURCE="Descrambler.cpp:109" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln109_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln110_fu_881_p2" SOURCE="Descrambler.cpp:110" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln110" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln110_1_fu_887_p2" SOURCE="Descrambler.cpp:110" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln110_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln111_fu_893_p2" SOURCE="Descrambler.cpp:111" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln111" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln111_1_fu_899_p2" SOURCE="Descrambler.cpp:111" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln111_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln112_fu_905_p2" SOURCE="Descrambler.cpp:112" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln112" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln112_1_fu_911_p2" SOURCE="Descrambler.cpp:112" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln112_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln113_fu_917_p2" SOURCE="Descrambler.cpp:113" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln113" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln113_1_fu_923_p2" SOURCE="Descrambler.cpp:113" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln113_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln114_fu_929_p2" SOURCE="Descrambler.cpp:114" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln114" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln114_1_fu_935_p2" SOURCE="Descrambler.cpp:114" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln114_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln115_fu_941_p2" SOURCE="Descrambler.cpp:115" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln115" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln115_1_fu_947_p2" SOURCE="Descrambler.cpp:115" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln115_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln116_fu_953_p2" SOURCE="Descrambler.cpp:116" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln116" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln116_1_fu_959_p2" SOURCE="Descrambler.cpp:116" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln116_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln117_fu_965_p2" SOURCE="Descrambler.cpp:117" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln117" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln117_1_fu_971_p2" SOURCE="Descrambler.cpp:117" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln117_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln118_fu_977_p2" SOURCE="Descrambler.cpp:118" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln118" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln118_1_fu_983_p2" SOURCE="Descrambler.cpp:118" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln118_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln119_fu_989_p2" SOURCE="Descrambler.cpp:119" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln119" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln119_1_fu_995_p2" SOURCE="Descrambler.cpp:119" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln119_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln119_2_fu_1001_p2" SOURCE="Descrambler.cpp:119" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln119_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln119_3_fu_1007_p2" SOURCE="Descrambler.cpp:119" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln119_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln120_fu_1013_p2" SOURCE="Descrambler.cpp:120" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln120" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln120_1_fu_1019_p2" SOURCE="Descrambler.cpp:120" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln120_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln121_fu_1025_p2" SOURCE="Descrambler.cpp:121" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln121" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln121_1_fu_1031_p2" SOURCE="Descrambler.cpp:121" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln121_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln121_2_fu_1037_p2" SOURCE="Descrambler.cpp:121" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln121_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="xor_ln121_3_fu_1043_p2" SOURCE="Descrambler.cpp:121" STORAGESUBTYPE="" URAM="0" VARIABLE="xor_ln121_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_fu_1049_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_1_fu_1055_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_2_fu_1061_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_3_fu_1067_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_4_fu_1073_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_5_fu_1079_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_6_fu_1085_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_7_fu_1091_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_8_fu_1097_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_8" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_9_fu_1103_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_9" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_10_fu_1109_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_10" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_11_fu_1115_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_11" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_12_fu_1121_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_12" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_13_fu_1127_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_13" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_14_fu_1133_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_14" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="xor" PRAGMA="" RTLNAME="scramble_bit_15_fu_1139_p2" SOURCE="Descrambler.cpp:126" STORAGESUBTYPE="" URAM="0" VARIABLE="scramble_bit_15" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_fu_1145_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_fu_1150_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_1_fu_1157_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_1_fu_1162_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_2_fu_1169_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_2" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_2_fu_1174_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_3_fu_1181_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_3" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_3_fu_1186_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_4_fu_1193_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_4" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_4_fu_1198_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_5_fu_1205_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_5" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_5_fu_1210_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_6_fu_1217_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_6" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_6_fu_1222_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_7_fu_1229_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_7" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_7_fu_1234_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_8_fu_1241_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_8" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_8_fu_1246_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_8" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_9_fu_1253_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_9" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_9_fu_1258_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_9" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_10_fu_1265_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_10" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_10_fu_1270_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_10" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_11_fu_1277_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_11" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_11_fu_1282_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_11" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_12_fu_1289_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_12" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_12_fu_1294_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_12" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_13_fu_1301_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_13" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_13_fu_1306_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_13" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_14_fu_1313_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_14" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_14_fu_1318_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_14" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln134_15_fu_1325_p2" SOURCE="Descrambler.cpp:134" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln134_15" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="select" PRAGMA="" RTLNAME="select_ln133_15_fu_1330_p3" SOURCE="Descrambler.cpp:133" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln133_15" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="add" PRAGMA="" RTLNAME="i_3_fu_419_p2" SOURCE="Descrambler.cpp:35" STORAGESUBTYPE="" URAM="0" VARIABLE="i_3" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="VITIS_LOOP_35_1" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln35_fu_425_p2" SOURCE="Descrambler.cpp:35" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln35" VISIBLE="false"/>
+            </BindNodes>
+        </Module>
+    </ModuleInformation>
+    <FIFOInformation/>
+    <UserConfigCommands/>
+    <Args>
+        <Arg ArgName="S_AXIS" index="0" direction="in" srcType="stream&lt;hls::axis&lt;ap_uint&lt;128&gt;, 0UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="256">
+            <hwRefs>
+                <hwRef type="interface" interface="S_AXIS" name="" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="M_AXIS" index="1" direction="out" srcType="stream&lt;hls::axis&lt;ap_uint&lt;128&gt;, 0UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="256">
+            <hwRefs>
+                <hwRef type="interface" interface="M_AXIS" name="" usage="data" direction="out"/>
+            </hwRefs>
+        </Arg>
+    </Args>
+    <Interfaces>
+        <Interface InterfaceName="ap_clk" type="clock" busTypeName="clock" mode="slave">
+            <busParams>
+                <busParam busParamName="ASSOCIATED_BUSIF">S_AXIS:M_AXIS</busParam>
+                <busParam busParamName="ASSOCIATED_RESET">ap_rst_n</busParam>
+            </busParams>
+            <portMaps>
+                <portMap portMapName="ap_clk">CLK</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_clk</port>
+            </ports>
+        </Interface>
+        <Interface InterfaceName="ap_rst_n" type="reset" busTypeName="reset" mode="slave">
+            <busParams>
+                <busParam busParamName="POLARITY">ACTIVE_LOW</busParam>
+            </busParams>
+            <portMaps>
+                <portMap portMapName="ap_rst_n">RST</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_rst_n</port>
+            </ports>
+        </Interface>
+        <Interface InterfaceName="S_AXIS" type="axi4stream" busTypeName="axis" mode="slave" direction="in" dataWidth="128" portPrefix="S_AXIS_">
+            <ports>
+                <port>S_AXIS_TDATA</port>
+                <port>S_AXIS_TKEEP</port>
+                <port>S_AXIS_TLAST</port>
+                <port>S_AXIS_TREADY</port>
+                <port>S_AXIS_TSTRB</port>
+                <port>S_AXIS_TVALID</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="axis" register_option="1" register_mode="both" argName="S_AXIS"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="M_AXIS" type="axi4stream" busTypeName="axis" mode="master" direction="out" dataWidth="128" portPrefix="M_AXIS_">
+            <ports>
+                <port>M_AXIS_TDATA</port>
+                <port>M_AXIS_TKEEP</port>
+                <port>M_AXIS_TLAST</port>
+                <port>M_AXIS_TREADY</port>
+                <port>M_AXIS_TSTRB</port>
+                <port>M_AXIS_TVALID</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="axis" register_option="1" register_mode="both" argName="M_AXIS"/>
+            </constraints>
+        </Interface>
+    </Interfaces>
+    <ReportHWInterface>
+        <section name="HW Interfaces" level="0">
+            <item name="AXIS">
+                <table>
+                    <keys size="9">Interface, Direction, Register Mode, TDATA, TKEEP, TLAST, TREADY, TSTRB, TVALID</keys>
+                    <column name="M_AXIS">out, both, 128, 16, 1, 1, 16, 1</column>
+                    <column name="S_AXIS">in, both, 128, 16, 1, 1, 16, 1</column>
+                </table>
+            </item>
+            <item name="TOP LEVEL CONTROL">
+                <table>
+                    <keys size="3">Interface, Type, Ports</keys>
+                    <column name="ap_clk">clock, ap_clk</column>
+                    <column name="ap_rst_n">reset, ap_rst_n</column>
+                    <column name="ap_ctrl">ap_ctrl_none, </column>
+                </table>
+            </item>
+        </section>
+    </ReportHWInterface>
+    <ReportSWInterface>
+        <section name="SW I/O Information" level="0">
+            <item name="Top Function Arguments">
+                <table>
+                    <keys size="3">Argument, Direction, Datatype</keys>
+                    <column name="S_AXIS">in, stream&lt;hls::axis&lt;ap_uint&lt;128&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
+                    <column name="M_AXIS">out, stream&lt;hls::axis&lt;ap_uint&lt;128&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
+                </table>
+            </item>
+            <item name="SW-to-HW Mapping">
+                <table>
+                    <keys size="3">Argument, HW Interface, HW Type</keys>
+                    <column name="S_AXIS">S_AXIS, interface</column>
+                    <column name="M_AXIS">M_AXIS, interface</column>
+                </table>
+            </item>
+        </section>
+    </ReportSWInterface>
+    <ResolutionUrl key="ZZZ">docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&amp;url=ug1448-hls-guidance&amp;resourceid=ZZZ.html</ResolutionUrl>
+    <PragmaReport>
+        <Pragma type="interface" location="Descrambler.cpp:23" status="valid" parentFunction="descrambler" variable="return" isDirective="0" options="mode=ap_ctrl_none port=return"/>
+        <Pragma type="interface" location="Descrambler.cpp:24" status="valid" parentFunction="descrambler" variable="S_AXIS" isDirective="0" options="mode=axis register_mode=both port=S_AXIS register"/>
+        <Pragma type="interface" location="Descrambler.cpp:25" status="valid" parentFunction="descrambler" variable="M_AXIS" isDirective="0" options="mode=axis register_mode=both port=M_AXIS register"/>
+        <Pragma type="array_partition" location="Descrambler.cpp:29" status="valid" parentFunction="descrambler" variable="x1_q" isDirective="0" options="dim=1 type=complete variable=x1_q"/>
+        <Pragma type="array_partition" location="Descrambler.cpp:30" status="valid" parentFunction="descrambler" variable="x1_c" isDirective="0" options="dim=1 type=complete variable=x1_c"/>
+        <Pragma type="array_partition" location="Descrambler.cpp:31" status="valid" parentFunction="descrambler" variable="x2_q" isDirective="0" options="dim=1 type=complete variable=x2_q"/>
+        <Pragma type="array_partition" location="Descrambler.cpp:32" status="valid" parentFunction="descrambler" variable="x2_c" isDirective="0" options="dim=1 type=complete variable=x2_c"/>
+        <Pragma type="pipeline" location="Descrambler.cpp:36" status="valid" parentFunction="descrambler" variable="" isDirective="0" options="style=flp"/>
+        <Pragma type="unroll" location="Descrambler.cpp:81" status="valid" parentFunction="descrambler" variable="" isDirective="0" options=""/>
+        <Pragma type="unroll" location="Descrambler.cpp:125" status="valid" parentFunction="descrambler" variable="" isDirective="0" options=""/>
+        <Pragma type="unroll" location="Descrambler.cpp:130" status="valid" parentFunction="descrambler" variable="" isDirective="0" options=""/>
+    </PragmaReport>
+</profile>

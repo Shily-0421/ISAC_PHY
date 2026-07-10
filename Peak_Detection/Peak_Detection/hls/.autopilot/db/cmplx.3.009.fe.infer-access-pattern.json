@@ -5,19 +5,18 @@
     "control_depth": 1,
     "def_use_depth": 6,
     "file": "Peak_Detection.cpp",
-    "fileloc": 28,
-    "instructions": 64,
+    "fileloc": 29,
+    "instructions": 131,
     "loads": {
       "G": 4,
-      "L": 4
+      "L": 9
     },
-    "memory_accesses": 16,
+    "memory_accesses": 31,
     "name": "Peak_Detection",
     "stores": {
       "G": 4,
-      "L": 2,
-      "T": 1
+      "L": 12
     },
-    "total_instructions": 72
+    "total_instructions": 159
   }
 }

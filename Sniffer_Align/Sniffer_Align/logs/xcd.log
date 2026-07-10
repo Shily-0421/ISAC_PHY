@@ -1,0 +1,300 @@
+04/11/26 21:24:05: Running xcd server. This server was built by gradle.
+04/11/26 21:24:05: Server was asked to start on port: '4908'
+04/11/26 21:24:05: Server is using token UUID: '30353344-a9d9-43cb-9178-d3e7803c822f'
+04/11/26 21:24:05: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+04/11/26 21:24:05: Attempting to start server on port '4908'
+04/11/26 21:24:05: Running Dispatch Server
+04/11/26 21:24:05: Version 2.2.0
+04/11/26 21:24:08: Dispatch Server: Accepted socket connection from client
+04/11/26 21:24:08: Starting Socket connection
+04/11/26 21:24:08: EXCHANGE_TOKEN received, server token: 30353344-a9d9-43cb-9178-d3e7803c822f, passed token: 30353344-a9d9-43cb-9178-d3e7803c822f
+04/11/26 21:24:08: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+04/11/26 21:24:08: SESSION_MGR: creating session with session uuid: '9ab33e14-a4d8-4c43-8917-2fa019997455' and name 'v++_compile_Sniffer_Align'
+04/11/26 21:24:08: KERNEL_SVC: creating session with uuid: '9ab33e14-a4d8-4c43-8917-2fa019997455' and name 'v++_compile_Sniffer_Align'
+04/11/26 21:24:08: GUIDANCE_SMGR: creating guidance session with uuid: '9ab33e14-a4d8-4c43-8917-2fa019997455' and name 'v++_compile_Sniffer_Align'
+04/11/26 21:24:08: SYSTEM_DIAGRAM: creating session with uuid: '9ab33e14-a4d8-4c43-8917-2fa019997455' and name 'v++_compile_Sniffer_Align'
+04/11/26 21:24:11: Dispatch Server: Accepted socket connection from client
+04/11/26 21:24:11: Starting Socket connection
+04/11/26 21:24:28: SESSION_MGR: closing session for UUID '9ab33e14-a4d8-4c43-8917-2fa019997455' with name 'v++_compile_Sniffer_Align'
+04/11/26 21:24:28: KERNEL_SVC: closing session for UUID '9ab33e14-a4d8-4c43-8917-2fa019997455' with name 'v++_compile_Sniffer_Align'
+04/11/26 21:24:28: GUIDANCE_SMGR: closing session for UUID '9ab33e14-a4d8-4c43-8917-2fa019997455' with name 'v++_compile_Sniffer_Align'
+04/11/26 21:24:28: SYSTEM_DIAGRAM: closing session for UUID '9ab33e14-a4d8-4c43-8917-2fa019997455' with name 'v++_compile_Sniffer_Align'
+04/11/26 21:24:28: STOP_SERVER received, server token: 30353344-a9d9-43cb-9178-d3e7803c822f, passed token: 30353344-a9d9-43cb-9178-d3e7803c822f
+04/11/26 21:24:28: Socket received request to stop server.
+04/11/26 21:24:28: Dispatch Server: do_await_stop
+04/11/26 21:24:28: SERVER: destructor for server bound to port 4908
+04/11/26 21:25:06: Running xcd server. This server was built by gradle.
+04/11/26 21:25:06: Server was asked to start on port: '13779'
+04/11/26 21:25:06: Server is using token UUID: '8c1f1d0f-ec79-4d45-a2ee-41fee13a5cb8'
+04/11/26 21:25:06: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+04/11/26 21:25:06: Attempting to start server on port '13779'
+04/11/26 21:25:06: Running Dispatch Server
+04/11/26 21:25:06: Version 2.2.0
+04/11/26 21:25:09: Dispatch Server: Accepted socket connection from client
+04/11/26 21:25:09: Starting Socket connection
+04/11/26 21:25:09: EXCHANGE_TOKEN received, server token: 8c1f1d0f-ec79-4d45-a2ee-41fee13a5cb8, passed token: 8c1f1d0f-ec79-4d45-a2ee-41fee13a5cb8
+04/11/26 21:25:09: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+04/11/26 21:25:09: SESSION_MGR: creating session with session uuid: 'e6e5f247-d666-4c42-bdf1-ff3edbc46822' and name 'vitis-run_compile_Sniffer_Align'
+04/11/26 21:25:09: KERNEL_SVC: creating session with uuid: 'e6e5f247-d666-4c42-bdf1-ff3edbc46822' and name 'vitis-run_compile_Sniffer_Align'
+04/11/26 21:25:09: GUIDANCE_SMGR: creating guidance session with uuid: 'e6e5f247-d666-4c42-bdf1-ff3edbc46822' and name 'vitis-run_compile_Sniffer_Align'
+04/11/26 21:25:09: SYSTEM_DIAGRAM: creating session with uuid: 'e6e5f247-d666-4c42-bdf1-ff3edbc46822' and name 'vitis-run_compile_Sniffer_Align'
+04/11/26 21:25:11: Dispatch Server: Accepted socket connection from client
+04/11/26 21:25:11: Starting Socket connection
+04/11/26 21:25:17: SESSION_MGR: closing session for UUID 'e6e5f247-d666-4c42-bdf1-ff3edbc46822' with name 'vitis-run_compile_Sniffer_Align'
+04/11/26 21:25:17: KERNEL_SVC: closing session for UUID 'e6e5f247-d666-4c42-bdf1-ff3edbc46822' with name 'vitis-run_compile_Sniffer_Align'
+04/11/26 21:25:17: GUIDANCE_SMGR: closing session for UUID 'e6e5f247-d666-4c42-bdf1-ff3edbc46822' with name 'vitis-run_compile_Sniffer_Align'
+04/11/26 21:25:17: SYSTEM_DIAGRAM: closing session for UUID 'e6e5f247-d666-4c42-bdf1-ff3edbc46822' with name 'vitis-run_compile_Sniffer_Align'
+04/11/26 21:25:17: STOP_SERVER received, server token: 8c1f1d0f-ec79-4d45-a2ee-41fee13a5cb8, passed token: 8c1f1d0f-ec79-4d45-a2ee-41fee13a5cb8
+04/11/26 21:25:17: Socket received request to stop server.
+04/11/26 21:25:17: Dispatch Server: do_await_stop
+04/11/26 21:25:17: SERVER: destructor for server bound to port 13779
+04/12/26 18:20:10: Running xcd server. This server was built by gradle.
+04/12/26 18:20:10: Server was asked to start on port: '6740'
+04/12/26 18:20:10: Server is using token UUID: '866bd8bc-7253-4708-81ce-03f8c69da8fe'
+04/12/26 18:20:10: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+04/12/26 18:20:10: Attempting to start server on port '6740'
+04/12/26 18:20:10: Running Dispatch Server
+04/12/26 18:20:10: Version 2.2.0
+04/12/26 18:20:12: Dispatch Server: Accepted socket connection from client
+04/12/26 18:20:12: Starting Socket connection
+04/12/26 18:20:12: EXCHANGE_TOKEN received, server token: 866bd8bc-7253-4708-81ce-03f8c69da8fe, passed token: 866bd8bc-7253-4708-81ce-03f8c69da8fe
+04/12/26 18:20:13: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+04/12/26 18:20:13: SESSION_MGR: creating session with session uuid: '88030fbf-3f37-45dd-bbfc-e0bd38ec7680' and name 'v++_compile_Sniffer_Align'
+04/12/26 18:20:13: KERNEL_SVC: creating session with uuid: '88030fbf-3f37-45dd-bbfc-e0bd38ec7680' and name 'v++_compile_Sniffer_Align'
+04/12/26 18:20:13: GUIDANCE_SMGR: creating guidance session with uuid: '88030fbf-3f37-45dd-bbfc-e0bd38ec7680' and name 'v++_compile_Sniffer_Align'
+04/12/26 18:20:13: SYSTEM_DIAGRAM: creating session with uuid: '88030fbf-3f37-45dd-bbfc-e0bd38ec7680' and name 'v++_compile_Sniffer_Align'
+04/12/26 18:20:15: Dispatch Server: Accepted socket connection from client
+04/12/26 18:20:15: Starting Socket connection
+04/12/26 18:20:30: SESSION_MGR: closing session for UUID '88030fbf-3f37-45dd-bbfc-e0bd38ec7680' with name 'v++_compile_Sniffer_Align'
+04/12/26 18:20:30: KERNEL_SVC: closing session for UUID '88030fbf-3f37-45dd-bbfc-e0bd38ec7680' with name 'v++_compile_Sniffer_Align'
+04/12/26 18:20:30: GUIDANCE_SMGR: closing session for UUID '88030fbf-3f37-45dd-bbfc-e0bd38ec7680' with name 'v++_compile_Sniffer_Align'
+04/12/26 18:20:30: SYSTEM_DIAGRAM: closing session for UUID '88030fbf-3f37-45dd-bbfc-e0bd38ec7680' with name 'v++_compile_Sniffer_Align'
+04/12/26 18:20:30: STOP_SERVER received, server token: 866bd8bc-7253-4708-81ce-03f8c69da8fe, passed token: 866bd8bc-7253-4708-81ce-03f8c69da8fe
+04/12/26 18:20:30: Socket received request to stop server.
+04/12/26 18:20:30: Dispatch Server: do_await_stop
+04/12/26 18:20:30: SERVER: destructor for server bound to port 6740
+04/12/26 18:20:44: Running xcd server. This server was built by gradle.
+04/12/26 18:20:44: Server was asked to start on port: '4304'
+04/12/26 18:20:44: Server is using token UUID: 'fcc03854-e182-4708-b228-f59ef9f93305'
+04/12/26 18:20:44: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+04/12/26 18:20:44: Attempting to start server on port '4304'
+04/12/26 18:20:44: Running Dispatch Server
+04/12/26 18:20:44: Version 2.2.0
+04/12/26 18:20:47: Dispatch Server: Accepted socket connection from client
+04/12/26 18:20:47: Starting Socket connection
+04/12/26 18:20:47: EXCHANGE_TOKEN received, server token: fcc03854-e182-4708-b228-f59ef9f93305, passed token: fcc03854-e182-4708-b228-f59ef9f93305
+04/12/26 18:20:47: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+04/12/26 18:20:47: SESSION_MGR: creating session with session uuid: 'b4897a95-6a8c-4f63-870f-21a369949048' and name 'vitis-run_compile_Sniffer_Align'
+04/12/26 18:20:47: KERNEL_SVC: creating session with uuid: 'b4897a95-6a8c-4f63-870f-21a369949048' and name 'vitis-run_compile_Sniffer_Align'
+04/12/26 18:20:47: GUIDANCE_SMGR: creating guidance session with uuid: 'b4897a95-6a8c-4f63-870f-21a369949048' and name 'vitis-run_compile_Sniffer_Align'
+04/12/26 18:20:47: SYSTEM_DIAGRAM: creating session with uuid: 'b4897a95-6a8c-4f63-870f-21a369949048' and name 'vitis-run_compile_Sniffer_Align'
+04/12/26 18:20:49: Dispatch Server: Accepted socket connection from client
+04/12/26 18:20:49: Starting Socket connection
+04/12/26 18:20:55: SESSION_MGR: closing session for UUID 'b4897a95-6a8c-4f63-870f-21a369949048' with name 'vitis-run_compile_Sniffer_Align'
+04/12/26 18:20:55: KERNEL_SVC: closing session for UUID 'b4897a95-6a8c-4f63-870f-21a369949048' with name 'vitis-run_compile_Sniffer_Align'
+04/12/26 18:20:55: GUIDANCE_SMGR: closing session for UUID 'b4897a95-6a8c-4f63-870f-21a369949048' with name 'vitis-run_compile_Sniffer_Align'
+04/12/26 18:20:55: SYSTEM_DIAGRAM: closing session for UUID 'b4897a95-6a8c-4f63-870f-21a369949048' with name 'vitis-run_compile_Sniffer_Align'
+04/12/26 18:20:55: STOP_SERVER received, server token: fcc03854-e182-4708-b228-f59ef9f93305, passed token: fcc03854-e182-4708-b228-f59ef9f93305
+04/12/26 18:20:55: Socket received request to stop server.
+04/12/26 18:20:55: Dispatch Server: do_await_stop
+04/12/26 18:20:55: SERVER: destructor for server bound to port 4304
+04/12/26 20:04:11: Running xcd server. This server was built by gradle.
+04/12/26 20:04:11: Server was asked to start on port: '5077'
+04/12/26 20:04:11: Server is using token UUID: '676dee6e-542d-4573-9a43-d1f301dfff4b'
+04/12/26 20:04:11: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+04/12/26 20:04:11: Attempting to start server on port '5077'
+04/12/26 20:04:11: Running Dispatch Server
+04/12/26 20:04:11: Version 2.2.0
+04/12/26 20:04:14: Dispatch Server: Accepted socket connection from client
+04/12/26 20:04:14: Starting Socket connection
+04/12/26 20:04:14: EXCHANGE_TOKEN received, server token: 676dee6e-542d-4573-9a43-d1f301dfff4b, passed token: 676dee6e-542d-4573-9a43-d1f301dfff4b
+04/12/26 20:04:14: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+04/12/26 20:04:14: SESSION_MGR: creating session with session uuid: 'fb8a24d7-d220-4be3-b706-feee72345fa3' and name 'v++_compile_Sniffer_Align'
+04/12/26 20:04:14: KERNEL_SVC: creating session with uuid: 'fb8a24d7-d220-4be3-b706-feee72345fa3' and name 'v++_compile_Sniffer_Align'
+04/12/26 20:04:14: GUIDANCE_SMGR: creating guidance session with uuid: 'fb8a24d7-d220-4be3-b706-feee72345fa3' and name 'v++_compile_Sniffer_Align'
+04/12/26 20:04:14: SYSTEM_DIAGRAM: creating session with uuid: 'fb8a24d7-d220-4be3-b706-feee72345fa3' and name 'v++_compile_Sniffer_Align'
+04/12/26 20:04:16: Dispatch Server: Accepted socket connection from client
+04/12/26 20:04:16: Starting Socket connection
+04/12/26 20:04:32: SESSION_MGR: closing session for UUID 'fb8a24d7-d220-4be3-b706-feee72345fa3' with name 'v++_compile_Sniffer_Align'
+04/12/26 20:04:32: KERNEL_SVC: closing session for UUID 'fb8a24d7-d220-4be3-b706-feee72345fa3' with name 'v++_compile_Sniffer_Align'
+04/12/26 20:04:32: GUIDANCE_SMGR: closing session for UUID 'fb8a24d7-d220-4be3-b706-feee72345fa3' with name 'v++_compile_Sniffer_Align'
+04/12/26 20:04:32: SYSTEM_DIAGRAM: closing session for UUID 'fb8a24d7-d220-4be3-b706-feee72345fa3' with name 'v++_compile_Sniffer_Align'
+04/12/26 20:04:32: STOP_SERVER received, server token: 676dee6e-542d-4573-9a43-d1f301dfff4b, passed token: 676dee6e-542d-4573-9a43-d1f301dfff4b
+04/12/26 20:04:32: Socket received request to stop server.
+04/12/26 20:04:32: Dispatch Server: do_await_stop
+04/12/26 20:04:32: SERVER: destructor for server bound to port 5077
+04/12/26 20:04:38: Running xcd server. This server was built by gradle.
+04/12/26 20:04:38: Server was asked to start on port: '3938'
+04/12/26 20:04:38: Server is using token UUID: 'eb569339-d229-41a8-88ff-35d636b59bb9'
+04/12/26 20:04:38: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+04/12/26 20:04:38: Attempting to start server on port '3938'
+04/12/26 20:04:38: Running Dispatch Server
+04/12/26 20:04:38: Version 2.2.0
+04/12/26 20:04:40: Dispatch Server: Accepted socket connection from client
+04/12/26 20:04:40: Starting Socket connection
+04/12/26 20:04:40: EXCHANGE_TOKEN received, server token: eb569339-d229-41a8-88ff-35d636b59bb9, passed token: eb569339-d229-41a8-88ff-35d636b59bb9
+04/12/26 20:04:40: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+04/12/26 20:04:40: SESSION_MGR: creating session with session uuid: 'bb062335-719b-4567-828a-a58700cb5d75' and name 'vitis-run_compile_Sniffer_Align'
+04/12/26 20:04:40: KERNEL_SVC: creating session with uuid: 'bb062335-719b-4567-828a-a58700cb5d75' and name 'vitis-run_compile_Sniffer_Align'
+04/12/26 20:04:40: GUIDANCE_SMGR: creating guidance session with uuid: 'bb062335-719b-4567-828a-a58700cb5d75' and name 'vitis-run_compile_Sniffer_Align'
+04/12/26 20:04:40: SYSTEM_DIAGRAM: creating session with uuid: 'bb062335-719b-4567-828a-a58700cb5d75' and name 'vitis-run_compile_Sniffer_Align'
+04/12/26 20:04:43: Dispatch Server: Accepted socket connection from client
+04/12/26 20:04:43: Starting Socket connection
+04/12/26 20:04:49: SESSION_MGR: closing session for UUID 'bb062335-719b-4567-828a-a58700cb5d75' with name 'vitis-run_compile_Sniffer_Align'
+04/12/26 20:04:49: KERNEL_SVC: closing session for UUID 'bb062335-719b-4567-828a-a58700cb5d75' with name 'vitis-run_compile_Sniffer_Align'
+04/12/26 20:04:49: GUIDANCE_SMGR: closing session for UUID 'bb062335-719b-4567-828a-a58700cb5d75' with name 'vitis-run_compile_Sniffer_Align'
+04/12/26 20:04:49: SYSTEM_DIAGRAM: closing session for UUID 'bb062335-719b-4567-828a-a58700cb5d75' with name 'vitis-run_compile_Sniffer_Align'
+04/12/26 20:04:49: STOP_SERVER received, server token: eb569339-d229-41a8-88ff-35d636b59bb9, passed token: eb569339-d229-41a8-88ff-35d636b59bb9
+04/12/26 20:04:49: Socket received request to stop server.
+04/12/26 20:04:49: Dispatch Server: do_await_stop
+04/12/26 20:04:49: SERVER: destructor for server bound to port 3938
+04/13/26 12:03:17: Running xcd server. This server was built by gradle.
+04/13/26 12:03:17: Server was asked to start on port: '5678'
+04/13/26 12:03:17: Server is using token UUID: '59c83710-66ce-48ca-a745-6993902e287a'
+04/13/26 12:03:17: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+04/13/26 12:03:17: Attempting to start server on port '5678'
+04/13/26 12:03:17: Running Dispatch Server
+04/13/26 12:03:17: Version 2.2.0
+04/13/26 12:03:19: Dispatch Server: Accepted socket connection from client
+04/13/26 12:03:19: Starting Socket connection
+04/13/26 12:03:19: EXCHANGE_TOKEN received, server token: 59c83710-66ce-48ca-a745-6993902e287a, passed token: 59c83710-66ce-48ca-a745-6993902e287a
+04/13/26 12:03:20: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+04/13/26 12:03:20: SESSION_MGR: creating session with session uuid: '1ae08b78-8545-4052-beee-a6d061dc55fa' and name 'v++_compile_Sniffer_Align'
+04/13/26 12:03:20: KERNEL_SVC: creating session with uuid: '1ae08b78-8545-4052-beee-a6d061dc55fa' and name 'v++_compile_Sniffer_Align'
+04/13/26 12:03:20: GUIDANCE_SMGR: creating guidance session with uuid: '1ae08b78-8545-4052-beee-a6d061dc55fa' and name 'v++_compile_Sniffer_Align'
+04/13/26 12:03:20: SYSTEM_DIAGRAM: creating session with uuid: '1ae08b78-8545-4052-beee-a6d061dc55fa' and name 'v++_compile_Sniffer_Align'
+04/13/26 12:03:26: Dispatch Server: Accepted socket connection from client
+04/13/26 12:03:26: Starting Socket connection
+04/13/26 12:03:49: SESSION_MGR: closing session for UUID '1ae08b78-8545-4052-beee-a6d061dc55fa' with name 'v++_compile_Sniffer_Align'
+04/13/26 12:03:49: KERNEL_SVC: closing session for UUID '1ae08b78-8545-4052-beee-a6d061dc55fa' with name 'v++_compile_Sniffer_Align'
+04/13/26 12:03:49: GUIDANCE_SMGR: closing session for UUID '1ae08b78-8545-4052-beee-a6d061dc55fa' with name 'v++_compile_Sniffer_Align'
+04/13/26 12:03:49: SYSTEM_DIAGRAM: closing session for UUID '1ae08b78-8545-4052-beee-a6d061dc55fa' with name 'v++_compile_Sniffer_Align'
+04/13/26 12:03:49: STOP_SERVER received, server token: 59c83710-66ce-48ca-a745-6993902e287a, passed token: 59c83710-66ce-48ca-a745-6993902e287a
+04/13/26 12:03:49: Socket received request to stop server.
+04/13/26 12:03:49: Dispatch Server: do_await_stop
+04/13/26 12:03:49: SERVER: destructor for server bound to port 5678
+04/13/26 12:15:56: Running xcd server. This server was built by gradle.
+04/13/26 12:15:56: Server was asked to start on port: '5711'
+04/13/26 12:15:56: Server is using token UUID: 'b52cfa71-1e77-4021-9498-977430a5539f'
+04/13/26 12:15:56: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+04/13/26 12:15:56: Attempting to start server on port '5711'
+04/13/26 12:15:56: Running Dispatch Server
+04/13/26 12:15:56: Version 2.2.0
+04/13/26 12:15:58: Dispatch Server: Accepted socket connection from client
+04/13/26 12:15:58: Starting Socket connection
+04/13/26 12:15:58: EXCHANGE_TOKEN received, server token: b52cfa71-1e77-4021-9498-977430a5539f, passed token: b52cfa71-1e77-4021-9498-977430a5539f
+04/13/26 12:15:58: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+04/13/26 12:15:58: SESSION_MGR: creating session with session uuid: 'e79ca47b-c6e2-4ff1-bb5e-04d33507e898' and name 'vitis-run_compile_Sniffer_Align'
+04/13/26 12:15:58: KERNEL_SVC: creating session with uuid: 'e79ca47b-c6e2-4ff1-bb5e-04d33507e898' and name 'vitis-run_compile_Sniffer_Align'
+04/13/26 12:15:58: GUIDANCE_SMGR: creating guidance session with uuid: 'e79ca47b-c6e2-4ff1-bb5e-04d33507e898' and name 'vitis-run_compile_Sniffer_Align'
+04/13/26 12:15:58: SYSTEM_DIAGRAM: creating session with uuid: 'e79ca47b-c6e2-4ff1-bb5e-04d33507e898' and name 'vitis-run_compile_Sniffer_Align'
+04/13/26 12:16:01: Dispatch Server: Accepted socket connection from client
+04/13/26 12:16:01: Starting Socket connection
+04/13/26 12:16:09: SESSION_MGR: closing session for UUID 'e79ca47b-c6e2-4ff1-bb5e-04d33507e898' with name 'vitis-run_compile_Sniffer_Align'
+04/13/26 12:16:09: KERNEL_SVC: closing session for UUID 'e79ca47b-c6e2-4ff1-bb5e-04d33507e898' with name 'vitis-run_compile_Sniffer_Align'
+04/13/26 12:16:09: GUIDANCE_SMGR: closing session for UUID 'e79ca47b-c6e2-4ff1-bb5e-04d33507e898' with name 'vitis-run_compile_Sniffer_Align'
+04/13/26 12:16:09: SYSTEM_DIAGRAM: closing session for UUID 'e79ca47b-c6e2-4ff1-bb5e-04d33507e898' with name 'vitis-run_compile_Sniffer_Align'
+04/13/26 12:16:09: STOP_SERVER received, server token: b52cfa71-1e77-4021-9498-977430a5539f, passed token: b52cfa71-1e77-4021-9498-977430a5539f
+04/13/26 12:16:09: Socket received request to stop server.
+04/13/26 12:16:09: Dispatch Server: do_await_stop
+04/13/26 12:16:09: SERVER: destructor for server bound to port 5711
+04/13/26 23:01:35: Running xcd server. This server was built by gradle.
+04/13/26 23:01:35: Server was asked to start on port: '14405'
+04/13/26 23:01:35: Server is using token UUID: '8d04fe7e-3f90-4d31-828e-61544555e666'
+04/13/26 23:01:35: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+04/13/26 23:01:35: Attempting to start server on port '14405'
+04/13/26 23:01:35: Running Dispatch Server
+04/13/26 23:01:35: Version 2.2.0
+04/13/26 23:01:38: Dispatch Server: Accepted socket connection from client
+04/13/26 23:01:38: Starting Socket connection
+04/13/26 23:01:38: EXCHANGE_TOKEN received, server token: 8d04fe7e-3f90-4d31-828e-61544555e666, passed token: 8d04fe7e-3f90-4d31-828e-61544555e666
+04/13/26 23:01:38: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+04/13/26 23:01:38: SESSION_MGR: creating session with session uuid: '3bd271f5-2107-4b5f-867b-6c21dfc97952' and name 'v++_compile_Sniffer_Align'
+04/13/26 23:01:38: KERNEL_SVC: creating session with uuid: '3bd271f5-2107-4b5f-867b-6c21dfc97952' and name 'v++_compile_Sniffer_Align'
+04/13/26 23:01:38: GUIDANCE_SMGR: creating guidance session with uuid: '3bd271f5-2107-4b5f-867b-6c21dfc97952' and name 'v++_compile_Sniffer_Align'
+04/13/26 23:01:38: SYSTEM_DIAGRAM: creating session with uuid: '3bd271f5-2107-4b5f-867b-6c21dfc97952' and name 'v++_compile_Sniffer_Align'
+04/13/26 23:01:51: Dispatch Server: Accepted socket connection from client
+04/13/26 23:01:51: Starting Socket connection
+04/13/26 23:02:30: SESSION_MGR: closing session for UUID '3bd271f5-2107-4b5f-867b-6c21dfc97952' with name 'v++_compile_Sniffer_Align'
+04/13/26 23:02:30: KERNEL_SVC: closing session for UUID '3bd271f5-2107-4b5f-867b-6c21dfc97952' with name 'v++_compile_Sniffer_Align'
+04/13/26 23:02:30: GUIDANCE_SMGR: closing session for UUID '3bd271f5-2107-4b5f-867b-6c21dfc97952' with name 'v++_compile_Sniffer_Align'
+04/13/26 23:02:30: SYSTEM_DIAGRAM: closing session for UUID '3bd271f5-2107-4b5f-867b-6c21dfc97952' with name 'v++_compile_Sniffer_Align'
+04/13/26 23:02:30: STOP_SERVER received, server token: 8d04fe7e-3f90-4d31-828e-61544555e666, passed token: 8d04fe7e-3f90-4d31-828e-61544555e666
+04/13/26 23:02:30: Socket received request to stop server.
+04/13/26 23:02:30: Dispatch Server: do_await_stop
+04/13/26 23:02:30: SERVER: destructor for server bound to port 14405
+04/13/26 23:02:48: Running xcd server. This server was built by gradle.
+04/13/26 23:02:48: Server was asked to start on port: '6866'
+04/13/26 23:02:48: Server is using token UUID: '144a8816-c256-45bf-9ae8-d1ae32583cb4'
+04/13/26 23:02:48: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+04/13/26 23:02:48: Attempting to start server on port '6866'
+04/13/26 23:02:48: Running Dispatch Server
+04/13/26 23:02:48: Version 2.2.0
+04/13/26 23:02:51: Dispatch Server: Accepted socket connection from client
+04/13/26 23:02:51: Starting Socket connection
+04/13/26 23:02:51: EXCHANGE_TOKEN received, server token: 144a8816-c256-45bf-9ae8-d1ae32583cb4, passed token: 144a8816-c256-45bf-9ae8-d1ae32583cb4
+04/13/26 23:02:51: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+04/13/26 23:02:51: SESSION_MGR: creating session with session uuid: '01cf6ab0-e703-40f1-a910-1e0fbb8c11d3' and name 'vitis-run_compile_Sniffer_Align'
+04/13/26 23:02:51: KERNEL_SVC: creating session with uuid: '01cf6ab0-e703-40f1-a910-1e0fbb8c11d3' and name 'vitis-run_compile_Sniffer_Align'
+04/13/26 23:02:51: GUIDANCE_SMGR: creating guidance session with uuid: '01cf6ab0-e703-40f1-a910-1e0fbb8c11d3' and name 'vitis-run_compile_Sniffer_Align'
+04/13/26 23:02:51: SYSTEM_DIAGRAM: creating session with uuid: '01cf6ab0-e703-40f1-a910-1e0fbb8c11d3' and name 'vitis-run_compile_Sniffer_Align'
+04/13/26 23:02:54: Dispatch Server: Accepted socket connection from client
+04/13/26 23:02:54: Starting Socket connection
+04/13/26 23:03:04: SESSION_MGR: closing session for UUID '01cf6ab0-e703-40f1-a910-1e0fbb8c11d3' with name 'vitis-run_compile_Sniffer_Align'
+04/13/26 23:03:04: KERNEL_SVC: closing session for UUID '01cf6ab0-e703-40f1-a910-1e0fbb8c11d3' with name 'vitis-run_compile_Sniffer_Align'
+04/13/26 23:03:04: GUIDANCE_SMGR: closing session for UUID '01cf6ab0-e703-40f1-a910-1e0fbb8c11d3' with name 'vitis-run_compile_Sniffer_Align'
+04/13/26 23:03:04: SYSTEM_DIAGRAM: closing session for UUID '01cf6ab0-e703-40f1-a910-1e0fbb8c11d3' with name 'vitis-run_compile_Sniffer_Align'
+04/13/26 23:03:04: STOP_SERVER received, server token: 144a8816-c256-45bf-9ae8-d1ae32583cb4, passed token: 144a8816-c256-45bf-9ae8-d1ae32583cb4
+04/13/26 23:03:04: Socket received request to stop server.
+04/13/26 23:03:04: Dispatch Server: do_await_stop
+04/13/26 23:03:04: SERVER: destructor for server bound to port 6866
+04/14/26 20:54:13: Running xcd server. This server was built by gradle.
+04/14/26 20:54:13: Server was asked to start on port: '10018'
+04/14/26 20:54:13: Server is using token UUID: '0a686275-c4fd-4ea8-8dfa-2fdb2ef712b3'
+04/14/26 20:54:13: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+04/14/26 20:54:13: Attempting to start server on port '10018'
+04/14/26 20:54:13: Running Dispatch Server
+04/14/26 20:54:13: Version 2.2.0
+04/14/26 20:54:16: Dispatch Server: Accepted socket connection from client
+04/14/26 20:54:16: Starting Socket connection
+04/14/26 20:54:16: EXCHANGE_TOKEN received, server token: 0a686275-c4fd-4ea8-8dfa-2fdb2ef712b3, passed token: 0a686275-c4fd-4ea8-8dfa-2fdb2ef712b3
+04/14/26 20:54:16: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+04/14/26 20:54:16: SESSION_MGR: creating session with session uuid: '12575720-dd79-4560-9d7a-10718027d14d' and name 'v++_compile_Sniffer_Align'
+04/14/26 20:54:16: KERNEL_SVC: creating session with uuid: '12575720-dd79-4560-9d7a-10718027d14d' and name 'v++_compile_Sniffer_Align'
+04/14/26 20:54:16: GUIDANCE_SMGR: creating guidance session with uuid: '12575720-dd79-4560-9d7a-10718027d14d' and name 'v++_compile_Sniffer_Align'
+04/14/26 20:54:16: SYSTEM_DIAGRAM: creating session with uuid: '12575720-dd79-4560-9d7a-10718027d14d' and name 'v++_compile_Sniffer_Align'
+04/14/26 20:54:18: Dispatch Server: Accepted socket connection from client
+04/14/26 20:54:18: Starting Socket connection
+04/14/26 20:54:37: SESSION_MGR: closing session for UUID '12575720-dd79-4560-9d7a-10718027d14d' with name 'v++_compile_Sniffer_Align'
+04/14/26 20:54:37: KERNEL_SVC: closing session for UUID '12575720-dd79-4560-9d7a-10718027d14d' with name 'v++_compile_Sniffer_Align'
+04/14/26 20:54:37: GUIDANCE_SMGR: closing session for UUID '12575720-dd79-4560-9d7a-10718027d14d' with name 'v++_compile_Sniffer_Align'
+04/14/26 20:54:37: SYSTEM_DIAGRAM: closing session for UUID '12575720-dd79-4560-9d7a-10718027d14d' with name 'v++_compile_Sniffer_Align'
+04/14/26 20:54:37: STOP_SERVER received, server token: 0a686275-c4fd-4ea8-8dfa-2fdb2ef712b3, passed token: 0a686275-c4fd-4ea8-8dfa-2fdb2ef712b3
+04/14/26 20:54:37: Socket received request to stop server.
+04/14/26 20:54:37: Dispatch Server: do_await_stop
+04/14/26 20:54:37: SERVER: destructor for server bound to port 10018
+04/14/26 20:56:25: Running xcd server. This server was built by gradle.
+04/14/26 20:56:25: Server was asked to start on port: '12926'
+04/14/26 20:56:25: Server is using token UUID: '2b062c94-0e08-44f0-b4ff-e4316545480a'
+04/14/26 20:56:25: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+04/14/26 20:56:25: Attempting to start server on port '12926'
+04/14/26 20:56:25: Running Dispatch Server
+04/14/26 20:56:25: Version 2.2.0
+04/14/26 20:56:28: Dispatch Server: Accepted socket connection from client
+04/14/26 20:56:28: Starting Socket connection
+04/14/26 20:56:28: EXCHANGE_TOKEN received, server token: 2b062c94-0e08-44f0-b4ff-e4316545480a, passed token: 2b062c94-0e08-44f0-b4ff-e4316545480a
+04/14/26 20:56:28: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+04/14/26 20:56:28: SESSION_MGR: creating session with session uuid: '73e89a8b-d3fe-4df0-b7b1-794e5f8c555d' and name 'vitis-run_compile_Sniffer_Align'
+04/14/26 20:56:28: KERNEL_SVC: creating session with uuid: '73e89a8b-d3fe-4df0-b7b1-794e5f8c555d' and name 'vitis-run_compile_Sniffer_Align'
+04/14/26 20:56:28: GUIDANCE_SMGR: creating guidance session with uuid: '73e89a8b-d3fe-4df0-b7b1-794e5f8c555d' and name 'vitis-run_compile_Sniffer_Align'
+04/14/26 20:56:28: SYSTEM_DIAGRAM: creating session with uuid: '73e89a8b-d3fe-4df0-b7b1-794e5f8c555d' and name 'vitis-run_compile_Sniffer_Align'
+04/14/26 20:56:30: Dispatch Server: Accepted socket connection from client
+04/14/26 20:56:30: Starting Socket connection
+04/14/26 20:56:36: SESSION_MGR: closing session for UUID '73e89a8b-d3fe-4df0-b7b1-794e5f8c555d' with name 'vitis-run_compile_Sniffer_Align'
+04/14/26 20:56:36: KERNEL_SVC: closing session for UUID '73e89a8b-d3fe-4df0-b7b1-794e5f8c555d' with name 'vitis-run_compile_Sniffer_Align'
+04/14/26 20:56:36: GUIDANCE_SMGR: closing session for UUID '73e89a8b-d3fe-4df0-b7b1-794e5f8c555d' with name 'vitis-run_compile_Sniffer_Align'
+04/14/26 20:56:36: SYSTEM_DIAGRAM: closing session for UUID '73e89a8b-d3fe-4df0-b7b1-794e5f8c555d' with name 'vitis-run_compile_Sniffer_Align'
+04/14/26 20:56:36: STOP_SERVER received, server token: 2b062c94-0e08-44f0-b4ff-e4316545480a, passed token: 2b062c94-0e08-44f0-b4ff-e4316545480a
+04/14/26 20:56:36: Socket received request to stop server.
+04/14/26 20:56:36: Dispatch Server: do_await_stop
+04/14/26 20:56:36: SERVER: destructor for server bound to port 12926

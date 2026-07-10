@@ -1,8 +1,0 @@
-dma_write_512bit_gmem_m_axi
-dma_write_512bit_control_s_axi
-dma_write_512bit_regslice_both
-dma_write_512bit_regslice_both
-dma_write_512bit_regslice_both
-dma_write_512bit_regslice_both
-dma_write_512bit_flow_control_loop_pipe
-dma_write_512bit

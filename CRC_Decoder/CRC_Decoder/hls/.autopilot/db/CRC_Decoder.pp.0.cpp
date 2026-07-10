@@ -50002,6 +50002,8 @@ private:
 
 
 
+
+
 typedef ap_axiu<16, 0, 0, 0> axis_data_t;
 typedef ap_axiu<16, 2, 0, 0> axis_crc_t;
 
@@ -50013,7 +50015,7 @@ __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
 ) {
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=CRC_Decoder
-# 15 "CRC_Decoder.cpp"
+# 17 "CRC_Decoder.cpp"
 
 #pragma HLS INTERFACE mode=ap_ctrl_none port=return
 #pragma HLS INTERFACE mode=axis register_mode=both port=S_AXI register
@@ -50029,11 +50031,11 @@ __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
         return out;
     };
 
-    static uint16_t cnt = 0;
+    static uint32_t i = 0;
 
  static ap_uint<1> lfsr_q[16], lfsr_c[16];
 
-    if (cnt == 0) {
+    if (i == 0) {
 
         axis_data_t in;
         ap_uint<16> in_data;
@@ -50043,7 +50045,7 @@ __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
 
         in_data = in.data;
 
-        VITIS_LOOP_44_1: for (uint8_t j = 0; j < 16; j++) {
+        VITIS_LOOP_46_1: for (uint8_t j = 0; j < 16; j++) {
 #pragma HLS UNROLL
             lfsr_q[j] = ap_uint<1>(1);
         }
@@ -50065,9 +50067,9 @@ __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
         lfsr_c[14] = lfsr_q[2] ^ lfsr_q[6] ^ lfsr_q[9] ^ lfsr_q[10] ^ in_data[2] ^ in_data[6] ^ in_data[9] ^ in_data[10];
         lfsr_c[15] = lfsr_q[3] ^ lfsr_q[7] ^ lfsr_q[10] ^ lfsr_q[11] ^ in_data[3] ^ in_data[7] ^ in_data[10] ^ in_data[11];
 
-        cnt++;
+        i++;
     }
-    else if (cnt < 4096 / 4 - 1) {
+    else if (i < (709632 - 16) / 16) {
 
         axis_data_t in;
         ap_uint<16> in_data;
@@ -50077,7 +50079,7 @@ __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
 
         in_data = in.data;
 
-        VITIS_LOOP_78_2: for (uint8_t j = 0; j < 16; j++) {
+        VITIS_LOOP_80_2: for (uint8_t j = 0; j < 16; j++) {
 #pragma HLS UNROLL
             lfsr_q[j] = lfsr_c[j];
         }
@@ -50099,7 +50101,7 @@ __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
         lfsr_c[14] = lfsr_q[2] ^ lfsr_q[6] ^ lfsr_q[9] ^ lfsr_q[10] ^ in_data[2] ^ in_data[6] ^ in_data[9] ^ in_data[10];
         lfsr_c[15] = lfsr_q[3] ^ lfsr_q[7] ^ lfsr_q[10] ^ lfsr_q[11] ^ in_data[3] ^ in_data[7] ^ in_data[10] ^ in_data[11];
 
-        cnt++;
+        i++;
 
     }
     else {
@@ -50112,7 +50114,7 @@ __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
 
         ap_uint<16> crc;
 
-        VITIS_LOOP_113_3: for (uint8_t i = 0; i < 16; i++) {
+        VITIS_LOOP_115_3: for (uint8_t i = 0; i < 16; i++) {
 #pragma HLS UNROLL
             crc[i] = lfsr_c[i];
         }
@@ -50122,7 +50124,7 @@ __attribute__((sdx_kernel("CRC_Decoder", 0))) void CRC_Decoder (
 
         M_AXI.write(data_to_crc(in, 1, crc_res));
 
-        cnt = 0;
+        i = 0;
 
     }
 }

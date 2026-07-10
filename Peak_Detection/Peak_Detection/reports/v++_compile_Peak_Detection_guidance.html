@@ -3407,7 +3407,7 @@ window.onload = function () { addSorting(); }
 <center><h1>Design Guidance Report</h1></center><center><table class="header" border="0">
 <tr><td><b>Copyright</b></td><td>Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.</td></tr>
 <tr><td><b>Tool Version</b></td><td>xcd v.2025.2 (win64) Build 0 </td></tr>
-<tr><td><b>Date</b></td><td>Fri Jan  9 21:28:58 2026</td></tr>
+<tr><td><b>Date</b></td><td>Thu Jul  2 14:55:09 2026</td></tr>
 <tr><td><b>Host</b></td><td>N-bomb running 64-bit major release  (build 9200)</td></tr>
 <tr><td><b>Command</b></td><td>C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\Project\2025_ISAC\HLS_Repository\Peak_Detection\hls_config.cfg --work_dir Peak_Detection </td></tr>
 </table></center><br>
@@ -3416,7 +3416,7 @@ window.onload = function () { addSorting(); }
 <tr><td><a href="#VIOLATION DETAILS">2 VIOLATION DETAILS</a></tr></td>
 </table>
 <a name="REPORT SUMMARY"></a><h1>1 REPORT SUMMARY</h1>
-<pre>Violations found: 6
+<pre>Violations found: 3
 </pre>
 <pre>Rule Specs Violated: 2
 </pre>
@@ -3434,7 +3434,7 @@ window.onload = function () { addSorting(); }
 <th align="left" width="380">Resolution</th>
 </tr>
 <tr>
-<td align="left">6</td>
+<td align="left">3</td>
 <td align="left">Kernel</td>
 <td align="left">ADVISORY</td>
 <td align="left"><undefined></td>
@@ -3450,58 +3450,17 @@ window.onload = function () { addSorting(); }
 <td align="left"><undefined></td>
 <td align="left">HLS Kernel Related</td>
 <td align="left">Accelerator.Peak_Detection.Kernel</td>
-<td align="left">Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln49', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Peak_Detection\Peak_Detection.cpp#line=49">Peak_Detection.cpp</a>) to 'br' operation ('br_ln49', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Peak_Detection\Peak_Detection.cpp#line=49">Peak_Detection.cpp</a>) (combination delay: 1.512 ns) to honor II or Latency constraint in region 'Peak_Detection'.
+<td align="left">Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln52', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Peak_Detection\Peak_Detection.cpp#line=52">Peak_Detection.cpp</a>) to 'br' operation ('br_ln0') (combination delay: 1.939 ns) to honor II or Latency constraint in region 'Peak_Detection'.
 </td>
 <td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 <tr>
-<td align="left">3</td>
+<td align="left">2</td>
 <td align="left">Throughput</td>
 <td align="left">ADVISORY</td>
 <td align="left"><undefined></td>
 <td align="left">HLS Throughput Related</td>
 <td align="left">Accelerator.Peak_Detection.Throughput</td>
-<td align="left">%s</td>
-<td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">2</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.Peak_Detection.Kernel</td>
-<td align="left">Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln49', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Peak_Detection\Peak_Detection.cpp#line=49">Peak_Detection.cpp</a>) to 'br' operation ('br_ln0') (combination delay: 1.939 ns) to honor II or Latency constraint in region 'Peak_Detection'.
-</td>
-<td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">5</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.Peak_Detection.Kernel</td>
-<td align="left">The critical path in module 'Peak_Detection' consists of the following:
-	'load' operation 64 bit ('peak_abs_load', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Peak_Detection\Peak_Detection.cpp#line=49">Peak_Detection.cpp</a>) on static variable 'peak_abs' [29]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln49', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Peak_Detection\Peak_Detection.cpp#line=49">Peak_Detection.cpp</a>) [30]  (1.085 ns)
-	multiplexor before 'phi' operation 1 bit ('peak_abs_flag_0') [38]  (0.427 ns)
-	'br' operation ('br_ln52', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Peak_Detection\Peak_Detection.cpp#line=52">Peak_Detection.cpp</a>) [36]  (0.427 ns)
-	'phi' operation 1 bit ('peak_abs_flag_0') [38]  (0.000 ns)
-	multiplexor before 'phi' operation 1 bit ('peak_abs_flag_1') [48]  (0.427 ns)
-	'phi' operation 1 bit ('peak_abs_flag_1') [48]  (0.000 ns)
-	'store' operation ('peak_abs_write_ln50', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Peak_Detection\Peak_Detection.cpp#line=50">Peak_Detection.cpp</a>) of variable 'in_abs' 64 bit on static variable 'peak_abs' [54]  (0.000 ns)
-
-</td>
-<td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">4</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.Peak_Detection.Kernel</td>
 <td align="left">%s</td>
 <td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>

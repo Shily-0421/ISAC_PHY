@@ -97,13 +97,13 @@ reg    QAM16_IMAG_ce3_local;
 reg    QAM16_IMAG_ce2_local;
 reg    QAM16_IMAG_ce1_local;
 reg    QAM16_IMAG_ce0_local;
-wire  signed [15:0] sext_ln55_fu_279_p1;
-wire  signed [15:0] sext_ln52_fu_271_p1;
+wire  signed [15:0] sext_ln54_fu_279_p1;
 wire  signed [15:0] sext_ln53_fu_275_p1;
-wire  signed [15:0] sext_ln50_fu_263_p1;
+wire  signed [15:0] sext_ln52_fu_271_p1;
 wire  signed [15:0] sext_ln51_fu_267_p1;
-wire  signed [15:0] sext_ln48_fu_255_p1;
+wire  signed [15:0] sext_ln50_fu_263_p1;
 wire  signed [15:0] sext_ln49_fu_259_p1;
+wire  signed [15:0] sext_ln48_fu_255_p1;
 wire   [126:0] combined_data_fu_283_p9;
 reg   [0:0] ap_NS_iter0_fsm;
 reg   [1:0] ap_NS_iter1_fsm;
@@ -599,7 +599,7 @@ always @ (*) begin
     ap_rst_n_inv = ~ap_rst_n;
 end
 
-assign combined_data_fu_283_p9 = {{{{{{{{QAM16_REAL_q0}, {sext_ln55_fu_279_p1}}, {sext_ln52_fu_271_p1}}, {sext_ln53_fu_275_p1}}, {sext_ln50_fu_263_p1}}, {sext_ln51_fu_267_p1}}, {sext_ln48_fu_255_p1}}, {sext_ln49_fu_259_p1}};
+assign combined_data_fu_283_p9 = {{{{{{{{QAM16_IMAG_q0}, {sext_ln54_fu_279_p1}}, {sext_ln53_fu_275_p1}}, {sext_ln52_fu_271_p1}}, {sext_ln51_fu_267_p1}}, {sext_ln50_fu_263_p1}}, {sext_ln49_fu_259_p1}}, {sext_ln48_fu_255_p1}};
 
 assign sext_ln48_fu_255_p1 = $signed(QAM16_REAL_q3);
 
@@ -613,7 +613,7 @@ assign sext_ln52_fu_271_p1 = $signed(QAM16_REAL_q1);
 
 assign sext_ln53_fu_275_p1 = $signed(QAM16_IMAG_q1);
 
-assign sext_ln55_fu_279_p1 = $signed(QAM16_IMAG_q0);
+assign sext_ln54_fu_279_p1 = $signed(QAM16_REAL_q0);
 
 assign symbol_0_fu_207_p1 = S_AXIS_TDATA_int_regslice[3:0];
 

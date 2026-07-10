@@ -1,0 +1,104 @@
+  **** HLS Build v2025.2 6295257
+INFO: [HLS 200-2005] Using work_dir C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./S2MM_Writer.cpp' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=S2MM_Writer' from hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xczu47dr-ffve1156-2-i' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu47dr-ffve1156-2-i'
+INFO: [HLS 200-1465] Applying config ini 'clock=400MHz' from hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.5ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 3.611 seconds; current allocated memory: 137.227 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file 'S2MM_Writer.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 4.152 seconds; current allocated memory: 139.711 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 72 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 19 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 20 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 20 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 21 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 31 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 38 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 7.864 seconds; current allocated memory: 141.586 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.002 seconds; current allocated memory: 141.586 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.013 seconds; current allocated memory: 145.926 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.018 seconds; current allocated memory: 147.344 MB.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.036 seconds; current allocated memory: 168.227 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.041 seconds; current allocated memory: 170.996 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'S2MM_Writer' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'S2MM_Writer_Pipeline_VITIS_LOOP_20_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_20_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 9, loop 'VITIS_LOOP_20_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.145 seconds; current allocated memory: 174.820 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.016 seconds; current allocated memory: 175.848 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'S2MM_Writer' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.026 seconds; current allocated memory: 175.945 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.015 seconds; current allocated memory: 175.977 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'S2MM_Writer_Pipeline_VITIS_LOOP_20_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'S2MM_Writer_Pipeline_VITIS_LOOP_20_1' pipeline 'VITIS_LOOP_20_1' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'S2MM_Writer_Pipeline_VITIS_LOOP_20_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.029 seconds; current allocated memory: 177.574 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'S2MM_Writer' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] Design contains AXI ports. Reset is fixed to synchronous and active low.
+INFO: [RTGEN 206-500] Setting interface mode on port 'S2MM_Writer/gmem0' to 'm_axi'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'S2MM_Writer/gmem' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'S2MM_Writer/S_AXIS' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'S2MM_Writer/offset_words' to 's_axilite & ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'S2MM_Writer' to 's_axilite & ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Bundling port 'offset_words' and 'return' to AXI-Lite port control.
+INFO: [RTGEN 206-100] Bundling port 'gmem' to AXI-Lite port control_r.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'S2MM_Writer'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.722 seconds; current allocated memory: 179.930 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.378 seconds; current allocated memory: 183.543 MB.
+INFO: [HLS 200-2225] Wrote inferred directives to file C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/syn/inferred_directives.ini
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.676 seconds; current allocated memory: 188.297 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for S2MM_Writer.
+INFO: [VLOG 209-307] Generating Verilog RTL for S2MM_Writer.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 547.95 MHz
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 1 seconds. Total elapsed time: 18.77 seconds; peak allocated memory: 188.363 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 23s

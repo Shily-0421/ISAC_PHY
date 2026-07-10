@@ -51,38 +51,38 @@ Diagnostics:
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_31_1:  '
+      Message:         'Added loop label VITIS_LOOP_45_1:  '
       FilePath:        CRC_Encoder.cpp
-      FileOffset:      31
+      FileOffset:      45
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp'
-          Offset:          2237561
+          Offset:          2237863
           Length:          0
-          ReplacementText: 'VITIS_LOOP_31_1: '
+          ReplacementText: 'VITIS_LOOP_45_1: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_65_2:  '
+      Message:         'Added loop label VITIS_LOOP_80_2:  '
       FilePath:        CRC_Encoder.cpp
-      FileOffset:      65
+      FileOffset:      80
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp'
-          Offset:          2240457
+          Offset:          2240775
           Length:          0
-          ReplacementText: 'VITIS_LOOP_65_2: '
+          ReplacementText: 'VITIS_LOOP_80_2: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_95_3:  '
+      Message:         'Added loop label VITIS_LOOP_110_3:  '
       FilePath:        CRC_Encoder.cpp
-      FileOffset:      95
+      FileOffset:      110
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp'
-          Offset:          2243245
+          Offset:          2243561
           Length:          0
-          ReplacementText: 'VITIS_LOOP_95_3: '
+          ReplacementText: 'VITIS_LOOP_110_3: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder'
 ...

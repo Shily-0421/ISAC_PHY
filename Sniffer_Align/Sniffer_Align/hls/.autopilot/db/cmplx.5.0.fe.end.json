@@ -1,0 +1,20 @@
+{
+    "0": {
+        "name": "Sniffer_Align",
+        "file": "Sniffer_Align.cpp",
+        "fileloc": "9",
+        "instructions": "54",
+        "total_instructions": "54",
+        "calls": "",
+        "basicblocks": "9",
+        "memory_accesses": "11",
+        "control_depth": "2",
+        "def_use_depth": "4",
+        "loads": {
+            "G": "3"
+        },
+        "stores": {
+            "G": "4"
+        }
+    }
+}

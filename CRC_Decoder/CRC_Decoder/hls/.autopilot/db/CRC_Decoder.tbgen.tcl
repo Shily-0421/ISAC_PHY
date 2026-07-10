@@ -90,7 +90,7 @@ set ArgLastReadFirstWriteLatency {
 		M_AXI_V_strb_V {Type O LastRead -1 FirstWrite 0}
 		M_AXI_V_user_V {Type O LastRead -1 FirstWrite 0}
 		M_AXI_V_last_V {Type O LastRead -1 FirstWrite 0}
-		cnt {Type IO LastRead -1 FirstWrite -1}
+		i {Type IO LastRead -1 FirstWrite -1}
 		CRC_Decoder_stream_stream_axis_0_lfsr_c_9 {Type IO LastRead -1 FirstWrite -1}
 		CRC_Decoder_stream_stream_axis_0_lfsr_c_8 {Type IO LastRead -1 FirstWrite -1}
 		CRC_Decoder_stream_stream_axis_0_lfsr_c_7 {Type IO LastRead -1 FirstWrite -1}

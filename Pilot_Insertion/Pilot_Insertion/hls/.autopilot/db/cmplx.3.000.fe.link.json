@@ -1,7 +1,7 @@
 {
   "0": {
     "basicblocks": 18,
-    "calls": "3",
+    "calls": "1",
     "control_depth": 3,
     "def_use_depth": 3,
     "file": "Pilot_Insertion.cpp",
@@ -23,30 +23,6 @@
     "basicblocks": 1,
     "calls": "",
     "control_depth": 0,
-    "def_use_depth": 0,
-    "file": "Pilot_Insertion.pp.0.cpp",
-    "fileloc": 0,
-    "instructions": 3,
-    "memory_accesses": 0,
-    "name": "__cxx_global_var_init.1",
-    "total_instructions": 773
-  },
-  "2": {
-    "basicblocks": 1,
-    "calls": "4 1",
-    "control_depth": 0,
-    "def_use_depth": 0,
-    "file": "Pilot_Insertion.pp.0.cpp",
-    "fileloc": 0,
-    "instructions": 3,
-    "memory_accesses": 0,
-    "name": "",
-    "total_instructions": 1549
-  },
-  "3": {
-    "basicblocks": 1,
-    "calls": "",
-    "control_depth": 0,
     "def_use_depth": 2,
     "file": "Pilot_Insertion.cpp",
     "fileloc": 83,
@@ -60,6 +36,30 @@
       "L": 2
     },
     "total_instructions": 29
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "4 3",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "Pilot_Insertion.pp.0.cpp",
+    "fileloc": 0,
+    "instructions": 3,
+    "memory_accesses": 0,
+    "name": "",
+    "total_instructions": 1549
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "Pilot_Insertion.pp.0.cpp",
+    "fileloc": 0,
+    "instructions": 3,
+    "memory_accesses": 0,
+    "name": "__cxx_global_var_init.1",
+    "total_instructions": 773
   },
   "4": {
     "basicblocks": 1,

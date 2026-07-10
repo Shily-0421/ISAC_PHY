@@ -50001,6 +50001,7 @@ private:
 # 15 "Peak_Detection.cpp"
 typedef ap_axiu<64, 0, 0, 0> axis_complex_t;
 typedef ap_uint<16> index_t;
+typedef ap_axiu<64, 16, 0, 0> axis_index_t;
 
 uint64_t complex_abs(
     int32_t a_real,
@@ -50014,15 +50015,17 @@ uint64_t complex_abs(
 
 __attribute__((sdx_kernel("Peak_Detection", 0))) void Peak_Detection(
     hls::stream<axis_complex_t> &S_AXIS,
-    index_t &M_AXI
+    hls::stream<axis_index_t> &M_AXIS
+
 ) {
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=Peak_Detection
-# 31 "Peak_Detection.cpp"
+# 33 "Peak_Detection.cpp"
 
 #pragma HLS INTERFACE mode=ap_ctrl_none port=return
 #pragma HLS INTERFACE mode=axis register_mode=both port=S_AXIS register
-#pragma HLS INTERFACE mode=ap_vld port=M_AXI register
+
+#pragma HLS INTERFACE mode=axis register_mode=both port=M_AXIS register
 #pragma HLS PIPELINE style=flp II=1
 
     static uint64_t peak_abs = 0;
@@ -50043,7 +50046,10 @@ __attribute__((sdx_kernel("Peak_Detection", 0))) void Peak_Detection(
     }
 
     if (in.last) {
-        M_AXI = peak_index;
+        axis_index_t out;
+        out.data = peak_abs;
+        out.user = peak_index;
+        M_AXIS.write(out);
         peak_abs = 0;
         cnt = 0;
     }

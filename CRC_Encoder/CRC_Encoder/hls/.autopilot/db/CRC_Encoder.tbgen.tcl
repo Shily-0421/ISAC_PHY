@@ -3,8 +3,8 @@ set isTopModule 1
 set isCombinational 0
 set isDatapathOnly 0
 set isPipelined 1
-set isPipelined_legacy 0
-set pipeline_type none
+set isPipelined_legacy 1
+set pipeline_type function_flushable
 set FunctionProtocol ap_ctrl_none
 set restart_counter_num 0
 set isOneStateSeq 0
@@ -77,15 +77,15 @@ set NewPortList {[
 
 set ArgLastReadFirstWriteLatency {
 	CRC_Encoder {
-		S_AXI_V_data_V {Type I LastRead 0 FirstWrite -1}
-		S_AXI_V_keep_V {Type I LastRead 0 FirstWrite -1}
-		S_AXI_V_strb_V {Type I LastRead 0 FirstWrite -1}
-		S_AXI_V_last_V {Type I LastRead 0 FirstWrite -1}
-		M_AXI_V_data_V {Type O LastRead -1 FirstWrite 0}
-		M_AXI_V_keep_V {Type O LastRead -1 FirstWrite 0}
-		M_AXI_V_strb_V {Type O LastRead -1 FirstWrite 0}
-		M_AXI_V_last_V {Type O LastRead -1 FirstWrite 0}
-		cnt {Type IO LastRead -1 FirstWrite -1}
+		S_AXI_V_data_V {Type I LastRead 1 FirstWrite -1}
+		S_AXI_V_keep_V {Type I LastRead 1 FirstWrite -1}
+		S_AXI_V_strb_V {Type I LastRead 1 FirstWrite -1}
+		S_AXI_V_last_V {Type I LastRead 1 FirstWrite -1}
+		M_AXI_V_data_V {Type O LastRead -1 FirstWrite 1}
+		M_AXI_V_keep_V {Type O LastRead -1 FirstWrite 1}
+		M_AXI_V_strb_V {Type O LastRead -1 FirstWrite 1}
+		M_AXI_V_last_V {Type O LastRead -1 FirstWrite 1}
+		i {Type IO LastRead -1 FirstWrite -1}
 		CRC_Encoder_stream_stream_axis_0_lfsr_c_9 {Type IO LastRead -1 FirstWrite -1}
 		CRC_Encoder_stream_stream_axis_0_lfsr_c_8 {Type IO LastRead -1 FirstWrite -1}
 		CRC_Encoder_stream_stream_axis_0_lfsr_c_7 {Type IO LastRead -1 FirstWrite -1}
@@ -106,8 +106,8 @@ set ArgLastReadFirstWriteLatency {
 set hasDtUnsupportedChannel 0
 
 set PerformanceInfo {[
-	{"Name" : "Latency", "Min" : "1", "Max" : "1"}
-	, {"Name" : "Interval", "Min" : "2", "Max" : "2"}
+	{"Name" : "Latency", "Min" : "2", "Max" : "2"}
+	, {"Name" : "Interval", "Min" : "1", "Max" : "1"}
 ]}
 
 set PipelineEnableSignalInfo {[

@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"AXI4_Stream_Counter": {
+			"proto_instances": {
+			}
+		}
+	}
+}

@@ -1,0 +1,24 @@
+
+
+Implementation tool: Xilinx Vivado v.2025.2
+Project:             Peak_Detection
+Solution:            hls
+Device target:       xczu47dr-ffve1156-2-i
+Report date:         Thu Jul 02 15:10:22 +0800 2026
+
+#=== Post-Implementation Resource usage ===
+SLICE:            0
+LUT:            405
+FF:             886
+DSP:              8
+BRAM:             0
+URAM:             0
+LATCH:            0
+SRL:              0
+CLB:             94
+
+#=== Final timing ===
+CP required:                     2.500
+CP achieved post-synthesis:      1.765
+CP achieved post-implementation: 2.081
+Timing met

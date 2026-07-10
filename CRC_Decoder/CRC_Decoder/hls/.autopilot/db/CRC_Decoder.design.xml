@@ -11,17 +11,17 @@
 <Name>CRC_Decoder</Name>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
-<TargetClockPeriod>2.04</TargetClockPeriod>
-<ClockUncertainty>0.55</ClockUncertainty>
+<TargetClockPeriod>2.50</TargetClockPeriod>
+<ClockUncertainty>0.68</ClockUncertainty>
 <EstimatedClockPeriod>1.485</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <Best-caseLatency>2</Best-caseLatency>
 <Average-caseLatency>2</Average-caseLatency>
 <Worst-caseLatency>2</Worst-caseLatency>
-<Best-caseRealTimeLatency>4.070 ns</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>4.070 ns</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>4.070 ns</Worst-caseRealTimeLatency>
+<Best-caseRealTimeLatency>5.000 ns</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>5.000 ns</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>5.000 ns</Worst-caseRealTimeLatency>
 <PipelineInitiationInterval>3</PipelineInitiationInterval>
 <PipelineType>no</PipelineType>
 <PerformancePragma>-</PerformancePragma>
@@ -29,15 +29,15 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>CRC_Decoder.cpp:12</SourceLocation>
+<SourceLocation>CRC_Decoder.cpp:14</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
 <Resources>
-<FF>95</FF>
+<FF>107</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>~0</UTIL_FF>
-<LUT>753</LUT>
+<LUT>771</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
 <UTIL_LUT>~0</UTIL_LUT>
 <BRAM_18K>0</BRAM_18K>

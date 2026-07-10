@@ -3407,7 +3407,7 @@ window.onload = function () { addSorting(); }
 <center><h1>Design Guidance Report</h1></center><center><table class="header" border="0">
 <tr><td><b>Copyright</b></td><td>Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.</td></tr>
 <tr><td><b>Tool Version</b></td><td>xcd v.2025.2 (win64) Build 0 </td></tr>
-<tr><td><b>Date</b></td><td>Thu Jan  8 21:58:59 2026</td></tr>
+<tr><td><b>Date</b></td><td>Sat Mar 28 17:21:47 2026</td></tr>
 <tr><td><b>Host</b></td><td>N-bomb running 64-bit major release  (build 9200)</td></tr>
 <tr><td><b>Command</b></td><td>C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\Project\2025_ISAC\HLS_Repository\SSB_Insertion\hls_config.cfg --work_dir SSB_Insertion </td></tr>
 </table></center><br>
@@ -3434,6 +3434,16 @@ window.onload = function () { addSorting(); }
 <th align="left" width="380">Resolution</th>
 </tr>
 <tr>
+<td align="left">5</td>
+<td align="left">Kernel</td>
+<td align="left">ADVISORY</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Kernel Related</td>
+<td align="left">Accelerator.SSB_Insertion.Kernel</td>
+<td align="left">%s</td>
+<td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
 <td align="left">2</td>
 <td align="left">Throughput</td>
 <td align="left">ADVISORY</td>
@@ -3441,23 +3451,6 @@ window.onload = function () { addSorting(); }
 <td align="left">HLS Throughput Related</td>
 <td align="left">Accelerator.SSB_Insertion.Throughput</td>
 <td align="left">%s</td>
-<td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">4</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.SSB_Insertion.Kernel</td>
-<td align="left">The critical path in module 'SSB_Insertion' consists of the following:
-	'load' operation 9 bit ('cnt_s3_load', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=87">SSB_Insertion.cpp</a>) on static variable 'cnt_s3' [63]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln87', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=87">SSB_Insertion.cpp</a>) [64]  (0.776 ns)
-	'xor' operation 1 bit ('xor_ln87', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=87">SSB_Insertion.cpp</a>) [67]  (0.000 ns)
-	'select' operation 2 bit ('select_ln87_1_cast', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=87">SSB_Insertion.cpp</a>) [68]  (0.287 ns)
-	'store' operation ('state_write_ln87', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=87">SSB_Insertion.cpp</a>) of variable 'select_ln87_1_cast', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=87">SSB_Insertion.cpp</a> 2 bit on static variable 'state' [70]  (0.525 ns)
-
-</td>
 <td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 <tr>
@@ -3471,24 +3464,30 @@ window.onload = function () { addSorting(); }
 <td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 <tr>
+<td align="left">4</td>
+<td align="left">Kernel</td>
+<td align="left">WARNING</td>
+<td align="left"><undefined></td>
+<td align="left">HLS Kernel Related</td>
+<td align="left">Accelerator.SSB_Insertion.Kernel</td>
+<td align="left">The critical path in module 'SSB_Insertion' consists of the following:
+	'load' operation 20 bit ('cnt_s2_load', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=65">SSB_Insertion.cpp</a>) on static variable 'cnt_s2' [39]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln65', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=65">SSB_Insertion.cpp</a>) [40]  (0.894 ns)
+	'select' operation 2 bit ('select_ln65_1', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=65">SSB_Insertion.cpp</a>) [43]  (0.179 ns)
+	'store' operation ('state_write_ln65', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=65">SSB_Insertion.cpp</a>) of variable 'select_ln65_1', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=65">SSB_Insertion.cpp</a> 2 bit on static variable 'state' [45]  (0.525 ns)
+
+</td>
+<td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
+</tr>
+<tr>
 <td align="left">1</td>
 <td align="left">Kernel</td>
 <td align="left">WARNING</td>
 <td align="left"><undefined></td>
 <td align="left">HLS Kernel Related</td>
 <td align="left">Accelerator.SSB_Insertion.Kernel</td>
-<td align="left">Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln87', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=87">SSB_Insertion.cpp</a>) to 'store' operation ('state_write_ln87', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=87">SSB_Insertion.cpp</a>) of variable 'select_ln87_1_cast', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=87">SSB_Insertion.cpp</a> 2 bit on static variable 'state' (combination delay: 1.588 ns) to honor II or Latency constraint in region 'SSB_Insertion'.
+<td align="left">Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln65', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=65">SSB_Insertion.cpp</a>) to 'store' operation ('state_write_ln65', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=65">SSB_Insertion.cpp</a>) of variable 'select_ln65_1', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion\SSB_Insertion.cpp#line=65">SSB_Insertion.cpp</a> 2 bit on static variable 'state' (combination delay: 1.59775 ns) to honor II or Latency constraint in region 'SSB_Insertion'.
 </td>
-<td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">5</td>
-<td align="left">Kernel</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.SSB_Insertion.Kernel</td>
-<td align="left">%s</td>
 <td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 </table>

@@ -43,12 +43,12 @@ set TargetInfo xczu47dr:-ffve1156:-2-i
 set SourceFiles {sc {} c ../../Packet_Counter.cpp}
 set SourceFlags {sc {} c {{}}}
 set DirectiveFile {}
-set TBFiles {bc {} c {} sc {} cas {} vhdl {} verilog {}}
+set TBFiles {verilog C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/tb.cpp bc C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/tb.cpp vhdl C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/tb.cpp sc C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/tb.cpp cas C:/Project/2025_ISAC/HLS_Repository/Packet_Counter/tb.cpp c {}}
 set SpecLanguage C
 set TVInFiles {bc {} c {} sc {} cas {} vhdl {} verilog {}}
 set TVOutFiles {bc {} c {} sc {} cas {} vhdl {} verilog {}}
-set TBTops {bc "" c "" sc "" cas "" vhdl "" verilog ""}
-set TBInstNames {bc "" c "" sc "" cas "" vhdl "" verilog ""}
+set TBTops {verilog {} bc {} vhdl {} sc {} cas {} c {}}
+set TBInstNames {verilog {} bc {} vhdl {} sc {} cas {} c {}}
 set XDCFiles {}
 set ExtraGlobalOptions {"area_timing" 1 "clock_gate" 1 "impl_flow" map "power_gate" 0}
 set TBTVFileNotFound {}

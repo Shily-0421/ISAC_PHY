@@ -1,4 +1,4 @@
-In file included from Frame_Unpacker.cpp:65:
+In file included from Frame_Unpacker.cpp:2:
 C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h:149:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=inline_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=get_data_XLX_SEP_ PragmaOptions=_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS inline
 ^
@@ -32,22 +32,16 @@ C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h:440:1: warning
 directive:1:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=top_XLX_SEP_ PragmaContext=directive_XLX_SEP_ PragmaFunction=Frame_Unpacker_XLX_SEP_ PragmaOptions=name=Frame_Unpacker_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLSDIRECTIVE TOP name=Frame_Unpacker
 ^
-Frame_Unpacker.cpp:95:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Frame_Unpacker_XLX_SEP_ PragmaOptions=mode=ap_ctrl_none port=return_XLX_SEP_ [-Wdump-hls-pragmas]
+Frame_Unpacker.cpp:28:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Frame_Unpacker_XLX_SEP_ PragmaOptions=mode=ap_ctrl_none port=return_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS INTERFACE mode=ap_ctrl_none port=return
 ^
-Frame_Unpacker.cpp:96:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Frame_Unpacker_XLX_SEP_ PragmaOptions=mode=axis register_mode=both port=S_AXIS register_XLX_SEP_ [-Wdump-hls-pragmas]
+Frame_Unpacker.cpp:29:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Frame_Unpacker_XLX_SEP_ PragmaOptions=mode=axis register_mode=both port=S_AXIS register_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS INTERFACE mode=axis register_mode=both port=S_AXIS register
 ^
-Frame_Unpacker.cpp:97:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Frame_Unpacker_XLX_SEP_ PragmaOptions=mode=axis register_mode=both port=M_AXIS register_XLX_SEP_ [-Wdump-hls-pragmas]
+Frame_Unpacker.cpp:30:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=interface_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Frame_Unpacker_XLX_SEP_ PragmaOptions=mode=axis register_mode=both port=M_AXIS register_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS INTERFACE mode=axis register_mode=both port=M_AXIS register
 ^
-Frame_Unpacker.cpp:114:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Frame_Unpacker_XLX_SEP_ PragmaOptions=II=1 style=flp_XLX_SEP_ [-Wdump-hls-pragmas]
+Frame_Unpacker.cpp:67:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Frame_Unpacker_XLX_SEP_ PragmaOptions=II=1 style=flp_XLX_SEP_ [-Wdump-hls-pragmas]
 #pragma HLS PIPELINE II=1 style=flp
 ^
-Frame_Unpacker.cpp:139:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Frame_Unpacker_XLX_SEP_ PragmaOptions=II=1 style=flp_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS PIPELINE II=1 style=flp
-^
-Frame_Unpacker.cpp:168:1: warning: HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=pipeline_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=Frame_Unpacker_XLX_SEP_ PragmaOptions=II=1 style=flp_XLX_SEP_ [-Wdump-hls-pragmas]
-#pragma HLS PIPELINE II=1 style=flp
-^
-17 warnings generated.
+15 warnings generated.

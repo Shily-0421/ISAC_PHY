@@ -51,38 +51,38 @@ Diagnostics:
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Scrambler'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_31_1:  '
+      Message:         'Added loop label VITIS_LOOP_35_1:  '
       FilePath:        Scrambler.cpp
-      FileOffset:      31
+      FileOffset:      35
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp'
-          Offset:          2237913
+          Offset:          2237914
           Length:          0
-          ReplacementText: 'VITIS_LOOP_31_1: '
+          ReplacementText: 'VITIS_LOOP_35_1: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Scrambler'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_74_2:  '
+      Message:         'Added loop label VITIS_LOOP_78_2:  '
       FilePath:        Scrambler.cpp
-      FileOffset:      74
+      FileOffset:      78
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp'
           Offset:          2238923
           Length:          0
-          ReplacementText: 'VITIS_LOOP_74_2: '
+          ReplacementText: 'VITIS_LOOP_78_2: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Scrambler'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_81_3:  '
+      Message:         'Added loop label VITIS_LOOP_85_3:  '
       FilePath:        Scrambler.cpp
-      FileOffset:      81
+      FileOffset:      85
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp'
           Offset:          2239081
           Length:          0
-          ReplacementText: 'VITIS_LOOP_81_3: '
+          ReplacementText: 'VITIS_LOOP_85_3: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Scrambler'
 ...

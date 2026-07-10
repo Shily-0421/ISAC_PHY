@@ -2,13 +2,38 @@
 <AdditionalInfo>
   <CTypeInfo>
       <RtlPort>
-        <name>M_AXI</name>
+        <name>M_AXIS_TDATA</name>
         <type>Unsigned</type>
         <fractionWidth>0</fractionWidth>
       </RtlPort>
       <RtlPort>
-        <name>M_AXI_ap_vld</name>
-        <type>bool</type>
+        <name>M_AXIS_TKEEP</name>
+        <type>Unsigned</type>
+        <fractionWidth>0</fractionWidth>
+      </RtlPort>
+      <RtlPort>
+        <name>M_AXIS_TLAST</name>
+        <type>Unsigned</type>
+        <fractionWidth>0</fractionWidth>
+      </RtlPort>
+      <RtlPort>
+        <name>M_AXIS_TREADY</name>
+        <type>Unsigned</type>
+        <fractionWidth>0</fractionWidth>
+      </RtlPort>
+      <RtlPort>
+        <name>M_AXIS_TSTRB</name>
+        <type>Unsigned</type>
+        <fractionWidth>0</fractionWidth>
+      </RtlPort>
+      <RtlPort>
+        <name>M_AXIS_TUSER</name>
+        <type>Unsigned</type>
+        <fractionWidth>0</fractionWidth>
+      </RtlPort>
+      <RtlPort>
+        <name>M_AXIS_TVALID</name>
+        <type>Unsigned</type>
         <fractionWidth>0</fractionWidth>
       </RtlPort>
       <RtlPort>
@@ -43,7 +68,7 @@
       </RtlPort>
   </CTypeInfo>
   <DesignConstraint>
-    <clk_period>2.035</clk_period>
+    <clk_period>2.5</clk_period>
   </DesignConstraint>
   <Machine>64</Machine>
   <modelParameters>

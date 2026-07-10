@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'SSB_Extrcation'" level="0">
-<item name = "Date">Sun Jan 11 19:13:57 2026
+<item name = "Date">Tue Mar 31 09:49:47 2026
 </item>
 <item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
 <item name = "Project">SSB_Extrcation</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">2.04 ns, 1.508 ns, 0.55 ns</column>
+<column name="ap_clk">2.04 ns, 1.549 ns, 0.55 ns</column>
 </table>
 </item>
 </section>

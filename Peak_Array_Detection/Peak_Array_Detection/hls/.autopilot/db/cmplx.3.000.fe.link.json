@@ -1,0 +1,23 @@
+{
+  "0": {
+    "basicblocks": 21,
+    "calls": "",
+    "control_depth": 4,
+    "def_use_depth": 2,
+    "file": "Peak_Array_Detection.cpp",
+    "fileloc": 15,
+    "instructions": 174,
+    "loads": {
+      "G": 6,
+      "L": 3
+    },
+    "memory_accesses": 12,
+    "name": "Peak_Array_Detection",
+    "stores": {
+      "G": 4,
+      "L": 5,
+      "T": 1
+    },
+    "total_instructions": 772
+  }
+}

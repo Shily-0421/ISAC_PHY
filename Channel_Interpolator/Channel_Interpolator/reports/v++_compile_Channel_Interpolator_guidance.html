@@ -3407,7 +3407,7 @@ window.onload = function () { addSorting(); }
 <center><h1>Design Guidance Report</h1></center><center><table class="header" border="0">
 <tr><td><b>Copyright</b></td><td>Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.</td></tr>
 <tr><td><b>Tool Version</b></td><td>xcd v.2025.2 (win64) Build 0 </td></tr>
-<tr><td><b>Date</b></td><td>Sun Jan 11 20:52:49 2026</td></tr>
+<tr><td><b>Date</b></td><td>Tue Mar 31 15:06:03 2026</td></tr>
 <tr><td><b>Host</b></td><td>N-bomb running 64-bit major release  (build 9200)</td></tr>
 <tr><td><b>Command</b></td><td>C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\Project\2025_ISAC\HLS_Repository\Channel_Interpolator\hls_config.cfg --work_dir Channel_Interpolator </td></tr>
 </table></center><br>
@@ -3416,7 +3416,7 @@ window.onload = function () { addSorting(); }
 <tr><td><a href="#VIOLATION DETAILS">2 VIOLATION DETAILS</a></tr></td>
 </table>
 <a name="REPORT SUMMARY"></a><h1>1 REPORT SUMMARY</h1>
-<pre>Violations found: 5
+<pre>Violations found: 2
 </pre>
 <pre>Rule Specs Violated: 2
 </pre>
@@ -3434,34 +3434,7 @@ window.onload = function () { addSorting(); }
 <th align="left" width="380">Resolution</th>
 </tr>
 <tr>
-<td align="left">5</td>
-<td align="left">Kernel</td>
-<td align="left">ADVISORY</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.Channel_Interpolator.Kernel</td>
-<td align="left">%s</td>
-<td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">4</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.Channel_Interpolator.Kernel</td>
-<td align="left">The critical path in module 'Channel_Interpolator' consists of the following:
-	'load' operation 15 bit ('cnt_s1_load', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Channel_Interpolator\Channel_Interpolator.cpp#line=104">Channel_Interpolator.cpp</a>) on static variable 'cnt_s1' [65]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln111', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Channel_Interpolator\Channel_Interpolator.cpp#line=111">Channel_Interpolator.cpp</a>) [74]  (0.842 ns)
-	'xor' operation 1 bit ('xor_ln111', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Channel_Interpolator\Channel_Interpolator.cpp#line=111">Channel_Interpolator.cpp</a>) [77]  (0.287 ns)
-	multiplexor before 'phi' operation 1 bit ('storemerge', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Channel_Interpolator\Channel_Interpolator.cpp#line=111">Channel_Interpolator.cpp</a>) with incoming values : ('icmp_ln81', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Channel_Interpolator\Channel_Interpolator.cpp#line=81">Channel_Interpolator.cpp</a>) ('xor_ln111', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Channel_Interpolator\Channel_Interpolator.cpp#line=111">Channel_Interpolator.cpp</a>) [81]  (0.427 ns)
-	'phi' operation 1 bit ('storemerge', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Channel_Interpolator\Channel_Interpolator.cpp#line=111">Channel_Interpolator.cpp</a>) with incoming values : ('icmp_ln81', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Channel_Interpolator\Channel_Interpolator.cpp#line=81">Channel_Interpolator.cpp</a>) ('xor_ln111', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Channel_Interpolator\Channel_Interpolator.cpp#line=111">Channel_Interpolator.cpp</a>) [81]  (0.000 ns)
-
-</td>
-<td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">2</td>
+<td align="left">1</td>
 <td align="left">Throughput</td>
 <td align="left">ADVISORY</td>
 <td align="left"><undefined></td>
@@ -3471,24 +3444,13 @@ window.onload = function () { addSorting(); }
 <td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 <tr>
-<td align="left">3</td>
+<td align="left">2</td>
 <td align="left">Kernel</td>
-<td align="left">WARNING</td>
+<td align="left">ADVISORY</td>
 <td align="left"><undefined></td>
 <td align="left">HLS Kernel Related</td>
 <td align="left">Accelerator.Channel_Interpolator.Kernel</td>
 <td align="left">%s</td>
-<td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
-</tr>
-<tr>
-<td align="left">1</td>
-<td align="left">Kernel</td>
-<td align="left">WARNING</td>
-<td align="left"><undefined></td>
-<td align="left">HLS Kernel Related</td>
-<td align="left">Accelerator.Channel_Interpolator.Kernel</td>
-<td align="left">Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln111', <a href="file:///C:/Project/2025_ISAC/HLS_Repository/Channel_Interpolator\Channel_Interpolator.cpp#line=111">Channel_Interpolator.cpp</a>) to 'br' operation ('br_ln0') (combination delay: 1.556 ns) to honor II or Latency constraint in region 'Channel_Interpolator'.
-</td>
 <td align="left"><a href="http:///docs.amd.com/access/sources/dita/map?Doc_Version=2025.2%20English&url=ug1399-vitis-hls">Vitis HLS User Guide (UG1399)</a></td>
 </tr>
 </table>

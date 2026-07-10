@@ -13,7 +13,21 @@ Args:
 --- !Missed
 Pass:            inline
 Name:            NeverInline
-DebugLoc:        { File: CRC_Encoder.cpp, Line: 23, Column: 21 }
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 22, Column: 21 }
+Function:        '_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_ENK3$_0clES4_S2_ILi1EE'
+Args:            
+  - Callee:          'hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::$_0::operator()(hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, ap_uint<1>) const'
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 21, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 37, Column: 21 }
 Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - Callee:          'hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
@@ -21,19 +35,62 @@ Args:
                        Line: 217, Column: 0 }
   - String:          ' not inlined into '
   - Caller:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
-    DebugLoc:        { File: CRC_Encoder.cpp, Line: 12, Column: 0 }
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 14, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 116, Column: 21 }
+Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
+Args:            
+  - Callee:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::$_0::operator()(hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, ap_uint<1>) const'
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 21, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 14, Column: 0 }
   - String:          ' because it should never be inlined (cost=never)'
 ...
 --- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 45, Column: 26 }
+Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_45_1
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 80, Column: 26 }
+Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_80_2
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 110, Column: 27 }
+Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_110_3
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: CRC_Encoder.cpp, Line: 12, Column: 0 }
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 14, Column: 0 }
 Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_31_1
+  - LoopName:        VITIS_LOOP_45_1
   - String:          ''' ('
-  - LoopLoc:         'CRC_Encoder.cpp:31:26'
+  - LoopLoc:         'CRC_Encoder.cpp:45:26'
   - String:          ') '
   - String:          'in function '''
   - String:          CRC_Encoder
@@ -43,13 +100,13 @@ Args:
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: CRC_Encoder.cpp, Line: 12, Column: 0 }
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 14, Column: 0 }
 Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_65_2
+  - LoopName:        VITIS_LOOP_80_2
   - String:          ''' ('
-  - LoopLoc:         'CRC_Encoder.cpp:65:26'
+  - LoopLoc:         'CRC_Encoder.cpp:80:26'
   - String:          ') '
   - String:          'in function '''
   - String:          CRC_Encoder
@@ -59,13 +116,13 @@ Args:
 --- !Passed
 Pass:            reflow-pragma-loop-unroll
 Name:            PragmaFullyUnroll
-DebugLoc:        { File: CRC_Encoder.cpp, Line: 12, Column: 0 }
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 14, Column: 0 }
 Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - String:          'Unrolling loop '''
-  - LoopName:        VITIS_LOOP_95_3
+  - LoopName:        VITIS_LOOP_110_3
   - String:          ''' ('
-  - LoopLoc:         'CRC_Encoder.cpp:95:26'
+  - LoopLoc:         'CRC_Encoder.cpp:110:27'
   - String:          ') '
   - String:          'in function '''
   - String:          CRC_Encoder
@@ -75,15 +132,42 @@ Args:
 --- !Missed
 Pass:            inline
 Name:            NeverInline
-DebugLoc:        { File: CRC_Encoder.cpp, Line: 23, Column: 21 }
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 22, Column: 21 }
+Function:        '_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_ENK3$_0clES4_S2_ILi1EE'
+Args:            
+  - Callee:          'hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis() (.33.39.45.51.57.63.69.75)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::$_0::operator()(hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, ap_uint<1>) const'
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 21, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 37, Column: 21 }
 Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
-  - Callee:          'hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+  - Callee:          'hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis() (.33.39.45.51.57.63.69.75)'
     DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
                        Line: 217, Column: 0 }
   - String:          ' not inlined into '
   - Caller:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
-    DebugLoc:        { File: CRC_Encoder.cpp, Line: 12, Column: 0 }
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 14, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 41, Column: 21 }
+Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
+Args:            
+  - Callee:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::$_0::operator()(hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, ap_uint<1>) const'
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 21, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 14, Column: 0 }
   - String:          ' because it should never be inlined (cost=never)'
 ...
 --- !Missed
@@ -92,7 +176,7 @@ Name:            NeverInline
 Function:        apatb_CRC_Encoder_ir
 Args:            
   - Callee:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
-    DebugLoc:        { File: CRC_Encoder.cpp, Line: 12, Column: 0 }
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 14, Column: 0 }
   - String:          ' not inlined into '
   - Caller:          apatb_CRC_Encoder_ir
   - String:          ' because it should never be inlined (cost=never)'
@@ -100,22 +184,51 @@ Args:
 --- !Passed
 Pass:            reflow-inliner
 Name:            Inline
-DebugLoc:        { File: CRC_Encoder.cpp, Line: 12, Column: 0 }
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 21, Column: 0 }
+Function:        '_ZZ11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_ENK3$_0clES4_S2_ILi1EE'
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis() (.33.39.45.51.57.63.69.75)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
+                       Line: 217, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::$_0::operator()(hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, ap_uint<1>) const'
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 21, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 14, Column: 0 }
 Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - String:          'Inlining function '''
-  - Callee:          'hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()'
+  - Callee:          'hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis() (.33.39.45.51.57.63.69.75)'
     DebugLoc:        { File: 'C:/Xilinx/2025.2/Vitis/common/technology/autopilot\ap_axi_sdata.h', 
                        Line: 217, Column: 0 }
   - String:          ''' into '''
   - Caller:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
-    DebugLoc:        { File: CRC_Encoder.cpp, Line: 12, Column: 0 }
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 14, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 14, Column: 0 }
+Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)::$_0::operator()(hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, ap_uint<1>) const'
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 21, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'CRC_Encoder(hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<16>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: CRC_Encoder.cpp, Line: 14, Column: 0 }
   - String:          ''''
 ...
 --- !Passed
 Pass:            reflow-auto-array-partition
 Name:            AutoArrayPromotion
-DebugLoc:        { File: CRC_Encoder.cpp, Line: 19, Column: 0 }
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 33, Column: 0 }
 Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - String:          'Partitioning array '''
@@ -127,7 +240,7 @@ Args:
 --- !Passed
 Pass:            reflow-array-partition
 Name:            ArrayXform
-DebugLoc:        { File: CRC_Encoder.cpp, Line: 19, Column: 0 }
+DebugLoc:        { File: CRC_Encoder.cpp, Line: 33, Column: 0 }
 Function:        _Z11CRC_EncoderRN3hls6streamINS_4axisI7ap_uintILi16EELm0ELm0ELm0ELh56ELb0EEELi0EEES6_
 Args:            
   - String:          'Applying '

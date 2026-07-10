@@ -1,0 +1,245 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\Descrambler.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "04/11/26 16:24:51",
+ "timestampMillis": "1775895891041",
+ "buildStep": {
+  "cmdId": "6c0bc28b-d8f7-4ee0-bd79-9828831f661c",
+  "name": "v++",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\logs\\Descrambler.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\\Project\\2025_ISAC\\HLS_Repository\\Descrambler\\hls_config.cfg --work_dir Descrambler ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\Descrambler\\hls_config.cfg",
+   "--work_dir",
+   "Descrambler"
+  ],
+  "iniFiles": [
+   {
+    "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\hls_config.cfg",
+    "content": "part=xczu47dr-ffve1156-2-i\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nclock=400MHz\nsyn.file=./Descrambler.cpp\nsyn.top=Descrambler"
+   }
+  ],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Descrambler"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 16:24:51",
+ "timestampMillis": "1775895891041",
+ "status": {
+  "cmdId": "6c0bc28b-d8f7-4ee0-bd79-9828831f661c",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "04/11/26 16:24:53",
+ "timestampMillis": "1775895893204",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "Descrambler",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "04/11/26 16:24:53",
+ "timestampMillis": "1775895893205",
+ "buildStep": {
+  "cmdId": "759333fc-215c-4ec5-94c5-bcf5e2d08d91",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Descrambler"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 16:24:53",
+ "timestampMillis": "1775895893206",
+ "status": {
+  "cmdId": "759333fc-215c-4ec5-94c5-bcf5e2d08d91",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 16:24:53",
+ "timestampMillis": "1775895893206",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\hls\\hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 16:24:53",
+ "timestampMillis": "1775895893206",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\hls\\syn\\report\\csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 16:24:53",
+ "timestampMillis": "1775895893206",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\hls\\syn\\report\\csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 16:25:08",
+ "timestampMillis": "1775895908933",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 16:25:08",
+ "timestampMillis": "1775895908934",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 16:25:08",
+ "timestampMillis": "1775895908934",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 16:25:08",
+ "timestampMillis": "1775895908934",
+ "status": {
+  "cmdId": "759333fc-215c-4ec5-94c5-bcf5e2d08d91",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 16:25:09",
+ "timestampMillis": "1775895909013",
+ "status": {
+  "cmdId": "6c0bc28b-d8f7-4ee0-bd79-9828831f661c",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 16:25:09",
+ "timestampMillis": "1775895909027",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\reports\\v++_compile_Descrambler_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 16:25:09",
+ "timestampMillis": "1775895909027",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\reports\\.db\\v++_compile_Descrambler_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\Descrambler.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "04/11/26 16:25:19",
+ "timestampMillis": "1775895919793",
+ "buildStep": {
+  "cmdId": "5f906203-1516-418a-bc7a-320db6f205dc",
+  "name": "vitis-run",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\logs\\Descrambler.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Project\\2025_ISAC\\HLS_Repository\\Descrambler\\hls_config.cfg --work_dir Descrambler ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\Descrambler\\hls_config.cfg",
+   "--work_dir",
+   "Descrambler"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Descrambler"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 16:25:19",
+ "timestampMillis": "1775895919793",
+ "status": {
+  "cmdId": "5f906203-1516-418a-bc7a-320db6f205dc",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "04/11/26 16:25:22",
+ "timestampMillis": "1775895922020",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "Descrambler",
+     "file": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\Descrambler.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "04/11/26 16:25:22",
+ "timestampMillis": "1775895922021",
+ "buildStep": {
+  "cmdId": "fca64864-fa42-4962-9ece-4584080aaa8f",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Descrambler\\Descrambler\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Descrambler"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 16:25:22",
+ "timestampMillis": "1775895922021",
+ "status": {
+  "cmdId": "fca64864-fa42-4962-9ece-4584080aaa8f",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 16:25:27",
+ "timestampMillis": "1775895927914",
+ "status": {
+  "cmdId": "fca64864-fa42-4962-9ece-4584080aaa8f",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 16:25:27",
+ "timestampMillis": "1775895927979",
+ "status": {
+  "cmdId": "5f906203-1516-418a-bc7a-320db6f205dc",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 16:25:27",
+ "timestampMillis": "1775895927980",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 16:25:27",
+ "timestampMillis": "1775895927980",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

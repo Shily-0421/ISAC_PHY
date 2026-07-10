@@ -16,7 +16,7 @@
         <PipelineType>yes(flp)</PipelineType>
         <SummaryOfTimingAnalysis>
             <unit>ns</unit>
-            <EstimatedClockPeriod>1.588</EstimatedClockPeriod>
+            <EstimatedClockPeriod>1.598</EstimatedClockPeriod>
         </SummaryOfTimingAnalysis>
         <SummaryOfOverallLatency>
             <unit>clock cycles</unit>
@@ -41,8 +41,8 @@
     <AreaEstimates>
         <Resources>
             <BRAM_18K>14</BRAM_18K>
-            <FF>227</FF>
-            <LUT>359</LUT>
+            <FF>228</FF>
+            <LUT>361</LUT>
             <DSP>0</DSP>
             <URAM>0</URAM>
         </Resources>
@@ -236,7 +236,7 @@
                     <TargetClockPeriod>2.04</TargetClockPeriod>
                     <ClockUncertainty>0.55</ClockUncertainty>
                     <TargetInitiationInterval>1</TargetInitiationInterval>
-                    <EstimatedClockPeriod>1.588</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>1.598</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>4</Best-caseLatency>
@@ -261,10 +261,10 @@
                     <BRAM_18K>14</BRAM_18K>
                     <AVAIL_BRAM>2160</AVAIL_BRAM>
                     <UTIL_BRAM>~0</UTIL_BRAM>
-                    <FF>227</FF>
+                    <FF>228</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
-                    <LUT>359</LUT>
+                    <LUT>361</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
                     <UTIL_LUT>~0</UTIL_LUT>
                     <DSP>0</DSP>

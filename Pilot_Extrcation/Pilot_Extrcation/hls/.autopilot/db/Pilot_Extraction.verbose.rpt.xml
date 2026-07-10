@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'Pilot_Extraction'" level="0">
-<item name = "Date">Thu Jan  8 23:50:42 2026
+<item name = "Date">Sun Mar 29 15:49:13 2026
 </item>
 <item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
 <item name = "Project">Pilot_Extrcation</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">2.04 ns, 1.804 ns, 0.55 ns</column>
+<column name="ap_clk">2.04 ns, 1.912 ns, 0.55 ns</column>
 </table>
 </item>
 </section>
@@ -47,7 +47,7 @@
 <item name = "Summary"><table name="" hasTotal="1">
 <keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="DSP">-, -, -, -, -</column>
-<column name="Expression">-, -, 0, 239, -</column>
+<column name="Expression">-, -, 0, 236, -</column>
 <column name="FIFO">-, -, -, -, -</column>
 <column name="Instance">-, -, -, -, -</column>
 <column name="Memory">-, -, -, -, -</column>
@@ -77,35 +77,35 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln41_fu_345_p2">+, 0, 0, 20, 13, 1</column>
-<column name="add_ln57_fu_258_p2">+, 0, 0, 10, 3, 1</column>
-<column name="add_ln62_fu_230_p2">+, 0, 0, 20, 13, 1</column>
-<column name="add_ln75_fu_170_p2">+, 0, 0, 20, 13, 1</column>
-<column name="add_ln89_fu_295_p2">+, 0, 0, 16, 9, 1</column>
+<column name="add_ln41_fu_343_p2">+, 0, 0, 20, 13, 1</column>
+<column name="add_ln57_fu_256_p2">+, 0, 0, 13, 6, 1</column>
+<column name="add_ln62_fu_228_p2">+, 0, 0, 20, 13, 1</column>
+<column name="add_ln75_fu_168_p2">+, 0, 0, 20, 13, 1</column>
+<column name="add_ln89_fu_293_p2">+, 0, 0, 13, 6, 1</column>
 <column name="ap_block_state2_pp0_stage0_iter1">and, 0, 0, 2, 1, 1</column>
-<column name="ap_condition_186">and, 0, 0, 2, 1, 1</column>
-<column name="ap_condition_408">and, 0, 0, 2, 1, 1</column>
+<column name="ap_condition_185">and, 0, 0, 2, 1, 1</column>
+<column name="ap_condition_406">and, 0, 0, 2, 1, 1</column>
 <column name="ap_predicate_op23_read_state1">and, 0, 0, 2, 1, 1</column>
 <column name="ap_predicate_op32_read_state1">and, 0, 0, 2, 1, 1</column>
 <column name="ap_predicate_op53_read_state1">and, 0, 0, 2, 1, 1</column>
 <column name="ap_predicate_op63_read_state1">and, 0, 0, 2, 1, 1</column>
 <column name="ap_predicate_op73_write_state2">and, 0, 0, 2, 1, 1</column>
 <column name="ap_predicate_op74_write_state3">and, 0, 0, 2, 1, 1</column>
-<column name="tmp_nbreadreq_fu_94_p6">and, 0, 0, 2, 1, 0</column>
-<column name="icmp_ln36_fu_339_p2">icmp, 0, 0, 20, 13, 13</column>
-<column name="icmp_ln50_fu_224_p2">icmp, 0, 0, 20, 13, 13</column>
-<column name="icmp_ln52_fu_252_p2">icmp, 0, 0, 10, 3, 2</column>
-<column name="icmp_ln70_fu_164_p2">icmp, 0, 0, 20, 13, 13</column>
-<column name="icmp_ln84_fu_289_p2">icmp, 0, 0, 16, 9, 9</column>
+<column name="tmp_nbreadreq_fu_92_p6">and, 0, 0, 2, 1, 0</column>
+<column name="icmp_ln36_fu_337_p2">icmp, 0, 0, 20, 13, 13</column>
+<column name="icmp_ln50_fu_222_p2">icmp, 0, 0, 20, 13, 13</column>
+<column name="icmp_ln52_fu_250_p2">icmp, 0, 0, 13, 6, 2</column>
+<column name="icmp_ln70_fu_162_p2">icmp, 0, 0, 20, 13, 13</column>
+<column name="icmp_ln84_fu_287_p2">icmp, 0, 0, 13, 6, 6</column>
 <column name="ap_block_state1_pp0_stage0_iter0">or, 0, 0, 2, 1, 1</column>
 <column name="ap_block_state3_pp0_stage0_iter2">or, 0, 0, 2, 1, 1</column>
-<column name="select_ln36_fu_351_p3">select, 0, 0, 12, 1, 1</column>
-<column name="select_ln52_fu_264_p3">select, 0, 0, 3, 1, 2</column>
-<column name="select_ln70_1_fu_184_p3">select, 0, 0, 3, 1, 1</column>
-<column name="select_ln70_fu_176_p3">select, 0, 0, 12, 1, 1</column>
-<column name="select_ln84_1_cast_fu_315_p3">select, 0, 0, 2, 1, 2</column>
-<column name="select_ln84_fu_301_p3">select, 0, 0, 9, 1, 1</column>
-<column name="xor_ln84_fu_309_p2">xor, 0, 0, 2, 1, 2</column>
+<column name="select_ln36_fu_349_p3">select, 0, 0, 12, 1, 1</column>
+<column name="select_ln52_fu_262_p3">select, 0, 0, 3, 1, 2</column>
+<column name="select_ln70_1_fu_182_p3">select, 0, 0, 3, 1, 1</column>
+<column name="select_ln70_fu_174_p3">select, 0, 0, 12, 1, 1</column>
+<column name="select_ln84_1_cast_fu_313_p3">select, 0, 0, 2, 1, 2</column>
+<column name="select_ln84_fu_299_p3">select, 0, 0, 6, 1, 1</column>
+<column name="xor_ln84_fu_307_p2">xor, 0, 0, 2, 1, 2</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -114,7 +114,7 @@
 <column name="S_AXIS_TDATA_blk_n">9, 2, 1, 2</column>
 <column name="ap_NS_iter1_fsm">14, 3, 2, 6</column>
 <column name="ap_NS_iter2_fsm">14, 3, 2, 6</column>
-<column name="ap_phi_mux_storemerge5_phi_fu_139_p4">14, 3, 2, 6</column>
+<column name="ap_phi_mux_storemerge5_phi_fu_137_p4">14, 3, 2, 6</column>
 <column name="cnt_s1">9, 2, 13, 26</column>
 <column name="state">20, 4, 2, 8</column>
 </table>
@@ -124,20 +124,20 @@
 <column name="ap_CS_iter0_fsm">1, 0, 1, 0</column>
 <column name="ap_CS_iter1_fsm">2, 0, 2, 0</column>
 <column name="ap_CS_iter2_fsm">2, 0, 2, 0</column>
-<column name="cnt_loop">3, 0, 3, 0</column>
+<column name="cnt_loop">6, 0, 6, 0</column>
 <column name="cnt_s0">13, 0, 13, 0</column>
 <column name="cnt_s1">13, 0, 13, 0</column>
 <column name="cnt_s2">13, 0, 13, 0</column>
-<column name="cnt_s3">9, 0, 9, 0</column>
-<column name="p_1_reg_388">4, 0, 4, 0</column>
-<column name="p_2_reg_393">4, 0, 4, 0</column>
-<column name="p_3_reg_398">1, 0, 1, 0</column>
-<column name="p_s_reg_383">32, 0, 32, 0</column>
+<column name="cnt_s3">6, 0, 6, 0</column>
+<column name="p_1_reg_386">4, 0, 4, 0</column>
+<column name="p_2_reg_391">4, 0, 4, 0</column>
+<column name="p_3_reg_396">1, 0, 1, 0</column>
+<column name="p_s_reg_381">32, 0, 32, 0</column>
 <column name="state">2, 0, 2, 0</column>
-<column name="state_load_reg_379">2, 0, 2, 0</column>
-<column name="state_load_reg_379_pp0_iter1_reg">2, 0, 2, 0</column>
-<column name="tmp_reg_375">1, 0, 1, 0</column>
-<column name="tmp_reg_375_pp0_iter1_reg">1, 0, 1, 0</column>
+<column name="state_load_reg_377">2, 0, 2, 0</column>
+<column name="state_load_reg_377_pp0_iter1_reg">2, 0, 2, 0</column>
+<column name="tmp_reg_373">1, 0, 1, 0</column>
+<column name="tmp_reg_373_pp0_iter1_reg">1, 0, 1, 0</column>
 </table>
 </item>
 </section>

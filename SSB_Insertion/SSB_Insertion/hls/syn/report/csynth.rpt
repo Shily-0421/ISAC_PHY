@@ -4,7 +4,7 @@
 == Synthesis Summary Report of 'SSB_Insertion'
 ================================================================
 + General Information: 
-    * Date:           Thu Jan  8 21:58:58 2026
+    * Date:           Sat Mar 28 17:21:46 2026
     * Version:        2025.2 (Build 6295257 on Nov 14 2025)
     * Project:        SSB_Insertion
     * Solution:       hls (Vivado IP Flow Target)
@@ -17,7 +17,7 @@
 |     Modules     |  Issue |               | Iteration|         | Trip |          |     Latency     |       |          |    |           |           |     |
 |     & Loops     |  Type  | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack |   BRAM   | DSP|     FF    |    LUT    | URAM|
 +-----------------+--------+---------------+----------+---------+------+----------+---------+-------+-------+----------+----+-----------+-----------+-----+
-|+ SSB_Insertion  |  Timing|              -|         -|        1|     -|       yes|        4|  8.140|  -0.10|  14 (~0%)|   -|  227 (~0%)|  359 (~0%)|    -|
+|+ SSB_Insertion  |  Timing|              -|         -|        1|     -|       yes|        4|  8.140|  -0.11|  14 (~0%)|   -|  228 (~0%)|  361 (~0%)|    -|
 +-----------------+--------+---------------+----------+---------+------+----------+---------+-------+-------+----------+----+-----------+-----------+-----+
     Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
 

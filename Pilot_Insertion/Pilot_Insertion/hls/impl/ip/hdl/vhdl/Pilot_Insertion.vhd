@@ -32,7 +32,7 @@ architecture behav of Pilot_Insertion is
     attribute DowngradeIPIdentifiedWarnings of behav : architecture is "yes";
     attribute CORE_GENERATION_INFO : STRING;
     attribute CORE_GENERATION_INFO of behav : architecture is
-    "Pilot_Insertion_Pilot_Insertion,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.464000,HLS_SYN_LAT=5,HLS_SYN_TPT=1,HLS_SYN_MEM=2,HLS_SYN_DSP=0,HLS_SYN_FF=207,HLS_SYN_LUT=349,HLS_VERSION=2025_2}";
+    "Pilot_Insertion_Pilot_Insertion,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.464000,HLS_SYN_LAT=5,HLS_SYN_TPT=1,HLS_SYN_MEM=2,HLS_SYN_DSP=0,HLS_SYN_FF=210,HLS_SYN_LUT=355,HLS_VERSION=2025_2}";
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_logic_0 : STD_LOGIC := '0';
     constant ap_ST_iter0_fsm_state1 : STD_LOGIC_VECTOR (0 downto 0) := "1";
@@ -58,8 +58,8 @@ architecture behav of Pilot_Insertion is
     constant ap_const_lv4_F : STD_LOGIC_VECTOR (3 downto 0) := "1111";
     constant ap_const_lv12_FFF : STD_LOGIC_VECTOR (11 downto 0) := "111111111111";
     constant ap_const_lv12_1 : STD_LOGIC_VECTOR (11 downto 0) := "000000000001";
-    constant ap_const_lv3_7 : STD_LOGIC_VECTOR (2 downto 0) := "111";
-    constant ap_const_lv3_1 : STD_LOGIC_VECTOR (2 downto 0) := "001";
+    constant ap_const_lv6_3F : STD_LOGIC_VECTOR (5 downto 0) := "111111";
+    constant ap_const_lv6_1 : STD_LOGIC_VECTOR (5 downto 0) := "000001";
     constant ap_const_lv16_C000 : STD_LOGIC_VECTOR (15 downto 0) := "1100000000000000";
     constant ap_const_lv16_4000 : STD_LOGIC_VECTOR (15 downto 0) := "0100000000000000";
     constant ap_const_boolean_0 : BOOLEAN := false;
@@ -71,7 +71,7 @@ architecture behav of Pilot_Insertion is
     signal SEQ_REAL_q0 : STD_LOGIC_VECTOR (0 downto 0);
     signal SEQ_IMAG_address0 : STD_LOGIC_VECTOR (11 downto 0);
     signal SEQ_IMAG_q0 : STD_LOGIC_VECTOR (0 downto 0);
-    signal cnt_loop : STD_LOGIC_VECTOR (2 downto 0) := "000";
+    signal cnt_loop : STD_LOGIC_VECTOR (5 downto 0) := "000000";
     signal cnt_s2 : STD_LOGIC_VECTOR (11 downto 0) := "000000000000";
     signal S_AXIS_TDATA_blk_n : STD_LOGIC;
     signal ap_CS_iter1_fsm : STD_LOGIC_VECTOR (1 downto 0) := "01";
@@ -134,7 +134,7 @@ architecture behav of Pilot_Insertion is
     signal ap_sig_allocacmp_state_load : STD_LOGIC_VECTOR (1 downto 0);
     signal tmp_nbreadreq_fu_116_p6 : STD_LOGIC_VECTOR (0 downto 0);
     signal add_ln76_fu_207_p2 : STD_LOGIC_VECTOR (11 downto 0);
-    signal add_ln71_fu_235_p2 : STD_LOGIC_VECTOR (2 downto 0);
+    signal add_ln71_fu_235_p2 : STD_LOGIC_VECTOR (5 downto 0);
     signal add_ln94_fu_257_p2 : STD_LOGIC_VECTOR (11 downto 0);
     signal SEQ_REAL_ce0_local : STD_LOGIC;
     signal SEQ_IMAG_ce0_local : STD_LOGIC;
@@ -813,7 +813,7 @@ begin
         end if; 
     end process;
 
-    add_ln71_fu_235_p2 <= std_logic_vector(unsigned(cnt_loop) + unsigned(ap_const_lv3_1));
+    add_ln71_fu_235_p2 <= std_logic_vector(unsigned(cnt_loop) + unsigned(ap_const_lv6_1));
     add_ln76_fu_207_p2 <= std_logic_vector(unsigned(cnt_s1) + unsigned(ap_const_lv12_1));
     add_ln94_fu_257_p2 <= std_logic_vector(unsigned(cnt_s2) + unsigned(ap_const_lv12_1));
     ap_CS_iter0_fsm_state1 <= ap_CS_iter0_fsm(0);
@@ -931,7 +931,7 @@ begin
     end process;
 
     complex_last_fu_251_p2 <= "1" when (cnt_s2 = ap_const_lv12_FFF) else "0";
-    icmp_ln66_fu_229_p2 <= "1" when (cnt_loop = ap_const_lv3_7) else "0";
+    icmp_ln66_fu_229_p2 <= "1" when (cnt_loop = ap_const_lv6_3F) else "0";
     out_data_fu_334_p3 <= (select_ln58_fu_327_p3 & select_ln57_fu_320_p3);
     out_last_fu_201_p2 <= "1" when (cnt_s1 = ap_const_lv12_FFF) else "0";
     out_last_reg_352_pp0_iter0_reg <= out_last_reg_352;

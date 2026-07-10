@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Sniffer\\Sniffer\\Sniffer.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "04/14/26 20:48:47",
+ "timestampMillis": "1776170927799",
+ "buildStep": {
+  "cmdId": "fed34d3c-8567-4ed3-ba3d-51402513de2a",
+  "name": "vitis-run",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Sniffer\\Sniffer\\logs\\Sniffer.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Project\\2025_ISAC\\HLS_Repository\\Sniffer\\hls_config.cfg --work_dir Sniffer ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\Sniffer\\hls_config.cfg",
+   "--work_dir",
+   "Sniffer"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Sniffer"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/14/26 20:48:47",
+ "timestampMillis": "1776170927799",
+ "status": {
+  "cmdId": "fed34d3c-8567-4ed3-ba3d-51402513de2a",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "04/14/26 20:49:03",
+ "timestampMillis": "1776170943083",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "Sniffer",
+     "file": "C:/Project\\2025_ISAC\\HLS_Repository\\Sniffer\\Sniffer\\Sniffer.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Sniffer\\Sniffer.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "04/14/26 20:49:03",
+ "timestampMillis": "1776170943083",
+ "buildStep": {
+  "cmdId": "f0240b34-2aa4-4779-8737-fdf9ec29b8e0",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Sniffer\\Sniffer\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Sniffer"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/14/26 20:49:03",
+ "timestampMillis": "1776170943084",
+ "status": {
+  "cmdId": "f0240b34-2aa4-4779-8737-fdf9ec29b8e0",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/14/26 20:49:15",
+ "timestampMillis": "1776170955377",
+ "status": {
+  "cmdId": "f0240b34-2aa4-4779-8737-fdf9ec29b8e0",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/14/26 20:49:15",
+ "timestampMillis": "1776170955458",
+ "status": {
+  "cmdId": "fed34d3c-8567-4ed3-ba3d-51402513de2a",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/14/26 20:49:15",
+ "timestampMillis": "1776170955458",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/14/26 20:49:15",
+ "timestampMillis": "1776170955459",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

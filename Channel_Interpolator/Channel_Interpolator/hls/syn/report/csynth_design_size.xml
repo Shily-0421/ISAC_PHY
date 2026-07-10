@@ -2,7 +2,7 @@
     <item name="Total Instructions per Compilation Phase">
         <table>
             <keys size="4">Phase, Step, Instructions, Description</keys>
-            <column name="Compile/Link">, 3602, After all functions are compiled and linked into a single design</column>
+            <column name="Compile/Link">, 3599, After all functions are compiled and linked into a single design</column>
             <column name="">, , </column>
             <column name="Unroll/Inline">, , After user unroll and inline pragmas are applied</column>
             <column name="">(1) unroll,   412, user unroll pragmas are applied</column>
@@ -32,7 +32,7 @@
         <hiertable>
             <header size="7" col0="Function" col1="Location" col2="Compile/Link" col3="Unroll/Inline" col4="Array/Struct" col5="Performance" col6="HW Transforms"/>
             <rows>
-                <row id="0" col0="Channel_Interpolator" col1="Channel_Interpolator.cpp:57" col2="3602" col3="153" col4="203" col5="153" col6="106">
+                <row id="0" col0="Channel_Interpolator" col1="Channel_Interpolator.cpp:57" col2="3599" col3="153" col4="203" col5="153" col6="106">
                     <row id="1" col0="Interpolator" col1="Channel_Interpolator.cpp:13" col2="2915" col3="" col4="" col5="" col6=""/>
                 </row>
             </rows>

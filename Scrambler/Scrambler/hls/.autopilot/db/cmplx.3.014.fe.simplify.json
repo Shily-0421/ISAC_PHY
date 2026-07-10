@@ -5,16 +5,16 @@
     "control_depth": 0,
     "def_use_depth": 8,
     "file": "Scrambler.cpp",
-    "fileloc": 16,
-    "instructions": 241,
+    "fileloc": 19,
+    "instructions": 238,
     "loads": {
-      "L": 4
+      "L": 3
     },
-    "memory_accesses": 10,
+    "memory_accesses": 9,
     "name": "Scrambler",
     "stores": {
       "L": 4
     },
-    "total_instructions": 261
+    "total_instructions": 254
   }
 }

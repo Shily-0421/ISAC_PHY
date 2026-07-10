@@ -1,0 +1,168 @@
+
+
+================================================================
+== Vitis HLS Report for 'Sniffer_Align'
+================================================================
+* Date:           Tue Apr 14 20:54:36 2026
+
+* Version:        2025.2 (Build 6295257 on Nov 14 2025)
+* Project:        Sniffer_Align
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynquplusRFSOC
+* Target device:  xczu47dr-ffve1156-2-i
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  2.50 ns|  1.236 ns|     0.68 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        2|        2|  5.000 ns|  5.000 ns|    1|    1|      yes|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+------+--------+--------+-----+
+|       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
++-----------------+---------+------+--------+--------+-----+
+|DSP              |        -|     -|       -|       -|    -|
+|Expression       |        -|     -|       0|      60|    -|
+|FIFO             |        -|     -|       -|       -|    -|
+|Instance         |        -|     -|       -|       -|    -|
+|Memory           |        -|     -|       -|       -|    -|
+|Multiplexer      |        -|     -|       0|      50|    -|
+|Register         |        -|     -|      63|       -|    -|
++-----------------+---------+------+--------+--------+-----+
+|Total            |        0|     0|      63|     110|    0|
++-----------------+---------+------+--------+--------+-----+
+|Available        |     2160|  4272|  850560|  425280|   80|
++-----------------+---------+------+--------+--------+-----+
+|Utilization (%)  |        0|     0|      ~0|      ~0|    0|
++-----------------+---------+------+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------------------------+----------+----+---+----+------------+------------+
+    |             Variable Name             | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------------------------+----------+----+---+----+------------+------------+
+    |add_ln47_fu_174_p2                     |         +|   0|  0|  19|          12|           1|
+    |ap_block_state2_pp0_stage0_iter1_grp2  |       and|   0|  0|   2|           1|           1|
+    |ap_block_state3_pp0_stage0_iter2_grp2  |       and|   0|  0|   2|           1|           1|
+    |ap_condition_399                       |       and|   0|  0|   2|           1|           1|
+    |icmp_ln42_fu_168_p2                    |      icmp|   0|  0|  19|          12|           2|
+    |ap_block_pp0_stage0_01001_grp1         |        or|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_01001_grp2         |        or|   0|  0|   2|           1|           1|
+    |ap_block_pp0_stage0_11001              |        or|   0|  0|   2|           1|           1|
+    |or_ln34_fu_208_p2                      |        or|   0|  0|   2|           1|           1|
+    |ap_enable_pp0                          |       xor|   0|  0|   2|           1|           2|
+    |xor_ln34_1_fu_203_p2                   |       xor|   0|  0|   2|           1|           2|
+    |xor_ln34_fu_197_p2                     |       xor|   0|  0|   2|           1|           1|
+    |xor_ln35_fu_214_p2                     |       xor|   0|  0|   2|           1|           2|
+    +---------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                  |          |   0|  0|  60|          35|          17|
+    +---------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +-------------------------------------+----+-----------+-----+-----------+
+    |                 Name                | LUT| Input Size| Bits| Total Bits|
+    +-------------------------------------+----+-----------+-----+-----------+
+    |M_AXIS_Capture_TDATA_blk_n           |   9|          2|    1|          2|
+    |M_AXIS_TDATA_blk_n                   |   9|          2|    1|          2|
+    |S_AXIS_TDATA_blk_n                   |   9|          2|    1|          2|
+    |ap_phi_mux_storemerge_phi_fu_137_p4  |  14|          3|   12|         36|
+    |ap_sig_allocacmp_state_load          |   9|          2|    1|          2|
+    +-------------------------------------+----+-----------+-----+-----------+
+    |Total                                |  50|         11|   16|         44|
+    +-------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +-------------------------------------------+----+----+-----+-----------+
+    |                    Name                   | FF | LUT| Bits| Const Bits|
+    +-------------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                                  |   1|   0|    1|          0|
+    |ap_block_pp0_stage0_subdone_grp1_done_reg  |   1|   0|    1|          0|
+    |ap_block_pp0_stage0_subdone_grp2_done_reg  |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1                    |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2                    |   1|   0|    1|          0|
+    |cnt_s1                                     |  12|   0|   12|          0|
+    |flag                                       |   1|   0|    1|          0|
+    |in_data_reg_232                            |  32|   0|   32|          0|
+    |in_keep_reg_238                            |   4|   0|    4|          0|
+    |in_last_reg_250                            |   1|   0|    1|          0|
+    |in_strb_reg_244                            |   4|   0|    4|          0|
+    |start_capture_0_data_reg                   |   1|   0|    1|          0|
+    |start_capture_0_vld_reg                    |   0|   0|    1|          1|
+    |state                                      |   1|   0|    1|          0|
+    |state_load_reg_257                         |   1|   0|    1|          0|
+    |state_load_reg_257_pp0_iter1_reg           |   1|   0|    1|          0|
+    +-------------------------------------------+----+----+-----+-----------+
+    |Total                                      |  63|   0|   64|          1|
+    +-------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------+-----+-----+--------------+-------------------------+--------------+
+|       RTL Ports       | Dir | Bits|   Protocol   |      Source Object      |    C Type    |
++-----------------------+-----+-----+--------------+-------------------------+--------------+
+|ap_clk                 |   in|    1|  ap_ctrl_none|            Sniffer_Align|  return value|
+|ap_rst_n               |   in|    1|  ap_ctrl_none|            Sniffer_Align|  return value|
+|S_AXIS_TDATA           |   in|   32|          axis|          S_AXIS_V_data_V|       pointer|
+|S_AXIS_TVALID          |   in|    1|          axis|          S_AXIS_V_last_V|       pointer|
+|S_AXIS_TREADY          |  out|    1|          axis|          S_AXIS_V_last_V|       pointer|
+|S_AXIS_TLAST           |   in|    1|          axis|          S_AXIS_V_last_V|       pointer|
+|S_AXIS_TKEEP           |   in|    4|          axis|          S_AXIS_V_keep_V|       pointer|
+|S_AXIS_TSTRB           |   in|    4|          axis|          S_AXIS_V_strb_V|       pointer|
+|M_AXIS_TDATA           |  out|   32|          axis|          M_AXIS_V_data_V|       pointer|
+|M_AXIS_TVALID          |  out|    1|          axis|          M_AXIS_V_last_V|       pointer|
+|M_AXIS_TREADY          |   in|    1|          axis|          M_AXIS_V_last_V|       pointer|
+|M_AXIS_TLAST           |  out|    1|          axis|          M_AXIS_V_last_V|       pointer|
+|M_AXIS_TKEEP           |  out|    4|          axis|          M_AXIS_V_keep_V|       pointer|
+|M_AXIS_TSTRB           |  out|    4|          axis|          M_AXIS_V_strb_V|       pointer|
+|M_AXIS_Capture_TDATA   |  out|   32|          axis|  M_AXIS_Capture_V_data_V|       pointer|
+|M_AXIS_Capture_TVALID  |  out|    1|          axis|  M_AXIS_Capture_V_last_V|       pointer|
+|M_AXIS_Capture_TREADY  |   in|    1|          axis|  M_AXIS_Capture_V_last_V|       pointer|
+|M_AXIS_Capture_TLAST   |  out|    1|          axis|  M_AXIS_Capture_V_last_V|       pointer|
+|M_AXIS_Capture_TKEEP   |  out|    4|          axis|  M_AXIS_Capture_V_keep_V|       pointer|
+|M_AXIS_Capture_TSTRB   |  out|    4|          axis|  M_AXIS_Capture_V_strb_V|       pointer|
+|start_capture          |   in|    1|       ap_none|            start_capture|       pointer|
++-----------------------+-----+-----+--------------+-------------------------+--------------+
+

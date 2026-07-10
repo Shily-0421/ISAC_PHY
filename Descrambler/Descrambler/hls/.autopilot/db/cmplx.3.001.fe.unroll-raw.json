@@ -1,0 +1,20 @@
+{
+  "0": {
+    "basicblocks": 59,
+    "calls": "",
+    "control_depth": 4,
+    "def_use_depth": 35,
+    "file": "Descrambler.cpp",
+    "fileloc": 19,
+    "instructions": 1089,
+    "loads": {
+      "L": 198
+    },
+    "memory_accesses": 330,
+    "name": "Descrambler",
+    "stores": {
+      "L": 127
+    },
+    "total_instructions": 1101
+  }
+}

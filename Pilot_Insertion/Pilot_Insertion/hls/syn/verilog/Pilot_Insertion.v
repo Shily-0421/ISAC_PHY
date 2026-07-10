@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="Pilot_Insertion_Pilot_Insertion,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.464000,HLS_SYN_LAT=5,HLS_SYN_TPT=1,HLS_SYN_MEM=2,HLS_SYN_DSP=0,HLS_SYN_FF=207,HLS_SYN_LUT=349,HLS_VERSION=2025_2}" *)
+(* CORE_GENERATION_INFO="Pilot_Insertion_Pilot_Insertion,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.464000,HLS_SYN_LAT=5,HLS_SYN_TPT=1,HLS_SYN_MEM=2,HLS_SYN_DSP=0,HLS_SYN_FF=210,HLS_SYN_LUT=355,HLS_VERSION=2025_2}" *)
 
 (* DowngradeIPIdentifiedWarnings="yes" *)
 module Pilot_Insertion (
@@ -60,7 +60,7 @@ wire   [11:0] SEQ_REAL_address0;
 wire   [0:0] SEQ_REAL_q0;
 wire   [11:0] SEQ_IMAG_address0;
 wire   [0:0] SEQ_IMAG_q0;
-reg   [2:0] cnt_loop;
+reg   [5:0] cnt_loop;
 reg   [11:0] cnt_s2;
 reg    S_AXIS_TDATA_blk_n;
 reg   [1:0] ap_CS_iter1_fsm;
@@ -123,7 +123,7 @@ wire   [1:0] select_ln89_fu_263_p3;
 reg   [1:0] ap_sig_allocacmp_state_load;
 wire   [0:0] tmp_nbreadreq_fu_116_p6;
 wire   [11:0] add_ln76_fu_207_p2;
-wire   [2:0] add_ln71_fu_235_p2;
+wire   [5:0] add_ln71_fu_235_p2;
 wire   [11:0] add_ln94_fu_257_p2;
 reg    SEQ_REAL_ce0_local;
 reg    SEQ_IMAG_ce0_local;
@@ -184,7 +184,7 @@ wire    ap_ce_reg;
 initial begin
 #0 state = 2'd0;
 #0 cnt_s1 = 12'd0;
-#0 cnt_loop = 3'd0;
+#0 cnt_loop = 6'd0;
 #0 cnt_s2 = 12'd0;
 #0 ap_CS_iter1_fsm = 2'd1;
 #0 ap_CS_iter2_fsm = 2'd1;
@@ -767,7 +767,7 @@ assign SEQ_REAL_address0 = zext_ln57_fu_315_p1;
 
 assign S_AXIS_TREADY = regslice_both_S_AXIS_V_data_V_U_ack_in;
 
-assign add_ln71_fu_235_p2 = (cnt_loop + 3'd1);
+assign add_ln71_fu_235_p2 = (cnt_loop + 6'd1);
 
 assign add_ln76_fu_207_p2 = (cnt_s1 + 12'd1);
 
@@ -821,7 +821,7 @@ end
 
 assign complex_last_fu_251_p2 = ((cnt_s2 == 12'd4095) ? 1'b1 : 1'b0);
 
-assign icmp_ln66_fu_229_p2 = ((cnt_loop == 3'd7) ? 1'b1 : 1'b0);
+assign icmp_ln66_fu_229_p2 = ((cnt_loop == 6'd63) ? 1'b1 : 1'b0);
 
 assign out_data_fu_334_p3 = {{select_ln58_fu_327_p3}, {select_ln57_fu_320_p3}};
 

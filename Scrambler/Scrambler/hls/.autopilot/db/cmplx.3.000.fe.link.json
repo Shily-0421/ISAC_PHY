@@ -5,8 +5,8 @@
     "control_depth": 1,
     "def_use_depth": 2,
     "file": "Scrambler.cpp",
-    "fileloc": 16,
-    "instructions": 1196,
+    "fileloc": 19,
+    "instructions": 1201,
     "loads": {
       "L": 69
     },
@@ -15,6 +15,6 @@
     "stores": {
       "L": 69
     },
-    "total_instructions": 5867
+    "total_instructions": 5889
   }
 }

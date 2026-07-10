@@ -298,3 +298,53 @@
 01/08/26 22:09:38: Socket received request to stop server.
 01/08/26 22:09:38: Dispatch Server: do_await_stop
 01/08/26 22:09:38: SERVER: destructor for server bound to port 49900
+03/28/26 17:14:50: Running xcd server. This server was built by gradle.
+03/28/26 17:14:50: Server was asked to start on port: '6936'
+03/28/26 17:14:50: Server is using token UUID: 'daf5985a-abc4-4c30-bfd4-79497a0e9406'
+03/28/26 17:14:50: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/28/26 17:14:50: Attempting to start server on port '6936'
+03/28/26 17:14:50: Running Dispatch Server
+03/28/26 17:14:50: Version 2.2.0
+03/28/26 17:14:53: Dispatch Server: Accepted socket connection from client
+03/28/26 17:14:53: Starting Socket connection
+03/28/26 17:14:53: EXCHANGE_TOKEN received, server token: daf5985a-abc4-4c30-bfd4-79497a0e9406, passed token: daf5985a-abc4-4c30-bfd4-79497a0e9406
+03/28/26 17:14:53: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/28/26 17:14:53: SESSION_MGR: creating session with session uuid: '78cf6bdf-b165-4187-a46d-e934fafb5638' and name 'v++_compile_Pilot_Insertion'
+03/28/26 17:14:53: KERNEL_SVC: creating session with uuid: '78cf6bdf-b165-4187-a46d-e934fafb5638' and name 'v++_compile_Pilot_Insertion'
+03/28/26 17:14:53: GUIDANCE_SMGR: creating guidance session with uuid: '78cf6bdf-b165-4187-a46d-e934fafb5638' and name 'v++_compile_Pilot_Insertion'
+03/28/26 17:14:53: SYSTEM_DIAGRAM: creating session with uuid: '78cf6bdf-b165-4187-a46d-e934fafb5638' and name 'v++_compile_Pilot_Insertion'
+03/28/26 17:14:55: Dispatch Server: Accepted socket connection from client
+03/28/26 17:14:55: Starting Socket connection
+03/28/26 17:15:13: SESSION_MGR: closing session for UUID '78cf6bdf-b165-4187-a46d-e934fafb5638' with name 'v++_compile_Pilot_Insertion'
+03/28/26 17:15:13: KERNEL_SVC: closing session for UUID '78cf6bdf-b165-4187-a46d-e934fafb5638' with name 'v++_compile_Pilot_Insertion'
+03/28/26 17:15:13: GUIDANCE_SMGR: closing session for UUID '78cf6bdf-b165-4187-a46d-e934fafb5638' with name 'v++_compile_Pilot_Insertion'
+03/28/26 17:15:13: SYSTEM_DIAGRAM: closing session for UUID '78cf6bdf-b165-4187-a46d-e934fafb5638' with name 'v++_compile_Pilot_Insertion'
+03/28/26 17:15:13: STOP_SERVER received, server token: daf5985a-abc4-4c30-bfd4-79497a0e9406, passed token: daf5985a-abc4-4c30-bfd4-79497a0e9406
+03/28/26 17:15:13: Socket received request to stop server.
+03/28/26 17:15:13: Dispatch Server: do_await_stop
+03/28/26 17:15:13: SERVER: destructor for server bound to port 6936
+03/28/26 17:16:01: Running xcd server. This server was built by gradle.
+03/28/26 17:16:01: Server was asked to start on port: '14539'
+03/28/26 17:16:01: Server is using token UUID: 'a1205018-feab-4f5d-9f01-7e614341b4a2'
+03/28/26 17:16:01: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+03/28/26 17:16:01: Attempting to start server on port '14539'
+03/28/26 17:16:01: Running Dispatch Server
+03/28/26 17:16:01: Version 2.2.0
+03/28/26 17:16:03: Dispatch Server: Accepted socket connection from client
+03/28/26 17:16:03: Starting Socket connection
+03/28/26 17:16:03: EXCHANGE_TOKEN received, server token: a1205018-feab-4f5d-9f01-7e614341b4a2, passed token: a1205018-feab-4f5d-9f01-7e614341b4a2
+03/28/26 17:16:03: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+03/28/26 17:16:03: SESSION_MGR: creating session with session uuid: 'b3c1d5fe-aba0-49f1-ba5c-bb86b1296607' and name 'vitis-run_compile_Pilot_Insertion'
+03/28/26 17:16:03: KERNEL_SVC: creating session with uuid: 'b3c1d5fe-aba0-49f1-ba5c-bb86b1296607' and name 'vitis-run_compile_Pilot_Insertion'
+03/28/26 17:16:03: GUIDANCE_SMGR: creating guidance session with uuid: 'b3c1d5fe-aba0-49f1-ba5c-bb86b1296607' and name 'vitis-run_compile_Pilot_Insertion'
+03/28/26 17:16:03: SYSTEM_DIAGRAM: creating session with uuid: 'b3c1d5fe-aba0-49f1-ba5c-bb86b1296607' and name 'vitis-run_compile_Pilot_Insertion'
+03/28/26 17:16:06: Dispatch Server: Accepted socket connection from client
+03/28/26 17:16:06: Starting Socket connection
+03/28/26 17:16:12: SESSION_MGR: closing session for UUID 'b3c1d5fe-aba0-49f1-ba5c-bb86b1296607' with name 'vitis-run_compile_Pilot_Insertion'
+03/28/26 17:16:12: KERNEL_SVC: closing session for UUID 'b3c1d5fe-aba0-49f1-ba5c-bb86b1296607' with name 'vitis-run_compile_Pilot_Insertion'
+03/28/26 17:16:12: GUIDANCE_SMGR: closing session for UUID 'b3c1d5fe-aba0-49f1-ba5c-bb86b1296607' with name 'vitis-run_compile_Pilot_Insertion'
+03/28/26 17:16:12: SYSTEM_DIAGRAM: closing session for UUID 'b3c1d5fe-aba0-49f1-ba5c-bb86b1296607' with name 'vitis-run_compile_Pilot_Insertion'
+03/28/26 17:16:12: STOP_SERVER received, server token: a1205018-feab-4f5d-9f01-7e614341b4a2, passed token: a1205018-feab-4f5d-9f01-7e614341b4a2
+03/28/26 17:16:12: Socket received request to stop server.
+03/28/26 17:16:12: Dispatch Server: do_await_stop
+03/28/26 17:16:12: SERVER: destructor for server bound to port 14539

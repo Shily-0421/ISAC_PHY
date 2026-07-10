@@ -1,0 +1,20 @@
+{
+    "0": {
+        "name": "AXI4_Stream_Counter",
+        "file": "AXI4-Stream_Counter.cpp",
+        "fileloc": "9",
+        "instructions": "26",
+        "total_instructions": "26",
+        "calls": "",
+        "basicblocks": "1",
+        "memory_accesses": "4",
+        "control_depth": "0",
+        "def_use_depth": "3",
+        "loads": {
+            "G": "1"
+        },
+        "stores": {
+            "G": "1"
+        }
+    }
+}

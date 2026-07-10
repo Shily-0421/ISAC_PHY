@@ -3,90 +3,7 @@
 
 <trans_list>
 
-<trans id="83" from="1" to="2">
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="84" from="2" to="3">
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="85" from="3" to="4">
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="86" from="4" to="5">
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="87" from="5" to="6">
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="88" from="6" to="7">
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="89" from="7" to="8">
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="1"/>
-</and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="94" from="7" to="11">
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="0"/>
-<literal name="icmp_ln67_1" val="0"/>
-</and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="95" from="7" to="12">
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="0"/>
-<literal name="icmp_ln67_1" val="1"/>
-</and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="91" from="8" to="9">
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="92" from="9" to="10">
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="93" from="10" to="7">
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="97" from="11" to="12">
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-</trans>
-
-<trans id="98" from="12" to="13">
+<trans id="40" from="1" to="2">
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
@@ -97,7 +14,142 @@
 
 <state_list>
 
-<state id="1" st_id="1">
+<state id="1" st_id="2">
+
+<operation id="5" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="9" bw="16" op_0_bw="32">
+<![CDATA[
+entry:0 %i = alloca i32 1
+
+]]></Node>
+<StgValue><ssdm name="i"/></StgValue>
+</operation>
+
+<operation id="6" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="10" bw="0" op_0_bw="0" op_1_bw="0">
+<![CDATA[
+entry:1 %spectopmodule_ln12 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_4
+
+]]></Node>
+<StgValue><ssdm name="spectopmodule_ln12"/></StgValue>
+</operation>
+
+<operation id="7" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="11" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32" op_20_bw="32">
+<![CDATA[
+entry:2 %specinterface_ln12 = specinterface void @_ssdm_op_SpecInterface, i32 0, void @empty_5, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0
+
+]]></Node>
+<StgValue><ssdm name="specinterface_ln12"/></StgValue>
+</operation>
+
+<operation id="8" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="12" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="32" op_10_bw="32" op_11_bw="0" op_12_bw="0" op_13_bw="0" op_14_bw="32" op_15_bw="32" op_16_bw="32" op_17_bw="32" op_18_bw="0" op_19_bw="0" op_20_bw="32" op_21_bw="32" op_22_bw="32" op_23_bw="32">
+<![CDATA[
+entry:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V, void @empty, i32 1, i32 1, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0
+
+]]></Node>
+<StgValue><ssdm name="specinterface_ln0"/></StgValue>
+</operation>
+
+<operation id="9" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="13" bw="0" op_0_bw="0" op_1_bw="16">
+<![CDATA[
+entry:4 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i16 %S_AXIS_V_data_V
+
+]]></Node>
+<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
+</operation>
+
+<operation id="10" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="14" bw="0" op_0_bw="0" op_1_bw="2">
+<![CDATA[
+entry:5 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i2 %S_AXIS_V_keep_V
+
+]]></Node>
+<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
+</operation>
+
+<operation id="11" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="15" bw="0" op_0_bw="0" op_1_bw="2">
+<![CDATA[
+entry:6 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i2 %S_AXIS_V_strb_V
+
+]]></Node>
+<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
+</operation>
+
+<operation id="12" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="16" bw="0" op_0_bw="0" op_1_bw="1">
+<![CDATA[
+entry:7 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %S_AXIS_V_last_V
+
+]]></Node>
+<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
+</operation>
+
+<operation id="13" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="17" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="32" op_10_bw="32" op_11_bw="0" op_12_bw="0" op_13_bw="0" op_14_bw="32" op_15_bw="32" op_16_bw="32" op_17_bw="32" op_18_bw="0" op_19_bw="0" op_20_bw="32" op_21_bw="32" op_22_bw="32" op_23_bw="32">
+<![CDATA[
+entry:8 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, void @empty, i32 1, i32 1, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0
+
+]]></Node>
+<StgValue><ssdm name="specinterface_ln0"/></StgValue>
+</operation>
 
 <operation id="14" st_id="1" stage="1" lat="1">
 <core>NULL</core>
@@ -106,27 +158,27 @@
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="12" bw="32" op_0_bw="32">
+<Node id="18" bw="0" op_0_bw="0" op_1_bw="16">
 <![CDATA[
-entry:0 %j = alloca i32 1
+entry:9 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i16 %M_AXIS_V_data_V
 
 ]]></Node>
-<StgValue><ssdm name="j"/></StgValue>
+<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
 </operation>
 
 <operation id="15" st_id="1" stage="1" lat="1">
-<core>regslice</core>
+<core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="31" bw="21" op_0_bw="21" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1">
+<Node id="19" bw="0" op_0_bw="0" op_1_bw="2">
 <![CDATA[
-entry:19 %empty = read i21 @_ssdm_op_Read.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V
+entry:10 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i2 %M_AXIS_V_keep_V
 
 ]]></Node>
-<StgValue><ssdm name="empty"/></StgValue>
+<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
 </operation>
 
 <operation id="16" st_id="1" stage="1" lat="1">
@@ -136,12 +188,12 @@ entry:19 %empty = read i21 @_ssdm_op_Read.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="32" bw="16" op_0_bw="21">
+<Node id="20" bw="0" op_0_bw="0" op_1_bw="2">
 <![CDATA[
-entry:20 %N_phy_frame_low_data = extractvalue i21 %empty
+entry:11 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i2 %M_AXIS_V_strb_V
 
 ]]></Node>
-<StgValue><ssdm name="N_phy_frame_low_data"/></StgValue>
+<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
 </operation>
 
 <operation id="17" st_id="1" stage="1" lat="1">
@@ -151,12 +203,12 @@ entry:20 %N_phy_frame_low_data = extractvalue i21 %empty
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="33" bw="2" op_0_bw="21">
+<Node id="21" bw="0" op_0_bw="0" op_1_bw="1">
 <![CDATA[
-entry:21 %N_phy_frame_low_keep = extractvalue i21 %empty
+entry:12 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %M_AXIS_V_last_V
 
 ]]></Node>
-<StgValue><ssdm name="N_phy_frame_low_keep"/></StgValue>
+<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
 </operation>
 
 <operation id="18" st_id="1" stage="1" lat="1">
@@ -166,12 +218,12 @@ entry:21 %N_phy_frame_low_keep = extractvalue i21 %empty
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="34" bw="2" op_0_bw="21">
+<Node id="22" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="1" op_6_bw="1" op_7_bw="1" op_8_bw="0">
 <![CDATA[
-entry:22 %N_phy_frame_low_strb = extractvalue i21 %empty
+entry:13 %specaxissidechannel_ln47 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 0, i1 %M_AXIS_V_last_V, i1 0, i1 0, void @empty_2
 
 ]]></Node>
-<StgValue><ssdm name="N_phy_frame_low_strb"/></StgValue>
+<StgValue><ssdm name="specaxissidechannel_ln47"/></StgValue>
 </operation>
 
 <operation id="19" st_id="1" stage="1" lat="1">
@@ -181,1005 +233,241 @@ entry:22 %N_phy_frame_low_strb = extractvalue i21 %empty
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="35" bw="1" op_0_bw="21">
+<Node id="23" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="1" op_6_bw="1" op_7_bw="1" op_8_bw="0">
 <![CDATA[
-entry:23 %N_phy_frame_low_last = extractvalue i21 %empty
+entry:14 %specaxissidechannel_ln47 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 0, i1 %S_AXIS_V_last_V, i1 0, i1 0, void @empty_3
 
 ]]></Node>
-<StgValue><ssdm name="N_phy_frame_low_last"/></StgValue>
+<StgValue><ssdm name="specaxissidechannel_ln47"/></StgValue>
 </operation>
 
-<operation id="20" st_id="1" stage="2" lat="2">
+<operation id="20" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="41" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="16">
+<Node id="24" bw="0" op_0_bw="16" op_1_bw="16">
 <![CDATA[
-entry:29 %write_ln48 = write void @_ssdm_op_Write.ap_none.i16P0A, i16 %dbg_N_phy_frame, i16 %N_phy_frame_low_data
+entry:15 %store_ln47 = store i16 0, i16 %i
 
 ]]></Node>
-<StgValue><ssdm name="write_ln48"/></StgValue>
+<StgValue><ssdm name="store_ln47"/></StgValue>
 </operation>
 
-<operation id="21" st_id="1" stage="2" lat="2">
+<operation id="21" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="42" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="16">
+<Node id="25" bw="0" op_0_bw="0">
 <![CDATA[
-entry:30 %write_ln49 = write void @_ssdm_op_Write.ap_none.i16P0A, i16 %dbg_n_phy_frame_r, i16 0
+entry:16 %br_ln47 = br void %for.inc.split
 
 ]]></Node>
-<StgValue><ssdm name="write_ln49"/></StgValue>
+<StgValue><ssdm name="br_ln47"/></StgValue>
 </operation>
 
-<operation id="22" st_id="1" stage="2" lat="2">
-<core>regslice</core>
+<operation id="22" st_id="1" stage="1" lat="1">
+<core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="43" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1">
+<Node id="27" bw="16" op_0_bw="16" op_1_bw="0">
 <![CDATA[
-entry:31 %write_ln52 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i16 0, i2 3, i2 3, i1 0
+for.inc.split:0 %i_2 = load i16 %i
 
 ]]></Node>
-<StgValue><ssdm name="write_ln52"/></StgValue>
+<StgValue><ssdm name="i_2"/></StgValue>
 </operation>
 
 <operation id="23" st_id="1" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="50" bw="0" op_0_bw="32" op_1_bw="32">
-<![CDATA[
-entry:38 %store_ln67 = store i32 1, i32 %j
-
-]]></Node>
-<StgValue><ssdm name="store_ln67"/></StgValue>
-</operation>
-</state>
-
-<state id="2" st_id="2">
-
-<operation id="24" st_id="2" stage="1" lat="2">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="41" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="16">
-<![CDATA[
-entry:29 %write_ln48 = write void @_ssdm_op_Write.ap_none.i16P0A, i16 %dbg_N_phy_frame, i16 %N_phy_frame_low_data
-
-]]></Node>
-<StgValue><ssdm name="write_ln48"/></StgValue>
-</operation>
-
-<operation id="25" st_id="2" stage="1" lat="2">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="42" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="16">
-<![CDATA[
-entry:30 %write_ln49 = write void @_ssdm_op_Write.ap_none.i16P0A, i16 %dbg_n_phy_frame_r, i16 0
-
-]]></Node>
-<StgValue><ssdm name="write_ln49"/></StgValue>
-</operation>
-
-<operation id="26" st_id="2" stage="1" lat="2">
 <core>regslice</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="43" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1">
+<Node id="31" bw="21" op_0_bw="21" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1">
 <![CDATA[
-entry:31 %write_ln52 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i16 0, i2 3, i2 3, i1 0
+for.inc.split:4 %empty = read i21 @_ssdm_op_Read.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V
 
 ]]></Node>
-<StgValue><ssdm name="write_ln52"/></StgValue>
+<StgValue><ssdm name="empty"/></StgValue>
 </operation>
 
-<operation id="27" st_id="2" stage="2" lat="2">
-<core>regslice</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="44" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1" op_9_bw="0">
-<![CDATA[
-entry:32 %write_ln55 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i16 %N_phy_frame_low_data, i2 %N_phy_frame_low_keep, i2 %N_phy_frame_low_strb, i1 %N_phy_frame_low_last
-
-]]></Node>
-<StgValue><ssdm name="write_ln55"/></StgValue>
-</operation>
-</state>
-
-<state id="3" st_id="3">
-
-<operation id="28" st_id="3" stage="1" lat="1">
-<core>regslice</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="36" bw="21" op_0_bw="21" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="0">
-<![CDATA[
-entry:24 %empty_25 = read i21 @_ssdm_op_Read.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V
-
-]]></Node>
-<StgValue><ssdm name="empty_25"/></StgValue>
-</operation>
-
-<operation id="29" st_id="3" stage="1" lat="1">
+<operation id="24" st_id="1" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="37" bw="16" op_0_bw="21">
+<Node id="32" bw="16" op_0_bw="21">
 <![CDATA[
-entry:25 %N_phy_frame_high_data = extractvalue i21 %empty_25
+for.inc.split:5 %p_0 = extractvalue i21 %empty
 
 ]]></Node>
-<StgValue><ssdm name="N_phy_frame_high_data"/></StgValue>
+<StgValue><ssdm name="p_0"/></StgValue>
 </operation>
 
-<operation id="30" st_id="3" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="38" bw="2" op_0_bw="21">
-<![CDATA[
-entry:26 %N_phy_frame_high_keep = extractvalue i21 %empty_25
-
-]]></Node>
-<StgValue><ssdm name="N_phy_frame_high_keep"/></StgValue>
-</operation>
-
-<operation id="31" st_id="3" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="39" bw="2" op_0_bw="21">
-<![CDATA[
-entry:27 %N_phy_frame_high_strb = extractvalue i21 %empty_25
-
-]]></Node>
-<StgValue><ssdm name="N_phy_frame_high_strb"/></StgValue>
-</operation>
-
-<operation id="32" st_id="3" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="40" bw="1" op_0_bw="21">
-<![CDATA[
-entry:28 %N_phy_frame_high_last = extractvalue i21 %empty_25
-
-]]></Node>
-<StgValue><ssdm name="N_phy_frame_high_last"/></StgValue>
-</operation>
-
-<operation id="33" st_id="3" stage="1" lat="2">
-<core>regslice</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="44" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1" op_9_bw="0">
-<![CDATA[
-entry:32 %write_ln55 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i16 %N_phy_frame_low_data, i2 %N_phy_frame_low_keep, i2 %N_phy_frame_low_strb, i1 %N_phy_frame_low_last
-
-]]></Node>
-<StgValue><ssdm name="write_ln55"/></StgValue>
-</operation>
-
-<operation id="34" st_id="3" stage="2" lat="2">
-<core>regslice</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="45" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1" op_9_bw="0">
-<![CDATA[
-entry:33 %write_ln58 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i16 %N_phy_frame_high_data, i2 %N_phy_frame_high_keep, i2 %N_phy_frame_high_strb, i1 %N_phy_frame_high_last
-
-]]></Node>
-<StgValue><ssdm name="write_ln58"/></StgValue>
-</operation>
-</state>
-
-<state id="4" st_id="4">
-
-<operation id="35" st_id="4" stage="1" lat="2">
-<core>regslice</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="45" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1" op_9_bw="0">
-<![CDATA[
-entry:33 %write_ln58 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i16 %N_phy_frame_high_data, i2 %N_phy_frame_high_keep, i2 %N_phy_frame_high_strb, i1 %N_phy_frame_high_last
-
-]]></Node>
-<StgValue><ssdm name="write_ln58"/></StgValue>
-</operation>
-</state>
-
-<state id="5" st_id="5">
-
-<operation id="36" st_id="5" stage="2" lat="2">
-<core></core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="48" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1" op_9_bw="0" op_10_bw="0">
-<![CDATA[
-entry:36 %call_ln0 = call void @Frame_Packer_Pipeline_VITIS_LOOP_59_1, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V
-
-]]></Node>
-<StgValue><ssdm name="call_ln0"/></StgValue>
-</operation>
-</state>
-
-<state id="6" st_id="6">
-
-<operation id="37" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="13" bw="0" op_0_bw="0" op_1_bw="0">
-<![CDATA[
-entry:1 %spectopmodule_ln16 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_5
-
-]]></Node>
-<StgValue><ssdm name="spectopmodule_ln16"/></StgValue>
-</operation>
-
-<operation id="38" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="14" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32" op_20_bw="32">
-<![CDATA[
-entry:2 %specinterface_ln16 = specinterface void @_ssdm_op_SpecInterface, i32 0, void @empty_6, i32 0, i32 0, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0
-
-]]></Node>
-<StgValue><ssdm name="specinterface_ln16"/></StgValue>
-</operation>
-
-<operation id="39" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="15" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="32" op_10_bw="32" op_11_bw="0" op_12_bw="0" op_13_bw="0" op_14_bw="32" op_15_bw="32" op_16_bw="32" op_17_bw="32" op_18_bw="0" op_19_bw="0" op_20_bw="32" op_21_bw="32" op_22_bw="32" op_23_bw="32">
-<![CDATA[
-entry:3 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V, void @empty, i32 1, i32 1, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0
-
-]]></Node>
-<StgValue><ssdm name="specinterface_ln0"/></StgValue>
-</operation>
-
-<operation id="40" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="16" bw="0" op_0_bw="0" op_1_bw="16">
-<![CDATA[
-entry:4 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i16 %S_AXIS_V_data_V
-
-]]></Node>
-<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
-</operation>
-
-<operation id="41" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="17" bw="0" op_0_bw="0" op_1_bw="2">
-<![CDATA[
-entry:5 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i2 %S_AXIS_V_keep_V
-
-]]></Node>
-<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
-</operation>
-
-<operation id="42" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="18" bw="0" op_0_bw="0" op_1_bw="2">
-<![CDATA[
-entry:6 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i2 %S_AXIS_V_strb_V
-
-]]></Node>
-<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
-</operation>
-
-<operation id="43" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="19" bw="0" op_0_bw="0" op_1_bw="1">
-<![CDATA[
-entry:7 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %S_AXIS_V_last_V
-
-]]></Node>
-<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
-</operation>
-
-<operation id="44" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="20" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="32" op_10_bw="32" op_11_bw="0" op_12_bw="0" op_13_bw="0" op_14_bw="32" op_15_bw="32" op_16_bw="32" op_17_bw="32" op_18_bw="0" op_19_bw="0" op_20_bw="32" op_21_bw="32" op_22_bw="32" op_23_bw="32">
-<![CDATA[
-entry:8 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, void @empty, i32 1, i32 1, void @empty_0, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0
-
-]]></Node>
-<StgValue><ssdm name="specinterface_ln0"/></StgValue>
-</operation>
-
-<operation id="45" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="21" bw="0" op_0_bw="0" op_1_bw="16">
-<![CDATA[
-entry:9 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i16 %M_AXIS_V_data_V
-
-]]></Node>
-<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
-</operation>
-
-<operation id="46" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="22" bw="0" op_0_bw="0" op_1_bw="2">
-<![CDATA[
-entry:10 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i2 %M_AXIS_V_keep_V
-
-]]></Node>
-<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
-</operation>
-
-<operation id="47" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="23" bw="0" op_0_bw="0" op_1_bw="2">
-<![CDATA[
-entry:11 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i2 %M_AXIS_V_strb_V
-
-]]></Node>
-<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
-</operation>
-
-<operation id="48" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="24" bw="0" op_0_bw="0" op_1_bw="1">
-<![CDATA[
-entry:12 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %M_AXIS_V_last_V
-
-]]></Node>
-<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
-</operation>
-
-<operation id="49" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="25" bw="0" op_0_bw="0" op_1_bw="16">
-<![CDATA[
-entry:13 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i16 %dbg_N_phy_frame
-
-]]></Node>
-<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
-</operation>
-
-<operation id="50" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="26" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32" op_20_bw="32">
-<![CDATA[
-entry:14 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %dbg_N_phy_frame, void @empty_2, i32 1, i32 1, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0
-
-]]></Node>
-<StgValue><ssdm name="specinterface_ln0"/></StgValue>
-</operation>
-
-<operation id="51" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="27" bw="0" op_0_bw="0" op_1_bw="16">
-<![CDATA[
-entry:15 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i16 %dbg_n_phy_frame_r
-
-]]></Node>
-<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
-</operation>
-
-<operation id="52" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="28" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32" op_20_bw="32">
-<![CDATA[
-entry:16 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %dbg_n_phy_frame_r, void @empty_2, i32 1, i32 1, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0
-
-]]></Node>
-<StgValue><ssdm name="specinterface_ln0"/></StgValue>
-</operation>
-
-<operation id="53" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="29" bw="0" op_0_bw="0" op_1_bw="16">
-<![CDATA[
-entry:17 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i16 %dbg_cnt
-
-]]></Node>
-<StgValue><ssdm name="specbitsmap_ln0"/></StgValue>
-</operation>
-
-<operation id="54" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="30" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="0" op_3_bw="32" op_4_bw="32" op_5_bw="0" op_6_bw="32" op_7_bw="32" op_8_bw="0" op_9_bw="0" op_10_bw="0" op_11_bw="32" op_12_bw="32" op_13_bw="32" op_14_bw="32" op_15_bw="0" op_16_bw="0" op_17_bw="32" op_18_bw="32" op_19_bw="32" op_20_bw="32">
-<![CDATA[
-entry:18 %specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %dbg_cnt, void @empty_2, i32 1, i32 1, void @empty_1, i32 0, i32 0, void @empty_1, void @empty_1, void @empty_1, i32 0, i32 0, i32 0, i32 0, void @empty_1, void @empty_1, i32 4294967295, i32 0, i32 0, i32 0
-
-]]></Node>
-<StgValue><ssdm name="specinterface_ln0"/></StgValue>
-</operation>
-
-<operation id="55" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="46" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="1" op_6_bw="1" op_7_bw="1" op_8_bw="0">
-<![CDATA[
-entry:34 %specaxissidechannel_ln59 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 0, i1 %S_AXIS_V_last_V, i1 0, i1 0, void @empty_3
-
-]]></Node>
-<StgValue><ssdm name="specaxissidechannel_ln59"/></StgValue>
-</operation>
-
-<operation id="56" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="47" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="1" op_6_bw="1" op_7_bw="1" op_8_bw="0">
-<![CDATA[
-entry:35 %specaxissidechannel_ln59 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 0, i1 %M_AXIS_V_last_V, i1 0, i1 0, void @empty_4
-
-]]></Node>
-<StgValue><ssdm name="specaxissidechannel_ln59"/></StgValue>
-</operation>
-
-<operation id="57" st_id="6" stage="1" lat="2">
-<core></core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="48" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1" op_9_bw="0" op_10_bw="0">
-<![CDATA[
-entry:36 %call_ln0 = call void @Frame_Packer_Pipeline_VITIS_LOOP_59_1, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V
-
-]]></Node>
-<StgValue><ssdm name="call_ln0"/></StgValue>
-</operation>
-
-<operation id="58" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="49" bw="32" op_0_bw="32" op_1_bw="16" op_2_bw="16">
-<![CDATA[
-entry:37 %N_phy_frame = bitconcatenate i32 @_ssdm_op_BitConcatenate.i32.i16.i16, i16 %N_phy_frame_high_data, i16 %N_phy_frame_low_data
-
-]]></Node>
-<StgValue><ssdm name="N_phy_frame"/></StgValue>
-</operation>
-
-<operation id="59" st_id="6" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="51" bw="0" op_0_bw="0">
-<![CDATA[
-entry:39 %br_ln67 = br void %VITIS_LOOP_72_3
-
-]]></Node>
-<StgValue><ssdm name="br_ln67"/></StgValue>
-</operation>
-</state>
-
-<state id="7" st_id="7">
-
-<operation id="60" st_id="7" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="53" bw="32" op_0_bw="32" op_1_bw="0">
-<![CDATA[
-VITIS_LOOP_72_3:0 %j_2 = load i32 %j
-
-]]></Node>
-<StgValue><ssdm name="j_2"/></StgValue>
-</operation>
-
-<operation id="61" st_id="7" stage="1" lat="1">
+<operation id="25" st_id="1" stage="1" lat="1">
 <core>Cmp</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="54" bw="1" op_0_bw="32" op_1_bw="32">
+<Node id="33" bw="1" op_0_bw="16" op_1_bw="16">
 <![CDATA[
-VITIS_LOOP_72_3:1 %icmp_ln67 = icmp_ult  i32 %j_2, i32 %N_phy_frame
+for.inc.split:6 %icmp_ln52 = icmp_eq  i16 %i_2, i16 44351
 
 ]]></Node>
-<StgValue><ssdm name="icmp_ln67"/></StgValue>
+<StgValue><ssdm name="icmp_ln52"/></StgValue>
 </operation>
 
-<operation id="62" st_id="7" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="55" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
-<![CDATA[
-VITIS_LOOP_72_3:2 %br_ln67 = br i1 %icmp_ln67, void %for.cond15.for.cond.cleanup17_crit_edge, void %VITIS_LOOP_72_3.split
-
-]]></Node>
-<StgValue><ssdm name="br_ln67"/></StgValue>
-</operation>
-
-<operation id="63" st_id="7" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="1"/>
-</and_exp></or_exp>
-</condition>
-
-<Node id="58" bw="16" op_0_bw="32">
-<![CDATA[
-VITIS_LOOP_72_3.split:1 %trunc_ln69 = trunc i32 %j_2
-
-]]></Node>
-<StgValue><ssdm name="trunc_ln69"/></StgValue>
-</operation>
-
-<operation id="64" st_id="7" stage="2" lat="2">
-<core>regslice</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="1"/>
-</and_exp></or_exp>
-</condition>
-
-<Node id="59" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1" op_9_bw="0" op_10_bw="0" op_11_bw="0" op_12_bw="0">
-<![CDATA[
-VITIS_LOOP_72_3.split:2 %write_ln71 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i16 %trunc_ln69, i2 3, i2 3, i1 0
-
-]]></Node>
-<StgValue><ssdm name="write_ln71"/></StgValue>
-</operation>
-
-<operation id="65" st_id="7" stage="1" lat="1">
-<core>Adder</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="1"/>
-</and_exp></or_exp>
-</condition>
-
-<Node id="61" bw="32" op_0_bw="32" op_1_bw="32">
-<![CDATA[
-VITIS_LOOP_72_3.split:4 %j_3 = add i32 %j_2, i32 1
-
-]]></Node>
-<StgValue><ssdm name="j_3"/></StgValue>
-</operation>
-
-<operation id="66" st_id="7" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="1"/>
-</and_exp></or_exp>
-</condition>
-
-<Node id="62" bw="0" op_0_bw="32" op_1_bw="32" op_2_bw="0" op_3_bw="0">
-<![CDATA[
-VITIS_LOOP_72_3.split:5 %store_ln67 = store i32 %j_3, i32 %j
-
-]]></Node>
-<StgValue><ssdm name="store_ln67"/></StgValue>
-</operation>
-
-<operation id="67" st_id="7" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="0"/>
-</and_exp></or_exp>
-</condition>
-
-<Node id="65" bw="15" op_0_bw="15" op_1_bw="16" op_2_bw="32" op_3_bw="32">
-<![CDATA[
-for.cond15.for.cond.cleanup17_crit_edge:0 %tmp = partselect i15 @_ssdm_op_PartSelect.i15.i16.i32.i32, i16 %N_phy_frame_low_data, i32 1, i32 15
-
-]]></Node>
-<StgValue><ssdm name="tmp"/></StgValue>
-</operation>
-
-<operation id="68" st_id="7" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="0"/>
-</and_exp></or_exp>
-</condition>
-
-<Node id="66" bw="31" op_0_bw="31" op_1_bw="16" op_2_bw="15">
-<![CDATA[
-for.cond15.for.cond.cleanup17_crit_edge:1 %tmp_1 = bitconcatenate i31 @_ssdm_op_BitConcatenate.i31.i16.i15, i16 %N_phy_frame_high_data, i15 %tmp
-
-]]></Node>
-<StgValue><ssdm name="tmp_1"/></StgValue>
-</operation>
-
-<operation id="69" st_id="7" stage="1" lat="1">
-<core>Cmp</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="0"/>
-</and_exp></or_exp>
-</condition>
-
-<Node id="67" bw="1" op_0_bw="31" op_1_bw="31">
-<![CDATA[
-for.cond15.for.cond.cleanup17_crit_edge:2 %icmp_ln67_1 = icmp_eq  i31 %tmp_1, i31 0
-
-]]></Node>
-<StgValue><ssdm name="icmp_ln67_1"/></StgValue>
-</operation>
-
-<operation id="70" st_id="7" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="0"/>
-</and_exp></or_exp>
-</condition>
-
-<Node id="68" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
-<![CDATA[
-for.cond15.for.cond.cleanup17_crit_edge:3 %br_ln67 = br i1 %icmp_ln67_1, void %for.cond15.for.cond.cleanup17_crit_edge.split, void %for.end35
-
-]]></Node>
-<StgValue><ssdm name="br_ln67"/></StgValue>
-</operation>
-
-<operation id="71" st_id="7" stage="1" lat="1">
-<core>Adder</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="0"/>
-<literal name="icmp_ln67_1" val="0"/>
-</and_exp></or_exp>
-</condition>
-
-<Node id="70" bw="16" op_0_bw="16" op_1_bw="16">
-<![CDATA[
-for.cond15.for.cond.cleanup17_crit_edge.split:0 %add_ln67 = add i16 %N_phy_frame_low_data, i16 65535
-
-]]></Node>
-<StgValue><ssdm name="add_ln67"/></StgValue>
-</operation>
-
-<operation id="72" st_id="7" stage="2" lat="2">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp><literal name="icmp_ln67" val="0"/>
-<literal name="icmp_ln67_1" val="0"/>
-</and_exp></or_exp>
-</condition>
-
-<Node id="71" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="16" op_3_bw="0">
-<![CDATA[
-for.cond15.for.cond.cleanup17_crit_edge.split:1 %write_ln69 = write void @_ssdm_op_Write.ap_none.i16P0A, i16 %dbg_n_phy_frame_r, i16 %add_ln67
-
-]]></Node>
-<StgValue><ssdm name="write_ln69"/></StgValue>
-</operation>
-</state>
-
-<state id="8" st_id="8">
-
-<operation id="73" st_id="8" stage="1" lat="2">
+<operation id="26" st_id="1" stage="2" lat="2">
 <core>regslice</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="59" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1" op_9_bw="0" op_10_bw="0" op_11_bw="0" op_12_bw="0">
+<Node id="34" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1">
 <![CDATA[
-VITIS_LOOP_72_3.split:2 %write_ln71 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i16 %trunc_ln69, i2 3, i2 3, i1 0
+for.inc.split:7 %write_ln53 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i16 %p_0, i2 3, i2 3, i1 %icmp_ln52
 
 ]]></Node>
-<StgValue><ssdm name="write_ln71"/></StgValue>
+<StgValue><ssdm name="write_ln53"/></StgValue>
+</operation>
+
+<operation id="27" st_id="1" stage="1" lat="1">
+<core>Adder</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="35" bw="16" op_0_bw="16" op_1_bw="16">
+<![CDATA[
+for.inc.split:8 %i_3 = add i16 %i_2, i16 1
+
+]]></Node>
+<StgValue><ssdm name="i_3"/></StgValue>
+</operation>
+
+<operation id="28" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="36" bw="0" op_0_bw="16" op_1_bw="16" op_2_bw="0" op_3_bw="0">
+<![CDATA[
+for.inc.split:9 %store_ln47 = store i16 %i_3, i16 %i
+
+]]></Node>
+<StgValue><ssdm name="store_ln47"/></StgValue>
+</operation>
+
+<operation id="29" st_id="1" stage="1" lat="1">
+<core>NULL</core>
+<MemPortIdVec></MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="37" bw="0" op_0_bw="1" op_1_bw="0" op_2_bw="0">
+<![CDATA[
+for.inc.split:10 %br_ln47 = br i1 %icmp_ln52, void %for.inc.split, void %for.end
+
+]]></Node>
+<StgValue><ssdm name="br_ln47"/></StgValue>
 </operation>
 </state>
 
-<state id="9" st_id="9">
+<state id="2" st_id="3">
 
-<operation id="74" st_id="9" stage="2" lat="2">
-<core></core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="60" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1" op_9_bw="0" op_10_bw="0" op_11_bw="0" op_12_bw="0" op_13_bw="0" op_14_bw="0" op_15_bw="0" op_16_bw="0">
-<![CDATA[
-VITIS_LOOP_72_3.split:3 %call_ln0 = call void @Frame_Packer_Pipeline_VITIS_LOOP_72_3, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V
-
-]]></Node>
-<StgValue><ssdm name="call_ln0"/></StgValue>
-</operation>
-</state>
-
-<state id="10" st_id="10">
-
-<operation id="75" st_id="10" stage="1" lat="1">
+<operation id="30" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="57" bw="0" op_0_bw="0" op_1_bw="0">
+<Node id="28" bw="0" op_0_bw="0" op_1_bw="32" op_2_bw="32" op_3_bw="32" op_4_bw="32" op_5_bw="32" op_6_bw="0">
 <![CDATA[
-VITIS_LOOP_72_3.split:0 %specloopname_ln67 = specloopname void @_ssdm_op_SpecLoopName, void @empty_8
+for.inc.split:1 %specpipeline_ln48 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 2, i32 0, i32 0, i32 4294967295, void @empty_1
 
 ]]></Node>
-<StgValue><ssdm name="specloopname_ln67"/></StgValue>
+<StgValue><ssdm name="specpipeline_ln48"/></StgValue>
 </operation>
 
-<operation id="76" st_id="10" stage="1" lat="2">
-<core></core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="60" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1" op_9_bw="0" op_10_bw="0" op_11_bw="0" op_12_bw="0" op_13_bw="0" op_14_bw="0" op_15_bw="0" op_16_bw="0">
-<![CDATA[
-VITIS_LOOP_72_3.split:3 %call_ln0 = call void @Frame_Packer_Pipeline_VITIS_LOOP_72_3, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 %S_AXIS_V_last_V, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V
-
-]]></Node>
-<StgValue><ssdm name="call_ln0"/></StgValue>
-</operation>
-
-<operation id="77" st_id="10" stage="1" lat="1">
+<operation id="31" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="63" bw="0" op_0_bw="0">
+<Node id="29" bw="0" op_0_bw="0" op_1_bw="64" op_2_bw="64" op_3_bw="64">
 <![CDATA[
-VITIS_LOOP_72_3.split:6 %br_ln67 = br void %VITIS_LOOP_72_3
+for.inc.split:2 %speclooptripcount_ln47 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 44352, i64 44352, i64 44352
 
 ]]></Node>
-<StgValue><ssdm name="br_ln67"/></StgValue>
+<StgValue><ssdm name="speclooptripcount_ln47"/></StgValue>
 </operation>
-</state>
 
-<state id="11" st_id="11">
-
-<operation id="78" st_id="11" stage="1" lat="2">
+<operation id="32" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="71" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="16" op_3_bw="0">
+<Node id="30" bw="0" op_0_bw="0" op_1_bw="0">
 <![CDATA[
-for.cond15.for.cond.cleanup17_crit_edge.split:1 %write_ln69 = write void @_ssdm_op_Write.ap_none.i16P0A, i16 %dbg_n_phy_frame_r, i16 %add_ln67
+for.inc.split:3 %specloopname_ln47 = specloopname void @_ssdm_op_SpecLoopName, void @empty_6
 
 ]]></Node>
-<StgValue><ssdm name="write_ln69"/></StgValue>
+<StgValue><ssdm name="specloopname_ln47"/></StgValue>
 </operation>
 
-<operation id="79" st_id="11" stage="1" lat="1">
-<core>NULL</core>
+<operation id="33" st_id="2" stage="1" lat="2">
+<core>regslice</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="72" bw="0" op_0_bw="0">
+<Node id="34" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="16" op_6_bw="2" op_7_bw="2" op_8_bw="1">
 <![CDATA[
-for.cond15.for.cond.cleanup17_crit_edge.split:2 %br_ln67 = br void %for.end35
+for.inc.split:7 %write_ln53 = write void @_ssdm_op_Write.axis.volatile.i16P0A.i2P0A.i2P0A.i1P0A, i16 %M_AXIS_V_data_V, i2 %M_AXIS_V_keep_V, i2 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i16 %p_0, i2 3, i2 3, i1 %icmp_ln52
 
 ]]></Node>
-<StgValue><ssdm name="br_ln67"/></StgValue>
+<StgValue><ssdm name="write_ln53"/></StgValue>
 </operation>
-</state>
 
-<state id="12" st_id="12">
-
-<operation id="80" st_id="12" stage="2" lat="2">
+<operation id="34" st_id="2" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
+<or_exp><and_exp><literal name="icmp_ln52" val="1"/>
+</and_exp></or_exp>
 </condition>
 
-<Node id="74" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="16">
+<Node id="39" bw="0">
 <![CDATA[
-for.end35:0 %write_ln0 = write void @_ssdm_op_Write.ap_none.i16P0A, i16 %dbg_cnt, i16 7160
+for.end:0 %ret_ln56 = ret
 
 ]]></Node>
-<StgValue><ssdm name="write_ln0"/></StgValue>
-</operation>
-</state>
-
-<state id="13" st_id="13">
-
-<operation id="81" st_id="13" stage="1" lat="2">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="74" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="16">
-<![CDATA[
-for.end35:0 %write_ln0 = write void @_ssdm_op_Write.ap_none.i16P0A, i16 %dbg_cnt, i16 7160
-
-]]></Node>
-<StgValue><ssdm name="write_ln0"/></StgValue>
-</operation>
-
-<operation id="82" st_id="13" stage="1" lat="1">
-<core>NULL</core>
-<MemPortIdVec></MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="75" bw="0">
-<![CDATA[
-for.end35:1 %ret_ln82 = ret
-
-]]></Node>
-<StgValue><ssdm name="ret_ln82"/></StgValue>
+<StgValue><ssdm name="ret_ln56"/></StgValue>
 </operation>
 </state>
 </state_list>

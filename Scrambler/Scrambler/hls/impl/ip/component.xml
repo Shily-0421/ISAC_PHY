@@ -200,7 +200,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>8d6484e1</spirit:value>
+            <spirit:value>a29eae1c</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -216,7 +216,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>dfaff897</spirit:value>
+            <spirit:value>691e6c79</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -232,7 +232,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>eb81cb85</spirit:value>
+            <spirit:value>30a12e92</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -248,7 +248,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>dc40df87</spirit:value>
+            <spirit:value>262dc667</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -604,7 +604,7 @@
       <spirit:file>
         <spirit:name>hdl/vhdl/Scrambler.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
-        <spirit:userFileType>CHECKSUM_518644c4</spirit:userFileType>
+        <spirit:userFileType>CHECKSUM_ae7f661a</spirit:userFileType>
       </spirit:file>
     </spirit:fileSet>
     <spirit:fileSet>
@@ -677,11 +677,11 @@
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>latency</spirit:name>
-      <spirit:value spirit:id="PARAM_VALUE.latency" spirit:order="4">7171</spirit:value>
+      <spirit:value spirit:id="PARAM_VALUE.latency" spirit:order="4">56451</spirit:value>
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>II</spirit:name>
-      <spirit:value spirit:id="PARAM_VALUE.II" spirit:order="5">7169</spirit:value>
+      <spirit:value spirit:id="PARAM_VALUE.II" spirit:order="5">56449</spirit:value>
     </spirit:parameter>
   </spirit:parameters>
   <spirit:vendorExtensions>
@@ -694,8 +694,8 @@
       </xilinx:taxonomies>
       <xilinx:displayName>Scrambler</xilinx:displayName>
       <xilinx:definitionSource>HLS</xilinx:definitionSource>
-      <xilinx:coreRevision>2114439190</xilinx:coreRevision>
-      <xilinx:coreCreationDateTime>2026-01-16T15:10:46Z</xilinx:coreCreationDateTime>
+      <xilinx:coreRevision>2114561010</xilinx:coreRevision>
+      <xilinx:coreCreationDateTime>2026-04-11T05:30:58Z</xilinx:coreCreationDateTime>
       <xilinx:sdxKernelAttributes>
         <xilinx:sdx_kernel>true</xilinx:sdx_kernel>
         <xilinx:sdx_kernel_type>hls</xilinx:sdx_kernel_type>
@@ -704,9 +704,9 @@
     <xilinx:packagingInfo>
       <xilinx:xilinxVersion>2025.2</xilinx:xilinxVersion>
       <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="cf956a9d"/>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="22760a41"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="87bc51dc"/>
       <xilinx:checksum xilinx:scope="ports" xilinx:value="0405ade2"/>
-      <xilinx:checksum xilinx:scope="parameters" xilinx:value="8debfcff"/>
+      <xilinx:checksum xilinx:scope="parameters" xilinx:value="5ff3d700"/>
     </xilinx:packagingInfo>
   </spirit:vendorExtensions>
 </spirit:component>

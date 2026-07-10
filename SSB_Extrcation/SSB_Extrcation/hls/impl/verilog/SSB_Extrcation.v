@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="SSB_Extrcation_SSB_Extrcation,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.508000,HLS_SYN_LAT=2,HLS_SYN_TPT=1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=80,HLS_SYN_LUT=187,HLS_VERSION=2025_2}" *)
+(* CORE_GENERATION_INFO="SSB_Extrcation_SSB_Extrcation,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.548750,HLS_SYN_LAT=2,HLS_SYN_TPT=1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=84,HLS_SYN_LUT=198,HLS_VERSION=2025_2}" *)
 
 (* DowngradeIPIdentifiedWarnings="yes" *)
 module SSB_Extrcation (
@@ -52,7 +52,7 @@ output  [0:0] M_AXIS_TLAST;
  reg    ap_rst_n_inv;
 reg   [1:0] state;
 reg   [11:0] cnt_s1;
-reg   [15:0] cnt_s2;
+reg   [19:0] cnt_s2;
 reg    S_AXIS_TDATA_blk_n;
 reg   [0:0] ap_CS_iter0_fsm;
 wire    ap_CS_iter0_fsm_state1;
@@ -76,11 +76,11 @@ wire   [1:0] select_ln53_1_fu_146_p3;
 wire   [1:0] select_ln67_1_fu_206_p3;
 wire   [1:0] p_cast_fu_230_p1;
 wire   [11:0] select_ln53_fu_138_p3;
-wire   [15:0] select_ln67_fu_198_p3;
+wire   [19:0] select_ln67_fu_198_p3;
 wire   [0:0] icmp_ln53_fu_126_p2;
 wire   [11:0] add_ln58_fu_132_p2;
 wire   [0:0] icmp_ln67_fu_186_p2;
-wire   [15:0] add_ln72_fu_192_p2;
+wire   [19:0] add_ln72_fu_192_p2;
 reg   [0:0] ap_NS_iter0_fsm;
 reg   [1:0] ap_NS_iter1_fsm;
 reg   [1:0] ap_NS_iter2_fsm;
@@ -127,7 +127,7 @@ wire    ap_ce_reg;
 initial begin
 #0 state = 2'd0;
 #0 cnt_s1 = 12'd0;
-#0 cnt_s2 = 16'd0;
+#0 cnt_s2 = 20'd0;
 #0 ap_CS_iter0_fsm = 1'd1;
 #0 ap_CS_iter1_fsm = 2'd1;
 #0 ap_CS_iter2_fsm = 2'd1;
@@ -444,7 +444,7 @@ assign S_AXIS_TREADY = regslice_both_S_AXIS_V_data_V_U_ack_in;
 
 assign add_ln58_fu_132_p2 = (cnt_s1 + 12'd1);
 
-assign add_ln72_fu_192_p2 = (cnt_s2 + 16'd1);
+assign add_ln72_fu_192_p2 = (cnt_s2 + 20'd1);
 
 assign ap_CS_iter0_fsm_state1 = ap_CS_iter0_fsm[32'd0];
 
@@ -478,7 +478,7 @@ end
 
 assign icmp_ln53_fu_126_p2 = ((cnt_s1 > 12'd3598) ? 1'b1 : 1'b0);
 
-assign icmp_ln67_fu_186_p2 = ((cnt_s2 > 16'd65278) ? 1'b1 : 1'b0);
+assign icmp_ln67_fu_186_p2 = ((cnt_s2 > 20'd552702) ? 1'b1 : 1'b0);
 
 assign p_cast_fu_230_p1 = S_AXIS_TUSER_int_regslice;
 
@@ -488,6 +488,6 @@ assign select_ln53_fu_138_p3 = ((icmp_ln53_fu_126_p2[0:0] == 1'b1) ? 12'd0 : add
 
 assign select_ln67_1_fu_206_p3 = ((icmp_ln67_fu_186_p2[0:0] == 1'b1) ? 2'd0 : 2'd2);
 
-assign select_ln67_fu_198_p3 = ((icmp_ln67_fu_186_p2[0:0] == 1'b1) ? 16'd0 : add_ln72_fu_192_p2);
+assign select_ln67_fu_198_p3 = ((icmp_ln67_fu_186_p2[0:0] == 1'b1) ? 20'd0 : add_ln72_fu_192_p2);
 
 endmodule //SSB_Extrcation

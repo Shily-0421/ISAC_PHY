@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'Frame_Demux'
 ================================================================
-* Date:           Sat Jan 10 21:31:16 2026
+* Date:           Sun Mar 29 15:57:37 2026
 
 * Version:        2025.2 (Build 6295257 on Nov 14 2025)
 * Project:        Frame_Demux
@@ -116,10 +116,10 @@ ST_1 : Operation 35 [1/1] (0.80ns)   --->   "%add_ln46 = add i12 %cnt_s1_load, i
 ST_1 : Operation 36 [1/1] (0.42ns)   --->   "%store_ln46 = store i12 %add_ln46, i12 %cnt_s1" [Frame_Demux.cpp:46]   --->   Operation 36 'store' 'store_ln46' <Predicate = (!state_load & !icmp_ln34)> <Delay = 0.42>
 ST_1 : Operation 37 [1/1] (0.47ns)   --->   "%br_ln0 = br void %sw.epilog"   --->   Operation 37 'br' 'br_ln0' <Predicate = (!state_load & !icmp_ln34)> <Delay = 0.47>
 ST_1 : Operation 38 [1/1] (0.42ns)   --->   "%store_ln35 = store i12 0, i12 %cnt_s1" [Frame_Demux.cpp:35]   --->   Operation 38 'store' 'store_ln35' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.42>
-ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%cnt_loop_load = load i3 %cnt_loop" [Frame_Demux.cpp:36]   --->   Operation 39 'load' 'cnt_loop_load' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.00>
-ST_1 : Operation 40 [1/1] (0.67ns)   --->   "%add_ln41 = add i3 %cnt_loop_load, i3 1" [Frame_Demux.cpp:41]   --->   Operation 40 'add' 'add_ln41' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.67> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 41 [1/1] (0.67ns)   --->   "%icmp_ln36 = icmp_ne  i3 %cnt_loop_load, i3 7" [Frame_Demux.cpp:36]   --->   Operation 41 'icmp' 'icmp_ln36' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.67> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%store_ln41 = store i3 %add_ln41, i3 %cnt_loop" [Frame_Demux.cpp:41]   --->   Operation 42 'store' 'store_ln41' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.00>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%cnt_loop_load = load i6 %cnt_loop" [Frame_Demux.cpp:36]   --->   Operation 39 'load' 'cnt_loop_load' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.00>
+ST_1 : Operation 40 [1/1] (0.78ns)   --->   "%add_ln41 = add i6 %cnt_loop_load, i6 1" [Frame_Demux.cpp:41]   --->   Operation 40 'add' 'add_ln41' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 41 [1/1] (0.78ns)   --->   "%icmp_ln36 = icmp_ne  i6 %cnt_loop_load, i6 63" [Frame_Demux.cpp:36]   --->   Operation 41 'icmp' 'icmp_ln36' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%store_ln41 = store i6 %add_ln41, i6 %cnt_loop" [Frame_Demux.cpp:41]   --->   Operation 42 'store' 'store_ln41' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.00>
 ST_1 : Operation 43 [1/1] (0.47ns)   --->   "%br_ln44 = br void %sw.epilog" [Frame_Demux.cpp:44]   --->   Operation 43 'br' 'br_ln44' <Predicate = (!state_load & icmp_ln34)> <Delay = 0.47>
 ST_1 : Operation 44 [1/1] (0.00ns)   --->   "%cnt_s2_load = load i12 %cnt_s2" [Frame_Demux.cpp:55]   --->   Operation 44 'load' 'cnt_s2_load' <Predicate = (state_load)> <Delay = 0.00>
 ST_1 : Operation 45 [1/1] (0.80ns)   --->   "%add_ln60 = add i12 %cnt_s2_load, i12 1" [Frame_Demux.cpp:60]   --->   Operation 45 'add' 'add_ln60' <Predicate = (state_load)> <Delay = 0.80> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
@@ -149,7 +149,7 @@ The critical path consists of the following:
 	'load' operation 12 bit ('cnt_s1_load', Frame_Demux.cpp:34) on static variable 'cnt_s1' [47]  (0.000 ns)
 	'icmp' operation 1 bit ('icmp_ln34', Frame_Demux.cpp:34) [48]  (0.809 ns)
 	multiplexor before 'phi' operation 1 bit ('storemerge', Frame_Demux.cpp:55) with incoming values : ('icmp_ln36', Frame_Demux.cpp:36) ('icmp_ln55', Frame_Demux.cpp:55) [69]  (0.476 ns)
-	'br' operation ('br_ln0') [53]  (0.476 ns)
+	'br' operation ('br_ln44', Frame_Demux.cpp:44) [60]  (0.476 ns)
 	'phi' operation 1 bit ('storemerge', Frame_Demux.cpp:55) with incoming values : ('icmp_ln36', Frame_Demux.cpp:36) ('icmp_ln55', Frame_Demux.cpp:55) [69]  (0.000 ns)
 
  <State 2>: 0.000ns

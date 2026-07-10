@@ -65783,7 +65783,7 @@ __attribute__((sdx_kernel("Channel_Interpolator", 0))) void Channel_Interpolator
     static uint8_t state = (unsigned(0));
 
     static uint16_t cnt_s0 = 0;
-    static uint16_t cnt_s1 = 0;
+    static uint32_t cnt_s1 = 0;
 
     axis_polar_t in;
 
@@ -65815,14 +65815,14 @@ __attribute__((sdx_kernel("Channel_Interpolator", 0))) void Channel_Interpolator
             out.data = middle;
             out.keep = -1;
             out.strb = -1;
-            out.last = (cnt_s1 == (4096 * 7) - 1)?1:0;
+            out.last = (cnt_s1 == (4096 * 63) - 1)?1:0;
             M_AXIS.write(out);
 
-            if (cnt_s1 < (4096 * (7 - 1))){
+            if (cnt_s1 < (4096 * (63 - 1))){
                 polar_buffer.write(in.data);
             }
 
-            if (cnt_s1 >= (4096 * 7) - 1) {
+            if (cnt_s1 >= (4096 * 63) - 1) {
                 cnt_s1 = 0;
                 state = (unsigned(0));
             }

@@ -7,8 +7,8 @@
         <ProductFamily>zynquplusRFSOC</ProductFamily>
         <Part>xczu47dr-ffve1156-2-i</Part>
         <TopModelName>Channel_Interpolator</TopModelName>
-        <TargetClockPeriod>2.04</TargetClockPeriod>
-        <ClockUncertainty>0.55</ClockUncertainty>
+        <TargetClockPeriod>2.50</TargetClockPeriod>
+        <ClockUncertainty>0.68</ClockUncertainty>
         <TargetInitiationInterval>1</TargetInitiationInterval>
         <FlowTarget>vivado</FlowTarget>
     </UserAssignments>
@@ -16,24 +16,24 @@
         <PipelineType>yes(flp)</PipelineType>
         <SummaryOfTimingAnalysis>
             <unit>ns</unit>
-            <EstimatedClockPeriod>1.556</EstimatedClockPeriod>
+            <EstimatedClockPeriod>1.766</EstimatedClockPeriod>
         </SummaryOfTimingAnalysis>
         <SummaryOfOverallLatency>
             <unit>clock cycles</unit>
-            <Best-caseLatency>5</Best-caseLatency>
-            <Average-caseLatency>5</Average-caseLatency>
-            <Worst-caseLatency>5</Worst-caseLatency>
-            <Best-caseRealTimeLatency>10.175 ns</Best-caseRealTimeLatency>
-            <Average-caseRealTimeLatency>10.175 ns</Average-caseRealTimeLatency>
-            <Worst-caseRealTimeLatency>10.175 ns</Worst-caseRealTimeLatency>
+            <Best-caseLatency>4</Best-caseLatency>
+            <Average-caseLatency>4</Average-caseLatency>
+            <Worst-caseLatency>4</Worst-caseLatency>
+            <Best-caseRealTimeLatency>10.000 ns</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>10.000 ns</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>10.000 ns</Worst-caseRealTimeLatency>
             <PipelineInitiationInterval>1</PipelineInitiationInterval>
-            <PipelineDepth>6</PipelineDepth>
+            <PipelineDepth>5</PipelineDepth>
             <Interval-min>1</Interval-min>
             <Interval-max>1</Interval-max>
             <PerformancePragma>-</PerformancePragma>
         </SummaryOfOverallLatency>
         <SummaryOfViolations>
-            <IssueType>Timing Violation</IssueType>
+            <IssueType>-</IssueType>
             <ViolationType>-</ViolationType>
             <SourceLocation>Channel_Interpolator.cpp:64</SourceLocation>
         </SummaryOfViolations>
@@ -41,7 +41,7 @@
     <AreaEstimates>
         <Resources>
             <BRAM_18K>14</BRAM_18K>
-            <FF>442</FF>
+            <FF>324</FF>
             <LUT>514</LUT>
             <DSP>0</DSP>
             <URAM>0</URAM>
@@ -225,7 +225,7 @@
     <RTLDesignHierarchy>
         <TopModule MAX_DEPTH="2">
             <ModuleName>Channel_Interpolator</ModuleName>
-            <BindInstances>icmp_ln81_fu_174_p2 add_ln86_fu_181_p2 add_ln25_fu_270_p2 diff_fu_300_p2 icmp_ln38_fu_306_p2 diff_wrapped_fu_311_p2 icmp_ln41_fu_316_p2 add_ln42_fu_321_p2 select_ln41_fu_353_p3 empty_23_fu_360_p3 middle_phase_fu_367_p2 out_last_fu_197_p2 icmp_ln107_fu_203_p2 icmp_ln111_fu_209_p2 add_ln116_fu_215_p2 select_ln111_fu_221_p3 xor_ln111_fu_229_p2 polar_buffer_fifo_U</BindInstances>
+            <BindInstances>icmp_ln81_fu_174_p2 add_ln86_fu_181_p2 add_ln25_fu_263_p2 diff_fu_302_p2 icmp_ln38_fu_308_p2 diff_wrapped_fu_313_p2 icmp_ln41_fu_318_p2 add_ln42_fu_323_p2 select_ln41_fu_357_p3 empty_23_fu_365_p3 middle_phase_fu_373_p2 out_last_fu_197_p2 icmp_ln107_fu_203_p2 icmp_ln111_fu_209_p2 add_ln116_fu_215_p2 select_ln111_fu_221_p3 xor_ln111_fu_229_p2 polar_buffer_fifo_U</BindInstances>
         </TopModule>
     </RTLDesignHierarchy>
     <ModuleInformation>
@@ -233,25 +233,25 @@
             <Name>Channel_Interpolator</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>2.04</TargetClockPeriod>
-                    <ClockUncertainty>0.55</ClockUncertainty>
+                    <TargetClockPeriod>2.50</TargetClockPeriod>
+                    <ClockUncertainty>0.68</ClockUncertainty>
                     <TargetInitiationInterval>1</TargetInitiationInterval>
-                    <EstimatedClockPeriod>1.556</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>1.766</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
-                    <Best-caseLatency>5</Best-caseLatency>
-                    <Average-caseLatency>5</Average-caseLatency>
-                    <Worst-caseLatency>5</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>10.175 ns</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>10.175 ns</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>10.175 ns</Worst-caseRealTimeLatency>
+                    <Best-caseLatency>4</Best-caseLatency>
+                    <Average-caseLatency>4</Average-caseLatency>
+                    <Worst-caseLatency>4</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>10.000 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>10.000 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>10.000 ns</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>1</PipelineInitiationInterval>
-                    <PipelineDepth>6</PipelineDepth>
+                    <PipelineDepth>5</PipelineDepth>
                     <PipelineType>yes(flp)</PipelineType>
                     <PerformancePragma>-</PerformancePragma>
                 </SummaryOfOverallLatency>
                 <SummaryOfViolations>
-                    <IssueType>Timing Violation</IssueType>
+                    <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
                     <SourceLocation>Channel_Interpolator.cpp:64</SourceLocation>
                 </SummaryOfViolations>
@@ -261,7 +261,7 @@
                     <BRAM_18K>14</BRAM_18K>
                     <AVAIL_BRAM>2160</AVAIL_BRAM>
                     <UTIL_BRAM>~0</UTIL_BRAM>
-                    <FF>442</FF>
+                    <FF>324</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
                     <LUT>514</LUT>
@@ -278,15 +278,15 @@
             <BindNodes>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln81_fu_174_p2" SOURCE="Channel_Interpolator.cpp:81" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln81" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="add_ln86_fu_181_p2" SOURCE="Channel_Interpolator.cpp:86" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln86" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="add_ln25_fu_270_p2" SOURCE="Channel_Interpolator.cpp:25" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln25" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="sub" PRAGMA="" RTLNAME="diff_fu_300_p2" SOURCE="Channel_Interpolator.cpp:36" STORAGESUBTYPE="" URAM="0" VARIABLE="diff" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setgt" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setgt" PRAGMA="" RTLNAME="icmp_ln38_fu_306_p2" SOURCE="Channel_Interpolator.cpp:38" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln38" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="diff_wrapped_fu_311_p2" SOURCE="Channel_Interpolator.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="diff_wrapped" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setlt" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setlt" PRAGMA="" RTLNAME="icmp_ln41_fu_316_p2" SOURCE="Channel_Interpolator.cpp:41" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln41" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="add_ln42_fu_321_p2" SOURCE="Channel_Interpolator.cpp:42" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln42" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln41_fu_353_p3" SOURCE="Channel_Interpolator.cpp:41" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln41" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="empty_23_fu_360_p3" SOURCE="Channel_Interpolator.cpp:38" STORAGESUBTYPE="" URAM="0" VARIABLE="empty_23" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="middle_phase_fu_367_p2" SOURCE="Channel_Interpolator.cpp:48" STORAGESUBTYPE="" URAM="0" VARIABLE="middle_phase" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="add_ln25_fu_263_p2" SOURCE="Channel_Interpolator.cpp:25" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln25" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="sub" PRAGMA="" RTLNAME="diff_fu_302_p2" SOURCE="Channel_Interpolator.cpp:36" STORAGESUBTYPE="" URAM="0" VARIABLE="diff" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setgt" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setgt" PRAGMA="" RTLNAME="icmp_ln38_fu_308_p2" SOURCE="Channel_Interpolator.cpp:38" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln38" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="diff_wrapped_fu_313_p2" SOURCE="Channel_Interpolator.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="diff_wrapped" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setlt" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setlt" PRAGMA="" RTLNAME="icmp_ln41_fu_318_p2" SOURCE="Channel_Interpolator.cpp:41" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln41" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="add_ln42_fu_323_p2" SOURCE="Channel_Interpolator.cpp:42" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln42" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln41_fu_357_p3" SOURCE="Channel_Interpolator.cpp:41" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln41" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="empty_23_fu_365_p3" SOURCE="Channel_Interpolator.cpp:38" STORAGESUBTYPE="" URAM="0" VARIABLE="empty_23" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="middle_phase_fu_373_p2" SOURCE="Channel_Interpolator.cpp:48" STORAGESUBTYPE="" URAM="0" VARIABLE="middle_phase" VISIBLE="true"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="out_last_fu_197_p2" SOURCE="Channel_Interpolator.cpp:104" STORAGESUBTYPE="" URAM="0" VARIABLE="out_last" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setlt" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setlt" PRAGMA="" RTLNAME="icmp_ln107_fu_203_p2" SOURCE="Channel_Interpolator.cpp:107" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln107" VISIBLE="false"/>
                 <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setgt" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setgt" PRAGMA="" RTLNAME="icmp_ln111_fu_209_p2" SOURCE="Channel_Interpolator.cpp:111" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln111" VISIBLE="false"/>

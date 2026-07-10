@@ -18,18 +18,18 @@ C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scramb
       ^
       VITIS_LOOP_1251_1: 
 C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:5801:7: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:50026:5: remark: Added loop label VITIS_LOOP_31_1:   [xilinx-label-all-loops]
-    for (uint32_t i = 0; i < 7 * ((4096 * 4) / 16); i ++) {
+C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:50027:5: remark: Added loop label VITIS_LOOP_35_1:   [xilinx-label-all-loops]
+    for (uint32_t i = 0; i < (63 * 3584 * 4) / 16; i ++) {
     ^
-    VITIS_LOOP_31_1: 
-C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:50026:5: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:50069:13: remark: Added loop label VITIS_LOOP_74_2:   [xilinx-label-all-loops]
+    VITIS_LOOP_35_1: 
+C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:50027:5: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:50070:13: remark: Added loop label VITIS_LOOP_78_2:   [xilinx-label-all-loops]
             for (uint8_t j = 0; j < 16; j ++) {
             ^
-            VITIS_LOOP_74_2: 
-C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:50069:13: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:50076:9: remark: Added loop label VITIS_LOOP_81_3:   [xilinx-label-all-loops]
+            VITIS_LOOP_78_2: 
+C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:50070:13: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:50077:9: remark: Added loop label VITIS_LOOP_85_3:   [xilinx-label-all-loops]
         for (uint8_t j = 0; j < 16; j ++) {
         ^
-        VITIS_LOOP_81_3: 
-C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:50076:9: note: FIX-IT applied suggested code changes
+        VITIS_LOOP_85_3: 
+C:\Project\2025_ISAC\HLS_Repository\Scrambler\Scrambler\hls\.autopilot\db\Scrambler.pp.0.cpp:50077:9: note: FIX-IT applied suggested code changes

@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'Symbol_Demapping'" level="0">
-<item name = "Date">Thu Mar 12 23:32:40 2026
+<item name = "Date">Tue Mar 31 09:32:49 2026
 </item>
 <item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
 <item name = "Project">Symbol_Demapping</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">2.04 ns, 1.378 ns, 0.55 ns</column>
+<column name="ap_clk">2.04 ns, 1.300 ns, 0.55 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">2, 2, 4.070 ns, 4.070 ns, 1, 1, yes(flp)</column>
+<column name="">4, 4, 8.140 ns, 8.140 ns, 1, 1, yes(flp)</column>
 </table>
 </item>
 <item name = "Detail">

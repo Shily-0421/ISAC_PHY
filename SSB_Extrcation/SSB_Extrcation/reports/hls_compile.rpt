@@ -4,7 +4,7 @@
 == Synthesis Summary Report of 'SSB_Extrcation'
 ================================================================
 + General Information: 
-    * Date:           Sun Jan 11 19:13:57 2026
+    * Date:           Tue Mar 31 09:49:47 2026
     * Version:        2025.2 (Build 6295257 on Nov 14 2025)
     * Project:        SSB_Extrcation
     * Solution:       hls (Vivado IP Flow Target)
@@ -17,7 +17,7 @@
 |      Modules     |  Issue |               | Iteration|         | Trip |          |     Latency     |       |      |    |          |           |     |
 |      & Loops     |  Type  | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack | BRAM | DSP|    FF    |    LUT    | URAM|
 +------------------+--------+---------------+----------+---------+------+----------+---------+-------+-------+------+----+----------+-----------+-----+
-|+ SSB_Extrcation  |  Timing|              -|         -|        1|     -|       yes|        2|  4.070|  -0.02|     -|   -|  80 (~0%)|  187 (~0%)|    -|
+|+ SSB_Extrcation  |  Timing|              -|         -|        1|     -|       yes|        2|  4.070|  -0.06|     -|   -|  84 (~0%)|  198 (~0%)|    -|
 +------------------+--------+---------------+----------+---------+------+----------+---------+-------+-------+------+----+----------+-----------+-----+
     Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
 

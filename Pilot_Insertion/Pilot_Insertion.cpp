@@ -5,8 +5,8 @@
 
 #define STATE(x) (unsigned(x))
 
-#define DATA_SLOT_NUM 7
-#define PILOT_SLOT_NUM 8
+#define DATA_SLOT_NUM 63
+#define PILOT_SLOT_NUM 64
 #define N_SUBCARRIER 4096
 
 typedef ap_axiu<32, 0, 0, 0> axis_complex_t;

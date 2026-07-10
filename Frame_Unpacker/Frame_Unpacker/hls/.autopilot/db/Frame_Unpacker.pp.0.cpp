@@ -153,7 +153,6 @@ extern "C" {
 }
 # 2 "<built-in>" 2
 # 1 "Frame_Unpacker.cpp" 2
-# 64 "Frame_Unpacker.cpp"
 # 1 "C:/Xilinx/2025.2/Vitis/common/technology/autopilot\\ap_fixed.h" 1
 
 
@@ -49459,7 +49458,7 @@ operator/(const complex<ap_ufixed<_AP_W, _AP_I, _AP_Q, _AP_O, _AP_N>> &__x, cons
 
 }
 # 491 "C:/Xilinx/2025.2/Vitis/common/technology/autopilot\\ap_fixed.h" 2
-# 65 "Frame_Unpacker.cpp" 2
+# 2 "Frame_Unpacker.cpp" 2
 # 1 "C:/Xilinx/2025.2/Vitis/common/technology/autopilot\\ap_axi_sdata.h" 1
 # 15 "C:/Xilinx/2025.2/Vitis/common/technology/autopilot\\ap_axi_sdata.h"
 # 1 "C:/Xilinx/2025.2/Vitis/common/technology/autopilot\\ap_int.h" 1
@@ -49998,8 +49997,8 @@ private:
 };
 
 }
-# 66 "Frame_Unpacker.cpp" 2
-# 88 "Frame_Unpacker.cpp"
+# 3 "Frame_Unpacker.cpp" 2
+# 21 "Frame_Unpacker.cpp"
 typedef ap_axis<16, 2, 0, 0> axis_crc_t;
 typedef ap_axis<16, 0, 0, 0> axis_data_t;
 
@@ -50009,90 +50008,19 @@ __attribute__((sdx_kernel("Frame_Unpacker", 0))) void Frame_Unpacker(
 ) {
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=Frame_Unpacker
-# 94 "Frame_Unpacker.cpp"
+# 27 "Frame_Unpacker.cpp"
 
 #pragma HLS INTERFACE mode=ap_ctrl_none port=return
 #pragma HLS INTERFACE mode=axis register_mode=both port=S_AXIS register
 #pragma HLS INTERFACE mode=axis register_mode=both port=M_AXIS register
-
-    auto axis_out = [] (axis_crc_t in, ap_uint<1> last) -> axis_data_t {
+# 66 "Frame_Unpacker.cpp"
+    VITIS_LOOP_66_1: for (uint32_t i = 0; i < 709632 / 16; i++) {
+#pragma HLS PIPELINE II=1 style=flp
+        axis_crc_t in = S_AXIS.read();
         axis_data_t out;
         out.data = in.data;
-        out.keep = in.keep;
-        out.last = last;
-        return out;
-    };
-
-    ap_uint<16> n_phy_frame = 0;
-    ap_uint<32> N_phy_frame = 0;
-
-
-
-
-    VITIS_LOOP_113_1: for (uint32_t i = 0; i < 4096 * 4 / 16 - 1; i++) {
-#pragma HLS PIPELINE II=1 style=flp
-        axis_crc_t in;
-        S_AXIS.read(in);
-        if (i == 0) {
-            n_phy_frame = (uint16_t)in.data;
-        }
-        else if (i == 1) {
-            N_phy_frame.range(15, 0) = in.data;
-            M_AXIS.write(axis_out(in, 0));
-        }
-        else if (i == 2) {
-            N_phy_frame.range(31, 16) = in.data;
-            M_AXIS.write(axis_out(in, 0));
-        }
-        else {
-
-
-            M_AXIS.write(axis_out(in, 0));
-        }
-    }
-    S_AXIS.read();
-
-    VITIS_LOOP_136_2: for (uint32_t i = 0; i < 7 - 1; i++) {
-
-        VITIS_LOOP_138_3: for (uint32_t j = 0; j < 4096 * 4 / 16 - 1; j++) {
-#pragma HLS PIPELINE II=1 style=flp
-            M_AXIS.write(axis_out(S_AXIS.read(),
-                (1 == N_phy_frame) &&
-                (i == 7 - 2) &&
-                (j == 4096 * 4 / 16 - 2)));
-        }
-
-        S_AXIS.read();
-    }
-
-
-    VITIS_LOOP_150_4: for (uint32_t i = 1; (i < N_phy_frame) && (i < 64); i++) {
-
-
-        VITIS_LOOP_153_5: for (uint32_t j = 0; j < 4096 * 4 / 16 - 1; j++) {
-            axis_crc_t in;
-            S_AXIS.read(in);
-            if (j == 0) {
-                n_phy_frame = (uint16_t)in.data;
-            }
-            else {
-                M_AXIS.write(axis_out(in, 0));
-            }
-        }
-        S_AXIS.read();
-
-        VITIS_LOOP_165_6: for (uint32_t j = 0; j < 7 - 1; j++) {
-
-            VITIS_LOOP_167_7: for (uint32_t k = 0; k < 4096 * 4 / 16 - 1; k++) {
-#pragma HLS PIPELINE II=1 style=flp
-                M_AXIS.write(axis_out(S_AXIS.read(),
-                    ((i == N_phy_frame - 1) || (i == 64 - 1)) &&
-                    (j == 7 - 2) &&
-                    (k == 4096 * 4 / 16 - 2)));
-            }
-
-            S_AXIS.read();
-        }
+        out.last = (i == 709632 / 16 - 1) ? 1 : 0;
+        M_AXIS.write(out);
     }
 
 }

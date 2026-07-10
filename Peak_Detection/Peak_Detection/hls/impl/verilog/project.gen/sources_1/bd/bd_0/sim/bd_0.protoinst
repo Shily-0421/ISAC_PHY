@@ -1,0 +1,36 @@
+{
+	"version": "1.0",
+	"modules": {
+		"bd_0": {
+			"proto_instances": {
+				"/hls_inst/M_AXIS": {
+					"interface": "xilinx.com:interface:axis:1.0",
+					"ports": {
+						"ACLK": { "actual": "ap_clk"},
+						"ARESETN": { "actual": "ap_rst_n"},
+						"TDATA": { "actual": "M_AXIS_TDATA[63:0]"},
+						"TKEEP": { "actual": "M_AXIS_TKEEP[7:0]"},
+						"TLAST": { "actual": "M_AXIS_TLAST[0:0]"},
+						"TREADY": { "actual": "M_AXIS_TREADY"},
+						"TSTRB": { "actual": "M_AXIS_TSTRB[7:0]"},
+						"TUSER": { "actual": "M_AXIS_TUSER[15:0]"},
+						"TVALID": { "actual": "M_AXIS_TVALID"}
+					}
+				},
+				"/hls_inst/S_AXIS": {
+					"interface": "xilinx.com:interface:axis:1.0",
+					"ports": {
+						"ACLK": { "actual": "ap_clk"},
+						"ARESETN": { "actual": "ap_rst_n"},
+						"TDATA": { "actual": "S_AXIS_TDATA[63:0]"},
+						"TKEEP": { "actual": "S_AXIS_TKEEP[7:0]"},
+						"TLAST": { "actual": "S_AXIS_TLAST[0:0]"},
+						"TREADY": { "actual": "S_AXIS_TREADY"},
+						"TSTRB": { "actual": "S_AXIS_TSTRB[7:0]"},
+						"TVALID": { "actual": "S_AXIS_TVALID"}
+					}
+				}
+			}
+		}
+	}
+}

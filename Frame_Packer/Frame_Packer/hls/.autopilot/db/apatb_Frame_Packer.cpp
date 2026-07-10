@@ -53,12 +53,6 @@ using namespace std;
 #define WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_strb_V "../tv/stream_size/stream_egress_status_M_AXIS_V_strb_V.dat"
 #define WRAPC_STREAM_SIZE_OUT_M_AXIS_V_last_V "../tv/stream_size/stream_size_out_M_AXIS_V_last_V.dat"
 #define WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_last_V "../tv/stream_size/stream_egress_status_M_AXIS_V_last_V.dat"
-#define AUTOTB_TVIN_dbg_N_phy_frame "../tv/cdatafile/c.Frame_Packer.autotvin_dbg_N_phy_frame.dat"
-#define AUTOTB_TVOUT_dbg_N_phy_frame "../tv/cdatafile/c.Frame_Packer.autotvout_dbg_N_phy_frame.dat"
-#define AUTOTB_TVIN_dbg_n_phy_frame_r "../tv/cdatafile/c.Frame_Packer.autotvin_dbg_n_phy_frame_r.dat"
-#define AUTOTB_TVOUT_dbg_n_phy_frame_r "../tv/cdatafile/c.Frame_Packer.autotvout_dbg_n_phy_frame_r.dat"
-#define AUTOTB_TVIN_dbg_cnt "../tv/cdatafile/c.Frame_Packer.autotvin_dbg_cnt.dat"
-#define AUTOTB_TVOUT_dbg_cnt "../tv/cdatafile/c.Frame_Packer.autotvout_dbg_cnt.dat"
 
 
 // tvout file define:
@@ -70,9 +64,6 @@ using namespace std;
 #define AUTOTB_TVOUT_PC_M_AXIS_V_keep_V "../tv/rtldatafile/rtl.Frame_Packer.autotvout_M_AXIS_V_keep_V.dat"
 #define AUTOTB_TVOUT_PC_M_AXIS_V_strb_V "../tv/rtldatafile/rtl.Frame_Packer.autotvout_M_AXIS_V_strb_V.dat"
 #define AUTOTB_TVOUT_PC_M_AXIS_V_last_V "../tv/rtldatafile/rtl.Frame_Packer.autotvout_M_AXIS_V_last_V.dat"
-#define AUTOTB_TVOUT_PC_dbg_N_phy_frame "../tv/rtldatafile/rtl.Frame_Packer.autotvout_dbg_N_phy_frame.dat"
-#define AUTOTB_TVOUT_PC_dbg_n_phy_frame_r "../tv/rtldatafile/rtl.Frame_Packer.autotvout_dbg_n_phy_frame_r.dat"
-#define AUTOTB_TVOUT_PC_dbg_cnt "../tv/rtldatafile/rtl.Frame_Packer.autotvout_dbg_cnt.dat"
 
 
 namespace hls::sim
@@ -1297,10 +1288,10 @@ namespace hls::sim
 
 
 extern "C"
-void Frame_Packer_hw_stub_wrapper(void*, void*, void*, void*, void*, void*, void*, void*, void*, void*, void*);
+void Frame_Packer_hw_stub_wrapper(void*, void*, void*, void*, void*, void*, void*, void*);
 
 extern "C"
-void apatb_Frame_Packer_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xlx_apatb_param_S_AXIS_V_keep_V, void* __xlx_apatb_param_S_AXIS_V_strb_V, void* __xlx_apatb_param_S_AXIS_V_last_V, void* __xlx_apatb_param_M_AXIS_V_data_V, void* __xlx_apatb_param_M_AXIS_V_keep_V, void* __xlx_apatb_param_M_AXIS_V_strb_V, void* __xlx_apatb_param_M_AXIS_V_last_V, void* __xlx_apatb_param_dbg_N_phy_frame, void* __xlx_apatb_param_dbg_n_phy_frame_r, void* __xlx_apatb_param_dbg_cnt)
+void apatb_Frame_Packer_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xlx_apatb_param_S_AXIS_V_keep_V, void* __xlx_apatb_param_S_AXIS_V_strb_V, void* __xlx_apatb_param_S_AXIS_V_last_V, void* __xlx_apatb_param_M_AXIS_V_data_V, void* __xlx_apatb_param_M_AXIS_V_keep_V, void* __xlx_apatb_param_M_AXIS_V_strb_V, void* __xlx_apatb_param_M_AXIS_V_last_V)
 {
   static hls::sim::Stream<hls::sim::Byte<2>> port0 {
     .width = 16,
@@ -1414,48 +1405,9 @@ void apatb_Frame_Packer_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xlx_
   port7.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_M_AXIS_V_last_V;
   port7.hasWrite = true;
 
-  static hls::sim::Register port8 {
-    .name = "dbg_N_phy_frame",
-    .width = 16,
-#ifdef POST_CHECK
-    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_dbg_N_phy_frame),
-#else
-    .owriter = new hls::sim::Writer(AUTOTB_TVOUT_dbg_N_phy_frame),
-    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_dbg_N_phy_frame),
-#endif
-  };
-  port8.param = __xlx_apatb_param_dbg_N_phy_frame;
-
-  static hls::sim::Register port9 {
-    .name = "dbg_n_phy_frame_r",
-    .width = 16,
-#ifdef POST_CHECK
-    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_dbg_n_phy_frame_r),
-#else
-    .owriter = new hls::sim::Writer(AUTOTB_TVOUT_dbg_n_phy_frame_r),
-    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_dbg_n_phy_frame_r),
-#endif
-  };
-  port9.param = __xlx_apatb_param_dbg_n_phy_frame_r;
-
-  static hls::sim::Register port10 {
-    .name = "dbg_cnt",
-    .width = 16,
-#ifdef POST_CHECK
-    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_dbg_cnt),
-#else
-    .owriter = new hls::sim::Writer(AUTOTB_TVOUT_dbg_cnt),
-    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_dbg_cnt),
-#endif
-  };
-  port10.param = __xlx_apatb_param_dbg_cnt;
-
   try {
 #ifdef POST_CHECK
     CodeState = ENTER_WRAPC_PC;
-    check(port8);
-    check(port9);
-    check(port10);
     check(port0);
     check(port1);
     check(port2);
@@ -1468,12 +1420,6 @@ void apatb_Frame_Packer_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xlx_
     static hls::sim::RefTCL tcl("../tv/cdatafile/ref.tcl");
     tcl.containsVLA = 0;
     CodeState = DUMP_INPUTS;
-    dump(port8, port8.iwriter, tcl.AESL_transaction);
-    dump(port9, port9.iwriter, tcl.AESL_transaction);
-    dump(port10, port10.iwriter, tcl.AESL_transaction);
-    port8.doTCL(tcl);
-    port9.doTCL(tcl);
-    port10.doTCL(tcl);
     port0.markSize();
     port1.markSize();
     port2.markSize();
@@ -1487,7 +1433,7 @@ void apatb_Frame_Packer_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xlx_
     port6.markSize();
     port7.markSize();
     CodeState = CALL_C_DUT;
-    Frame_Packer_hw_stub_wrapper(__xlx_apatb_param_S_AXIS_V_data_V, __xlx_apatb_param_S_AXIS_V_keep_V, __xlx_apatb_param_S_AXIS_V_strb_V, __xlx_apatb_param_S_AXIS_V_last_V, __xlx_apatb_param_M_AXIS_V_data_V, __xlx_apatb_param_M_AXIS_V_keep_V, __xlx_apatb_param_M_AXIS_V_strb_V, __xlx_apatb_param_M_AXIS_V_last_V, __xlx_apatb_param_dbg_N_phy_frame, __xlx_apatb_param_dbg_n_phy_frame_r, __xlx_apatb_param_dbg_cnt);
+    Frame_Packer_hw_stub_wrapper(__xlx_apatb_param_S_AXIS_V_data_V, __xlx_apatb_param_S_AXIS_V_keep_V, __xlx_apatb_param_S_AXIS_V_strb_V, __xlx_apatb_param_S_AXIS_V_last_V, __xlx_apatb_param_M_AXIS_V_data_V, __xlx_apatb_param_M_AXIS_V_keep_V, __xlx_apatb_param_M_AXIS_V_strb_V, __xlx_apatb_param_M_AXIS_V_last_V);
     port4.buffer();
     port5.buffer();
     port6.buffer();
@@ -1501,9 +1447,6 @@ void apatb_Frame_Packer_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xlx_
     port2.doTCL(tcl);
     port3.doTCL(tcl);
     CodeState = DUMP_OUTPUTS;
-    dump(port8, port8.owriter, tcl.AESL_transaction);
-    dump(port9, port9.owriter, tcl.AESL_transaction);
-    dump(port10, port10.owriter, tcl.AESL_transaction);
     dump(port4, tcl.AESL_transaction);
     dump(port5, tcl.AESL_transaction);
     dump(port6, tcl.AESL_transaction);

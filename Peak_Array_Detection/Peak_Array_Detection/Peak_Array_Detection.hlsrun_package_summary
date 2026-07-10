@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Array_Detection\\Peak_Array_Detection\\Peak_Array_Detection.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "07/10/26 09:51:50",
+ "timestampMillis": "1783648310422",
+ "buildStep": {
+  "cmdId": "e63e0a2c-f679-431a-ba71-b251411fe1c1",
+  "name": "vitis-run",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Array_Detection\\Peak_Array_Detection\\logs\\Peak_Array_Detection.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Project\\2025_ISAC\\HLS_Repository\\Peak_Array_Detection\\hls_config.cfg --work_dir Peak_Array_Detection ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\Peak_Array_Detection\\hls_config.cfg",
+   "--work_dir",
+   "Peak_Array_Detection"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Peak_Array_Detection"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "07/10/26 09:51:50",
+ "timestampMillis": "1783648310422",
+ "status": {
+  "cmdId": "e63e0a2c-f679-431a-ba71-b251411fe1c1",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "07/10/26 09:51:53",
+ "timestampMillis": "1783648313355",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "Peak_Array_Detection",
+     "file": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Array_Detection\\Peak_Array_Detection\\Peak_Array_Detection.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Array_Detection\\Peak_Array_Detection.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "07/10/26 09:51:53",
+ "timestampMillis": "1783648313357",
+ "buildStep": {
+  "cmdId": "b63692f3-618f-44d5-b4e0-5256297d21b3",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Array_Detection\\Peak_Array_Detection\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Peak_Array_Detection"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "07/10/26 09:51:53",
+ "timestampMillis": "1783648313357",
+ "status": {
+  "cmdId": "b63692f3-618f-44d5-b4e0-5256297d21b3",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "07/10/26 09:52:04",
+ "timestampMillis": "1783648324511",
+ "status": {
+  "cmdId": "b63692f3-618f-44d5-b4e0-5256297d21b3",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "07/10/26 09:52:04",
+ "timestampMillis": "1783648324603",
+ "status": {
+  "cmdId": "e63e0a2c-f679-431a-ba71-b251411fe1c1",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "07/10/26 09:52:04",
+ "timestampMillis": "1783648324604",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "07/10/26 09:52:04",
+ "timestampMillis": "1783648324604",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

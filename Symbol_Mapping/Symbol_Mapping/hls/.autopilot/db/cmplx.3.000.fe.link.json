@@ -32,18 +32,6 @@
   },
   "2": {
     "basicblocks": 1,
-    "calls": "3 1",
-    "control_depth": 0,
-    "def_use_depth": 0,
-    "file": "Symbol_Mapping.pp.0.cpp",
-    "fileloc": 0,
-    "instructions": 3,
-    "memory_accesses": 0,
-    "name": "",
-    "total_instructions": 12357
-  },
-  "3": {
-    "basicblocks": 1,
     "calls": "",
     "control_depth": 0,
     "def_use_depth": 0,
@@ -53,5 +41,17 @@
     "memory_accesses": 0,
     "name": "__cxx_global_var_init",
     "total_instructions": 6177
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "2 1",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "Symbol_Mapping.pp.0.cpp",
+    "fileloc": 0,
+    "instructions": 3,
+    "memory_accesses": 0,
+    "name": "",
+    "total_instructions": 12357
   }
 }

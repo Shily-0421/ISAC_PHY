@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="Packet_Counter_Packet_Counter,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.500000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.498000,HLS_SYN_LAT=2,HLS_SYN_TPT=1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=183,HLS_SYN_LUT=116,HLS_VERSION=2025_2}" *)
+(* CORE_GENERATION_INFO="Packet_Counter_Packet_Counter,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.500000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.306000,HLS_SYN_LAT=2,HLS_SYN_TPT=1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=43,HLS_SYN_LUT=116,HLS_VERSION=2025_2}" *)
 
 (* DowngradeIPIdentifiedWarnings="yes" *)
 module Packet_Counter (
@@ -34,17 +34,17 @@ parameter    ap_ST_iter2_fsm_state0 = 2'd1;
 
 input   ap_clk;
 input   ap_rst_n;
-input  [127:0] S_AXIS_TDATA;
+input  [15:0] S_AXIS_TDATA;
 input   S_AXIS_TVALID;
 output   S_AXIS_TREADY;
-input  [15:0] S_AXIS_TKEEP;
-input  [15:0] S_AXIS_TSTRB;
+input  [1:0] S_AXIS_TKEEP;
+input  [1:0] S_AXIS_TSTRB;
 input  [0:0] S_AXIS_TLAST;
-output  [127:0] M_AXIS_TDATA;
+output  [15:0] M_AXIS_TDATA;
 output   M_AXIS_TVALID;
 input   M_AXIS_TREADY;
-output  [15:0] M_AXIS_TKEEP;
-output  [15:0] M_AXIS_TSTRB;
+output  [1:0] M_AXIS_TKEEP;
+output  [1:0] M_AXIS_TSTRB;
 output  [0:0] M_AXIS_TLAST;
 
  reg    ap_rst_n_inv;
@@ -64,12 +64,12 @@ reg    ap_block_state1_pp0_stage0_iter0;
 reg    ap_block_state2_pp0_stage0_iter1;
 wire    regslice_both_M_AXIS_V_data_V_U_apdone_blk;
 reg    ap_block_state3_pp0_stage0_iter2;
-reg   [127:0] p_0_reg_153;
-reg   [15:0] p_s_reg_158;
-reg   [15:0] p_1_reg_163;
+reg   [15:0] p_0_reg_153;
+reg   [1:0] p_s_reg_158;
+reg   [1:0] p_1_reg_163;
 wire   [0:0] flag_fu_122_p2;
-wire   [15:0] select_ln40_fu_135_p3;
-wire   [15:0] add_ln44_fu_129_p2;
+wire   [15:0] select_ln41_fu_135_p3;
+wire   [15:0] add_ln45_fu_129_p2;
 reg   [0:0] ap_NS_iter0_fsm;
 reg   [1:0] ap_NS_iter1_fsm;
 reg   [1:0] ap_NS_iter2_fsm;
@@ -77,16 +77,16 @@ reg    ap_ST_iter0_fsm_state1_blk;
 reg    ap_ST_iter1_fsm_state2_blk;
 reg    ap_ST_iter2_fsm_state3_blk;
 wire    regslice_both_S_AXIS_V_data_V_U_apdone_blk;
-wire   [127:0] S_AXIS_TDATA_int_regslice;
+wire   [15:0] S_AXIS_TDATA_int_regslice;
 wire    S_AXIS_TVALID_int_regslice;
 reg    S_AXIS_TREADY_int_regslice;
 wire    regslice_both_S_AXIS_V_data_V_U_ack_in;
 wire    regslice_both_S_AXIS_V_keep_V_U_apdone_blk;
-wire   [15:0] S_AXIS_TKEEP_int_regslice;
+wire   [1:0] S_AXIS_TKEEP_int_regslice;
 wire    regslice_both_S_AXIS_V_keep_V_U_vld_out;
 wire    regslice_both_S_AXIS_V_keep_V_U_ack_in;
 wire    regslice_both_S_AXIS_V_strb_V_U_apdone_blk;
-wire   [15:0] S_AXIS_TSTRB_int_regslice;
+wire   [1:0] S_AXIS_TSTRB_int_regslice;
 wire    regslice_both_S_AXIS_V_strb_V_U_vld_out;
 wire    regslice_both_S_AXIS_V_strb_V_U_ack_in;
 wire    regslice_both_S_AXIS_V_last_V_U_apdone_blk;
@@ -116,7 +116,7 @@ initial begin
 end
 
 Packet_Counter_regslice_both #(
-    .DataWidth( 128 ))
+    .DataWidth( 16 ))
 regslice_both_S_AXIS_V_data_V_U(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_n_inv),
@@ -130,7 +130,7 @@ regslice_both_S_AXIS_V_data_V_U(
 );
 
 Packet_Counter_regslice_both #(
-    .DataWidth( 16 ))
+    .DataWidth( 2 ))
 regslice_both_S_AXIS_V_keep_V_U(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_n_inv),
@@ -144,7 +144,7 @@ regslice_both_S_AXIS_V_keep_V_U(
 );
 
 Packet_Counter_regslice_both #(
-    .DataWidth( 16 ))
+    .DataWidth( 2 ))
 regslice_both_S_AXIS_V_strb_V_U(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_n_inv),
@@ -172,7 +172,7 @@ regslice_both_S_AXIS_V_last_V_U(
 );
 
 Packet_Counter_regslice_both #(
-    .DataWidth( 128 ))
+    .DataWidth( 16 ))
 regslice_both_M_AXIS_V_data_V_U(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_n_inv),
@@ -186,7 +186,7 @@ regslice_both_M_AXIS_V_data_V_U(
 );
 
 Packet_Counter_regslice_both #(
-    .DataWidth( 16 ))
+    .DataWidth( 2 ))
 regslice_both_M_AXIS_V_keep_V_U(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_n_inv),
@@ -200,7 +200,7 @@ regslice_both_M_AXIS_V_keep_V_U(
 );
 
 Packet_Counter_regslice_both #(
-    .DataWidth( 16 ))
+    .DataWidth( 2 ))
 regslice_both_M_AXIS_V_strb_V_U(
     .ap_clk(ap_clk),
     .ap_rst(ap_rst_n_inv),
@@ -253,7 +253,7 @@ end
 
 always @ (posedge ap_clk) begin
     if ((~((1'b1 == ap_block_state2_pp0_stage0_iter1) | ((1'b1 == ap_CS_iter2_fsm_state3) & (1'b1 == ap_block_state3_pp0_stage0_iter2))) & (tmp_reg_149 == 1'd1) & (1'b1 == ap_CS_iter1_fsm_state2))) begin
-        cnt <= select_ln40_fu_135_p3;
+        cnt <= select_ln41_fu_135_p3;
     end
 end
 
@@ -391,7 +391,7 @@ assign M_AXIS_TVALID = regslice_both_M_AXIS_V_data_V_U_vld_out;
 
 assign S_AXIS_TREADY = regslice_both_S_AXIS_V_data_V_U_ack_in;
 
-assign add_ln44_fu_129_p2 = (cnt + 16'd1);
+assign add_ln45_fu_129_p2 = (cnt + 16'd1);
 
 assign ap_CS_iter0_fsm_state1 = ap_CS_iter0_fsm[32'd0];
 
@@ -415,9 +415,9 @@ always @ (*) begin
     ap_rst_n_inv = ~ap_rst_n;
 end
 
-assign flag_fu_122_p2 = ((cnt == 16'd895) ? 1'b1 : 1'b0);
+assign flag_fu_122_p2 = ((cnt == 16'd14321) ? 1'b1 : 1'b0);
 
-assign select_ln40_fu_135_p3 = ((flag_fu_122_p2[0:0] == 1'b1) ? 16'd0 : add_ln44_fu_129_p2);
+assign select_ln41_fu_135_p3 = ((flag_fu_122_p2[0:0] == 1'b1) ? 16'd0 : add_ln45_fu_129_p2);
 
 assign tmp_nbreadreq_fu_64_p6 = S_AXIS_TVALID_int_regslice;
 

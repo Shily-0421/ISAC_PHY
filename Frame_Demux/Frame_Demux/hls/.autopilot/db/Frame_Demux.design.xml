@@ -36,10 +36,10 @@
 </PerformanceEstimates>
 <AreaEstimates>
 <Resources>
-<FF>76</FF>
+<FF>79</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>~0</UTIL_FF>
-<LUT>186</LUT>
+<LUT>192</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
 <UTIL_LUT>~0</UTIL_LUT>
 <BRAM_18K>0</BRAM_18K>

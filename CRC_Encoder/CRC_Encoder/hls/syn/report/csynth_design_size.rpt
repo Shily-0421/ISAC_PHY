@@ -6,38 +6,39 @@
 +---------------+----------------------------+--------------+----------------------------------------------------------------------------------------+
 | Phase         | Step                       | Instructions | Description                                                                            |
 +---------------+----------------------------+--------------+----------------------------------------------------------------------------------------+
-| Compile/Link  |                            | 26,088       | After all functions are compiled and linked into a single design                       |
+| Compile/Link  |                            | 26,539       | After all functions are compiled and linked into a single design                       |
 |               |                            |              |                                                                                        |
 | Unroll/Inline |                            |              | After user unroll and inline pragmas are applied                                       |
-|               | (1) unroll                 |  1,146       | user unroll pragmas are applied                                                        |
-|               | (2) simplification         |    647       | simplification of applied user unroll pragmas                                          |
-|               | (3) inline                 |    622       | user inline pragmas are applied                                                        |
-|               | (4) simplification         |    518       | simplification of applied user inline pragmas                                          |
+|               | (1) unroll                 |  1,253       | user unroll pragmas are applied                                                        |
+|               | (2) simplification         |    745       | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                 |    703       | user inline pragmas are applied                                                        |
+|               | (4) simplification         |    513       | simplification of applied user inline pragmas                                          |
 |               |                            |              |                                                                                        |
 | Array/Struct  |                            |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
-|               | (1) array partition        |    486       | user array partition pragmas are applied                                               |
-|               | (2) simplification         |    486       | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
-|               | (3) aggregate/disaggregate |    486       | user struct aggregate/disaggregate pragmas are applied                                 |
-|               | (4) array reshape          |    486       | apply array reshape pragmas                                                            |
-|               | (5) access patterns        |    688       | array access pattern optmizations                                                      |
+|               | (1) array partition        |    481       | user array partition pragmas are applied                                               |
+|               | (2) simplification         |    481       | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate |    481       | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape          |    481       | apply array reshape pragmas                                                            |
+|               | (5) access patterns        |    611       | array access pattern optmizations                                                      |
 |               |                            |              |                                                                                        |
 | Performance   |                            |              | After transformations are applied to meet performance pragma targets                   |
-|               | (1) loop simplification    |    680       | loop and instruction simplification                                                    |
-|               | (2) parallelization        |    601       | loops are unrolled or pipelined to meet performance targets                            |
-|               | (3) array partition        |    513       | arrays are partitioned to meet performance targets                                     |
-|               | (4) simplification         |    513       | simplification of design after performance transformations                             |
+|               | (1) loop simplification    |    609       | loop and instruction simplification                                                    |
+|               | (2) parallelization        |    526       | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition        |    459       | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification         |    459       | simplification of design after performance transformations                             |
 |               |                            |              |                                                                                        |
 | HW Transforms |                            |              | After hardware transfomations                                                          |
-|               | (1) lowering               |    433       | initial conversion to HW specific instructions                                         |
-|               | (2) optimizations          |    357       | high level synthesis optimizations                                                     |
+|               | (1) lowering               |    416       | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations          |    353       | high level synthesis optimizations                                                     |
 +---------------+----------------------------+--------------+----------------------------------------------------------------------------------------+
 
 * Instructions per Function for each Compilation Phase
-+---------------+-------------------+--------------+---------------+--------------+-------------+---------------+
-| Function      | Location          | Compile/Link | Unroll/Inline | Array/Struct | Performance | HW Transforms |
-+---------------+-------------------+--------------+---------------+--------------+-------------+---------------+
-|   CRC_Encoder | CRC_Encoder.cpp:9 | 26,088       | 518           | 688          | 513         | 357           |
-+---------------+-------------------+--------------+---------------+--------------+-------------+---------------+
++---------------+--------------------+-----------------+---------------+--------------+-------------+---------------+
+| Function      | Location           | Compile/Link    | Unroll/Inline | Array/Struct | Performance | HW Transforms |
++---------------+--------------------+-----------------+---------------+--------------+-------------+---------------+
+| + CRC_Encoder | CRC_Encoder.cpp:11 | 26,539          | 513           | 611          | 459         | 353           |
+|    operator() | CRC_Encoder.cpp:21 |   441 (3 calls) |               |              |             |               |
++---------------+--------------------+-----------------+---------------+--------------+-------------+---------------+
 
 * Design Size Message Settings
 +---------------------------------------------+--------+------------------------------------------------------------------+

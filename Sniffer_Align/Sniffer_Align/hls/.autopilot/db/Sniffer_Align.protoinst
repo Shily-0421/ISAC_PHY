@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"Sniffer_Align": {
+			"proto_instances": {
+			}
+		}
+	}
+}

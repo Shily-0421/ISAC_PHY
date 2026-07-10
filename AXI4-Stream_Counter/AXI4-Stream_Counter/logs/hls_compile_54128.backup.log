@@ -1,0 +1,27 @@
+  **** HLS Build v2025.2 6295257
+INFO: [HLS 200-2005] Using work_dir C:/Project/2025_ISAC/HLS_Repository/AXI4-Stream_Counter/AXI4-Stream_Counter 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/AXI4-Stream_Counter/AXI4-Stream_Counter/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Project/2025_ISAC/HLS_Repository/AXI4-Stream_Counter/AXI4-Stream_Counter'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./AXI4-Stream_Counter.cpp' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/AXI4-Stream_Counter/AXI4-Stream_Counter.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=AXI4_Stream_Counter' from hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xczu47dr-ffve1156-2-i' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu47dr-ffve1156-2-i'
+INFO: [HLS 200-1465] Applying config ini 'clock=400MHz' from hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.5ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/AXI4-Stream_Counter/AXI4-Stream_Counter/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.625 seconds; current allocated memory: 137.301 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file 'AXI4-Stream_Counter.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 3.787 seconds; current allocated memory: 139.703 MB.
+ERROR: [HLS 214-157] Top function not found: there is no function named 'AXI4_Stream_Counter'
+error: Top function not found: there is no function named 'AXI4_Stream_Counter'
+ERROR: Error in opt
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 7.386 seconds; peak allocated memory: 139.914 MB.

@@ -29,7 +29,7 @@ set RtlHierarchyInfo {[
 			{"Name" : "M_AXI_V_strb_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXI"},
 			{"Name" : "M_AXI_V_user_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXI"},
 			{"Name" : "M_AXI_V_last_V", "Type" : "Axis", "Direction" : "O", "BaseName" : "M_AXI"},
-			{"Name" : "cnt", "Type" : "OVld", "Direction" : "IO"},
+			{"Name" : "i", "Type" : "OVld", "Direction" : "IO"},
 			{"Name" : "CRC_Decoder_stream_stream_axis_0_lfsr_c_9", "Type" : "OVld", "Direction" : "IO"},
 			{"Name" : "CRC_Decoder_stream_stream_axis_0_lfsr_c_8", "Type" : "OVld", "Direction" : "IO"},
 			{"Name" : "CRC_Decoder_stream_stream_axis_0_lfsr_c_7", "Type" : "OVld", "Direction" : "IO"},

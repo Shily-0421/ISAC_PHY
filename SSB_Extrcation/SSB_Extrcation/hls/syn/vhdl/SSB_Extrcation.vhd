@@ -33,7 +33,7 @@ architecture behav of SSB_Extrcation is
     attribute DowngradeIPIdentifiedWarnings of behav : architecture is "yes";
     attribute CORE_GENERATION_INFO : STRING;
     attribute CORE_GENERATION_INFO of behav : architecture is
-    "SSB_Extrcation_SSB_Extrcation,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.508000,HLS_SYN_LAT=2,HLS_SYN_TPT=1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=80,HLS_SYN_LUT=187,HLS_VERSION=2025_2}";
+    "SSB_Extrcation_SSB_Extrcation,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.548750,HLS_SYN_LAT=2,HLS_SYN_TPT=1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=84,HLS_SYN_LUT=198,HLS_VERSION=2025_2}";
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_logic_0 : STD_LOGIC := '0';
     constant ap_ST_iter0_fsm_state1 : STD_LOGIC_VECTOR (0 downto 0) := "1";
@@ -43,7 +43,7 @@ architecture behav of SSB_Extrcation is
     constant ap_ST_iter2_fsm_state0 : STD_LOGIC_VECTOR (1 downto 0) := "01";
     constant ap_const_lv2_0 : STD_LOGIC_VECTOR (1 downto 0) := "00";
     constant ap_const_lv12_0 : STD_LOGIC_VECTOR (11 downto 0) := "000000000000";
-    constant ap_const_lv16_0 : STD_LOGIC_VECTOR (15 downto 0) := "0000000000000000";
+    constant ap_const_lv20_0 : STD_LOGIC_VECTOR (19 downto 0) := "00000000000000000000";
     constant ap_const_boolean_1 : BOOLEAN := true;
     constant ap_const_lv32_0 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
     constant ap_const_lv32_1 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000001";
@@ -51,14 +51,14 @@ architecture behav of SSB_Extrcation is
     constant ap_const_lv2_1 : STD_LOGIC_VECTOR (1 downto 0) := "01";
     constant ap_const_lv12_E0E : STD_LOGIC_VECTOR (11 downto 0) := "111000001110";
     constant ap_const_lv12_1 : STD_LOGIC_VECTOR (11 downto 0) := "000000000001";
-    constant ap_const_lv16_FEFE : STD_LOGIC_VECTOR (15 downto 0) := "1111111011111110";
-    constant ap_const_lv16_1 : STD_LOGIC_VECTOR (15 downto 0) := "0000000000000001";
+    constant ap_const_lv20_86EFE : STD_LOGIC_VECTOR (19 downto 0) := "10000110111011111110";
+    constant ap_const_lv20_1 : STD_LOGIC_VECTOR (19 downto 0) := "00000000000000000001";
     constant ap_const_boolean_0 : BOOLEAN := false;
 
     signal ap_rst_n_inv : STD_LOGIC;
     signal state : STD_LOGIC_VECTOR (1 downto 0) := "00";
     signal cnt_s1 : STD_LOGIC_VECTOR (11 downto 0) := "000000000000";
-    signal cnt_s2 : STD_LOGIC_VECTOR (15 downto 0) := "0000000000000000";
+    signal cnt_s2 : STD_LOGIC_VECTOR (19 downto 0) := "00000000000000000000";
     signal S_AXIS_TDATA_blk_n : STD_LOGIC;
     signal ap_CS_iter0_fsm : STD_LOGIC_VECTOR (0 downto 0) := "1";
     signal ap_CS_iter0_fsm_state1 : STD_LOGIC;
@@ -82,11 +82,11 @@ architecture behav of SSB_Extrcation is
     signal select_ln67_1_fu_206_p3 : STD_LOGIC_VECTOR (1 downto 0);
     signal p_cast_fu_230_p1 : STD_LOGIC_VECTOR (1 downto 0);
     signal select_ln53_fu_138_p3 : STD_LOGIC_VECTOR (11 downto 0);
-    signal select_ln67_fu_198_p3 : STD_LOGIC_VECTOR (15 downto 0);
+    signal select_ln67_fu_198_p3 : STD_LOGIC_VECTOR (19 downto 0);
     signal icmp_ln53_fu_126_p2 : STD_LOGIC_VECTOR (0 downto 0);
     signal add_ln58_fu_132_p2 : STD_LOGIC_VECTOR (11 downto 0);
     signal icmp_ln67_fu_186_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal add_ln72_fu_192_p2 : STD_LOGIC_VECTOR (15 downto 0);
+    signal add_ln72_fu_192_p2 : STD_LOGIC_VECTOR (19 downto 0);
     signal ap_NS_iter0_fsm : STD_LOGIC_VECTOR (0 downto 0);
     signal ap_NS_iter1_fsm : STD_LOGIC_VECTOR (1 downto 0);
     signal ap_NS_iter2_fsm : STD_LOGIC_VECTOR (1 downto 0);
@@ -461,7 +461,7 @@ begin
     end process;
 
     add_ln58_fu_132_p2 <= std_logic_vector(unsigned(cnt_s1) + unsigned(ap_const_lv12_1));
-    add_ln72_fu_192_p2 <= std_logic_vector(unsigned(cnt_s2) + unsigned(ap_const_lv16_1));
+    add_ln72_fu_192_p2 <= std_logic_vector(unsigned(cnt_s2) + unsigned(ap_const_lv20_1));
     ap_CS_iter0_fsm_state1 <= ap_CS_iter0_fsm(0);
     ap_CS_iter1_fsm_state2 <= ap_CS_iter1_fsm(1);
     ap_CS_iter2_fsm_state3 <= ap_CS_iter2_fsm(1);
@@ -532,7 +532,7 @@ begin
     end process;
 
     icmp_ln53_fu_126_p2 <= "1" when (unsigned(cnt_s1) > unsigned(ap_const_lv12_E0E)) else "0";
-    icmp_ln67_fu_186_p2 <= "1" when (unsigned(cnt_s2) > unsigned(ap_const_lv16_FEFE)) else "0";
+    icmp_ln67_fu_186_p2 <= "1" when (unsigned(cnt_s2) > unsigned(ap_const_lv20_86EFE)) else "0";
     p_cast_fu_230_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(S_AXIS_TUSER_int_regslice),2));
     select_ln53_1_fu_146_p3 <= 
         ap_const_lv2_2 when (icmp_ln53_fu_126_p2(0) = '1') else 
@@ -544,6 +544,6 @@ begin
         ap_const_lv2_0 when (icmp_ln67_fu_186_p2(0) = '1') else 
         ap_const_lv2_2;
     select_ln67_fu_198_p3 <= 
-        ap_const_lv16_0 when (icmp_ln67_fu_186_p2(0) = '1') else 
+        ap_const_lv20_0 when (icmp_ln67_fu_186_p2(0) = '1') else 
         add_ln72_fu_192_p2;
 end behav;

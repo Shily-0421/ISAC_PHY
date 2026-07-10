@@ -17,41 +17,42 @@ INFO: [HLS 200-1505] Using flow_target 'vivado'
 Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
 INFO: [HLS 200-1465] Applying config ini 'part=xczu47dr-ffve1156-2-i' from hls_config.cfg(1)
 INFO: [HLS 200-1611] Setting target device to 'xczu47dr-ffve1156-2-i'
-INFO: [HLS 200-1465] Applying config ini 'clock=491.52MHz' from hls_config.cfg(7)
-INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.035ns.
+INFO: [HLS 200-1465] Applying config ini 'clock=400MHz' from hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.5ns.
 INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
 INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/vitis-comp.json
-INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.714 seconds; current allocated memory: 137.941 MB.
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 2.289 seconds; current allocated memory: 137.535 MB.
 INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
 INFO: [HLS 200-10] Analyzing design file 'Peak_Detection.cpp' ... 
-INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 3.976 seconds; current allocated memory: 140.375 MB.
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 4.69 seconds; current allocated memory: 140.254 MB.
 INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
-INFO: [HLS 200-1995] There were 574 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 116 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 103 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 96 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 55 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 55 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 55 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 55 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 55 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 72 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 70 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 66 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 56 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 56 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 50 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 200-1995] There were 43 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
-INFO: [HLS 214-131] Inlining function 'complex_abs(int, int)' into 'Peak_Detection(hls::stream<hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<16>&)' (Peak_Detection.cpp:47:26)
-INFO: [HLS 214-178] Inlining function 'hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'Peak_Detection(hls::stream<hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_uint<16>&)' (Peak_Detection.cpp:31:0)
-INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 8.47 seconds; current allocated memory: 142.332 MB.
-INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.001 seconds; current allocated memory: 142.332 MB.
+INFO: [HLS 200-1995] There were 774 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 193 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 170 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 161 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 89 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 89 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 89 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 89 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 89 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 159 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 157 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 135 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 101 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 101 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 83 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 59 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-131] Inlining function 'complex_abs(int, int)' into 'Peak_Detection(hls::stream<hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<64>, 16ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (Peak_Detection.cpp:50:26)
+INFO: [HLS 214-178] Inlining function 'hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'Peak_Detection(hls::stream<hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<64>, 16ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (Peak_Detection.cpp:33:0)
+INFO: [HLS 214-178] Inlining function 'hls::axis<ap_uint<64>, 16ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'Peak_Detection(hls::stream<hls::axis<ap_uint<64>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<64>, 16ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (Peak_Detection.cpp:33:0)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 8.964 seconds; current allocated memory: 142.203 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.002 seconds; current allocated memory: 142.203 MB.
 INFO: [HLS 200-10] Starting code transformations ...
-INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.028 seconds; current allocated memory: 146.328 MB.
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.025 seconds; current allocated memory: 146.023 MB.
 INFO: [HLS 200-10] Checking synthesizability ...
-INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 147.918 MB.
-INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.037 seconds; current allocated memory: 169.070 MB.
-INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.033 seconds; current allocated memory: 169.074 MB.
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.015 seconds; current allocated memory: 147.855 MB.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.035 seconds; current allocated memory: 169.043 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.032 seconds; current allocated memory: 169.055 MB.
 INFO: [HLS 200-10] Starting hardware synthesis ...
 INFO: [HLS 200-10] Synthesizing 'Peak_Detection' ...
 INFO: [HLS 200-10] ----------------------------------------------------------------
@@ -59,32 +60,17 @@ INFO: [HLS 200-42] -- Implementing module 'Peak_Detection'
 INFO: [HLS 200-10] ----------------------------------------------------------------
 INFO: [SCHED 204-11] Starting scheduling ...
 INFO: [SCHED 204-61] Pipelining function 'Peak_Detection'.
-WARNING: [HLS 200-887] Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln49', Peak_Detection.cpp:49) to 'br' operation ('br_ln49', Peak_Detection.cpp:49) (combination delay: 1.512 ns) to honor II or Latency constraint in region 'Peak_Detection'.
-Resolution: For help on HLS 200-887 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-887.html
-WARNING: [HLS 200-887] Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln49', Peak_Detection.cpp:49) to 'br' operation ('br_ln0') (combination delay: 1.939 ns) to honor II or Latency constraint in region 'Peak_Detection'.
+WARNING: [HLS 200-887] Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln52', Peak_Detection.cpp:52) to 'br' operation ('br_ln0') (combination delay: 1.939 ns) to honor II or Latency constraint in region 'Peak_Detection'.
 Resolution: For help on HLS 200-887 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-887.html
 INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 10, function 'Peak_Detection'
-WARNING: [HLS 200-871] Estimated clock period (1.939 ns) exceeds the target (target clock period: 2.035 ns, clock uncertainty: 0.549 ns, effective delay budget: 1.486 ns).
-Resolution: For help on HLS 200-871 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
-WARNING: [HLS 200-1016] The critical path in module 'Peak_Detection' consists of the following:
-	'load' operation 64 bit ('peak_abs_load', Peak_Detection.cpp:49) on static variable 'peak_abs' [29]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln49', Peak_Detection.cpp:49) [30]  (1.085 ns)
-	multiplexor before 'phi' operation 1 bit ('peak_abs_flag_0') [38]  (0.427 ns)
-	'br' operation ('br_ln52', Peak_Detection.cpp:52) [36]  (0.427 ns)
-	'phi' operation 1 bit ('peak_abs_flag_0') [38]  (0.000 ns)
-	multiplexor before 'phi' operation 1 bit ('peak_abs_flag_1') [48]  (0.427 ns)
-	'phi' operation 1 bit ('peak_abs_flag_1') [48]  (0.000 ns)
-	'store' operation ('peak_abs_write_ln50', Peak_Detection.cpp:50) of variable 'in_abs' 64 bit on static variable 'peak_abs' [54]  (0.000 ns)
-
-Resolution: For help on HLS 200-1016 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
 INFO: [SCHED 204-11] Finished scheduling.
-INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.836 seconds; current allocated memory: 169.074 MB.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.078 seconds; current allocated memory: 169.055 MB.
 INFO: [BIND 205-100] Starting micro-architecture generation ...
 INFO: [BIND 205-101] Performing variable lifetime analysis.
 INFO: [BIND 205-101] Exploring resource sharing.
 INFO: [BIND 205-101] Binding ...
 INFO: [BIND 205-100] Finished micro-architecture generation.
-INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.014 seconds; current allocated memory: 169.074 MB.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.019 seconds; current allocated memory: 169.055 MB.
 INFO: [HLS 200-10] ----------------------------------------------------------------
 INFO: [HLS 200-10] -- Generating RTL for module 'Peak_Detection' 
 INFO: [HLS 200-10] ----------------------------------------------------------------
@@ -93,19 +79,23 @@ INFO: [RTGEN 206-500] Setting interface mode on port 'Peak_Detection/S_AXIS_V_da
 INFO: [RTGEN 206-500] Setting interface mode on port 'Peak_Detection/S_AXIS_V_keep_V' to 'axis' (register, both mode).
 INFO: [RTGEN 206-500] Setting interface mode on port 'Peak_Detection/S_AXIS_V_strb_V' to 'axis' (register, both mode).
 INFO: [RTGEN 206-500] Setting interface mode on port 'Peak_Detection/S_AXIS_V_last_V' to 'axis' (register, both mode).
-INFO: [RTGEN 206-500] Setting interface mode on port 'Peak_Detection/M_AXI' to 'ap_vld' (register).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Peak_Detection/M_AXIS_V_data_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Peak_Detection/M_AXIS_V_keep_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Peak_Detection/M_AXIS_V_strb_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Peak_Detection/M_AXIS_V_user_V' to 'axis' (register, both mode).
+INFO: [RTGEN 206-500] Setting interface mode on port 'Peak_Detection/M_AXIS_V_last_V' to 'axis' (register, both mode).
 INFO: [RTGEN 206-500] Setting interface mode on function 'Peak_Detection' to 'ap_ctrl_none'.
 WARNING: [RTGEN 206-101] Register 'peak_abs' is power-on initialization.
 WARNING: [RTGEN 206-101] Register 'cnt' is power-on initialization.
 WARNING: [RTGEN 206-101] Register 'peak_index' is power-on initialization.
 INFO: [RTGEN 206-100] Generating core module 'mul_32s_32s_64_5_1': 2 instance(s).
 INFO: [RTGEN 206-100] Finished creating RTL model for 'Peak_Detection'.
-INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.048 seconds; current allocated memory: 170.328 MB.
-INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.19 seconds; current allocated memory: 173.551 MB.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.778 seconds; current allocated memory: 170.238 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.207 seconds; current allocated memory: 173.984 MB.
 INFO: [HLS 200-2225] Wrote inferred directives to file C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/syn/inferred_directives.ini
-INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.352 seconds; current allocated memory: 175.234 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.451 seconds; current allocated memory: 175.418 MB.
 INFO: [VHDL 208-304] Generating VHDL RTL for Peak_Detection.
 INFO: [VLOG 209-307] Generating Verilog RTL for Peak_Detection.
-INFO: [HLS 200-789] **** Estimated Fmax: 515.73 MHz
-INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 16.745 seconds; peak allocated memory: 175.285 MB.
-INFO: [v++ 60-791] Total elapsed time: 0h 0m 20s
+INFO: [HLS 200-789] **** Estimated Fmax: 626.96 MHz
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 2 seconds. Total elapsed time: 18.608 seconds; peak allocated memory: 175.523 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 22s

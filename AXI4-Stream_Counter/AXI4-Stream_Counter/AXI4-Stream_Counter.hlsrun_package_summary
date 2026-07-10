@@ -1,0 +1,156 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\AXI4-Stream_Counter.hlsrun_package_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "04/11/26 17:58:39",
+ "timestampMillis": "1775901519123",
+ "buildStep": {
+  "cmdId": "71c5c650-c435-46e9-9153-11a08f2d6668",
+  "name": "vitis-run",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\logs\\AXI4-Stream_Counter.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --package --config C:\\Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\hls_config.cfg --work_dir AXI4-Stream_Counter ",
+  "args": [
+   "--mode",
+   "hls",
+   "--package",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\hls_config.cfg",
+   "--work_dir",
+   "AXI4-Stream_Counter"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 17:58:39",
+ "timestampMillis": "1775901519123",
+ "status": {
+  "cmdId": "71c5c650-c435-46e9-9153-11a08f2d6668",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "04/11/26 17:58:41",
+ "timestampMillis": "1775901521327",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IP",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "AXI4_Stream_Counter",
+     "file": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\AXI4_Stream_Counter.zip",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "04/11/26 17:58:41",
+ "timestampMillis": "1775901521328",
+ "buildStep": {
+  "cmdId": "8269afb0-02f3-4f8c-86ee-21ab2f3cf000",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 17:58:41",
+ "timestampMillis": "1775901521329",
+ "status": {
+  "cmdId": "8269afb0-02f3-4f8c-86ee-21ab2f3cf000",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 17:58:47",
+ "timestampMillis": "1775901527260",
+ "status": {
+  "cmdId": "8269afb0-02f3-4f8c-86ee-21ab2f3cf000",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 17:58:47",
+ "timestampMillis": "1775901527333",
+ "status": {
+  "cmdId": "71c5c650-c435-46e9-9153-11a08f2d6668",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 17:58:47",
+ "timestampMillis": "1775901527333",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 17:58:47",
+ "timestampMillis": "1775901527333",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

@@ -6,37 +6,37 @@
 +---------------+----------------------------+--------------+----------------------------------------------------------------------------------------+
 | Phase         | Step                       | Instructions | Description                                                                            |
 +---------------+----------------------------+--------------+----------------------------------------------------------------------------------------+
-| Compile/Link  |                            | 5,867        | After all functions are compiled and linked into a single design                       |
+| Compile/Link  |                            | 5,889        | After all functions are compiled and linked into a single design                       |
 |               |                            |              |                                                                                        |
 | Unroll/Inline |                            |              | After user unroll and inline pragmas are applied                                       |
-|               | (1) unroll                 |   888        | user unroll pragmas are applied                                                        |
+|               | (1) unroll                 |   887        | user unroll pragmas are applied                                                        |
 |               | (2) simplification         |   550        | simplification of applied user unroll pragmas                                          |
-|               | (3) inline                 |   327        | user inline pragmas are applied                                                        |
-|               | (4) simplification         |   262        | simplification of applied user inline pragmas                                          |
+|               | (3) inline                 |   326        | user inline pragmas are applied                                                        |
+|               | (4) simplification         |   261        | simplification of applied user inline pragmas                                          |
 |               |                            |              |                                                                                        |
 | Array/Struct  |                            |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
-|               | (1) array partition        |   254        | user array partition pragmas are applied                                               |
-|               | (2) simplification         |   254        | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
-|               | (3) aggregate/disaggregate |   254        | user struct aggregate/disaggregate pragmas are applied                                 |
-|               | (4) array reshape          |   254        | apply array reshape pragmas                                                            |
-|               | (5) access patterns        |   339        | array access pattern optmizations                                                      |
+|               | (1) array partition        |   253        | user array partition pragmas are applied                                               |
+|               | (2) simplification         |   253        | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate |   253        | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape          |   253        | apply array reshape pragmas                                                            |
+|               | (5) access patterns        |   326        | array access pattern optmizations                                                      |
 |               |                            |              |                                                                                        |
 | Performance   |                            |              | After transformations are applied to meet performance pragma targets                   |
-|               | (1) loop simplification    |   335        | loop and instruction simplification                                                    |
-|               | (2) parallelization        |   305        | loops are unrolled or pipelined to meet performance targets                            |
-|               | (3) array partition        |   269        | arrays are partitioned to meet performance targets                                     |
-|               | (4) simplification         |   269        | simplification of design after performance transformations                             |
+|               | (1) loop simplification    |   323        | loop and instruction simplification                                                    |
+|               | (2) parallelization        |   294        | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition        |   260        | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification         |   260        | simplification of design after performance transformations                             |
 |               |                            |              |                                                                                        |
 | HW Transforms |                            |              | After hardware transfomations                                                          |
-|               | (1) lowering               |   239        | initial conversion to HW specific instructions                                         |
-|               | (2) optimizations          |   213        | high level synthesis optimizations                                                     |
+|               | (1) lowering               |   236        | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations          |   212        | high level synthesis optimizations                                                     |
 +---------------+----------------------------+--------------+----------------------------------------------------------------------------------------+
 
 * Instructions per Function for each Compilation Phase
 +-------------+------------------+--------------+---------------+--------------+-------------+---------------+
 | Function    | Location         | Compile/Link | Unroll/Inline | Array/Struct | Performance | HW Transforms |
 +-------------+------------------+--------------+---------------+--------------+-------------+---------------+
-|   Scrambler | Scrambler.cpp:16 | 5,867        | 262           | 339          | 269         | 213           |
+|   Scrambler | Scrambler.cpp:19 | 5,889        | 261           | 326          | 260         | 212           |
 +-------------+------------------+--------------+---------------+--------------+-------------+---------------+
 
 * Design Size Message Settings

@@ -1,0 +1,28 @@
+  **** HLS Build v2025.2 6295257
+INFO: [HLS 200-2005] Using work_dir C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer'.
+INFO: [HLS 200-1611] Setting target device to 'xczu47dr-ffve1156-2-i'
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./S2MM_Writer.cpp' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=./tb.cpp' from hls_config.cfg(11)
+INFO: [HLS 200-10] Adding test bench file 'C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/tb.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=S2MM_Writer' from hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xczu47dr-ffve1156-2-i' from hls_config.cfg(1)
+INFO: [HLS 200-1465] Applying config ini 'clock=400MHz' from hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.5ns.
+INFO: [HLS 200-1465] Applying config ini 'cosim.trace_level=all' from hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/vitis-comp.json
+WARNING: [COSIM] found non-self-synchronizing top I/O s2mm
+ERROR: [COSIM 212-345] Cosim only supports the following 'ap_ctrl_none' designs: (1) combinational designs; (2) pipelined design with II of 1; (3) designs with array streaming or hls_stream or AXI4 stream ports.
+ERROR: [COSIM 212-5] *** C/RTL co-simulation file generation failed. ***
+ERROR: [COSIM 212-4] *** C/RTL co-simulation finished: FAIL ***
+ERROR: 
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 11.862 seconds; peak allocated memory: 200.207 MB.

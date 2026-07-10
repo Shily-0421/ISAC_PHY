@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'Packet_Counter'" level="0">
-<item name = "Date">Thu Jan 22 16:46:40 2026
+<item name = "Date">Wed Jul  8 15:57:16 2026
 </item>
 <item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
 <item name = "Project">Packet_Counter</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">2.50 ns, 1.498 ns, 0.68 ns</column>
+<column name="ap_clk">2.50 ns, 1.306 ns, 0.68 ns</column>
 </table>
 </item>
 </section>

@@ -1293,8 +1293,8 @@ void Packet_Counter_hw_stub_wrapper(void*, void*, void*, void*, void*, void*, vo
 extern "C"
 void apatb_Packet_Counter_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xlx_apatb_param_S_AXIS_V_keep_V, void* __xlx_apatb_param_S_AXIS_V_strb_V, void* __xlx_apatb_param_S_AXIS_V_last_V, void* __xlx_apatb_param_M_AXIS_V_data_V, void* __xlx_apatb_param_M_AXIS_V_keep_V, void* __xlx_apatb_param_M_AXIS_V_strb_V, void* __xlx_apatb_param_M_AXIS_V_last_V)
 {
-  static hls::sim::Stream<hls::sim::Byte<16>> port0 {
-    .width = 128,
+  static hls::sim::Stream<hls::sim::Byte<2>> port0 {
+    .width = 16,
     .name = "S_AXIS_V_data_V",
 #ifdef POST_CHECK
     .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_S_AXIS_V_data_V),
@@ -1304,11 +1304,11 @@ void apatb_Packet_Counter_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xl
     .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_S_AXIS_V_data_V),
 #endif
   };
-  port0.param = (hls::stream<hls::sim::Byte<16>>*)__xlx_apatb_param_S_AXIS_V_data_V;
+  port0.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_S_AXIS_V_data_V;
   port0.hasWrite = false;
 
-  static hls::sim::Stream<hls::sim::Byte<2>> port1 {
-    .width = 16,
+  static hls::sim::Stream<hls::sim::Byte<1>> port1 {
+    .width = 2,
     .name = "S_AXIS_V_keep_V",
 #ifdef POST_CHECK
     .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_S_AXIS_V_keep_V),
@@ -1318,11 +1318,11 @@ void apatb_Packet_Counter_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xl
     .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_S_AXIS_V_keep_V),
 #endif
   };
-  port1.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_S_AXIS_V_keep_V;
+  port1.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_S_AXIS_V_keep_V;
   port1.hasWrite = false;
 
-  static hls::sim::Stream<hls::sim::Byte<2>> port2 {
-    .width = 16,
+  static hls::sim::Stream<hls::sim::Byte<1>> port2 {
+    .width = 2,
     .name = "S_AXIS_V_strb_V",
 #ifdef POST_CHECK
     .reader = new hls::sim::Reader(WRAPC_STREAM_SIZE_IN_S_AXIS_V_strb_V),
@@ -1332,7 +1332,7 @@ void apatb_Packet_Counter_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xl
     .gwriter = new hls::sim::Writer(WRAPC_STREAM_INGRESS_STATUS_S_AXIS_V_strb_V),
 #endif
   };
-  port2.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_S_AXIS_V_strb_V;
+  port2.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_S_AXIS_V_strb_V;
   port2.hasWrite = false;
 
   static hls::sim::Stream<hls::sim::Byte<1>> port3 {
@@ -1349,8 +1349,8 @@ void apatb_Packet_Counter_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xl
   port3.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_S_AXIS_V_last_V;
   port3.hasWrite = false;
 
-  static hls::sim::Stream<hls::sim::Byte<16>> port4 {
-    .width = 128,
+  static hls::sim::Stream<hls::sim::Byte<2>> port4 {
+    .width = 16,
     .name = "M_AXIS_V_data_V",
 #ifdef POST_CHECK
     .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_M_AXIS_V_data_V),
@@ -1360,11 +1360,11 @@ void apatb_Packet_Counter_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xl
     .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_data_V),
 #endif
   };
-  port4.param = (hls::stream<hls::sim::Byte<16>>*)__xlx_apatb_param_M_AXIS_V_data_V;
+  port4.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_M_AXIS_V_data_V;
   port4.hasWrite = true;
 
-  static hls::sim::Stream<hls::sim::Byte<2>> port5 {
-    .width = 16,
+  static hls::sim::Stream<hls::sim::Byte<1>> port5 {
+    .width = 2,
     .name = "M_AXIS_V_keep_V",
 #ifdef POST_CHECK
     .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_M_AXIS_V_keep_V),
@@ -1374,11 +1374,11 @@ void apatb_Packet_Counter_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xl
     .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_keep_V),
 #endif
   };
-  port5.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_M_AXIS_V_keep_V;
+  port5.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_M_AXIS_V_keep_V;
   port5.hasWrite = true;
 
-  static hls::sim::Stream<hls::sim::Byte<2>> port6 {
-    .width = 16,
+  static hls::sim::Stream<hls::sim::Byte<1>> port6 {
+    .width = 2,
     .name = "M_AXIS_V_strb_V",
 #ifdef POST_CHECK
     .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_M_AXIS_V_strb_V),
@@ -1388,7 +1388,7 @@ void apatb_Packet_Counter_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xl
     .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_strb_V),
 #endif
   };
-  port6.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_M_AXIS_V_strb_V;
+  port6.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_M_AXIS_V_strb_V;
   port6.hasWrite = true;
 
   static hls::sim::Stream<hls::sim::Byte<1>> port7 {

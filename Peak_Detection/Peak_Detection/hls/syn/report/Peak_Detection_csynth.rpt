@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'Peak_Detection'
 ================================================================
-* Date:           Fri Jan  9 21:28:58 2026
+* Date:           Thu Jul  2 14:55:09 2026
 
 * Version:        2025.2 (Build 6295257 on Nov 14 2025)
 * Project:        Peak_Detection
@@ -20,7 +20,7 @@
     +--------+---------+----------+------------+
     |  Clock |  Target | Estimated| Uncertainty|
     +--------+---------+----------+------------+
-    |ap_clk  |  2.04 ns|  1.939 ns|     0.55 ns|
+    |ap_clk  |  2.50 ns|  1.595 ns|     0.68 ns|
     +--------+---------+----------+------------+
 
 + Latency: 
@@ -29,7 +29,7 @@
     |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline |
     |   min   |   max   |    min    |    max    | min | max |   Type   |
     +---------+---------+-----------+-----------+-----+-----+----------+
-    |        9|        9|  18.315 ns|  18.315 ns|    1|    1|  yes(flp)|
+    |        9|        9|  22.500 ns|  22.500 ns|    1|    1|  yes(flp)|
     +---------+---------+-----------+-----------+-----+-----+----------+
 
     + Detail: 
@@ -49,14 +49,14 @@
 |       Name      | BRAM_18K|  DSP |   FF   |   LUT  | URAM|
 +-----------------+---------+------+--------+--------+-----+
 |DSP              |        -|     -|       -|       -|    -|
-|Expression       |        -|     -|       0|     167|    -|
+|Expression       |        -|     -|       0|     175|    -|
 |FIFO             |        -|     -|       -|       -|    -|
 |Instance         |        -|     8|     430|       2|    -|
 |Memory           |        -|     -|       -|       -|    -|
-|Multiplexer      |        -|     -|       0|     203|    -|
-|Register         |        -|     -|     963|       -|    -|
+|Multiplexer      |        -|     -|       0|     226|    -|
+|Register         |        -|     -|    1459|       -|    -|
 +-----------------+---------+------+--------+--------+-----+
-|Total            |        0|     8|    1393|     372|    0|
+|Total            |        0|     8|    1889|     403|    0|
 +-----------------+---------+------+--------+--------+-----+
 |Available        |     2160|  4272|  850560|  425280|   80|
 +-----------------+---------+------+--------+--------+-----+
@@ -84,98 +84,111 @@
     N/A
 
     * Expression: 
-    +---------------------+----------+----+---+----+------------+------------+
-    |    Variable Name    | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
-    +---------------------+----------+----+---+----+------------+------------+
-    |add_ln60_fu_193_p2   |         +|   0|  0|  23|          16|           1|
-    |in_abs_fu_170_p2     |         +|   0|  0|  71|          64|          64|
-    |ap_condition_182     |       and|   0|  0|   2|           1|           1|
-    |icmp_ln49_fu_178_p2  |      icmp|   0|  0|  71|          64|          64|
-    +---------------------+----------+----+---+----+------------+------------+
-    |Total                |          |   0|  0| 167|         145|         130|
-    +---------------------+----------+----+---+----+------------+------------+
+    +-----------------------------------+----------+----+---+----+------------+------------+
+    |           Variable Name           | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-----------------------------------+----------+----+---+----+------------+------------+
+    |add_ln66_fu_230_p2                 |         +|   0|  0|  23|          16|           1|
+    |in_abs_fu_207_p2                   |         +|   0|  0|  71|          64|          64|
+    |ap_block_state9_pp0_stage0_iter8   |       and|   0|  0|   2|           1|           1|
+    |ap_condition_188                   |       and|   0|  0|   2|           1|           1|
+    |ap_condition_204                   |       and|   0|  0|   2|           1|           1|
+    |ap_condition_205                   |       and|   0|  0|   2|           1|           1|
+    |icmp_ln52_fu_215_p2                |      icmp|   0|  0|  71|          64|          64|
+    |ap_block_state10_pp0_stage0_iter9  |        or|   0|  0|   2|           1|           1|
+    +-----------------------------------+----------+----+---+----+------------+------------+
+    |Total                              |          |   0|  0| 175|         149|         134|
+    +-----------------------------------+----------+----+---+----+------------+------------+
 
     * Multiplexer: 
-    +---------------------------------------------+----+-----------+-----+-----------+
-    |                     Name                    | LUT| Input Size| Bits| Total Bits|
-    +---------------------------------------------+----+-----------+-----+-----------+
-    |S_AXIS_TDATA_blk_n                           |   9|          2|    1|          2|
-    |ap_NS_iter1_fsm                              |  14|          3|    2|          6|
-    |ap_NS_iter2_fsm                              |  14|          3|    2|          6|
-    |ap_NS_iter3_fsm                              |  14|          3|    2|          6|
-    |ap_NS_iter4_fsm                              |  14|          3|    2|          6|
-    |ap_NS_iter5_fsm                              |  14|          3|    2|          6|
-    |ap_NS_iter6_fsm                              |  14|          3|    2|          6|
-    |ap_NS_iter7_fsm                              |  14|          3|    2|          6|
-    |ap_NS_iter8_fsm                              |  14|          3|    2|          6|
-    |ap_NS_iter9_fsm                              |  14|          3|    2|          6|
-    |ap_phi_mux_peak_abs_flag_0_phi_fu_90_p4      |  14|          3|    1|          3|
-    |ap_phi_mux_peak_abs_flag_1_phi_fu_102_p4     |   9|          2|    1|          2|
-    |ap_phi_mux_peak_abs_new_1_phi_fu_114_p4      |   9|          2|   64|        128|
-    |ap_phi_mux_storemerge_phi_fu_125_p4          |   9|          2|   16|         32|
-    |ap_phi_reg_pp0_iter1_peak_abs_flag_1_reg_98  |   9|          2|    1|          2|
-    |ap_phi_reg_pp0_iter1_peak_abs_new_1_reg_110  |   9|          2|   64|        128|
-    |ap_phi_reg_pp0_iter1_storemerge_reg_121      |   9|          2|   16|         32|
-    +---------------------------------------------+----+-----------+-----+-----------+
-    |Total                                        | 203|         44|  182|        383|
-    +---------------------------------------------+----+-----------+-----+-----------+
+    +----------------------------------------------+----+-----------+-----+-----------+
+    |                     Name                     | LUT| Input Size| Bits| Total Bits|
+    +----------------------------------------------+----+-----------+-----+-----------+
+    |M_AXIS_TDATA_blk_n                            |   9|          2|    1|          2|
+    |S_AXIS_TDATA_blk_n                            |   9|          2|    1|          2|
+    |ap_NS_iter1_fsm                               |  14|          3|    2|          6|
+    |ap_NS_iter2_fsm                               |  14|          3|    2|          6|
+    |ap_NS_iter3_fsm                               |  14|          3|    2|          6|
+    |ap_NS_iter4_fsm                               |  14|          3|    2|          6|
+    |ap_NS_iter5_fsm                               |  14|          3|    2|          6|
+    |ap_NS_iter6_fsm                               |  14|          3|    2|          6|
+    |ap_NS_iter7_fsm                               |  14|          3|    2|          6|
+    |ap_NS_iter8_fsm                               |  14|          3|    2|          6|
+    |ap_NS_iter9_fsm                               |  14|          3|    2|          6|
+    |ap_phi_mux_peak_abs_flag_0_phi_fu_115_p4      |  14|          3|    1|          3|
+    |ap_phi_mux_peak_abs_flag_1_phi_fu_127_p4      |   9|          2|    1|          2|
+    |ap_phi_mux_storemerge_phi_fu_150_p4           |   9|          2|   16|         32|
+    |ap_phi_reg_pp0_iter1_peak_abs_flag_1_reg_123  |   9|          2|    1|          2|
+    |ap_phi_reg_pp0_iter1_peak_abs_new_1_reg_135   |   9|          2|   64|        128|
+    |ap_phi_reg_pp0_iter1_storemerge_reg_146       |   9|          2|   16|         32|
+    |ap_phi_reg_pp0_iter7_peak_abs_new_1_reg_135   |   9|          2|   64|        128|
+    |ap_phi_reg_pp0_iter8_p_07_reg_157             |  14|          3|   64|        192|
+    +----------------------------------------------+----+-----------+-----+-----------+
+    |Total                                         | 226|         49|  247|        577|
+    +----------------------------------------------+----+-----------+-----+-----------+
 
     * Register: 
-    +---------------------------------------------+----+----+-----+-----------+
-    |                     Name                    | FF | LUT| Bits| Const Bits|
-    +---------------------------------------------+----+----+-----+-----------+
-    |M_AXI_1_data_reg                             |  16|   0|   16|          0|
-    |M_AXI_1_vld_reg                              |   1|   0|    1|          0|
-    |ap_CS_iter0_fsm                              |   1|   0|    1|          0|
-    |ap_CS_iter1_fsm                              |   2|   0|    2|          0|
-    |ap_CS_iter2_fsm                              |   2|   0|    2|          0|
-    |ap_CS_iter3_fsm                              |   2|   0|    2|          0|
-    |ap_CS_iter4_fsm                              |   2|   0|    2|          0|
-    |ap_CS_iter5_fsm                              |   2|   0|    2|          0|
-    |ap_CS_iter6_fsm                              |   2|   0|    2|          0|
-    |ap_CS_iter7_fsm                              |   2|   0|    2|          0|
-    |ap_CS_iter8_fsm                              |   2|   0|    2|          0|
-    |ap_CS_iter9_fsm                              |   2|   0|    2|          0|
-    |ap_phi_reg_pp0_iter1_peak_abs_flag_1_reg_98  |   1|   0|    1|          0|
-    |ap_phi_reg_pp0_iter1_peak_abs_new_1_reg_110  |  64|   0|   64|          0|
-    |ap_phi_reg_pp0_iter1_storemerge_reg_121      |  16|   0|   16|          0|
-    |ap_phi_reg_pp0_iter2_peak_abs_flag_1_reg_98  |   1|   0|    1|          0|
-    |ap_phi_reg_pp0_iter2_peak_abs_new_1_reg_110  |  64|   0|   64|          0|
-    |ap_phi_reg_pp0_iter2_storemerge_reg_121      |  16|   0|   16|          0|
-    |ap_phi_reg_pp0_iter3_peak_abs_flag_1_reg_98  |   1|   0|    1|          0|
-    |ap_phi_reg_pp0_iter3_peak_abs_new_1_reg_110  |  64|   0|   64|          0|
-    |ap_phi_reg_pp0_iter3_storemerge_reg_121      |  16|   0|   16|          0|
-    |ap_phi_reg_pp0_iter4_peak_abs_flag_1_reg_98  |   1|   0|    1|          0|
-    |ap_phi_reg_pp0_iter4_peak_abs_new_1_reg_110  |  64|   0|   64|          0|
-    |ap_phi_reg_pp0_iter4_storemerge_reg_121      |  16|   0|   16|          0|
-    |ap_phi_reg_pp0_iter5_peak_abs_flag_1_reg_98  |   1|   0|    1|          0|
-    |ap_phi_reg_pp0_iter5_peak_abs_new_1_reg_110  |  64|   0|   64|          0|
-    |ap_phi_reg_pp0_iter5_storemerge_reg_121      |  16|   0|   16|          0|
-    |ap_phi_reg_pp0_iter6_peak_abs_flag_1_reg_98  |   1|   0|    1|          0|
-    |ap_phi_reg_pp0_iter6_peak_abs_new_1_reg_110  |  64|   0|   64|          0|
-    |ap_phi_reg_pp0_iter6_storemerge_reg_121      |  16|   0|   16|          0|
-    |ap_phi_reg_pp0_iter7_peak_abs_flag_1_reg_98  |   1|   0|    1|          0|
-    |ap_phi_reg_pp0_iter7_peak_abs_new_1_reg_110  |  64|   0|   64|          0|
-    |ap_phi_reg_pp0_iter7_storemerge_reg_121      |  16|   0|   16|          0|
-    |cnt                                          |  16|   0|   16|          0|
-    |in_abs_reg_253                               |  64|   0|   64|          0|
-    |in_data_imag_reg_226                         |  32|   0|   32|          0|
-    |in_data_real_reg_221                         |  32|   0|   32|          0|
-    |in_last_reg_217                              |   1|   0|    1|          0|
-    |in_last_reg_217_pp0_iter1_reg                |   1|   0|    1|          0|
-    |in_last_reg_217_pp0_iter2_reg                |   1|   0|    1|          0|
-    |in_last_reg_217_pp0_iter3_reg                |   1|   0|    1|          0|
-    |in_last_reg_217_pp0_iter4_reg                |   1|   0|    1|          0|
-    |in_last_reg_217_pp0_iter5_reg                |   1|   0|    1|          0|
-    |in_last_reg_217_pp0_iter6_reg                |   1|   0|    1|          0|
-    |in_last_reg_217_pp0_iter7_reg                |   1|   0|    1|          0|
-    |peak_abs                                     |  64|   0|   64|          0|
-    |peak_index                                   |  16|   0|   16|          0|
-    |tmp1_reg_243                                 |  64|   0|   64|          0|
-    |tmp2_reg_248                                 |  64|   0|   64|          0|
-    +---------------------------------------------+----+----+-----+-----------+
-    |Total                                        | 963|   0|  963|          0|
-    +---------------------------------------------+----+----+-----+-----------+
+    +----------------------------------------------+----+----+-----+-----------+
+    |                     Name                     | FF | LUT| Bits| Const Bits|
+    +----------------------------------------------+----+----+-----+-----------+
+    |ap_CS_iter0_fsm                               |   1|   0|    1|          0|
+    |ap_CS_iter1_fsm                               |   2|   0|    2|          0|
+    |ap_CS_iter2_fsm                               |   2|   0|    2|          0|
+    |ap_CS_iter3_fsm                               |   2|   0|    2|          0|
+    |ap_CS_iter4_fsm                               |   2|   0|    2|          0|
+    |ap_CS_iter5_fsm                               |   2|   0|    2|          0|
+    |ap_CS_iter6_fsm                               |   2|   0|    2|          0|
+    |ap_CS_iter7_fsm                               |   2|   0|    2|          0|
+    |ap_CS_iter8_fsm                               |   2|   0|    2|          0|
+    |ap_CS_iter9_fsm                               |   2|   0|    2|          0|
+    |ap_phi_reg_pp0_iter1_p_07_reg_157             |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter1_peak_abs_flag_1_reg_123  |   1|   0|    1|          0|
+    |ap_phi_reg_pp0_iter1_peak_abs_new_1_reg_135   |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter1_storemerge_reg_146       |  16|   0|   16|          0|
+    |ap_phi_reg_pp0_iter2_p_07_reg_157             |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter2_peak_abs_flag_1_reg_123  |   1|   0|    1|          0|
+    |ap_phi_reg_pp0_iter2_peak_abs_new_1_reg_135   |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter2_storemerge_reg_146       |  16|   0|   16|          0|
+    |ap_phi_reg_pp0_iter3_p_07_reg_157             |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter3_peak_abs_flag_1_reg_123  |   1|   0|    1|          0|
+    |ap_phi_reg_pp0_iter3_peak_abs_new_1_reg_135   |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter3_storemerge_reg_146       |  16|   0|   16|          0|
+    |ap_phi_reg_pp0_iter4_p_07_reg_157             |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter4_peak_abs_flag_1_reg_123  |   1|   0|    1|          0|
+    |ap_phi_reg_pp0_iter4_peak_abs_new_1_reg_135   |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter4_storemerge_reg_146       |  16|   0|   16|          0|
+    |ap_phi_reg_pp0_iter5_p_07_reg_157             |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter5_peak_abs_flag_1_reg_123  |   1|   0|    1|          0|
+    |ap_phi_reg_pp0_iter5_peak_abs_new_1_reg_135   |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter5_storemerge_reg_146       |  16|   0|   16|          0|
+    |ap_phi_reg_pp0_iter6_p_07_reg_157             |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter6_peak_abs_flag_1_reg_123  |   1|   0|    1|          0|
+    |ap_phi_reg_pp0_iter6_peak_abs_new_1_reg_135   |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter6_storemerge_reg_146       |  16|   0|   16|          0|
+    |ap_phi_reg_pp0_iter7_p_07_reg_157             |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter7_peak_abs_flag_1_reg_123  |   1|   0|    1|          0|
+    |ap_phi_reg_pp0_iter7_peak_abs_new_1_reg_135   |  64|   0|   64|          0|
+    |ap_phi_reg_pp0_iter7_storemerge_reg_146       |  16|   0|   16|          0|
+    |ap_phi_reg_pp0_iter8_p_07_reg_157             |  64|   0|   64|          0|
+    |cnt                                           |  16|   0|   16|          0|
+    |in_abs_reg_290                                |  64|   0|   64|          0|
+    |in_data_imag_reg_263                          |  32|   0|   32|          0|
+    |in_data_real_reg_258                          |  32|   0|   32|          0|
+    |in_last_reg_254                               |   1|   0|    1|          0|
+    |in_last_reg_254_pp0_iter1_reg                 |   1|   0|    1|          0|
+    |in_last_reg_254_pp0_iter2_reg                 |   1|   0|    1|          0|
+    |in_last_reg_254_pp0_iter3_reg                 |   1|   0|    1|          0|
+    |in_last_reg_254_pp0_iter4_reg                 |   1|   0|    1|          0|
+    |in_last_reg_254_pp0_iter5_reg                 |   1|   0|    1|          0|
+    |in_last_reg_254_pp0_iter6_reg                 |   1|   0|    1|          0|
+    |in_last_reg_254_pp0_iter7_reg                 |   1|   0|    1|          0|
+    |in_last_reg_254_pp0_iter8_reg                 |   1|   0|    1|          0|
+    |peak_abs                                      |  64|   0|   64|          0|
+    |peak_index                                    |  16|   0|   16|          0|
+    |tmp1_reg_280                                  |  64|   0|   64|          0|
+    |tmp2_reg_285                                  |  64|   0|   64|          0|
+    +----------------------------------------------+----+----+-----+-----------+
+    |Total                                         |1459|   0| 1459|          0|
+    +----------------------------------------------+----+----+-----+-----------+
 
 
 
@@ -194,7 +207,12 @@
 |S_AXIS_TLAST   |   in|    1|          axis|  S_AXIS_V_last_V|       pointer|
 |S_AXIS_TKEEP   |   in|    8|          axis|  S_AXIS_V_keep_V|       pointer|
 |S_AXIS_TSTRB   |   in|    8|          axis|  S_AXIS_V_strb_V|       pointer|
-|M_AXI          |  out|   16|        ap_vld|            M_AXI|       pointer|
-|M_AXI_ap_vld   |  out|    1|        ap_vld|            M_AXI|       pointer|
+|M_AXIS_TDATA   |  out|   64|          axis|  M_AXIS_V_data_V|       pointer|
+|M_AXIS_TVALID  |  out|    1|          axis|  M_AXIS_V_last_V|       pointer|
+|M_AXIS_TREADY  |   in|    1|          axis|  M_AXIS_V_last_V|       pointer|
+|M_AXIS_TLAST   |  out|    1|          axis|  M_AXIS_V_last_V|       pointer|
+|M_AXIS_TKEEP   |  out|    8|          axis|  M_AXIS_V_keep_V|       pointer|
+|M_AXIS_TSTRB   |  out|    8|          axis|  M_AXIS_V_strb_V|       pointer|
+|M_AXIS_TUSER   |  out|   16|          axis|  M_AXIS_V_user_V|       pointer|
 +---------------+-----+-----+--------------+-----------------+--------------+
 

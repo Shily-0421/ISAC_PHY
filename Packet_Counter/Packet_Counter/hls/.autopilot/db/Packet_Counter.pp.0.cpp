@@ -49998,8 +49998,8 @@ private:
 
 }
 # 3 "Packet_Counter.cpp" 2
-# 13 "Packet_Counter.cpp"
-typedef ap_axis<128, 0, 0, 0> axis_bit_t;
+# 14 "Packet_Counter.cpp"
+typedef ap_axis<16, 0, 0, 0> axis_bit_t;
 
 __attribute__((sdx_kernel("Packet_Counter", 0))) void Packet_Counter(
     hls::stream<axis_bit_t> &S_AXIS,
@@ -50007,7 +50007,7 @@ __attribute__((sdx_kernel("Packet_Counter", 0))) void Packet_Counter(
 ) {
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=Packet_Counter
-# 18 "Packet_Counter.cpp"
+# 19 "Packet_Counter.cpp"
 
 #pragma HLS INTERFACE mode=ap_ctrl_none port=return
 #pragma HLS INTERFACE mode=axis register_mode=both port=S_AXIS register
@@ -50016,7 +50016,7 @@ __attribute__((sdx_kernel("Packet_Counter", 0))) void Packet_Counter(
 
     static uint16_t cnt = 0;
 
-    bool flag = (cnt == ((7 * (4096 * 4 - 16) + (128 - 1)) / 128) - 1);
+    bool flag = (cnt == 14322 - 1);
 
     if (!S_AXIS.empty()) {
 

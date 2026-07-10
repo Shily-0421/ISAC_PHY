@@ -58269,7 +58269,7 @@ __attribute__((sdx_kernel("Pilot_Insertion", 0))) void Pilot_Insertion(
 
             if (cnt_s1 >= 4096 - 1) {
                 cnt_s1 = 0;
-                if (cnt_loop >= 8 - 1) {
+                if (cnt_loop >= 64 - 1) {
                     cnt_loop = 0;
                     state = (unsigned(0));
                 }

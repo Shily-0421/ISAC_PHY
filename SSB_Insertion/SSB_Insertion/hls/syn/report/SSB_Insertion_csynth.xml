@@ -19,7 +19,7 @@
 <PipelineType>yes(flp)</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>1.588</EstimatedClockPeriod>
+<EstimatedClockPeriod>1.598</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
@@ -45,8 +45,8 @@
 <AreaEstimates>
 <Resources>
 <BRAM_18K>14</BRAM_18K>
-<FF>227</FF>
-<LUT>359</LUT>
+<FF>228</FF>
+<LUT>361</LUT>
 <DSP>0</DSP>
 <URAM>0</URAM>
 </Resources>

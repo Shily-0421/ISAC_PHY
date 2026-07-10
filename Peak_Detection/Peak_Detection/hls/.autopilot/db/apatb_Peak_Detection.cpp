@@ -37,8 +37,26 @@ using namespace std;
 #define WRAPC_STREAM_INGRESS_STATUS_S_AXIS_V_strb_V "../tv/stream_size/stream_ingress_status_S_AXIS_V_strb_V.dat"
 #define WRAPC_STREAM_SIZE_IN_S_AXIS_V_last_V "../tv/stream_size/stream_size_in_S_AXIS_V_last_V.dat"
 #define WRAPC_STREAM_INGRESS_STATUS_S_AXIS_V_last_V "../tv/stream_size/stream_ingress_status_S_AXIS_V_last_V.dat"
-#define AUTOTB_TVIN_M_AXI "../tv/cdatafile/c.Peak_Detection.autotvin_M_AXI.dat"
-#define AUTOTB_TVOUT_M_AXI "../tv/cdatafile/c.Peak_Detection.autotvout_M_AXI.dat"
+#define AUTOTB_TVIN_M_AXIS_V_data_V "../tv/cdatafile/c.Peak_Detection.autotvin_M_AXIS_V_data_V.dat"
+#define AUTOTB_TVOUT_M_AXIS_V_data_V "../tv/cdatafile/c.Peak_Detection.autotvout_M_AXIS_V_data_V.dat"
+#define AUTOTB_TVIN_M_AXIS_V_keep_V "../tv/cdatafile/c.Peak_Detection.autotvin_M_AXIS_V_keep_V.dat"
+#define AUTOTB_TVOUT_M_AXIS_V_keep_V "../tv/cdatafile/c.Peak_Detection.autotvout_M_AXIS_V_keep_V.dat"
+#define AUTOTB_TVIN_M_AXIS_V_strb_V "../tv/cdatafile/c.Peak_Detection.autotvin_M_AXIS_V_strb_V.dat"
+#define AUTOTB_TVOUT_M_AXIS_V_strb_V "../tv/cdatafile/c.Peak_Detection.autotvout_M_AXIS_V_strb_V.dat"
+#define AUTOTB_TVIN_M_AXIS_V_user_V "../tv/cdatafile/c.Peak_Detection.autotvin_M_AXIS_V_user_V.dat"
+#define AUTOTB_TVOUT_M_AXIS_V_user_V "../tv/cdatafile/c.Peak_Detection.autotvout_M_AXIS_V_user_V.dat"
+#define AUTOTB_TVIN_M_AXIS_V_last_V "../tv/cdatafile/c.Peak_Detection.autotvin_M_AXIS_V_last_V.dat"
+#define AUTOTB_TVOUT_M_AXIS_V_last_V "../tv/cdatafile/c.Peak_Detection.autotvout_M_AXIS_V_last_V.dat"
+#define WRAPC_STREAM_SIZE_OUT_M_AXIS_V_data_V "../tv/stream_size/stream_size_out_M_AXIS_V_data_V.dat"
+#define WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_data_V "../tv/stream_size/stream_egress_status_M_AXIS_V_data_V.dat"
+#define WRAPC_STREAM_SIZE_OUT_M_AXIS_V_keep_V "../tv/stream_size/stream_size_out_M_AXIS_V_keep_V.dat"
+#define WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_keep_V "../tv/stream_size/stream_egress_status_M_AXIS_V_keep_V.dat"
+#define WRAPC_STREAM_SIZE_OUT_M_AXIS_V_strb_V "../tv/stream_size/stream_size_out_M_AXIS_V_strb_V.dat"
+#define WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_strb_V "../tv/stream_size/stream_egress_status_M_AXIS_V_strb_V.dat"
+#define WRAPC_STREAM_SIZE_OUT_M_AXIS_V_user_V "../tv/stream_size/stream_size_out_M_AXIS_V_user_V.dat"
+#define WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_user_V "../tv/stream_size/stream_egress_status_M_AXIS_V_user_V.dat"
+#define WRAPC_STREAM_SIZE_OUT_M_AXIS_V_last_V "../tv/stream_size/stream_size_out_M_AXIS_V_last_V.dat"
+#define WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_last_V "../tv/stream_size/stream_egress_status_M_AXIS_V_last_V.dat"
 
 
 // tvout file define:
@@ -46,7 +64,11 @@ using namespace std;
 #define AUTOTB_TVOUT_PC_S_AXIS_V_keep_V "../tv/rtldatafile/rtl.Peak_Detection.autotvout_S_AXIS_V_keep_V.dat"
 #define AUTOTB_TVOUT_PC_S_AXIS_V_strb_V "../tv/rtldatafile/rtl.Peak_Detection.autotvout_S_AXIS_V_strb_V.dat"
 #define AUTOTB_TVOUT_PC_S_AXIS_V_last_V "../tv/rtldatafile/rtl.Peak_Detection.autotvout_S_AXIS_V_last_V.dat"
-#define AUTOTB_TVOUT_PC_M_AXI "../tv/rtldatafile/rtl.Peak_Detection.autotvout_M_AXI.dat"
+#define AUTOTB_TVOUT_PC_M_AXIS_V_data_V "../tv/rtldatafile/rtl.Peak_Detection.autotvout_M_AXIS_V_data_V.dat"
+#define AUTOTB_TVOUT_PC_M_AXIS_V_keep_V "../tv/rtldatafile/rtl.Peak_Detection.autotvout_M_AXIS_V_keep_V.dat"
+#define AUTOTB_TVOUT_PC_M_AXIS_V_strb_V "../tv/rtldatafile/rtl.Peak_Detection.autotvout_M_AXIS_V_strb_V.dat"
+#define AUTOTB_TVOUT_PC_M_AXIS_V_user_V "../tv/rtldatafile/rtl.Peak_Detection.autotvout_M_AXIS_V_user_V.dat"
+#define AUTOTB_TVOUT_PC_M_AXIS_V_last_V "../tv/rtldatafile/rtl.Peak_Detection.autotvout_M_AXIS_V_last_V.dat"
 
 
 namespace hls::sim
@@ -1271,10 +1293,10 @@ namespace hls::sim
 
 
 extern "C"
-void Peak_Detection_hw_stub_wrapper(void*, void*, void*, void*, void*);
+void Peak_Detection_hw_stub_wrapper(void*, void*, void*, void*, void*, void*, void*, void*, void*);
 
 extern "C"
-void apatb_Peak_Detection_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xlx_apatb_param_S_AXIS_V_keep_V, void* __xlx_apatb_param_S_AXIS_V_strb_V, void* __xlx_apatb_param_S_AXIS_V_last_V, void* __xlx_apatb_param_M_AXI)
+void apatb_Peak_Detection_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xlx_apatb_param_S_AXIS_V_keep_V, void* __xlx_apatb_param_S_AXIS_V_strb_V, void* __xlx_apatb_param_S_AXIS_V_last_V, void* __xlx_apatb_param_M_AXIS_V_data_V, void* __xlx_apatb_param_M_AXIS_V_keep_V, void* __xlx_apatb_param_M_AXIS_V_strb_V, void* __xlx_apatb_param_M_AXIS_V_user_V, void* __xlx_apatb_param_M_AXIS_V_last_V)
 {
   static hls::sim::Stream<hls::sim::Byte<8>> port0 {
     .width = 64,
@@ -1332,32 +1354,92 @@ void apatb_Peak_Detection_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xl
   port3.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_S_AXIS_V_last_V;
   port3.hasWrite = false;
 
-  static hls::sim::Register port4 {
-    .name = "M_AXI",
-    .width = 16,
+  static hls::sim::Stream<hls::sim::Byte<8>> port4 {
+    .width = 64,
+    .name = "M_AXIS_V_data_V",
 #ifdef POST_CHECK
-    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_M_AXI),
+    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_M_AXIS_V_data_V),
 #else
-    .owriter = new hls::sim::Writer(AUTOTB_TVOUT_M_AXI),
-    .iwriter = new hls::sim::Writer(AUTOTB_TVIN_M_AXI),
+    .writer = new hls::sim::Writer(AUTOTB_TVOUT_M_AXIS_V_data_V),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_OUT_M_AXIS_V_data_V),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_data_V),
 #endif
   };
-  port4.param = __xlx_apatb_param_M_AXI;
+  port4.param = (hls::stream<hls::sim::Byte<8>>*)__xlx_apatb_param_M_AXIS_V_data_V;
+  port4.hasWrite = true;
+
+  static hls::sim::Stream<hls::sim::Byte<1>> port5 {
+    .width = 8,
+    .name = "M_AXIS_V_keep_V",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_M_AXIS_V_keep_V),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVOUT_M_AXIS_V_keep_V),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_OUT_M_AXIS_V_keep_V),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_keep_V),
+#endif
+  };
+  port5.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_M_AXIS_V_keep_V;
+  port5.hasWrite = true;
+
+  static hls::sim::Stream<hls::sim::Byte<1>> port6 {
+    .width = 8,
+    .name = "M_AXIS_V_strb_V",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_M_AXIS_V_strb_V),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVOUT_M_AXIS_V_strb_V),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_OUT_M_AXIS_V_strb_V),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_strb_V),
+#endif
+  };
+  port6.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_M_AXIS_V_strb_V;
+  port6.hasWrite = true;
+
+  static hls::sim::Stream<hls::sim::Byte<2>> port7 {
+    .width = 16,
+    .name = "M_AXIS_V_user_V",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_M_AXIS_V_user_V),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVOUT_M_AXIS_V_user_V),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_OUT_M_AXIS_V_user_V),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_user_V),
+#endif
+  };
+  port7.param = (hls::stream<hls::sim::Byte<2>>*)__xlx_apatb_param_M_AXIS_V_user_V;
+  port7.hasWrite = true;
+
+  static hls::sim::Stream<hls::sim::Byte<1>> port8 {
+    .width = 1,
+    .name = "M_AXIS_V_last_V",
+#ifdef POST_CHECK
+    .reader = new hls::sim::Reader(AUTOTB_TVOUT_PC_M_AXIS_V_last_V),
+#else
+    .writer = new hls::sim::Writer(AUTOTB_TVOUT_M_AXIS_V_last_V),
+    .swriter = new hls::sim::Writer(WRAPC_STREAM_SIZE_OUT_M_AXIS_V_last_V),
+    .gwriter = new hls::sim::Writer(WRAPC_STREAM_EGRESS_STATUS_M_AXIS_V_last_V),
+#endif
+  };
+  port8.param = (hls::stream<hls::sim::Byte<1>>*)__xlx_apatb_param_M_AXIS_V_last_V;
+  port8.hasWrite = true;
 
   try {
 #ifdef POST_CHECK
     CodeState = ENTER_WRAPC_PC;
-    check(port4);
     check(port0);
     check(port1);
     check(port2);
     check(port3);
+    check(port4);
+    check(port5);
+    check(port6);
+    check(port7);
+    check(port8);
 #else
     static hls::sim::RefTCL tcl("../tv/cdatafile/ref.tcl");
     tcl.containsVLA = 0;
     CodeState = DUMP_INPUTS;
-    dump(port4, port4.iwriter, tcl.AESL_transaction);
-    port4.doTCL(tcl);
     port0.markSize();
     port1.markSize();
     port2.markSize();
@@ -1366,8 +1448,18 @@ void apatb_Peak_Detection_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xl
     port1.buffer();
     port2.buffer();
     port3.buffer();
+    port4.markSize();
+    port5.markSize();
+    port6.markSize();
+    port7.markSize();
+    port8.markSize();
     CodeState = CALL_C_DUT;
-    Peak_Detection_hw_stub_wrapper(__xlx_apatb_param_S_AXIS_V_data_V, __xlx_apatb_param_S_AXIS_V_keep_V, __xlx_apatb_param_S_AXIS_V_strb_V, __xlx_apatb_param_S_AXIS_V_last_V, __xlx_apatb_param_M_AXI);
+    Peak_Detection_hw_stub_wrapper(__xlx_apatb_param_S_AXIS_V_data_V, __xlx_apatb_param_S_AXIS_V_keep_V, __xlx_apatb_param_S_AXIS_V_strb_V, __xlx_apatb_param_S_AXIS_V_last_V, __xlx_apatb_param_M_AXIS_V_data_V, __xlx_apatb_param_M_AXIS_V_keep_V, __xlx_apatb_param_M_AXIS_V_strb_V, __xlx_apatb_param_M_AXIS_V_user_V, __xlx_apatb_param_M_AXIS_V_last_V);
+    port4.buffer();
+    port5.buffer();
+    port6.buffer();
+    port7.buffer();
+    port8.buffer();
     dump(port0, tcl.AESL_transaction);
     dump(port1, tcl.AESL_transaction);
     dump(port2, tcl.AESL_transaction);
@@ -1377,7 +1469,16 @@ void apatb_Peak_Detection_hw(void* __xlx_apatb_param_S_AXIS_V_data_V, void* __xl
     port2.doTCL(tcl);
     port3.doTCL(tcl);
     CodeState = DUMP_OUTPUTS;
-    dump(port4, port4.owriter, tcl.AESL_transaction);
+    dump(port4, tcl.AESL_transaction);
+    dump(port5, tcl.AESL_transaction);
+    dump(port6, tcl.AESL_transaction);
+    dump(port7, tcl.AESL_transaction);
+    dump(port8, tcl.AESL_transaction);
+    port4.doTCL(tcl);
+    port5.doTCL(tcl);
+    port6.doTCL(tcl);
+    port7.doTCL(tcl);
+    port8.doTCL(tcl);
     tcl.AESL_transaction++;
 #endif
   } catch (const hls::sim::SimException &e) {

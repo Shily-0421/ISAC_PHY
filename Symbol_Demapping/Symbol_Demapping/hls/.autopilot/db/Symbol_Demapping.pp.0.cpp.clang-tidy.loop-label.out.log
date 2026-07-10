@@ -18,3 +18,8 @@ C:\Project\2025_ISAC\HLS_Repository\Symbol_Demapping\Symbol_Demapping\hls\.autop
       ^
       VITIS_LOOP_1251_1: 
 C:\Project\2025_ISAC\HLS_Repository\Symbol_Demapping\Symbol_Demapping\hls\.autopilot\db\Symbol_Demapping.pp.0.cpp:5801:7: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\Symbol_Demapping\Symbol_Demapping\hls\.autopilot\db\Symbol_Demapping.pp.0.cpp:50058:2: remark: Added loop label VITIS_LOOP_67_1:   [xilinx-label-all-loops]
+ for (uint8_t i = 0; i < 4; i++) {
+ ^
+ VITIS_LOOP_67_1: 
+C:\Project\2025_ISAC\HLS_Repository\Symbol_Demapping\Symbol_Demapping\hls\.autopilot\db\Symbol_Demapping.pp.0.cpp:50058:2: note: FIX-IT applied suggested code changes

@@ -50035,7 +50035,7 @@ __attribute__((sdx_kernel("Frame_Demux", 0))) void Frame_Demux(
             M_AXIS_PILOT.write(S_AXIS.read());
             if (cnt_s1 >= 4096 - 1) {
                 cnt_s1 = 0;
-                if (cnt_loop >= 8 - 1) {
+                if (cnt_loop >= 64 - 1) {
                     cnt_loop = 0;
                     state = (unsigned(0));
                 }

@@ -7,8 +7,8 @@
         <ProductFamily>zynquplusRFSOC</ProductFamily>
         <Part>xczu47dr-ffve1156-2-i</Part>
         <TopModelName>Peak_Detection</TopModelName>
-        <TargetClockPeriod>2.04</TargetClockPeriod>
-        <ClockUncertainty>0.55</ClockUncertainty>
+        <TargetClockPeriod>2.50</TargetClockPeriod>
+        <ClockUncertainty>0.68</ClockUncertainty>
         <TargetInitiationInterval>1</TargetInitiationInterval>
         <FlowTarget>vivado</FlowTarget>
     </UserAssignments>
@@ -16,16 +16,16 @@
         <PipelineType>yes(flp)</PipelineType>
         <SummaryOfTimingAnalysis>
             <unit>ns</unit>
-            <EstimatedClockPeriod>1.939</EstimatedClockPeriod>
+            <EstimatedClockPeriod>1.595</EstimatedClockPeriod>
         </SummaryOfTimingAnalysis>
         <SummaryOfOverallLatency>
             <unit>clock cycles</unit>
             <Best-caseLatency>9</Best-caseLatency>
             <Average-caseLatency>9</Average-caseLatency>
             <Worst-caseLatency>9</Worst-caseLatency>
-            <Best-caseRealTimeLatency>18.315 ns</Best-caseRealTimeLatency>
-            <Average-caseRealTimeLatency>18.315 ns</Average-caseRealTimeLatency>
-            <Worst-caseRealTimeLatency>18.315 ns</Worst-caseRealTimeLatency>
+            <Best-caseRealTimeLatency>22.500 ns</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>22.500 ns</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>22.500 ns</Worst-caseRealTimeLatency>
             <PipelineInitiationInterval>1</PipelineInitiationInterval>
             <PipelineDepth>10</PipelineDepth>
             <Interval-min>1</Interval-min>
@@ -33,16 +33,16 @@
             <PerformancePragma>-</PerformancePragma>
         </SummaryOfOverallLatency>
         <SummaryOfViolations>
-            <IssueType>Timing Violation</IssueType>
+            <IssueType>-</IssueType>
             <ViolationType>-</ViolationType>
-            <SourceLocation>Peak_Detection.cpp:35</SourceLocation>
+            <SourceLocation>Peak_Detection.cpp:38</SourceLocation>
         </SummaryOfViolations>
     </PerformanceEstimates>
     <AreaEstimates>
         <Resources>
             <DSP>8</DSP>
-            <FF>1393</FF>
-            <LUT>372</LUT>
+            <FF>1889</FF>
+            <LUT>403</LUT>
             <BRAM_18K>0</BRAM_18K>
             <URAM>0</URAM>
         </Resources>
@@ -150,34 +150,94 @@
             <CType>int</CType>
         </RtlPorts>
         <RtlPorts>
-            <name>M_AXI</name>
-            <Object>M_AXI</Object>
+            <name>M_AXIS_TDATA</name>
+            <Object>M_AXIS_V_data_V</Object>
             <Type>pointer</Type>
             <Scope/>
-            <IOProtocol>ap_vld</IOProtocol>
-            <IOConfig>register</IOConfig>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
             <Dir>out</Dir>
-            <Bits>16</Bits>
+            <Bits>64</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
         </RtlPorts>
         <RtlPorts>
-            <name>M_AXI_ap_vld</name>
-            <Object>M_AXI</Object>
+            <name>M_AXIS_TVALID</name>
+            <Object>M_AXIS_V_last_V</Object>
             <Type>pointer</Type>
             <Scope/>
-            <IOProtocol>ap_vld</IOProtocol>
-            <IOConfig>register</IOConfig>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
             <Dir>out</Dir>
             <Bits>1</Bits>
             <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TREADY</name>
+            <Object>M_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TLAST</name>
+            <Object>M_AXIS_V_last_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TKEEP</name>
+            <Object>M_AXIS_V_keep_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>8</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TSTRB</name>
+            <Object>M_AXIS_V_strb_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>8</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>M_AXIS_TUSER</name>
+            <Object>M_AXIS_V_user_V</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>axis</IOProtocol>
+            <IOConfig>register, both mode</IOConfig>
+            <Dir>out</Dir>
+            <Bits>16</Bits>
+            <Attribute>data</Attribute>
             <CType>int</CType>
         </RtlPorts>
     </InterfaceSummary>
     <RTLDesignHierarchy>
         <TopModule MAX_DEPTH="2">
             <ModuleName>Peak_Detection</ModuleName>
-            <BindInstances>mul_32s_32s_64_5_1_U1 mul_32s_32s_64_5_1_U2 in_abs_fu_170_p2 icmp_ln49_fu_178_p2 add_ln60_fu_193_p2</BindInstances>
+            <BindInstances>mul_32s_32s_64_5_1_U1 mul_32s_32s_64_5_1_U2 in_abs_fu_207_p2 icmp_ln52_fu_215_p2 add_ln66_fu_230_p2</BindInstances>
         </TopModule>
     </RTLDesignHierarchy>
     <ModuleInformation>
@@ -185,27 +245,27 @@
             <Name>Peak_Detection</Name>
             <PerformanceEstimates>
                 <SummaryOfTimingAnalysis>
-                    <TargetClockPeriod>2.04</TargetClockPeriod>
-                    <ClockUncertainty>0.55</ClockUncertainty>
+                    <TargetClockPeriod>2.50</TargetClockPeriod>
+                    <ClockUncertainty>0.68</ClockUncertainty>
                     <TargetInitiationInterval>1</TargetInitiationInterval>
-                    <EstimatedClockPeriod>1.939</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>1.595</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>9</Best-caseLatency>
                     <Average-caseLatency>9</Average-caseLatency>
                     <Worst-caseLatency>9</Worst-caseLatency>
-                    <Best-caseRealTimeLatency>18.315 ns</Best-caseRealTimeLatency>
-                    <Average-caseRealTimeLatency>18.315 ns</Average-caseRealTimeLatency>
-                    <Worst-caseRealTimeLatency>18.315 ns</Worst-caseRealTimeLatency>
+                    <Best-caseRealTimeLatency>22.500 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>22.500 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>22.500 ns</Worst-caseRealTimeLatency>
                     <PipelineInitiationInterval>1</PipelineInitiationInterval>
                     <PipelineDepth>10</PipelineDepth>
                     <PipelineType>yes(flp)</PipelineType>
                     <PerformancePragma>-</PerformancePragma>
                 </SummaryOfOverallLatency>
                 <SummaryOfViolations>
-                    <IssueType>Timing Violation</IssueType>
+                    <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>Peak_Detection.cpp:35</SourceLocation>
+                    <SourceLocation>Peak_Detection.cpp:38</SourceLocation>
                 </SummaryOfViolations>
             </PerformanceEstimates>
             <AreaEstimates>
@@ -213,10 +273,10 @@
                     <DSP>8</DSP>
                     <AVAIL_DSP>4272</AVAIL_DSP>
                     <UTIL_DSP>~0</UTIL_DSP>
-                    <FF>1393</FF>
+                    <FF>1889</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
-                    <LUT>372</LUT>
+                    <LUT>403</LUT>
                     <AVAIL_LUT>425280</AVAIL_LUT>
                     <UTIL_LUT>~0</UTIL_LUT>
                     <BRAM_18K>0</BRAM_18K>
@@ -228,11 +288,11 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="4" ID="" IMPL="auto" LATENCY="4" LOOP="" OPTYPE="mul" PRAGMA="" RTLNAME="mul_32s_32s_64_5_1_U1" SOURCE="Peak_Detection.cpp:23" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp1" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="4" ID="" IMPL="auto" LATENCY="4" LOOP="" OPTYPE="mul" PRAGMA="" RTLNAME="mul_32s_32s_64_5_1_U2" SOURCE="Peak_Detection.cpp:24" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp2" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="in_abs_fu_170_p2" SOURCE="Peak_Detection.cpp:25" STORAGESUBTYPE="" URAM="0" VARIABLE="in_abs" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setgt" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setgt" PRAGMA="" RTLNAME="icmp_ln49_fu_178_p2" SOURCE="Peak_Detection.cpp:49" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln49" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="add_ln60_fu_193_p2" SOURCE="Peak_Detection.cpp:60" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln60" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="4" ID="" IMPL="auto" LATENCY="4" LOOP="" OPTYPE="mul" PRAGMA="" RTLNAME="mul_32s_32s_64_5_1_U1" SOURCE="Peak_Detection.cpp:24" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="4" ID="" IMPL="auto" LATENCY="4" LOOP="" OPTYPE="mul" PRAGMA="" RTLNAME="mul_32s_32s_64_5_1_U2" SOURCE="Peak_Detection.cpp:25" STORAGESUBTYPE="" URAM="0" VARIABLE="tmp2" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="in_abs_fu_207_p2" SOURCE="Peak_Detection.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="in_abs" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op setgt" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="setgt" PRAGMA="" RTLNAME="icmp_ln52_fu_215_p2" SOURCE="Peak_Detection.cpp:52" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln52" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="add_ln66_fu_230_p2" SOURCE="Peak_Detection.cpp:66" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln66" VISIBLE="true"/>
             </BindNodes>
         </Module>
     </ModuleInformation>
@@ -244,17 +304,16 @@
                 <hwRef type="interface" interface="S_AXIS" name="" usage="data" direction="in"/>
             </hwRefs>
         </Arg>
-        <Arg ArgName="M_AXI" index="1" direction="out" srcType="ap_uint&lt;16&gt;&amp;" srcSize="16">
+        <Arg ArgName="M_AXIS" index="1" direction="out" srcType="stream&lt;hls::axis&lt;ap_uint&lt;64&gt;, 16UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="128">
             <hwRefs>
-                <hwRef type="port" interface="M_AXI" name="M_AXI" usage="data" direction="out"/>
-                <hwRef type="port" interface="M_AXI_ap_vld" name="M_AXI_ap_vld" usage="control" direction="out"/>
+                <hwRef type="interface" interface="M_AXIS" name="" usage="data" direction="out"/>
             </hwRefs>
         </Arg>
     </Args>
     <Interfaces>
         <Interface InterfaceName="ap_clk" type="clock" busTypeName="clock" mode="slave">
             <busParams>
-                <busParam busParamName="ASSOCIATED_BUSIF">S_AXIS</busParam>
+                <busParam busParamName="ASSOCIATED_BUSIF">S_AXIS:M_AXIS</busParam>
                 <busParam busParamName="ASSOCIATED_RESET">ap_rst_n</busParam>
             </busParams>
             <portMaps>
@@ -288,15 +347,18 @@
                 <constraint constraint_type="pragma interface" mode="axis" register_option="1" register_mode="both" argName="S_AXIS"/>
             </constraints>
         </Interface>
-        <Interface InterfaceName="M_AXI" type="data" busTypeName="data" protocol="ap_vld" mode="master" dataWidth="16">
-            <portMaps>
-                <portMap portMapName="M_AXI">DATA</portMap>
-            </portMaps>
+        <Interface InterfaceName="M_AXIS" type="axi4stream" busTypeName="axis" mode="master" direction="out" dataWidth="64" portPrefix="M_AXIS_">
             <ports>
-                <port>M_AXI</port>
+                <port>M_AXIS_TDATA</port>
+                <port>M_AXIS_TKEEP</port>
+                <port>M_AXIS_TLAST</port>
+                <port>M_AXIS_TREADY</port>
+                <port>M_AXIS_TSTRB</port>
+                <port>M_AXIS_TUSER</port>
+                <port>M_AXIS_TVALID</port>
             </ports>
             <constraints>
-                <constraint constraint_type="pragma interface" mode="ap_vld" register_option="1" argName="M_AXI"/>
+                <constraint constraint_type="pragma interface" mode="axis" register_option="1" register_mode="both" argName="M_AXIS"/>
             </constraints>
         </Interface>
     </Interfaces>
@@ -304,14 +366,9 @@
         <section name="HW Interfaces" level="0">
             <item name="AXIS">
                 <table>
-                    <keys size="9">Interface, Direction, Register Mode, TDATA, TKEEP, TLAST, TREADY, TSTRB, TVALID</keys>
-                    <column name="S_AXIS">in, both, 64, 8, 1, 1, 8, 1</column>
-                </table>
-            </item>
-            <item name="Other Ports">
-                <table>
-                    <keys size="4">Port, Mode, Direction, Bitwidth</keys>
-                    <column name="M_AXI">ap_vld, out, 16</column>
+                    <keys size="10">Interface, Direction, Register Mode, TDATA, TKEEP, TLAST, TREADY, TSTRB, TUSER, TVALID</keys>
+                    <column name="M_AXIS">out, both, 64, 8, 1, 1, 8, 16, 1</column>
+                    <column name="S_AXIS">in, both, 64, 8, 1, 1, 8, , 1</column>
                 </table>
             </item>
             <item name="TOP LEVEL CONTROL">
@@ -330,25 +387,24 @@
                 <table>
                     <keys size="3">Argument, Direction, Datatype</keys>
                     <column name="S_AXIS">in, stream&lt;hls::axis&lt;ap_uint&lt;64&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
-                    <column name="M_AXI">out, ap_uint&lt;16&gt;&amp;</column>
+                    <column name="M_AXIS">out, stream&lt;hls::axis&lt;ap_uint&lt;64&gt; 16UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
                 </table>
             </item>
             <item name="SW-to-HW Mapping">
                 <table>
                     <keys size="3">Argument, HW Interface, HW Type</keys>
                     <column name="S_AXIS">S_AXIS, interface</column>
-                    <column name="M_AXI">M_AXI, port</column>
-                    <column name="M_AXI">M_AXI_ap_vld, port</column>
+                    <column name="M_AXIS">M_AXIS, interface</column>
                 </table>
             </item>
         </section>
     </ReportSWInterface>
     <ResolutionUrl key="ZZZ">docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&amp;url=ug1448-hls-guidance&amp;resourceid=ZZZ.html</ResolutionUrl>
     <PragmaReport>
-        <Pragma type="inline" location="Peak_Detection.cpp:22" status="valid" parentFunction="complex_abs" variable="" isDirective="0" options=""/>
-        <Pragma type="interface" location="Peak_Detection.cpp:32" status="valid" parentFunction="peak_detection" variable="return" isDirective="0" options="mode=ap_ctrl_none port=return"/>
-        <Pragma type="interface" location="Peak_Detection.cpp:33" status="valid" parentFunction="peak_detection" variable="S_AXIS" isDirective="0" options="mode=axis register_mode=both port=S_AXIS register"/>
-        <Pragma type="interface" location="Peak_Detection.cpp:34" status="valid" parentFunction="peak_detection" variable="M_AXI" isDirective="0" options="mode=ap_vld port=M_AXI register"/>
-        <Pragma type="pipeline" location="Peak_Detection.cpp:35" status="valid" parentFunction="peak_detection" variable="" isDirective="0" options="style=flp ii=1"/>
+        <Pragma type="inline" location="Peak_Detection.cpp:23" status="valid" parentFunction="complex_abs" variable="" isDirective="0" options=""/>
+        <Pragma type="interface" location="Peak_Detection.cpp:34" status="valid" parentFunction="peak_detection" variable="return" isDirective="0" options="mode=ap_ctrl_none port=return"/>
+        <Pragma type="interface" location="Peak_Detection.cpp:35" status="valid" parentFunction="peak_detection" variable="S_AXIS" isDirective="0" options="mode=axis register_mode=both port=S_AXIS register"/>
+        <Pragma type="interface" location="Peak_Detection.cpp:37" status="valid" parentFunction="peak_detection" variable="M_AXIS" isDirective="0" options="mode=axis register_mode=both port=M_AXIS register"/>
+        <Pragma type="pipeline" location="Peak_Detection.cpp:38" status="valid" parentFunction="peak_detection" variable="" isDirective="0" options="style=flp ii=1"/>
     </PragmaReport>
 </profile>

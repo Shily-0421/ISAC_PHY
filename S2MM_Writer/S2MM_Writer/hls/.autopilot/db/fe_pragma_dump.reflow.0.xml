@@ -1,0 +1,28 @@
+<pragmas>
+<pragma file="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="_ZN8ssdm_intILi1ELb0EEC2EDU1_" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<4>::ap_uint(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_data_ptr" off="0" region="0" recursive="0"/>
+<pragma file="S2MM_Writer.cpp" line="0" pragmaType="fpga.handshake.mode" parentfunction="S2MM_Writer" mode="ap_ctrl_hs" name="ap_ctrl_hs"/>
+<pragma file="S2MM_Writer.cpp" line="33" pragmaType="pipeline" parentfunction="S2MM_Writer" off="0" ii="1" rewind="0" style=""/>
+<pragma file="S2MM_Writer.cpp" line="29" pragmaType="pipeline" parentfunction="S2MM_Writer" off="0" ii="1" rewind="0" style=""/>
+<pragma file="S2MM_Writer.cpp" line="25" pragmaType="pipeline" parentfunction="S2MM_Writer" off="0" ii="1" rewind="0" style=""/>
+<pragma file="S2MM_Writer.cpp" line="15" pragmaType="interface" parentfunction="S2MM_Writer" mode="axis" port="S_AXIS_0" register="1" register_mode="both" name="" depth="-1"/>
+<pragma file="S2MM_Writer.cpp" line="16" pragmaType="interface" parentfunction="S2MM_Writer" mode="axis" port="S_AXIS_1" register="1" register_mode="both" name="" depth="-1"/>
+<pragma file="S2MM_Writer.cpp" line="17" pragmaType="interface" parentfunction="S2MM_Writer" mode="axis" port="S_AXIS_2" register="1" register_mode="both" name="" depth="-1"/>
+<pragma file="S2MM_Writer.cpp" line="18" pragmaType="interface" parentfunction="S2MM_Writer" mode="m_axi" port="mem" bundle="s2mm" offset="slave" name="" depth="12289" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="S2MM_Writer.cpp" line="22" pragmaType="bind_storage" parentfunction="S2MM_Writer" op="666" impl="208" latency="-1" variable="buf"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="read" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_strb_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_last_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<4, false>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<1>::ap_uint(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_keep_ptr" off="0" region="0" recursive="0"/>
+<pragma file="C:/Xilinx/2025.2/Vitis/common/technology/autopilot\etc/ap_common.h" line="530" pragmaType="inline" parentfunction="_ZN8ssdm_intILi4ELb0EEC2EDU4_" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::operator unsigned long long() const" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_user_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_id_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_dest_ptr" off="0" region="0" recursive="0"/>
+</pragmas>

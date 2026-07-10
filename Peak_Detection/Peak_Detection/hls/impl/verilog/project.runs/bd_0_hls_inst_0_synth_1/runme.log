@@ -1,0 +1,538 @@
+
+*** Running vivado
+    with args -log bd_0_hls_inst_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source bd_0_hls_inst_0.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Thu Jul  2 15:05:19 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source bd_0_hls_inst_0.tcl -notrace
+INFO: Dispatch client connection id - 7132
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.2/Vivado/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.cache/ip 
+Command: synth_design -top bd_0_hls_inst_0 -part xczu47dr-ffve1156-2-i -directive sdx_optimization_effort_high -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu47dr'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu47dr'
+INFO: [Device 21-403] Loading part xczu47dr-ffve1156-2-i
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 41208
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1939.824 ; gain = 384.242
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'bd_0_hls_inst_0' [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/synth/bd_0_hls_inst_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'Peak_Detection' [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection.v:9]
+INFO: [Synth 8-6157] synthesizing module 'Peak_Detection_mul_32s_32s_64_5_1' [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'Peak_Detection_mul_32s_32s_64_5_1' (0#1) [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:5]
+INFO: [Synth 8-6157] synthesizing module 'Peak_Detection_regslice_both' [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_regslice_both.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'Peak_Detection_regslice_both' (0#1) [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_regslice_both.v:8]
+INFO: [Synth 8-6157] synthesizing module 'Peak_Detection_regslice_both__parameterized0' [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_regslice_both.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'Peak_Detection_regslice_both__parameterized0' (0#1) [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_regslice_both.v:8]
+INFO: [Synth 8-6157] synthesizing module 'Peak_Detection_regslice_both__parameterized1' [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_regslice_both.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'Peak_Detection_regslice_both__parameterized1' (0#1) [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_regslice_both.v:8]
+INFO: [Synth 8-6157] synthesizing module 'Peak_Detection_regslice_both__parameterized2' [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_regslice_both.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'Peak_Detection_regslice_both__parameterized2' (0#1) [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_regslice_both.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'Peak_Detection' (0#1) [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'bd_0_hls_inst_0' (0#1) [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/synth/bd_0_hls_inst_0.v:53]
+INFO: [Synth 8-6014] Unused sequential element ap_phi_reg_pp0_iter1_p_07_reg_157_reg was removed.  [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection.v:526]
+INFO: [Synth 8-6014] Unused sequential element ap_phi_reg_pp0_iter2_p_07_reg_157_reg was removed.  [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection.v:535]
+INFO: [Synth 8-6014] Unused sequential element ap_phi_reg_pp0_iter3_p_07_reg_157_reg was removed.  [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection.v:545]
+INFO: [Synth 8-6014] Unused sequential element ap_phi_reg_pp0_iter4_p_07_reg_157_reg was removed.  [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection.v:555]
+INFO: [Synth 8-6014] Unused sequential element ap_phi_reg_pp0_iter5_p_07_reg_157_reg was removed.  [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection.v:565]
+INFO: [Synth 8-6014] Unused sequential element ap_phi_reg_pp0_iter6_p_07_reg_157_reg was removed.  [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection.v:575]
+INFO: [Synth 8-6014] Unused sequential element ap_phi_reg_pp0_iter7_p_07_reg_157_reg was removed.  [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection.v:587]
+INFO: [Synth 8-7129] Port reset in module Peak_Detection_mul_32s_32s_64_5_1 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2055.988 ; gain = 500.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 2055.988 ; gain = 500.406
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 2055.988 ; gain = 500.406
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 2055.988 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/constraints/Peak_Detection_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ip/bd_0_hls_inst_0/constraints/Peak_Detection_ooc.xdc] for cell 'inst'
+Parsing XDC File [C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.runs/bd_0_hls_inst_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.runs/bd_0_hls_inst_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2159.297 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.059 . Memory (MB): peak = 2159.297 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2159.297 ; gain = 603.715
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xczu47dr-ffve1156-2-i
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2159.297 ; gain = 603.715
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 2159.297 ; gain = 603.715
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'Peak_Detection_regslice_both'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'Peak_Detection_regslice_both__parameterized0'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'Peak_Detection_regslice_both__parameterized1'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'Peak_Detection_regslice_both__parameterized2'
+INFO: [Synth 8-802] inferred FSM for state register 'ap_CS_iter1_fsm_reg' in module 'Peak_Detection'
+INFO: [Synth 8-802] inferred FSM for state register 'ap_CS_iter2_fsm_reg' in module 'Peak_Detection'
+INFO: [Synth 8-802] inferred FSM for state register 'ap_CS_iter3_fsm_reg' in module 'Peak_Detection'
+INFO: [Synth 8-802] inferred FSM for state register 'ap_CS_iter4_fsm_reg' in module 'Peak_Detection'
+INFO: [Synth 8-802] inferred FSM for state register 'ap_CS_iter5_fsm_reg' in module 'Peak_Detection'
+INFO: [Synth 8-802] inferred FSM for state register 'ap_CS_iter6_fsm_reg' in module 'Peak_Detection'
+INFO: [Synth 8-802] inferred FSM for state register 'ap_CS_iter7_fsm_reg' in module 'Peak_Detection'
+INFO: [Synth 8-802] inferred FSM for state register 'ap_CS_iter8_fsm_reg' in module 'Peak_Detection'
+INFO: [Synth 8-802] inferred FSM for state register 'ap_CS_iter9_fsm_reg' in module 'Peak_Detection'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 |                               00
+*
+                    ZERO |                               01 |                               10
+                     ONE |                               11 |                               11
+                     TWO |                               10 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'Peak_Detection_regslice_both'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 |                               00
+*
+                    ZERO |                               01 |                               10
+                     ONE |                               11 |                               11
+                     TWO |                               10 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'Peak_Detection_regslice_both__parameterized0'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 |                               00
+*
+                    ZERO |                               01 |                               10
+                     ONE |                               11 |                               11
+                     TWO |                               10 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'Peak_Detection_regslice_both__parameterized1'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 |                               00
+*
+                    ZERO |                               01 |                               10
+                     ONE |                               11 |                               11
+                     TWO |                               10 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'Peak_Detection_regslice_both__parameterized2'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+  ap_ST_iter1_fsm_state0 |                               01 |                               01
+  ap_ST_iter1_fsm_state2 |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ap_CS_iter1_fsm_reg' using encoding 'one-hot' in module 'Peak_Detection'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+  ap_ST_iter2_fsm_state0 |                               01 |                               01
+  ap_ST_iter2_fsm_state3 |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ap_CS_iter2_fsm_reg' using encoding 'one-hot' in module 'Peak_Detection'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+  ap_ST_iter3_fsm_state0 |                               01 |                               01
+  ap_ST_iter3_fsm_state4 |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ap_CS_iter3_fsm_reg' using encoding 'one-hot' in module 'Peak_Detection'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+  ap_ST_iter4_fsm_state0 |                               01 |                               01
+  ap_ST_iter4_fsm_state5 |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ap_CS_iter4_fsm_reg' using encoding 'one-hot' in module 'Peak_Detection'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+  ap_ST_iter5_fsm_state0 |                               01 |                               01
+  ap_ST_iter5_fsm_state6 |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ap_CS_iter5_fsm_reg' using encoding 'one-hot' in module 'Peak_Detection'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+  ap_ST_iter6_fsm_state0 |                               01 |                               01
+  ap_ST_iter6_fsm_state7 |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ap_CS_iter6_fsm_reg' using encoding 'one-hot' in module 'Peak_Detection'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+  ap_ST_iter7_fsm_state0 |                               01 |                               01
+  ap_ST_iter7_fsm_state8 |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ap_CS_iter7_fsm_reg' using encoding 'one-hot' in module 'Peak_Detection'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+  ap_ST_iter8_fsm_state0 |                               01 |                               01
+  ap_ST_iter8_fsm_state9 |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ap_CS_iter8_fsm_reg' using encoding 'one-hot' in module 'Peak_Detection'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+  ap_ST_iter9_fsm_state0 |                               01 |                               01
+ ap_ST_iter9_fsm_state10 |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ap_CS_iter9_fsm_reg' using encoding 'one-hot' in module 'Peak_Detection'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2159.297 ; gain = 603.715
+---------------------------------------------------------------------------------
+INFO: [Synth 8-223] decloning instance 'inst/regslice_both_M_AXIS_V_keep_V_U' (Peak_Detection_regslice_both__parameterized0) to 'inst/regslice_both_M_AXIS_V_strb_V_U'
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   64 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 1     
++---Registers : 
+	               64 Bit    Registers := 22    
+	               32 Bit    Registers := 6     
+	               16 Bit    Registers := 11    
+	                8 Bit    Registers := 6     
+	                2 Bit    Registers := 8     
+	                1 Bit    Registers := 29    
++---Multipliers : 
+	              32x32  Multipliers := 2     
++---Muxes : 
+	   2 Input   64 Bit        Muxes := 3     
+	   2 Input   16 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 3     
+	   2 Input    2 Bit        Muxes := 116   
+	   4 Input    2 Bit        Muxes := 32    
+	   2 Input    1 Bit        Muxes := 27    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 4272 (col length:192)
+BRAMs: 2160 (col length: RAMB18 192 RAMB36 96)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6014] Unused sequential element mul_32s_32s_64_5_1_U1/buff0_reg was removed.  [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:67]
+INFO: [Synth 8-6014] Unused sequential element mul_32s_32s_64_5_1_U1/buff0_reg was removed.  [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:67]
+INFO: [Synth 8-6014] Unused sequential element mul_32s_32s_64_5_1_U2/buff0_reg was removed.  [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:67]
+INFO: [Synth 8-6014] Unused sequential element mul_32s_32s_64_5_1_U2/buff0_reg was removed.  [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:67]
+INFO: [Synth 8-3936] Found unconnected internal register 'mul_32s_32s_64_5_1_U1/buff2_reg' and it is trimmed from '48' to '30' bits. [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:76]
+INFO: [Synth 8-3936] Found unconnected internal register 'mul_32s_32s_64_5_1_U1/buff2_reg' and it is trimmed from '48' to '17' bits. [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:76]
+INFO: [Synth 8-3936] Found unconnected internal register 'mul_32s_32s_64_5_1_U1/buff1_reg' and it is trimmed from '48' to '30' bits. [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:73]
+INFO: [Synth 8-3936] Found unconnected internal register 'mul_32s_32s_64_5_1_U2/buff2_reg' and it is trimmed from '48' to '30' bits. [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:76]
+INFO: [Synth 8-3936] Found unconnected internal register 'mul_32s_32s_64_5_1_U2/buff2_reg' and it is trimmed from '48' to '17' bits. [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:76]
+INFO: [Synth 8-3936] Found unconnected internal register 'mul_32s_32s_64_5_1_U2/buff1_reg' and it is trimmed from '48' to '30' bits. [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:73]
+INFO: [Synth 8-3936] Found unconnected internal register 'mul_32s_32s_64_5_1_U1/buff2_reg' and it is trimmed from '48' to '17' bits. [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:76]
+INFO: [Synth 8-3936] Found unconnected internal register 'mul_32s_32s_64_5_1_U1/buff1_reg' and it is trimmed from '48' to '17' bits. [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:73]
+INFO: [Synth 8-3936] Found unconnected internal register 'mul_32s_32s_64_5_1_U2/buff2_reg' and it is trimmed from '48' to '17' bits. [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:76]
+INFO: [Synth 8-3936] Found unconnected internal register 'mul_32s_32s_64_5_1_U2/buff1_reg' and it is trimmed from '48' to '17' bits. [c:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.gen/sources_1/bd/bd_0/ipshared/b9f9/hdl/verilog/Peak_Detection_mul_32s_32s_64_5_1.v:73]
+DSP Report: Generating DSP mul_32s_32s_64_5_1_U2/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff0_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff0_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff0_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff0_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff0_reg.
+DSP Report: operator mul_32s_32s_64_5_1_U2/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U2/buff0_reg.
+DSP Report: operator mul_32s_32s_64_5_1_U2/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U2/buff0_reg.
+DSP Report: Generating DSP mul_32s_32s_64_5_1_U2/buff1_reg, operation Mode is: (PCIN>>17)+(A''*B'')'.
+DSP Report: register in_data_real_reg_258_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff1_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/din1_reg_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff1_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff1_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff1_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff1_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff1_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff1_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff1_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff1_reg.
+DSP Report: operator mul_32s_32s_64_5_1_U2/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U2/buff1_reg.
+DSP Report: operator mul_32s_32s_64_5_1_U2/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U2/buff1_reg.
+DSP Report: Generating DSP mul_32s_32s_64_5_1_U2/tmp_product, operation Mode is: PCIN+(A''*B'')'.
+DSP Report: register mul_32s_32s_64_5_1_U2/din1_reg_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/tmp_product.
+DSP Report: register mul_32s_32s_64_5_1_U2/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U2/tmp_product.
+DSP Report: register mul_32s_32s_64_5_1_U2/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U2/tmp_product.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/tmp_product.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff1_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/tmp_product.
+DSP Report: operator mul_32s_32s_64_5_1_U2/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U2/tmp_product.
+DSP Report: operator mul_32s_32s_64_5_1_U2/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U2/tmp_product.
+DSP Report: Generating DSP mul_32s_32s_64_5_1_U2/buff2_reg, operation Mode is: (PCIN>>17)+(A''*B'')'.
+DSP Report: register mul_32s_32s_64_5_1_U2/din1_reg_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff2_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/din1_reg_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff2_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff2_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff2_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff2_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff2_reg.
+DSP Report: register mul_32s_32s_64_5_1_U2/buff1_reg is absorbed into DSP mul_32s_32s_64_5_1_U2/buff2_reg.
+DSP Report: operator mul_32s_32s_64_5_1_U2/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U2/buff2_reg.
+DSP Report: operator mul_32s_32s_64_5_1_U2/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U2/buff2_reg.
+DSP Report: Generating DSP mul_32s_32s_64_5_1_U1/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff0_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff0_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff0_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff0_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff0_reg.
+DSP Report: operator mul_32s_32s_64_5_1_U1/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U1/buff0_reg.
+DSP Report: operator mul_32s_32s_64_5_1_U1/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U1/buff0_reg.
+DSP Report: Generating DSP mul_32s_32s_64_5_1_U1/buff1_reg, operation Mode is: (PCIN>>17)+(A''*B'')'.
+DSP Report: register in_data_imag_reg_263_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff1_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/din1_reg_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff1_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff1_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff1_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff1_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff1_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff1_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff1_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff1_reg.
+DSP Report: operator mul_32s_32s_64_5_1_U1/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U1/buff1_reg.
+DSP Report: operator mul_32s_32s_64_5_1_U1/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U1/buff1_reg.
+DSP Report: Generating DSP mul_32s_32s_64_5_1_U1/tmp_product, operation Mode is: PCIN+(A''*B'')'.
+DSP Report: register mul_32s_32s_64_5_1_U1/din1_reg_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/tmp_product.
+DSP Report: register mul_32s_32s_64_5_1_U1/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U1/tmp_product.
+DSP Report: register mul_32s_32s_64_5_1_U1/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U1/tmp_product.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/tmp_product.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff1_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/tmp_product.
+DSP Report: operator mul_32s_32s_64_5_1_U1/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U1/tmp_product.
+DSP Report: operator mul_32s_32s_64_5_1_U1/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U1/tmp_product.
+DSP Report: Generating DSP mul_32s_32s_64_5_1_U1/buff2_reg, operation Mode is: (PCIN>>17)+(A''*B'')'.
+DSP Report: register mul_32s_32s_64_5_1_U1/din1_reg_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff2_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/din1_reg_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff2_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff2_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff0_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff2_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff2_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff2_reg.
+DSP Report: register mul_32s_32s_64_5_1_U1/buff1_reg is absorbed into DSP mul_32s_32s_64_5_1_U1/buff2_reg.
+DSP Report: operator mul_32s_32s_64_5_1_U1/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U1/buff2_reg.
+DSP Report: operator mul_32s_32s_64_5_1_U1/tmp_product is absorbed into DSP mul_32s_32s_64_5_1_U1/buff2_reg.
+INFO: [Synth 8-7129] Port S_AXIS_TKEEP[7] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TKEEP[6] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TKEEP[5] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TKEEP[4] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TKEEP[3] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TKEEP[2] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TKEEP[1] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TKEEP[0] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TSTRB[7] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TSTRB[6] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TSTRB[5] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TSTRB[4] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TSTRB[3] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TSTRB[2] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TSTRB[1] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-7129] Port S_AXIS_TSTRB[0] in module Peak_Detection is either unconnected or has no load
+INFO: [Synth 8-3332] Sequential element (regslice_both_S_AXIS_V_keep_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module Peak_Detection.
+INFO: [Synth 8-3332] Sequential element (regslice_both_S_AXIS_V_keep_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module Peak_Detection.
+INFO: [Synth 8-3332] Sequential element (regslice_both_S_AXIS_V_strb_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module Peak_Detection.
+INFO: [Synth 8-3332] Sequential element (regslice_both_S_AXIS_V_strb_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module Peak_Detection.
+INFO: [Synth 8-3332] Sequential element (regslice_both_M_AXIS_V_last_V_U/FSM_sequential_state_reg[1]) is unused and will be removed from module Peak_Detection.
+INFO: [Synth 8-3332] Sequential element (regslice_both_M_AXIS_V_last_V_U/FSM_sequential_state_reg[0]) is unused and will be removed from module Peak_Detection.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:18 . Memory (MB): peak = 2159.297 ; gain = 603.715
+---------------------------------------------------------------------------------
+ Sort Area is  mul_32s_32s_64_5_1_U1/buff0_reg_0 : 0 0 : 2821 9325 : Used 1 time 0
+ Sort Area is  mul_32s_32s_64_5_1_U1/buff0_reg_0 : 0 1 : 2311 9325 : Used 1 time 0
+ Sort Area is  mul_32s_32s_64_5_1_U1/buff0_reg_0 : 0 2 : 2273 9325 : Used 1 time 0
+ Sort Area is  mul_32s_32s_64_5_1_U1/buff0_reg_0 : 0 3 : 1920 9325 : Used 1 time 0
+ Sort Area is  mul_32s_32s_64_5_1_U2/buff0_reg_5 : 0 0 : 2821 9325 : Used 1 time 0
+ Sort Area is  mul_32s_32s_64_5_1_U2/buff0_reg_5 : 0 1 : 2311 9325 : Used 1 time 0
+ Sort Area is  mul_32s_32s_64_5_1_U2/buff0_reg_5 : 0 2 : 2273 9325 : Used 1 time 0
+ Sort Area is  mul_32s_32s_64_5_1_U2/buff0_reg_5 : 0 3 : 1920 9325 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++---------------+-----------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name    | DSP Mapping           | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++---------------+-----------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Peak_Detection | (A''*B'')'            | 18     | 18     | -      | -      | 48     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|Peak_Detection | (PCIN>>17)+(A''*B'')' | 18     | 15     | -      | -      | 48     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|Peak_Detection | PCIN+(A''*B'')'       | 18     | 15     | -      | -      | 48     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|Peak_Detection | (PCIN>>17)+(A''*B'')' | 15     | 15     | -      | -      | 30     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|Peak_Detection | (A''*B'')'            | 18     | 18     | -      | -      | 48     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|Peak_Detection | (PCIN>>17)+(A''*B'')' | 18     | 15     | -      | -      | 48     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|Peak_Detection | PCIN+(A''*B'')'       | 18     | 15     | -      | -      | 48     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|Peak_Detection | (PCIN>>17)+(A''*B'')' | 15     | 15     | -      | -      | 30     | 2    | 2    | -    | -    | -     | 1    | 1    | 
++---------------+-----------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:25 . Memory (MB): peak = 2701.719 ; gain = 1146.137
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:26 . Memory (MB): peak = 2748.406 ; gain = 1192.824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:22 ; elapsed = 00:00:27 . Memory (MB): peak = 2748.453 ; gain = 1192.871
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 2955.090 ; gain = 1399.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 2955.090 ; gain = 1399.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 2955.090 ; gain = 1399.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 2955.090 ; gain = 1399.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 2955.090 ; gain = 1399.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 2955.090 ; gain = 1399.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++---------------+------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name    | DSP Mapping            | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++---------------+------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Peak_Detection | (A''*B'')'             | 17     | 17     | -      | -      | 48     | 2    | 2    | -    | -    | -     | 0    | 1    | 
+|Peak_Detection | (PCIN>>17+(A''*B'')')' | 17     | 18     | -      | -      | 0      | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|Peak_Detection | PCIN+(A''*B'')'        | 0      | 0      | -      | -      | 48     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|Peak_Detection | (PCIN>>17+(A''*B'')')' | 30     | 18     | -      | -      | 30     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|Peak_Detection | (A''*B'')'             | 17     | 17     | -      | -      | 48     | 2    | 2    | -    | -    | -     | 0    | 1    | 
+|Peak_Detection | (PCIN>>17+(A''*B'')')' | 17     | 18     | -      | -      | 0      | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|Peak_Detection | PCIN+(A''*B'')'        | 0      | 0      | -      | -      | 48     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|Peak_Detection | (PCIN>>17+(A''*B'')')' | 30     | 18     | -      | -      | 30     | 2    | 2    | -    | -    | -     | 1    | 1    | 
++---------------+------------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------------+------+
+|      |Cell            |Count |
++------+----------------+------+
+|1     |CARRY8          |    20|
+|2     |DSP_ALU         |     8|
+|4     |DSP_A_B_DATA    |     8|
+|7     |DSP_C_DATA      |     8|
+|9     |DSP_MULTIPLIER  |     8|
+|10    |DSP_M_DATA      |     8|
+|12    |DSP_OUTPUT      |     8|
+|14    |DSP_PREADD      |     8|
+|15    |DSP_PREADD_DATA |     8|
+|16    |LUT1            |     1|
+|17    |LUT2            |   131|
+|18    |LUT3            |   136|
+|19    |LUT4            |   236|
+|20    |LUT5            |    25|
+|21    |LUT6            |    22|
+|22    |FDRE            |   870|
+|23    |FDSE            |    16|
++------+----------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:25 ; elapsed = 00:00:29 . Memory (MB): peak = 2955.090 ; gain = 1399.508
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:16 ; elapsed = 00:00:25 . Memory (MB): peak = 2955.090 ; gain = 1296.199
+Synthesis Optimization Complete : Time (s): cpu = 00:00:25 ; elapsed = 00:00:30 . Memory (MB): peak = 2955.090 ; gain = 1399.508
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 2955.090 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 28 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2955.090 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 8 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 8 instances
+
+Synth Design complete | Checksum: e08a01ed
+INFO: [Common 17-83] Releasing license: Synthesis
+104 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:31 ; elapsed = 00:00:37 . Memory (MB): peak = 2955.090 ; gain = 2368.430
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2955.090 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.runs/bd_0_hls_inst_0_synth_1/bd_0_hls_inst_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP bd_0_hls_inst_0, cache-ID = 4b55c89c42d25215
+INFO: [Coretcl 2-1174] Renamed 8 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 2955.090 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Project/2025_ISAC/HLS_Repository/Peak_Detection/Peak_Detection/hls/impl/verilog/project.runs/bd_0_hls_inst_0_synth_1/bd_0_hls_inst_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file bd_0_hls_inst_0_utilization_synth.rpt -pb bd_0_hls_inst_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Jul  2 15:06:03 2026...

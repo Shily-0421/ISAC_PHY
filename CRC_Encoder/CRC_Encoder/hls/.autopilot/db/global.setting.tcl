@@ -1,14 +1,14 @@
 
 set TopModule "CRC_Encoder"
-set ClockPeriod 2.035
+set ClockPeriod 2.5
 set ClockList ap_clk
 set AxiliteClockList {}
 set HasVivadoClockPeriod 0
 set CombLogicFlag 0
-set PipelineFlag 0
+set PipelineFlag 1
 set DataflowTaskPipelineFlag 1
 set TrivialPipelineFlag 0
-set noPortSwitchingFlag 0
+set noPortSwitchingFlag 1
 set FloatingPointFlag 0
 set FftOrFirFlag 0
 set NbRWValue 0
@@ -19,7 +19,7 @@ set ResetLevelFlag 0
 set ResetStyle control
 set ResetSyncFlag 1
 set ResetRegisterFlag 0
-set ResetVariableFlag 0
+set ResetVariableFlag 1
 set ResetRegisterNum 0
 set FsmEncStyle onehot
 set MaxFanout 0

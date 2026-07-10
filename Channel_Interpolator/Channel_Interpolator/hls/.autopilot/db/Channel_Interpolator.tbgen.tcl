@@ -81,10 +81,10 @@ set ArgLastReadFirstWriteLatency {
 		S_AXIS_V_keep_V {Type I LastRead 0 FirstWrite -1}
 		S_AXIS_V_strb_V {Type I LastRead 0 FirstWrite -1}
 		S_AXIS_V_last_V {Type I LastRead 0 FirstWrite -1}
-		M_AXIS_V_data_V {Type O LastRead -1 FirstWrite 4}
-		M_AXIS_V_keep_V {Type O LastRead -1 FirstWrite 4}
-		M_AXIS_V_strb_V {Type O LastRead -1 FirstWrite 4}
-		M_AXIS_V_last_V {Type O LastRead -1 FirstWrite 4}
+		M_AXIS_V_data_V {Type O LastRead -1 FirstWrite 3}
+		M_AXIS_V_keep_V {Type O LastRead -1 FirstWrite 3}
+		M_AXIS_V_strb_V {Type O LastRead -1 FirstWrite 3}
+		M_AXIS_V_last_V {Type O LastRead -1 FirstWrite 3}
 		state {Type IO LastRead -1 FirstWrite -1}
 		polar_buffer {Type IO LastRead -1 FirstWrite -1}
 		cnt_s0 {Type IO LastRead -1 FirstWrite -1}
@@ -93,7 +93,7 @@ set ArgLastReadFirstWriteLatency {
 set hasDtUnsupportedChannel 0
 
 set PerformanceInfo {[
-	{"Name" : "Latency", "Min" : "5", "Max" : "5"}
+	{"Name" : "Latency", "Min" : "4", "Max" : "4"}
 	, {"Name" : "Interval", "Min" : "1", "Max" : "1"}
 ]}
 

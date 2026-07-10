@@ -1,0 +1,245 @@
+<ENTRY>
+{
+ "thisFile": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\AXI4-Stream_Counter.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "04/11/26 17:58:10",
+ "timestampMillis": "1775901490716",
+ "buildStep": {
+  "cmdId": "f2fb3134-b832-44dd-b121-795fc4f6e4f7",
+  "name": "v++",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\logs\\AXI4-Stream_Counter.steps.log",
+  "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\\Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\hls_config.cfg --work_dir AXI4-Stream_Counter ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "C:\\Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\hls_config.cfg",
+   "--work_dir",
+   "AXI4-Stream_Counter"
+  ],
+  "iniFiles": [
+   {
+    "path": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\hls_config.cfg",
+    "content": "part=xczu47dr-ffve1156-2-i\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nclock=400MHz\nsyn.file=./AXI4-Stream_Counter.cpp\nsyn.top=AXI4_Stream_Counter"
+   }
+  ],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 17:58:10",
+ "timestampMillis": "1775901490717",
+ "status": {
+  "cmdId": "f2fb3134-b832-44dd-b121-795fc4f6e4f7",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "04/11/26 17:58:12",
+ "timestampMillis": "1775901492855",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "AXI4_Stream_Counter",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "04/11/26 17:58:12",
+ "timestampMillis": "1775901492855",
+ "buildStep": {
+  "cmdId": "5e082f9d-13c0-4da7-b55c-803ccd534dee",
+  "name": "",
+  "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 17:58:12",
+ "timestampMillis": "1775901492856",
+ "status": {
+  "cmdId": "5e082f9d-13c0-4da7-b55c-803ccd534dee",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 17:58:12",
+ "timestampMillis": "1775901492856",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\hls\\hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 17:58:12",
+ "timestampMillis": "1775901492857",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\hls\\syn\\report\\csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 17:58:12",
+ "timestampMillis": "1775901492857",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\hls\\syn\\report\\csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 17:58:28",
+ "timestampMillis": "1775901508418",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 17:58:28",
+ "timestampMillis": "1775901508419",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 17:58:28",
+ "timestampMillis": "1775901508419",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 17:58:28",
+ "timestampMillis": "1775901508419",
+ "status": {
+  "cmdId": "5e082f9d-13c0-4da7-b55c-803ccd534dee",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/11/26 17:58:28",
+ "timestampMillis": "1775901508491",
+ "status": {
+  "cmdId": "f2fb3134-b832-44dd-b121-795fc4f6e4f7",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 17:58:28",
+ "timestampMillis": "1775901508505",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\reports\\v++_compile_AXI4-Stream_Counter_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/11/26 17:58:28",
+ "timestampMillis": "1775901508505",
+ "report": {
+  "path": "C:/Project\\2025_ISAC\\HLS_Repository\\AXI4-Stream_Counter\\AXI4-Stream_Counter\\reports\\.db\\v++_compile_AXI4-Stream_Counter_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

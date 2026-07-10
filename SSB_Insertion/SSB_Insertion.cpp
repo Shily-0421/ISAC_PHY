@@ -4,10 +4,10 @@
 
 #define STATE(x) (unsigned(x))
 
-#define DATA_SLOT_NUM 7
-#define PILOT_SLOT_NUM 8
+#define DATA_SLOT_NUM 63
+#define PILOT_SLOT_NUM 64
 #define SAMPLE_PER_SLOT (4096 + 256)
-#define GI_SAMPLE_NUM 352
+#define GI_SAMPLE_NUM 44
 
 typedef ap_axiu<32, 0, 0, 0> axis_complex_t;
 

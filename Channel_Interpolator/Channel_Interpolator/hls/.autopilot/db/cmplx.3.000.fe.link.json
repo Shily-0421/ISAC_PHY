@@ -6,7 +6,7 @@
     "def_use_depth": 3,
     "file": "Channel_Interpolator.cpp",
     "fileloc": 57,
-    "instructions": 119,
+    "instructions": 116,
     "loads": {
       "G": 8,
       "L": 6
@@ -17,7 +17,7 @@
       "G": 9,
       "L": 6
     },
-    "total_instructions": 3602
+    "total_instructions": 3599
   },
   "1": {
     "basicblocks": 11,

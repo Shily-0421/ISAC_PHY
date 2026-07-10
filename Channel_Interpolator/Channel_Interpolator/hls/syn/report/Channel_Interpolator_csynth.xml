@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu47dr-ffve1156-2-i</Part>
 <TopModelName>Channel_Interpolator</TopModelName>
-<TargetClockPeriod>2.04</TargetClockPeriod>
-<ClockUncertainty>0.55</ClockUncertainty>
+<TargetClockPeriod>2.50</TargetClockPeriod>
+<ClockUncertainty>0.68</ClockUncertainty>
 <TargetInitiationInterval>1</TargetInitiationInterval>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
@@ -19,24 +19,24 @@
 <PipelineType>yes(flp)</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>1.556</EstimatedClockPeriod>
+<EstimatedClockPeriod>1.766</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
-<Best-caseLatency>5</Best-caseLatency>
-<Average-caseLatency>5</Average-caseLatency>
-<Worst-caseLatency>5</Worst-caseLatency>
-<Best-caseRealTimeLatency>10.175 ns</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>10.175 ns</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>10.175 ns</Worst-caseRealTimeLatency>
+<Best-caseLatency>4</Best-caseLatency>
+<Average-caseLatency>4</Average-caseLatency>
+<Worst-caseLatency>4</Worst-caseLatency>
+<Best-caseRealTimeLatency>10.000 ns</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>10.000 ns</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>10.000 ns</Worst-caseRealTimeLatency>
 <PipelineInitiationInterval>1</PipelineInitiationInterval>
-<PipelineDepth>6</PipelineDepth>
+<PipelineDepth>5</PipelineDepth>
 <Interval-min>1</Interval-min>
 <Interval-max>1</Interval-max>
 <PerformancePragma>-</PerformancePragma>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
-<IssueType>Timing Violation</IssueType>
+<IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
 <SourceLocation>Channel_Interpolator.cpp:64</SourceLocation>
 </SummaryOfViolations>
@@ -45,7 +45,7 @@
 <AreaEstimates>
 <Resources>
 <BRAM_18K>14</BRAM_18K>
-<FF>442</FF>
+<FF>324</FF>
 <LUT>514</LUT>
 <DSP>0</DSP>
 <URAM>0</URAM>

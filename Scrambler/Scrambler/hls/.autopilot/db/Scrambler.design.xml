@@ -10,7 +10,7 @@
 <Module>
 <Name>Scrambler</Name>
 <Loops>
-<VITIS_LOOP_31_1></VITIS_LOOP_31_1>
+<VITIS_LOOP_35_1></VITIS_LOOP_35_1>
 </Loops>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
@@ -19,52 +19,52 @@
 <EstimatedClockPeriod>1.314</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
-<Best-caseLatency>7171</Best-caseLatency>
-<Average-caseLatency>7171</Average-caseLatency>
-<Worst-caseLatency>7171</Worst-caseLatency>
-<Best-caseRealTimeLatency>14.593 us</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>14.593 us</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>14.593 us</Worst-caseRealTimeLatency>
-<PipelineInitiationInterval>7169</PipelineInitiationInterval>
+<Best-caseLatency>56451</Best-caseLatency>
+<Average-caseLatency>56451</Average-caseLatency>
+<Worst-caseLatency>56451</Worst-caseLatency>
+<Best-caseRealTimeLatency>0.115 ms</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>0.115 ms</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>0.115 ms</Worst-caseRealTimeLatency>
+<PipelineInitiationInterval>56449</PipelineInitiationInterval>
 <PipelineType>loop auto-rewind flp (delay=1 clock cycles(s))flp (delay=1 clock cycles(s))</PipelineType>
 <PerformancePragma>-</PerformancePragma>
 </SummaryOfOverallLatency>
 <SummaryOfLoopLatency>
-<VITIS_LOOP_31_1>
-<Name>VITIS_LOOP_31_1</Name>
+<VITIS_LOOP_35_1>
+<Name>VITIS_LOOP_35_1</Name>
 <Slack>1.49</Slack>
-<TripCount>7168</TripCount>
+<TripCount>56448</TripCount>
 <isPerfectNested>0</isPerfectNested>
-<Latency>7169</Latency>
-<AbsoluteTimeLatency>14.589 us</AbsoluteTimeLatency>
+<Latency>56449</Latency>
+<AbsoluteTimeLatency>0.115 ms</AbsoluteTimeLatency>
 <PipelineII>1</PipelineII>
 <PipelineDepth>3</PipelineDepth>
 <PipelineType>yes(flp)</PipelineType>
 <PerformancePragma>-</PerformancePragma>
 <InstanceList>
 </InstanceList>
-</VITIS_LOOP_31_1>
+</VITIS_LOOP_35_1>
 </SummaryOfLoopLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>Scrambler.cpp:31</SourceLocation>
+<SourceLocation>Scrambler.cpp:35</SourceLocation>
 <SummaryOfLoopViolations>
-<VITIS_LOOP_31_1>
-<Name>VITIS_LOOP_31_1</Name>
+<VITIS_LOOP_35_1>
+<Name>VITIS_LOOP_35_1</Name>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>Scrambler.cpp:38</SourceLocation>
-</VITIS_LOOP_31_1>
+<SourceLocation>Scrambler.cpp:42</SourceLocation>
+</VITIS_LOOP_35_1>
 </SummaryOfLoopViolations>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
 <Resources>
-<FF>88</FF>
+<FF>93</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>~0</UTIL_FF>
-<LUT>369</LUT>
+<LUT>378</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
 <UTIL_LUT>~0</UTIL_LUT>
 <BRAM_18K>0</BRAM_18K>

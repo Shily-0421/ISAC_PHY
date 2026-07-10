@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu47dr-ffve1156-2-i</Part>
 <TopModelName>Peak_Detection</TopModelName>
-<TargetClockPeriod>2.04</TargetClockPeriod>
-<ClockUncertainty>0.55</ClockUncertainty>
+<TargetClockPeriod>2.50</TargetClockPeriod>
+<ClockUncertainty>0.68</ClockUncertainty>
 <TargetInitiationInterval>1</TargetInitiationInterval>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
@@ -19,16 +19,16 @@
 <PipelineType>yes(flp)</PipelineType>
 <SummaryOfTimingAnalysis>
 <unit>ns</unit>
-<EstimatedClockPeriod>1.939</EstimatedClockPeriod>
+<EstimatedClockPeriod>1.595</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <unit>clock cycles</unit>
 <Best-caseLatency>9</Best-caseLatency>
 <Average-caseLatency>9</Average-caseLatency>
 <Worst-caseLatency>9</Worst-caseLatency>
-<Best-caseRealTimeLatency>18.315 ns</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>18.315 ns</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>18.315 ns</Worst-caseRealTimeLatency>
+<Best-caseRealTimeLatency>22.500 ns</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>22.500 ns</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>22.500 ns</Worst-caseRealTimeLatency>
 <PipelineInitiationInterval>1</PipelineInitiationInterval>
 <PipelineDepth>10</PipelineDepth>
 <Interval-min>1</Interval-min>
@@ -36,17 +36,17 @@
 <PerformancePragma>-</PerformancePragma>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
-<IssueType>Timing Violation</IssueType>
+<IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>Peak_Detection.cpp:35</SourceLocation>
+<SourceLocation>Peak_Detection.cpp:38</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 
 <AreaEstimates>
 <Resources>
 <DSP>8</DSP>
-<FF>1393</FF>
-<LUT>372</LUT>
+<FF>1889</FF>
+<LUT>403</LUT>
 <BRAM_18K>0</BRAM_18K>
 <URAM>0</URAM>
 </Resources>
@@ -155,27 +155,87 @@
 <CType>int</CType>
 </RtlPorts>
 <RtlPorts>
-<name>M_AXI</name>
-<Object>M_AXI</Object>
+<name>M_AXIS_TDATA</name>
+<Object>M_AXIS_V_data_V</Object>
 <Type>pointer</Type>
 <Scope></Scope>
-<IOProtocol>ap_vld</IOProtocol>
-<IOConfig>register</IOConfig>
+<IOProtocol>axis</IOProtocol>
+<IOConfig>register, both mode</IOConfig>
 <Dir>out</Dir>
-<Bits>16</Bits>
+<Bits>64</Bits>
 <Attribute>data</Attribute>
 <CType>int</CType>
 </RtlPorts>
 <RtlPorts>
-<name>M_AXI_ap_vld</name>
-<Object>M_AXI</Object>
+<name>M_AXIS_TVALID</name>
+<Object>M_AXIS_V_last_V</Object>
 <Type>pointer</Type>
 <Scope></Scope>
-<IOProtocol>ap_vld</IOProtocol>
-<IOConfig>register</IOConfig>
+<IOProtocol>axis</IOProtocol>
+<IOConfig>register, both mode</IOConfig>
 <Dir>out</Dir>
 <Bits>1</Bits>
 <Attribute>control</Attribute>
+<CType>int</CType>
+</RtlPorts>
+<RtlPorts>
+<name>M_AXIS_TREADY</name>
+<Object>M_AXIS_V_last_V</Object>
+<Type>pointer</Type>
+<Scope></Scope>
+<IOProtocol>axis</IOProtocol>
+<IOConfig>register, both mode</IOConfig>
+<Dir>in</Dir>
+<Bits>1</Bits>
+<Attribute>control</Attribute>
+<CType>int</CType>
+</RtlPorts>
+<RtlPorts>
+<name>M_AXIS_TLAST</name>
+<Object>M_AXIS_V_last_V</Object>
+<Type>pointer</Type>
+<Scope></Scope>
+<IOProtocol>axis</IOProtocol>
+<IOConfig>register, both mode</IOConfig>
+<Dir>out</Dir>
+<Bits>1</Bits>
+<Attribute>data</Attribute>
+<CType>int</CType>
+</RtlPorts>
+<RtlPorts>
+<name>M_AXIS_TKEEP</name>
+<Object>M_AXIS_V_keep_V</Object>
+<Type>pointer</Type>
+<Scope></Scope>
+<IOProtocol>axis</IOProtocol>
+<IOConfig>register, both mode</IOConfig>
+<Dir>out</Dir>
+<Bits>8</Bits>
+<Attribute>data</Attribute>
+<CType>int</CType>
+</RtlPorts>
+<RtlPorts>
+<name>M_AXIS_TSTRB</name>
+<Object>M_AXIS_V_strb_V</Object>
+<Type>pointer</Type>
+<Scope></Scope>
+<IOProtocol>axis</IOProtocol>
+<IOConfig>register, both mode</IOConfig>
+<Dir>out</Dir>
+<Bits>8</Bits>
+<Attribute>data</Attribute>
+<CType>int</CType>
+</RtlPorts>
+<RtlPorts>
+<name>M_AXIS_TUSER</name>
+<Object>M_AXIS_V_user_V</Object>
+<Type>pointer</Type>
+<Scope></Scope>
+<IOProtocol>axis</IOProtocol>
+<IOConfig>register, both mode</IOConfig>
+<Dir>out</Dir>
+<Bits>16</Bits>
+<Attribute>data</Attribute>
 <CType>int</CType>
 </RtlPorts>
 </InterfaceSummary>

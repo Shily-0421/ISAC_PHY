@@ -1,6 +1,6 @@
 
 set TopModule "Peak_Detection"
-set ClockPeriod 2.035
+set ClockPeriod 2.5
 set ClockList ap_clk
 set AxiliteClockList {}
 set HasVivadoClockPeriod 0

@@ -498,3 +498,234 @@
 01/09/26 21:29:25: Socket received request to stop server.
 01/09/26 21:29:25: Dispatch Server: do_await_stop
 01/09/26 21:29:25: SERVER: destructor for server bound to port 65023
+07/02/26 14:05:32: Running xcd server. This server was built by gradle.
+07/02/26 14:05:32: Server was asked to start on port: '14958'
+07/02/26 14:05:32: Server is using token UUID: '7d7b53ae-8f67-4d96-91e6-a23790a155a4'
+07/02/26 14:05:32: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/02/26 14:05:32: Attempting to start server on port '14958'
+07/02/26 14:05:32: Running Dispatch Server
+07/02/26 14:05:32: Version 2.2.0
+07/02/26 14:05:34: Dispatch Server: Accepted socket connection from client
+07/02/26 14:05:34: Starting Socket connection
+07/02/26 14:05:34: EXCHANGE_TOKEN received, server token: 7d7b53ae-8f67-4d96-91e6-a23790a155a4, passed token: 7d7b53ae-8f67-4d96-91e6-a23790a155a4
+07/02/26 14:05:34: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+07/02/26 14:05:34: SESSION_MGR: creating session with session uuid: '8e636e03-14a9-4ff3-9b5e-c17794fa7e8a' and name 'v++_compile_Peak_Detection'
+07/02/26 14:05:34: KERNEL_SVC: creating session with uuid: '8e636e03-14a9-4ff3-9b5e-c17794fa7e8a' and name 'v++_compile_Peak_Detection'
+07/02/26 14:05:34: GUIDANCE_SMGR: creating guidance session with uuid: '8e636e03-14a9-4ff3-9b5e-c17794fa7e8a' and name 'v++_compile_Peak_Detection'
+07/02/26 14:05:34: SYSTEM_DIAGRAM: creating session with uuid: '8e636e03-14a9-4ff3-9b5e-c17794fa7e8a' and name 'v++_compile_Peak_Detection'
+07/02/26 14:05:40: Dispatch Server: Accepted socket connection from client
+07/02/26 14:05:40: Starting Socket connection
+07/02/26 14:06:00: SESSION_MGR: closing session for UUID '8e636e03-14a9-4ff3-9b5e-c17794fa7e8a' with name 'v++_compile_Peak_Detection'
+07/02/26 14:06:00: KERNEL_SVC: closing session for UUID '8e636e03-14a9-4ff3-9b5e-c17794fa7e8a' with name 'v++_compile_Peak_Detection'
+07/02/26 14:06:00: GUIDANCE_SMGR: closing session for UUID '8e636e03-14a9-4ff3-9b5e-c17794fa7e8a' with name 'v++_compile_Peak_Detection'
+07/02/26 14:06:00: SYSTEM_DIAGRAM: closing session for UUID '8e636e03-14a9-4ff3-9b5e-c17794fa7e8a' with name 'v++_compile_Peak_Detection'
+07/02/26 14:06:00: STOP_SERVER received, server token: 7d7b53ae-8f67-4d96-91e6-a23790a155a4, passed token: 7d7b53ae-8f67-4d96-91e6-a23790a155a4
+07/02/26 14:06:00: Socket received request to stop server.
+07/02/26 14:06:00: Dispatch Server: do_await_stop
+07/02/26 14:06:00: SERVER: destructor for server bound to port 14958
+07/02/26 14:07:22: Running xcd server. This server was built by gradle.
+07/02/26 14:07:22: Server was asked to start on port: '6668'
+07/02/26 14:07:22: Server is using token UUID: '32bb4820-a6c0-49c3-92db-a94da5a98bb7'
+07/02/26 14:07:22: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/02/26 14:07:22: Attempting to start server on port '6668'
+07/02/26 14:07:22: Running Dispatch Server
+07/02/26 14:07:22: Version 2.2.0
+07/02/26 14:07:25: Dispatch Server: Accepted socket connection from client
+07/02/26 14:07:25: Starting Socket connection
+07/02/26 14:07:25: EXCHANGE_TOKEN received, server token: 32bb4820-a6c0-49c3-92db-a94da5a98bb7, passed token: 32bb4820-a6c0-49c3-92db-a94da5a98bb7
+07/02/26 14:07:25: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+07/02/26 14:07:25: SESSION_MGR: creating session with session uuid: '152143f7-c844-426a-9b31-7dc3244f3bb8' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:07:25: KERNEL_SVC: creating session with uuid: '152143f7-c844-426a-9b31-7dc3244f3bb8' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:07:25: GUIDANCE_SMGR: creating guidance session with uuid: '152143f7-c844-426a-9b31-7dc3244f3bb8' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:07:25: SYSTEM_DIAGRAM: creating session with uuid: '152143f7-c844-426a-9b31-7dc3244f3bb8' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:07:27: Dispatch Server: Accepted socket connection from client
+07/02/26 14:07:27: Starting Socket connection
+07/02/26 14:07:39: SESSION_MGR: closing session for UUID '152143f7-c844-426a-9b31-7dc3244f3bb8' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:07:39: KERNEL_SVC: closing session for UUID '152143f7-c844-426a-9b31-7dc3244f3bb8' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:07:39: GUIDANCE_SMGR: closing session for UUID '152143f7-c844-426a-9b31-7dc3244f3bb8' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:07:39: SYSTEM_DIAGRAM: closing session for UUID '152143f7-c844-426a-9b31-7dc3244f3bb8' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:07:39: STOP_SERVER received, server token: 32bb4820-a6c0-49c3-92db-a94da5a98bb7, passed token: 32bb4820-a6c0-49c3-92db-a94da5a98bb7
+07/02/26 14:07:39: Socket received request to stop server.
+07/02/26 14:07:39: Dispatch Server: do_await_stop
+07/02/26 14:07:39: SERVER: destructor for server bound to port 6668
+07/02/26 14:15:01: Running xcd server. This server was built by gradle.
+07/02/26 14:15:01: Server was asked to start on port: '13941'
+07/02/26 14:15:01: Server is using token UUID: '6e07b37c-772b-4a1f-a1df-e1c01d00b0c1'
+07/02/26 14:15:01: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/02/26 14:15:01: Attempting to start server on port '13941'
+07/02/26 14:15:01: Running Dispatch Server
+07/02/26 14:15:01: Version 2.2.0
+07/02/26 14:15:03: Dispatch Server: Accepted socket connection from client
+07/02/26 14:15:03: Starting Socket connection
+07/02/26 14:15:03: EXCHANGE_TOKEN received, server token: 6e07b37c-772b-4a1f-a1df-e1c01d00b0c1, passed token: 6e07b37c-772b-4a1f-a1df-e1c01d00b0c1
+07/02/26 14:15:03: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+07/02/26 14:15:03: SESSION_MGR: creating session with session uuid: '188164e0-a835-4a1b-9c23-62def60e9155' and name 'v++_compile_Peak_Detection'
+07/02/26 14:15:03: KERNEL_SVC: creating session with uuid: '188164e0-a835-4a1b-9c23-62def60e9155' and name 'v++_compile_Peak_Detection'
+07/02/26 14:15:03: GUIDANCE_SMGR: creating guidance session with uuid: '188164e0-a835-4a1b-9c23-62def60e9155' and name 'v++_compile_Peak_Detection'
+07/02/26 14:15:03: SYSTEM_DIAGRAM: creating session with uuid: '188164e0-a835-4a1b-9c23-62def60e9155' and name 'v++_compile_Peak_Detection'
+07/02/26 14:15:06: Dispatch Server: Accepted socket connection from client
+07/02/26 14:15:06: Starting Socket connection
+07/02/26 14:15:08: SESSION_MGR: closing session for UUID '188164e0-a835-4a1b-9c23-62def60e9155' with name 'v++_compile_Peak_Detection'
+07/02/26 14:15:08: KERNEL_SVC: closing session for UUID '188164e0-a835-4a1b-9c23-62def60e9155' with name 'v++_compile_Peak_Detection'
+07/02/26 14:15:08: GUIDANCE_SMGR: closing session for UUID '188164e0-a835-4a1b-9c23-62def60e9155' with name 'v++_compile_Peak_Detection'
+07/02/26 14:15:08: SYSTEM_DIAGRAM: closing session for UUID '188164e0-a835-4a1b-9c23-62def60e9155' with name 'v++_compile_Peak_Detection'
+07/02/26 14:15:08: STOP_SERVER received, server token: 6e07b37c-772b-4a1f-a1df-e1c01d00b0c1, passed token: 6e07b37c-772b-4a1f-a1df-e1c01d00b0c1
+07/02/26 14:15:08: Socket received request to stop server.
+07/02/26 14:15:08: Dispatch Server: do_await_stop
+07/02/26 14:15:08: SERVER: destructor for server bound to port 13941
+07/02/26 14:15:42: Running xcd server. This server was built by gradle.
+07/02/26 14:15:42: Server was asked to start on port: '6555'
+07/02/26 14:15:42: Server is using token UUID: '6f1e1548-2007-4ee3-bef7-96db7c4f4f41'
+07/02/26 14:15:42: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/02/26 14:15:42: Attempting to start server on port '6555'
+07/02/26 14:15:42: Running Dispatch Server
+07/02/26 14:15:42: Version 2.2.0
+07/02/26 14:15:45: Dispatch Server: Accepted socket connection from client
+07/02/26 14:15:45: Starting Socket connection
+07/02/26 14:15:45: EXCHANGE_TOKEN received, server token: 6f1e1548-2007-4ee3-bef7-96db7c4f4f41, passed token: 6f1e1548-2007-4ee3-bef7-96db7c4f4f41
+07/02/26 14:15:45: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+07/02/26 14:15:45: SESSION_MGR: creating session with session uuid: '0c3d4296-122c-4e76-a62c-d908a210ec2f' and name 'v++_compile_Peak_Detection'
+07/02/26 14:15:45: KERNEL_SVC: creating session with uuid: '0c3d4296-122c-4e76-a62c-d908a210ec2f' and name 'v++_compile_Peak_Detection'
+07/02/26 14:15:45: GUIDANCE_SMGR: creating guidance session with uuid: '0c3d4296-122c-4e76-a62c-d908a210ec2f' and name 'v++_compile_Peak_Detection'
+07/02/26 14:15:45: SYSTEM_DIAGRAM: creating session with uuid: '0c3d4296-122c-4e76-a62c-d908a210ec2f' and name 'v++_compile_Peak_Detection'
+07/02/26 14:15:47: Dispatch Server: Accepted socket connection from client
+07/02/26 14:15:47: Starting Socket connection
+07/02/26 14:16:05: SESSION_MGR: closing session for UUID '0c3d4296-122c-4e76-a62c-d908a210ec2f' with name 'v++_compile_Peak_Detection'
+07/02/26 14:16:05: KERNEL_SVC: closing session for UUID '0c3d4296-122c-4e76-a62c-d908a210ec2f' with name 'v++_compile_Peak_Detection'
+07/02/26 14:16:05: GUIDANCE_SMGR: closing session for UUID '0c3d4296-122c-4e76-a62c-d908a210ec2f' with name 'v++_compile_Peak_Detection'
+07/02/26 14:16:05: SYSTEM_DIAGRAM: closing session for UUID '0c3d4296-122c-4e76-a62c-d908a210ec2f' with name 'v++_compile_Peak_Detection'
+07/02/26 14:16:05: STOP_SERVER received, server token: 6f1e1548-2007-4ee3-bef7-96db7c4f4f41, passed token: 6f1e1548-2007-4ee3-bef7-96db7c4f4f41
+07/02/26 14:16:05: Socket received request to stop server.
+07/02/26 14:16:05: Dispatch Server: do_await_stop
+07/02/26 14:16:05: SERVER: destructor for server bound to port 6555
+07/02/26 14:16:15: Running xcd server. This server was built by gradle.
+07/02/26 14:16:15: Server was asked to start on port: '5526'
+07/02/26 14:16:15: Server is using token UUID: 'cd15ac71-726f-4376-888b-ba60e475e8b3'
+07/02/26 14:16:15: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/02/26 14:16:15: Attempting to start server on port '5526'
+07/02/26 14:16:15: Running Dispatch Server
+07/02/26 14:16:15: Version 2.2.0
+07/02/26 14:16:17: Dispatch Server: Accepted socket connection from client
+07/02/26 14:16:17: Starting Socket connection
+07/02/26 14:16:17: EXCHANGE_TOKEN received, server token: cd15ac71-726f-4376-888b-ba60e475e8b3, passed token: cd15ac71-726f-4376-888b-ba60e475e8b3
+07/02/26 14:16:17: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+07/02/26 14:16:17: SESSION_MGR: creating session with session uuid: '06884666-3aa9-40dd-a184-0ff104776563' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:16:17: KERNEL_SVC: creating session with uuid: '06884666-3aa9-40dd-a184-0ff104776563' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:16:17: GUIDANCE_SMGR: creating guidance session with uuid: '06884666-3aa9-40dd-a184-0ff104776563' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:16:17: SYSTEM_DIAGRAM: creating session with uuid: '06884666-3aa9-40dd-a184-0ff104776563' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:16:20: Dispatch Server: Accepted socket connection from client
+07/02/26 14:16:20: Starting Socket connection
+07/02/26 14:16:29: SESSION_MGR: closing session for UUID '06884666-3aa9-40dd-a184-0ff104776563' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:16:29: KERNEL_SVC: closing session for UUID '06884666-3aa9-40dd-a184-0ff104776563' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:16:29: GUIDANCE_SMGR: closing session for UUID '06884666-3aa9-40dd-a184-0ff104776563' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:16:29: SYSTEM_DIAGRAM: closing session for UUID '06884666-3aa9-40dd-a184-0ff104776563' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 14:16:29: STOP_SERVER received, server token: cd15ac71-726f-4376-888b-ba60e475e8b3, passed token: cd15ac71-726f-4376-888b-ba60e475e8b3
+07/02/26 14:16:29: Socket received request to stop server.
+07/02/26 14:16:29: Dispatch Server: do_await_stop
+07/02/26 14:16:29: SERVER: destructor for server bound to port 5526
+07/02/26 14:47:16: Running xcd server. This server was built by gradle.
+07/02/26 14:47:16: Server was asked to start on port: '5749'
+07/02/26 14:47:16: Server is using token UUID: '577174a9-2892-4d46-b693-59f7019049f2'
+07/02/26 14:47:16: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/02/26 14:47:16: Attempting to start server on port '5749'
+07/02/26 14:47:16: Running Dispatch Server
+07/02/26 14:47:16: Version 2.2.0
+07/02/26 14:47:19: Dispatch Server: Accepted socket connection from client
+07/02/26 14:47:19: Starting Socket connection
+07/02/26 14:47:19: EXCHANGE_TOKEN received, server token: 577174a9-2892-4d46-b693-59f7019049f2, passed token: 577174a9-2892-4d46-b693-59f7019049f2
+07/02/26 14:47:19: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+07/02/26 14:47:19: SESSION_MGR: creating session with session uuid: '43df3610-f52e-4630-a580-f33a246ab2bf' and name 'v++_compile_Peak_Detection'
+07/02/26 14:47:19: KERNEL_SVC: creating session with uuid: '43df3610-f52e-4630-a580-f33a246ab2bf' and name 'v++_compile_Peak_Detection'
+07/02/26 14:47:19: GUIDANCE_SMGR: creating guidance session with uuid: '43df3610-f52e-4630-a580-f33a246ab2bf' and name 'v++_compile_Peak_Detection'
+07/02/26 14:47:19: SYSTEM_DIAGRAM: creating session with uuid: '43df3610-f52e-4630-a580-f33a246ab2bf' and name 'v++_compile_Peak_Detection'
+07/02/26 14:47:23: Dispatch Server: Accepted socket connection from client
+07/02/26 14:47:23: Starting Socket connection
+07/02/26 14:47:41: SESSION_MGR: closing session for UUID '43df3610-f52e-4630-a580-f33a246ab2bf' with name 'v++_compile_Peak_Detection'
+07/02/26 14:47:41: KERNEL_SVC: closing session for UUID '43df3610-f52e-4630-a580-f33a246ab2bf' with name 'v++_compile_Peak_Detection'
+07/02/26 14:47:41: GUIDANCE_SMGR: closing session for UUID '43df3610-f52e-4630-a580-f33a246ab2bf' with name 'v++_compile_Peak_Detection'
+07/02/26 14:47:41: SYSTEM_DIAGRAM: closing session for UUID '43df3610-f52e-4630-a580-f33a246ab2bf' with name 'v++_compile_Peak_Detection'
+07/02/26 14:47:41: STOP_SERVER received, server token: 577174a9-2892-4d46-b693-59f7019049f2, passed token: 577174a9-2892-4d46-b693-59f7019049f2
+07/02/26 14:47:41: Socket received request to stop server.
+07/02/26 14:47:41: Dispatch Server: do_await_stop
+07/02/26 14:47:41: SERVER: destructor for server bound to port 5749
+07/02/26 14:54:47: Running xcd server. This server was built by gradle.
+07/02/26 14:54:47: Server was asked to start on port: '14767'
+07/02/26 14:54:47: Server is using token UUID: '3b48e035-3e0c-49ce-a82a-653124e9a4f3'
+07/02/26 14:54:47: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/02/26 14:54:47: Attempting to start server on port '14767'
+07/02/26 14:54:47: Running Dispatch Server
+07/02/26 14:54:47: Version 2.2.0
+07/02/26 14:54:49: Dispatch Server: Accepted socket connection from client
+07/02/26 14:54:49: Starting Socket connection
+07/02/26 14:54:49: EXCHANGE_TOKEN received, server token: 3b48e035-3e0c-49ce-a82a-653124e9a4f3, passed token: 3b48e035-3e0c-49ce-a82a-653124e9a4f3
+07/02/26 14:54:49: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+07/02/26 14:54:49: SESSION_MGR: creating session with session uuid: '1ff4c29e-0367-4084-ab2c-4ed4b6c837bc' and name 'v++_compile_Peak_Detection'
+07/02/26 14:54:49: KERNEL_SVC: creating session with uuid: '1ff4c29e-0367-4084-ab2c-4ed4b6c837bc' and name 'v++_compile_Peak_Detection'
+07/02/26 14:54:49: GUIDANCE_SMGR: creating guidance session with uuid: '1ff4c29e-0367-4084-ab2c-4ed4b6c837bc' and name 'v++_compile_Peak_Detection'
+07/02/26 14:54:49: SYSTEM_DIAGRAM: creating session with uuid: '1ff4c29e-0367-4084-ab2c-4ed4b6c837bc' and name 'v++_compile_Peak_Detection'
+07/02/26 14:54:52: Dispatch Server: Accepted socket connection from client
+07/02/26 14:54:52: Starting Socket connection
+07/02/26 14:55:09: SESSION_MGR: closing session for UUID '1ff4c29e-0367-4084-ab2c-4ed4b6c837bc' with name 'v++_compile_Peak_Detection'
+07/02/26 14:55:09: KERNEL_SVC: closing session for UUID '1ff4c29e-0367-4084-ab2c-4ed4b6c837bc' with name 'v++_compile_Peak_Detection'
+07/02/26 14:55:09: GUIDANCE_SMGR: closing session for UUID '1ff4c29e-0367-4084-ab2c-4ed4b6c837bc' with name 'v++_compile_Peak_Detection'
+07/02/26 14:55:09: SYSTEM_DIAGRAM: closing session for UUID '1ff4c29e-0367-4084-ab2c-4ed4b6c837bc' with name 'v++_compile_Peak_Detection'
+07/02/26 14:55:09: STOP_SERVER received, server token: 3b48e035-3e0c-49ce-a82a-653124e9a4f3, passed token: 3b48e035-3e0c-49ce-a82a-653124e9a4f3
+07/02/26 14:55:09: Socket received request to stop server.
+07/02/26 14:55:09: Dispatch Server: do_await_stop
+07/02/26 14:55:09: SERVER: destructor for server bound to port 14767
+07/02/26 15:04:06: Running xcd server. This server was built by gradle.
+07/02/26 15:04:06: Server was asked to start on port: '3962'
+07/02/26 15:04:06: Server is using token UUID: '3458d9ab-6eb7-42fb-b95e-b1f5ea158a9d'
+07/02/26 15:04:06: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/02/26 15:04:06: Attempting to start server on port '3962'
+07/02/26 15:04:06: Running Dispatch Server
+07/02/26 15:04:06: Version 2.2.0
+07/02/26 15:04:08: Dispatch Server: Accepted socket connection from client
+07/02/26 15:04:08: Starting Socket connection
+07/02/26 15:04:08: EXCHANGE_TOKEN received, server token: 3458d9ab-6eb7-42fb-b95e-b1f5ea158a9d, passed token: 3458d9ab-6eb7-42fb-b95e-b1f5ea158a9d
+07/02/26 15:04:08: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+07/02/26 15:04:08: SESSION_MGR: creating session with session uuid: 'a92b193a-b5c0-4ad2-8ebe-cd549d7dfbbb' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:04:08: KERNEL_SVC: creating session with uuid: 'a92b193a-b5c0-4ad2-8ebe-cd549d7dfbbb' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:04:08: GUIDANCE_SMGR: creating guidance session with uuid: 'a92b193a-b5c0-4ad2-8ebe-cd549d7dfbbb' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:04:08: SYSTEM_DIAGRAM: creating session with uuid: 'a92b193a-b5c0-4ad2-8ebe-cd549d7dfbbb' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:04:11: Dispatch Server: Accepted socket connection from client
+07/02/26 15:04:11: Starting Socket connection
+07/02/26 15:04:22: SESSION_MGR: closing session for UUID 'a92b193a-b5c0-4ad2-8ebe-cd549d7dfbbb' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:04:22: KERNEL_SVC: closing session for UUID 'a92b193a-b5c0-4ad2-8ebe-cd549d7dfbbb' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:04:22: GUIDANCE_SMGR: closing session for UUID 'a92b193a-b5c0-4ad2-8ebe-cd549d7dfbbb' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:04:22: SYSTEM_DIAGRAM: closing session for UUID 'a92b193a-b5c0-4ad2-8ebe-cd549d7dfbbb' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:04:22: STOP_SERVER received, server token: 3458d9ab-6eb7-42fb-b95e-b1f5ea158a9d, passed token: 3458d9ab-6eb7-42fb-b95e-b1f5ea158a9d
+07/02/26 15:04:22: Socket received request to stop server.
+07/02/26 15:04:22: Dispatch Server: do_await_stop
+07/02/26 15:04:22: SERVER: destructor for server bound to port 3962
+07/02/26 15:04:43: Running xcd server. This server was built by gradle.
+07/02/26 15:04:43: Server was asked to start on port: '7132'
+07/02/26 15:04:43: Server is using token UUID: 'd86bf97f-2e04-4cec-bb1a-39987531c411'
+07/02/26 15:04:43: SESSION_MGR: creating session with session uuid: '6d04a3e9-ade5-4ab9-8d63-1f78fcd2ec76' and name 'default'
+07/02/26 15:04:43: Attempting to start server on port '7132'
+07/02/26 15:04:43: Running Dispatch Server
+07/02/26 15:04:43: Version 2.2.0
+07/02/26 15:04:46: Dispatch Server: Accepted socket connection from client
+07/02/26 15:04:46: Starting Socket connection
+07/02/26 15:04:46: EXCHANGE_TOKEN received, server token: d86bf97f-2e04-4cec-bb1a-39987531c411, passed token: d86bf97f-2e04-4cec-bb1a-39987531c411
+07/02/26 15:04:46: DISPATCH_HANDLER: Adding handler from function makeHandler in library xv_system_diagram
+07/02/26 15:04:46: SESSION_MGR: creating session with session uuid: 'ff82def8-a684-4bcb-a1dc-2eaf77c80de5' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:04:46: KERNEL_SVC: creating session with uuid: 'ff82def8-a684-4bcb-a1dc-2eaf77c80de5' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:04:46: GUIDANCE_SMGR: creating guidance session with uuid: 'ff82def8-a684-4bcb-a1dc-2eaf77c80de5' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:04:46: SYSTEM_DIAGRAM: creating session with uuid: 'ff82def8-a684-4bcb-a1dc-2eaf77c80de5' and name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:04:48: Dispatch Server: Accepted socket connection from client
+07/02/26 15:04:48: Starting Socket connection
+07/02/26 15:05:21: Dispatch Server: Accepted socket connection from client
+07/02/26 15:05:21: Starting Socket connection
+07/02/26 15:06:08: Dispatch Server: Accepted socket connection from client
+07/02/26 15:06:08: Starting Socket connection
+07/02/26 15:07:31: Dispatch Server: Accepted socket connection from client
+07/02/26 15:07:31: Starting Socket connection
+07/02/26 15:10:23: SESSION_MGR: closing session for UUID 'ff82def8-a684-4bcb-a1dc-2eaf77c80de5' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:10:23: KERNEL_SVC: closing session for UUID 'ff82def8-a684-4bcb-a1dc-2eaf77c80de5' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:10:23: GUIDANCE_SMGR: closing session for UUID 'ff82def8-a684-4bcb-a1dc-2eaf77c80de5' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:10:23: SYSTEM_DIAGRAM: closing session for UUID 'ff82def8-a684-4bcb-a1dc-2eaf77c80de5' with name 'vitis-run_compile_Peak_Detection'
+07/02/26 15:10:23: STOP_SERVER received, server token: d86bf97f-2e04-4cec-bb1a-39987531c411, passed token: d86bf97f-2e04-4cec-bb1a-39987531c411
+07/02/26 15:10:23: Socket received request to stop server.
+07/02/26 15:10:23: Dispatch Server: do_await_stop
+07/02/26 15:10:23: SERVER: destructor for server bound to port 7132

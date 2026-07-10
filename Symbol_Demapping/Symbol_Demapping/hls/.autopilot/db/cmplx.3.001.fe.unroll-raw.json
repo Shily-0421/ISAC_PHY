@@ -1,22 +1,38 @@
 {
   "0": {
-    "basicblocks": 57,
-    "calls": "",
-    "control_depth": 3,
-    "def_use_depth": 6,
+    "basicblocks": 1,
+    "calls": "1",
+    "control_depth": 0,
+    "def_use_depth": 2,
     "file": "Symbol_Demapping.cpp",
-    "fileloc": 11,
-    "instructions": 275,
+    "fileloc": 90,
+    "instructions": 117,
     "loads": {
-      "G": 9,
-      "L": 14
+      "L": 13
     },
-    "memory_accesses": 48,
+    "memory_accesses": 34,
     "name": "Symbol_Demapping",
     "stores": {
-      "G": 5,
       "L": 15
     },
-    "total_instructions": 287
+    "total_instructions": 704
+  },
+  "1": {
+    "basicblocks": 270,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 4,
+    "file": "Symbol_Demapping.cpp",
+    "fileloc": 15,
+    "instructions": 575,
+    "loads": {
+      "L": 28
+    },
+    "memory_accesses": 0,
+    "name": "LLR_Calculation",
+    "stores": {
+      "L": 26
+    },
+    "total_instructions": 575
   }
 }

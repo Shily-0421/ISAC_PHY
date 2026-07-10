@@ -11,33 +11,35 @@
 <Name>CRC_Encoder</Name>
 <PerformanceEstimates>
 <SummaryOfTimingAnalysis>
-<TargetClockPeriod>2.04</TargetClockPeriod>
-<ClockUncertainty>0.55</ClockUncertainty>
-<EstimatedClockPeriod>1.288</EstimatedClockPeriod>
+<TargetClockPeriod>2.50</TargetClockPeriod>
+<ClockUncertainty>0.68</ClockUncertainty>
+<TargetInitiationInterval>1</TargetInitiationInterval>
+<EstimatedClockPeriod>1.367</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
-<Best-caseLatency>1</Best-caseLatency>
-<Average-caseLatency>1</Average-caseLatency>
-<Worst-caseLatency>1</Worst-caseLatency>
-<Best-caseRealTimeLatency>2.035 ns</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>2.035 ns</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>2.035 ns</Worst-caseRealTimeLatency>
-<PipelineInitiationInterval>2</PipelineInitiationInterval>
-<PipelineType>no</PipelineType>
+<Best-caseLatency>2</Best-caseLatency>
+<Average-caseLatency>2</Average-caseLatency>
+<Worst-caseLatency>2</Worst-caseLatency>
+<Best-caseRealTimeLatency>5.000 ns</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>5.000 ns</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>5.000 ns</Worst-caseRealTimeLatency>
+<PipelineInitiationInterval>1</PipelineInitiationInterval>
+<PipelineDepth>3</PipelineDepth>
+<PipelineType>yes(flp)</PipelineType>
 <PerformancePragma>-</PerformancePragma>
 </SummaryOfOverallLatency>
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>CRC_Encoder.cpp:9</SourceLocation>
+<SourceLocation>CRC_Encoder.cpp:19</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 <AreaEstimates>
 <Resources>
-<FF>69</FF>
+<FF>41</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>~0</UTIL_FF>
-<LUT>691</LUT>
+<LUT>687</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
 <UTIL_LUT>~0</UTIL_LUT>
 <BRAM_18K>0</BRAM_18K>

@@ -50060,21 +50060,17 @@ __attribute__((sdx_kernel("Symbol_Mapping", 0))) void Symbol_Mapping(
     axis_symbols_t out;
     ap_uint<128> combined_data;
 
+    combined_data.range(31, 16) = imag_0.V;
+    combined_data.range(15, 0) = real_0.V;
 
-    combined_data.range(31, 16) = real_0.V;
-    combined_data.range(15, 0) = imag_0.V;
+    combined_data.range(63, 48) = imag_1.V;
+    combined_data.range(47, 32) = real_1.V;
 
+    combined_data.range(95, 80) = imag_2.V;
+    combined_data.range(79, 64) = real_2.V;
 
-    combined_data.range(63, 48) = real_1.V;
-    combined_data.range(47, 32) = imag_1.V;
-
-
-    combined_data.range(95, 80) = real_2.V;
-    combined_data.range(79, 64) = imag_2.V;
-
-
-    combined_data.range(127, 112) = real_3.V;
-    combined_data.range(111, 96) = imag_3.V;
+    combined_data.range(127, 112) = imag_3.V;
+    combined_data.range(111, 96) = real_3.V;
 
     out.data = combined_data;
     out.keep = -1;

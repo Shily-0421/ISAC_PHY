@@ -19,7 +19,7 @@ eval "::AESL_LIB_XILADAPTER::native_axis_add { \
     corename {S_AXIS} \
     metadata {  } \
     op interface \
-    ports { S_AXIS_TDATA { I 128 vector } } \
+    ports { S_AXIS_TDATA { I 16 vector } } \
 } "
 } else {
 puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'S_AXIS_V_data_V'"
@@ -38,7 +38,7 @@ eval "::AESL_LIB_XILADAPTER::native_axis_add { \
     corename {S_AXIS} \
     metadata {  } \
     op interface \
-    ports { S_AXIS_TKEEP { I 16 vector } } \
+    ports { S_AXIS_TKEEP { I 2 vector } } \
 } "
 } else {
 puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'S_AXIS_V_keep_V'"
@@ -57,7 +57,7 @@ eval "::AESL_LIB_XILADAPTER::native_axis_add { \
     corename {S_AXIS} \
     metadata {  } \
     op interface \
-    ports { S_AXIS_TSTRB { I 16 vector } } \
+    ports { S_AXIS_TSTRB { I 2 vector } } \
 } "
 } else {
 puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'S_AXIS_V_strb_V'"
@@ -95,7 +95,7 @@ eval "::AESL_LIB_XILADAPTER::native_axis_add { \
     corename {M_AXIS} \
     metadata {  } \
     op interface \
-    ports { M_AXIS_TDATA { O 128 vector } } \
+    ports { M_AXIS_TDATA { O 16 vector } } \
 } "
 } else {
 puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'M_AXIS_V_data_V'"
@@ -114,7 +114,7 @@ eval "::AESL_LIB_XILADAPTER::native_axis_add { \
     corename {M_AXIS} \
     metadata {  } \
     op interface \
-    ports { M_AXIS_TKEEP { O 16 vector } } \
+    ports { M_AXIS_TKEEP { O 2 vector } } \
 } "
 } else {
 puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'M_AXIS_V_keep_V'"
@@ -133,7 +133,7 @@ eval "::AESL_LIB_XILADAPTER::native_axis_add { \
     corename {M_AXIS} \
     metadata {  } \
     op interface \
-    ports { M_AXIS_TSTRB { O 16 vector } } \
+    ports { M_AXIS_TSTRB { O 2 vector } } \
 } "
 } else {
 puts "@W \[IMPL-110\] Cannot find bus interface model in the library. Ignored generation of bus interface for 'M_AXIS_V_strb_V'"

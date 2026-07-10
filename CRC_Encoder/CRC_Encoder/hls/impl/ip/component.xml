@@ -200,7 +200,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>f0da9d06</spirit:value>
+            <spirit:value>da7b1833</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -216,7 +216,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>cf6b64a0</spirit:value>
+            <spirit:value>eee06d26</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -232,7 +232,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>eb1f84ec</spirit:value>
+            <spirit:value>22b2e0f1</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -248,7 +248,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>9b179adc</spirit:value>
+            <spirit:value>a91f6a39</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -538,14 +538,6 @@
         <spirit:userFileType>USED_IN_out_of_context</spirit:userFileType>
       </spirit:file>
       <spirit:file>
-        <spirit:name>hdl/verilog/CRC_Encoder_hls_deadlock_idx0_monitor.v</spirit:name>
-        <spirit:fileType>verilogSource</spirit:fileType>
-      </spirit:file>
-      <spirit:file>
-        <spirit:name>hdl/verilog/CRC_Encoder_hls_deadlock_kernel_monitor_top.vh</spirit:name>
-        <spirit:fileType>verilogSource</spirit:fileType>
-      </spirit:file>
-      <spirit:file>
         <spirit:name>hdl/verilog/CRC_Encoder_regslice_both.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
       </spirit:file>
@@ -556,16 +548,6 @@
     </spirit:fileSet>
     <spirit:fileSet>
       <spirit:name>xilinx_verilogbehavioralsimulation_view_fileset</spirit:name>
-      <spirit:file>
-        <spirit:name>hdl/verilog/CRC_Encoder_hls_deadlock_idx0_monitor.v</spirit:name>
-        <spirit:fileType>verilogSource</spirit:fileType>
-        <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
-      </spirit:file>
-      <spirit:file>
-        <spirit:name>hdl/verilog/CRC_Encoder_hls_deadlock_kernel_monitor_top.vh</spirit:name>
-        <spirit:fileType>verilogSource</spirit:fileType>
-        <spirit:userFileType>USED_IN_ipstatic</spirit:userFileType>
-      </spirit:file>
       <spirit:file>
         <spirit:name>hdl/verilog/CRC_Encoder_regslice_both.v</spirit:name>
         <spirit:fileType>verilogSource</spirit:fileType>
@@ -591,7 +573,7 @@
       <spirit:file>
         <spirit:name>hdl/vhdl/CRC_Encoder.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
-        <spirit:userFileType>CHECKSUM_f56f1484</spirit:userFileType>
+        <spirit:userFileType>CHECKSUM_e376646f</spirit:userFileType>
       </spirit:file>
     </spirit:fileSet>
     <spirit:fileSet>
@@ -647,7 +629,7 @@
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>clk_period</spirit:name>
-      <spirit:value spirit:id="PARAM_VALUE.clk_period" spirit:order="1">2.035</spirit:value>
+      <spirit:value spirit:id="PARAM_VALUE.clk_period" spirit:order="1">2.5</spirit:value>
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>machine</spirit:name>
@@ -659,11 +641,11 @@
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>latency</spirit:name>
-      <spirit:value spirit:id="PARAM_VALUE.latency" spirit:order="4">1</spirit:value>
+      <spirit:value spirit:id="PARAM_VALUE.latency" spirit:order="4">2</spirit:value>
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>II</spirit:name>
-      <spirit:value spirit:id="PARAM_VALUE.II" spirit:order="5">2</spirit:value>
+      <spirit:value spirit:id="PARAM_VALUE.II" spirit:order="5">1</spirit:value>
     </spirit:parameter>
   </spirit:parameters>
   <spirit:vendorExtensions>
@@ -676,8 +658,8 @@
       </xilinx:taxonomies>
       <xilinx:displayName>Crc_encoder</xilinx:displayName>
       <xilinx:definitionSource>HLS</xilinx:definitionSource>
-      <xilinx:coreRevision>2114518089</xilinx:coreRevision>
-      <xilinx:coreCreationDateTime>2026-03-12T10:09:43Z</xilinx:coreCreationDateTime>
+      <xilinx:coreRevision>2114550005</xilinx:coreRevision>
+      <xilinx:coreCreationDateTime>2026-04-03T14:05:39Z</xilinx:coreCreationDateTime>
       <xilinx:sdxKernelAttributes>
         <xilinx:sdx_kernel>true</xilinx:sdx_kernel>
         <xilinx:sdx_kernel_type>hls</xilinx:sdx_kernel_type>
@@ -686,9 +668,9 @@
     <xilinx:packagingInfo>
       <xilinx:xilinxVersion>2025.2</xilinx:xilinxVersion>
       <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="c9b2f860"/>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="3fc7428d"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="4a5b2986"/>
       <xilinx:checksum xilinx:scope="ports" xilinx:value="96d3b27b"/>
-      <xilinx:checksum xilinx:scope="parameters" xilinx:value="dcde0b0e"/>
+      <xilinx:checksum xilinx:scope="parameters" xilinx:value="acaa58ea"/>
     </xilinx:packagingInfo>
   </spirit:vendorExtensions>
 </spirit:component>

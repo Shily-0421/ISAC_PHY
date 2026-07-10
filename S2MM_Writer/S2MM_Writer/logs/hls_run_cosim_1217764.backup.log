@@ -1,0 +1,783 @@
+  **** HLS Build v2025.2 6295257
+INFO: [HLS 200-2005] Using work_dir C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer'.
+INFO: [HLS 200-1611] Setting target device to 'xczu47dr-ffve1156-2-i'
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./S2MM_Writer.cpp' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=./tb.cpp' from hls_config.cfg(11)
+INFO: [HLS 200-10] Adding test bench file 'C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/tb.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=S2MM_Writer' from hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xczu47dr-ffve1156-2-i' from hls_config.cfg(1)
+INFO: [HLS 200-1465] Applying config ini 'clock=400MHz' from hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.5ns.
+INFO: [HLS 200-1465] Applying config ini 'cosim.trace_level=all' from hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/vitis-comp.json
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+   Build using "C:/Xilinx/2025.2/Vitis/win64/tools/clang-16/bin/clang++"
+   Compiling apatb_S2MM_Writer.cpp
+   Compiling apatb_S2MM_Writer_util.cpp
+   Compiling S2MM_Writer.cpp_pre.cpp.tb.cpp
+   Compiling tb.cpp_pre.cpp.tb.cpp
+   Compiling apatb_S2MM_Writer_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM 212-302] Starting C TB testing ... 
+TB PASS
+WARNING [HLS SIM]: hls::stream 'hls::stream<hls::axis<ap_uint<32>, 0ull, 0ull, 0ull, (unsigned char)56, false>, 0>2' contains leftover data, which may result in RTL simulation hanging.
+WARNING [HLS SIM]: hls::stream 'hls::stream<hls::axis<ap_uint<32>, 0ull, 0ull, 0ull, (unsigned char)56, false>, 0>1' contains leftover data, which may result in RTL simulation hanging.
+WARNING [HLS SIM]: hls::stream 'hls::stream<hls::axis<ap_uint<32>, 0ull, 0ull, 0ull, (unsigned char)56, false>, 0>0' contains leftover data, which may result in RTL simulation hanging.
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 8192
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-323] Starting verilog simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+
+C:\Project\2025_ISAC\HLS_Repository\S2MM_Writer\S2MM_Writer\hls\sim\verilog>set PATH= 
+
+C:\Project\2025_ISAC\HLS_Repository\S2MM_Writer\S2MM_Writer\hls\sim\verilog>call C:/Xilinx/2025.2/Vivado/bin/xelab xil_defaultlib.apatb_S2MM_Writer_top xil_defaultlib.glbl -Oenable_linking_all_libraries -prj S2MM_Writer.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm  -L floating_point_v7_1_21 -L floating_point_v7_0_26 --lib "ieee_proposed=./ieee_proposed" -L uvm -relax -i ./svr -i ./axivip -i ./svtb -i ./file_agent -i ./S2MM_Writer_subsystem  -s S2MM_Writer -debug all 
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe xil_defaultlib.apatb_S2MM_Writer_top xil_defaultlib.glbl -Oenable_linking_all_libraries -prj S2MM_Writer.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_1_21 -L floating_point_v7_0_26 --lib ieee_proposed=./ieee_proposed -L uvm -relax -i ./svr -i ./axivip -i ./svtb -i ./file_agent -i ./S2MM_Writer_subsystem -s S2MM_Writer -debug all 
+Multi-threading is on. Using 30 slave threads.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/AESL_deadlock_idx0_monitor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_idx0_monitor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/AESL_deadlock_kernel_monitor_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_deadlock_kernel_monitor_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_S2MM_Writer_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module S2MM_Writer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer_buf_RAM_2P_AUTO_1R1W.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_buf_RAM_2P_AUTO_1R1W
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer_control_s_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_control_s_axi
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer_regslice_both.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_regslice_both
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer_s2mm_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_s2mm_m_axi
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_s2mm_m_axi_store
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_s2mm_m_axi_write
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_s2mm_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_s2mm_m_axi_burst_interleave
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_s2mm_m_axi_burst_sequential
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_s2mm_m_axi_throttle
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_s2mm_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_s2mm_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_s2mm_m_axi_srl
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_s2mm_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer_S2MM_Writer_Pipeline_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_S2MM_Writer_Pipeline_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer_S2MM_Writer_Pipeline_4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_S2MM_Writer_Pipeline_4
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer_S2MM_Writer_Pipeline_6.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_S2MM_Writer_Pipeline_6
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer_S2MM_Writer_Pipeline_VITIS_LOOP_24_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_S2MM_Writer_Pipeline_VITIS_LOOP_24_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer_S2MM_Writer_Pipeline_VITIS_LOOP_30_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_S2MM_Writer_Pipeline_VITIS_LOOP_30_2
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer_S2MM_Writer_Pipeline_VITIS_LOOP_36_3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module S2MM_Writer_S2MM_Writer_Pipeline_VITIS_LOOP_36_3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/file_agent/file_agent_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/svr/svr_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/svr/svr_if.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/axivip/axi_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/axivip/axi_if.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/S2MM_Writer_subsystem/S2MM_Writer_subsystem_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/svtb/misc_interface.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Project/2025_ISAC/HLS_Repository/S2MM_Writer/S2MM_Writer/hls/sim/verilog/svtb/sv_module_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sv_module_top
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "/proj/primebuilds/9999.0_PRIME_0428_0031/installs/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 4356. Module uvm_pkg doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package xil_defaultlib.$unit_sv_module_top_sv
+Compiling package uvm.uvm_pkg
+Compiling package std.std
+Compiling package xil_defaultlib.svr_pkg
+Compiling package xil_defaultlib.file_agent_pkg
+Compiling package xil_defaultlib.axi_pkg
+Compiling package xil_defaultlib.S2MM_Writer_subsystem_pkg
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.S2MM_Writer_buf_RAM_2P_AUTO_1R1W
+Compiling module xil_defaultlib.S2MM_Writer_flow_control_loop_pi...
+Compiling module xil_defaultlib.S2MM_Writer_S2MM_Writer_Pipeline...
+Compiling module xil_defaultlib.S2MM_Writer_S2MM_Writer_Pipeline...
+Compiling module xil_defaultlib.S2MM_Writer_S2MM_Writer_Pipeline...
+Compiling module xil_defaultlib.S2MM_Writer_S2MM_Writer_Pipeline...
+Compiling module xil_defaultlib.S2MM_Writer_S2MM_Writer_Pipeline...
+Compiling module xil_defaultlib.S2MM_Writer_S2MM_Writer_Pipeline...
+Compiling module xil_defaultlib.S2MM_Writer_control_s_axi
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_store(CON...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_reg_slice...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_burst_seq...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_burst_con...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_reg_slice...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_srl(DATA_...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_fifo(DATA...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_reg_slice...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_throttle(...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_reg_slice...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi_write(CON...
+Compiling module xil_defaultlib.S2MM_Writer_s2mm_m_axi(C_M_AXI_A...
+Compiling module xil_defaultlib.S2MM_Writer_regslice_both(DataWi...
+Compiling module xil_defaultlib.S2MM_Writer_regslice_both(DataWi...
+Compiling module xil_defaultlib.S2MM_Writer_regslice_both(DataWi...
+Compiling module xil_defaultlib.S2MM_Writer
+Compiling module xil_defaultlib.misc_interface_default
+Compiling module xil_defaultlib.svr_if(DATA_WIDTH=41)
+Compiling module xil_defaultlib.axi_if(ADDR_WIDTH=64,STRB_WIDTH=...
+Compiling module xil_defaultlib.axi_if(ADDR_WIDTH=5,STRB_WIDTH=4...
+Compiling module xil_defaultlib.sv_module_top
+Compiling module xil_defaultlib.AESL_deadlock_idx0_monitor
+Compiling module xil_defaultlib.AESL_deadlock_kernel_monitor_top...
+Compiling module xil_defaultlib.nodf_module_intf_default
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_S2MM_Writer_top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot S2MM_Writer
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Tue Apr 14 00:02:58 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/S2MM_Writer/xsim_script.tcl
+# xsim {S2MM_Writer} -testplusarg UVM_VERBOSITY=UVM_NONE -testplusarg UVM_TESTNAME=S2MM_Writer_test_lib -testplusarg UVM_TIMEOUT=20000000000000 -view {{S2MM_Writer_dataflow_ana.wcfg}} -tclbatch {S2MM_Writer.tcl} -protoinst {S2MM_Writer.protoinst}
+INFO: [Wavedata 42-565] Reading protoinst file S2MM_Writer.protoinst
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer//AESL_inst_S2MM_Writer_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/grp_S2MM_Writer_Pipeline_2_fu_183/grp_S2MM_Writer_Pipeline_2_fu_183_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/grp_S2MM_Writer_Pipeline_4_fu_204/grp_S2MM_Writer_Pipeline_4_fu_204_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/grp_S2MM_Writer_Pipeline_6_fu_225/grp_S2MM_Writer_Pipeline_6_fu_225_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/grp_S2MM_Writer_Pipeline_VITIS_LOOP_24_1_fu_170/grp_S2MM_Writer_Pipeline_VITIS_LOOP_24_1_fu_170_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/grp_S2MM_Writer_Pipeline_VITIS_LOOP_30_2_fu_191/grp_S2MM_Writer_Pipeline_VITIS_LOOP_30_2_fu_191_activity
+INFO: [Wavedata 42-564]   Found protocol instance at /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/grp_S2MM_Writer_Pipeline_VITIS_LOOP_36_3_fu_212/grp_S2MM_Writer_Pipeline_VITIS_LOOP_36_3_fu_212_activity
+Time resolution is 1 ps
+open_wave_config S2MM_Writer_dataflow_ana.wcfg
+source S2MM_Writer.tcl
+## log_wave -r /
+## set designtopgroup [add_wave_group "Design Top Signals"]
+## set coutputgroup [add_wave_group "C Outputs" -into $designtopgroup]
+## set mem_group [add_wave_group mem(axi_master) -into $coutputgroup]
+## set rdata_group [add_wave_group "Read Channel" -into $mem_group]
+## set wdata_group [add_wave_group "Write Channel" -into $mem_group]
+## set ctrl_group [add_wave_group "Handshakes" -into $mem_group]
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_BUSER -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_BID -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_BRESP -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_BREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_BVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_RRESP -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_RUSER -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_RID -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_RLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_RDATA -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_RREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_RVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARUSER -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARREGION -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARQOS -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARPROT -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARCACHE -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARLOCK -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARBURST -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARSIZE -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARLEN -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARID -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARADDR -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_ARVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_WUSER -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_WID -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_WLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_WSTRB -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_WDATA -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_WREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_WVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWUSER -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWREGION -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWQOS -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWPROT -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWCACHE -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWLOCK -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWBURST -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWSIZE -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWLEN -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWID -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWADDR -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/m_axi_s2mm_AWVALID -into $ctrl_group -color #ffff00 -radix hex
+## set cinputgroup [add_wave_group "C Inputs" -into $designtopgroup]
+## set return_group [add_wave_group return(axis) -into $cinputgroup]
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_2_TLAST -into $return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_2_TSTRB -into $return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_2_TKEEP -into $return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_2_TREADY -into $return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_2_TVALID -into $return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_2_TDATA -into $return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_1_TLAST -into $return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_1_TSTRB -into $return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_1_TKEEP -into $return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_1_TREADY -into $return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_1_TVALID -into $return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_1_TDATA -into $return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_0_TLAST -into $return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_0_TSTRB -into $return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_0_TKEEP -into $return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_0_TREADY -into $return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_0_TVALID -into $return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/S_AXIS_0_TDATA -into $return_group -radix hex
+## set mem_group [add_wave_group mem(axi_slave) -into $cinputgroup]
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_BRESP -into $mem_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_BREADY -into $mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_BVALID -into $mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_RRESP -into $mem_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_RDATA -into $mem_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_RREADY -into $mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_RVALID -into $mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_ARREADY -into $mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_ARVALID -into $mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_ARADDR -into $mem_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_WSTRB -into $mem_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_WDATA -into $mem_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_WREADY -into $mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_WVALID -into $mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_AWREADY -into $mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_AWVALID -into $mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/s_axi_control_AWADDR -into $mem_group -radix hex
+## set blocksiggroup [add_wave_group "Block-level IO Handshake" -into $designtopgroup]
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/ap_start -into $blocksiggroup
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/ap_done -into $blocksiggroup
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/ap_idle -into $blocksiggroup
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/ap_ready -into $blocksiggroup
+## set resetgroup [add_wave_group "Reset" -into $designtopgroup]
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/ap_rst_n -into $resetgroup
+## set clockgroup [add_wave_group "Clock" -into $designtopgroup]
+## add_wave /apatb_S2MM_Writer_top/AESL_inst_S2MM_Writer/ap_clk -into $clockgroup
+## set testbenchgroup [add_wave_group "Test Bench Signals"]
+## set tbinternalsiggroup [add_wave_group "Internal Signals" -into $testbenchgroup]
+## set tb_simstatus_group [add_wave_group "Simulation Status" -into $tbinternalsiggroup]
+## set tb_portdepth_group [add_wave_group "Port Depth" -into $tbinternalsiggroup]
+## add_wave /apatb_S2MM_Writer_top/AUTOTB_TRANSACTION_NUM -into $tb_simstatus_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/ready_cnt -into $tb_simstatus_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/done_cnt -into $tb_simstatus_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_S_AXIS_0_V_data_V -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_S_AXIS_0_V_keep_V -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_S_AXIS_0_V_last_V -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_S_AXIS_0_V_strb_V -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_S_AXIS_1_V_data_V -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_S_AXIS_1_V_keep_V -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_S_AXIS_1_V_last_V -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_S_AXIS_1_V_strb_V -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_S_AXIS_2_V_data_V -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_S_AXIS_2_V_keep_V -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_S_AXIS_2_V_last_V -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_S_AXIS_2_V_strb_V -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_mem -into $tb_portdepth_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/LENGTH_s2mm -into $tb_portdepth_group -radix hex
+## set tbcoutputgroup [add_wave_group "C Outputs" -into $testbenchgroup]
+## set tb_mem_group [add_wave_group mem(axi_master) -into $tbcoutputgroup]
+## set rdata_group [add_wave_group "Read Channel" -into $tb_mem_group]
+## set wdata_group [add_wave_group "Write Channel" -into $tb_mem_group]
+## set ctrl_group [add_wave_group "Handshakes" -into $tb_mem_group]
+## add_wave /apatb_S2MM_Writer_top/s2mm_BUSER -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_BID -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_BRESP -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_BREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_BVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_RRESP -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_RUSER -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_RID -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_RLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_RDATA -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_RREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_RVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARUSER -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARREGION -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARQOS -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARPROT -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARCACHE -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARLOCK -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARBURST -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARSIZE -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARLEN -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARID -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARADDR -into $rdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_ARVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_WUSER -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_WID -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_WLAST -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_WSTRB -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_WDATA -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_WREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_WVALID -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWUSER -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWREGION -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWQOS -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWPROT -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWCACHE -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWLOCK -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWBURST -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWSIZE -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWLEN -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWID -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWADDR -into $wdata_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWREADY -into $ctrl_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/s2mm_AWVALID -into $ctrl_group -color #ffff00 -radix hex
+## set tbcinputgroup [add_wave_group "C Inputs" -into $testbenchgroup]
+## set tb_return_group [add_wave_group return(axis) -into $tbcinputgroup]
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_2_TLAST -into $tb_return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_2_TSTRB -into $tb_return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_2_TKEEP -into $tb_return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_2_TREADY -into $tb_return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_2_TVALID -into $tb_return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_2_TDATA -into $tb_return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_1_TLAST -into $tb_return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_1_TSTRB -into $tb_return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_1_TKEEP -into $tb_return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_1_TREADY -into $tb_return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_1_TVALID -into $tb_return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_1_TDATA -into $tb_return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_0_TLAST -into $tb_return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_0_TSTRB -into $tb_return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_0_TKEEP -into $tb_return_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_0_TREADY -into $tb_return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_0_TVALID -into $tb_return_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/S_AXIS_0_TDATA -into $tb_return_group -radix hex
+## set tb_mem_group [add_wave_group mem(axi_slave) -into $tbcinputgroup]
+## add_wave /apatb_S2MM_Writer_top/control_BRESP -into $tb_mem_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_BREADY -into $tb_mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_BVALID -into $tb_mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_RRESP -into $tb_mem_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_RDATA -into $tb_mem_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_RREADY -into $tb_mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_RVALID -into $tb_mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_ARREADY -into $tb_mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_ARVALID -into $tb_mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_ARADDR -into $tb_mem_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_WSTRB -into $tb_mem_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_WDATA -into $tb_mem_group -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_WREADY -into $tb_mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_WVALID -into $tb_mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_AWREADY -into $tb_mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_AWVALID -into $tb_mem_group -color #ffff00 -radix hex
+## add_wave /apatb_S2MM_Writer_top/control_AWADDR -into $tb_mem_group -radix hex
+## save_wave_config S2MM_Writer.wcfg
+## run all
+UVM_INFO C:/Xilinx/2025.2/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18601) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+UVM-1.2
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO C:/Xilinx/2025.2/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18648) @ 0: reporter [NO_DPI_TSTNAME] UVM_NO_DPI defined--getting UVM_TESTNAME directly, without DPI
+UVM_INFO C:/Xilinx/2025.2/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(18752) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------------------------------------
+Name                           Type                                  Size  Value            
+--------------------------------------------------------------------------------------------
+uvm_test_top                   S2MM_Writer_test_lib                  -     @375             
+  top_env                      S2MM_Writer_env                       -     @386             
+    S2MM_Writer_virtual_sqr    S2MM_Writer_virtual_sequencer         -     @598             
+      rsp_export               uvm_analysis_export                   -     @607             
+      seq_item_export          uvm_seq_item_pull_imp                 -     @725             
+      arbitration_queue        array                                 0     -                
+      lock_queue               array                                 0     -                
+      num_last_reqs            integral                              32    'd1              
+      num_last_rsps            integral                              32    'd1              
+    axi_lite_control           uvm_env                               -     @477             
+      item_rtr_port            uvm_analysis_port                     -     @496             
+      item_wtr_port            uvm_analysis_port                     -     @486             
+      master                   uvm_agent                             -     @924             
+        ardrv                  uvm_driver #(REQ,RSP)                 -     @1599            
+          item_read_imp        uvm_analysis_port                     -     @1628            
+          rsp_port             uvm_analysis_port                     -     @1618            
+          seq_item_port        uvm_seq_item_pull_port                -     @1608            
+          m_num_sent           integral                              32    'h0              
+        arsqr                  axi_sequencer                         -     @1638            
+          rsp_export           uvm_analysis_export                   -     @1647            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @1765            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+        awdrv                  uvm_driver #(REQ,RSP)                 -     @1071            
+          item_read_imp        uvm_analysis_port                     -     @1100            
+          rsp_port             uvm_analysis_port                     -     @1090            
+          seq_item_port        uvm_seq_item_pull_port                -     @1080            
+          m_num_sent           integral                              32    'h0              
+        awsqr                  axi_sequencer                         -     @1110            
+          rsp_export           uvm_analysis_export                   -     @1119            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @1237            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+        bdrv                   uvm_driver #(REQ,RSP)                 -     @1423            
+          item_read_imp        uvm_analysis_port                     -     @1452            
+          rsp_port             uvm_analysis_port                     -     @1442            
+          seq_item_port        uvm_seq_item_pull_port                -     @1432            
+          m_num_sent           integral                              32    'h0              
+        bsqr                   axi_sequencer                         -     @1462            
+          rsp_export           uvm_analysis_export                   -     @1471            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @1589            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+        rdrv                   uvm_driver #(REQ,RSP)                 -     @1775            
+          item_read_imp        uvm_analysis_port                     -     @1804            
+          rsp_port             uvm_analysis_port                     -     @1794            
+          seq_item_port        uvm_seq_item_pull_port                -     @1784            
+          m_num_sent           integral                              32    'h0              
+        rsqr                   axi_sequencer                         -     @1814            
+          rsp_export           uvm_analysis_export                   -     @1823            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @1941            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+        wdrv                   uvm_driver #(REQ,RSP)                 -     @1247            
+          item_read_imp        uvm_analysis_port                     -     @1276            
+          rsp_port             uvm_analysis_port                     -     @1266            
+          seq_item_port        uvm_seq_item_pull_port                -     @1256            
+          m_num_sent           integral                              32    'h0              
+        wsqr                   axi_sequencer                         -     @1286            
+          rsp_export           uvm_analysis_export                   -     @1295            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @1413            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+      monitor                  uvm_monitor                           -     @746             
+        item_ar2r_port         uvm_analysis_port                     -     @815             
+        item_ar_port           uvm_analysis_port                     -     @785             
+        item_aw2b_port         uvm_analysis_port                     -     @805             
+        item_aw_port           uvm_analysis_port                     -     @755             
+        item_b_port            uvm_analysis_port                     -     @775             
+        item_r_port            uvm_analysis_port                     -     @795             
+        item_w_port            uvm_analysis_port                     -     @765             
+        checks_enable          integral                              1     'h1              
+        coverage_enable        integral                              1     'h1              
+      state                    axi_state                             -     @825             
+        ar2r_imp               uvm_analysis_imp_ar2r                 -     @894             
+        ar_imp                 uvm_analysis_imp_ar                   -     @864             
+        aw2b_imp               uvm_analysis_imp_aw2b                 -     @884             
+        aw_imp                 uvm_analysis_imp_aw                   -     @834             
+        b_imp                  uvm_analysis_imp_b                    -     @854             
+        item_rtr_port          uvm_analysis_port                     -     @914             
+        item_wtr_port          uvm_analysis_port                     -     @904             
+        r_imp                  uvm_analysis_imp_r                    -     @874             
+        w_imp                  uvm_analysis_imp_w                    -     @844             
+        avg_rate               integral                              32    'h0              
+        exp_rate               integral                              32    'h0              
+        win_size               integral                              32    'h0              
+        bqnum_for_slaseq       integral                              32    'h0              
+        rq_from_model_num      integral                              32    'h0              
+      vsqr                     axi_virtual_sequencer                 -     @933             
+        rsp_export             uvm_analysis_export                   -     @942             
+        seq_item_export        uvm_seq_item_pull_imp                 -     @1060            
+        arbitration_queue      array                                 0     -                
+        lock_queue             array                                 0     -                
+        num_last_reqs          integral                              32    'd1              
+        num_last_rsps          integral                              32    'd1              
+      cfg                      axi_cfg                               -     @408             
+        has_checker            integral                              1     'h1              
+        has_coverage           integral                              1     'h1              
+        id_num                 integral                              32    'h1              
+        reset_level            reset_level_enum                      32    RESET_LEVEL_LOW  
+        drv_type               drv_type_enum                         32    MASTER           
+        write_latency_mode     latency_mode_enum                     32    CHANNEL_FIRST    
+        read_latency_mode      latency_mode_enum                     32    CHANNEL_FIRST    
+        clatency               axi_latency                           -     @475             
+          wr_latency           integral                              32    'h0              
+          rd_latency           integral                              32    'h0              
+    axi_master_s2mm            uvm_env                               -     @446             
+      item_rtr_port            uvm_analysis_port                     -     @465             
+      item_wtr_port            uvm_analysis_port                     -     @455             
+      monitor                  uvm_monitor                           -     @2024            
+        item_ar2r_port         uvm_analysis_port                     -     @2093            
+        item_ar_port           uvm_analysis_port                     -     @2063            
+        item_aw2b_port         uvm_analysis_port                     -     @2083            
+        item_aw_port           uvm_analysis_port                     -     @2033            
+        item_b_port            uvm_analysis_port                     -     @2053            
+        item_r_port            uvm_analysis_port                     -     @2073            
+        item_w_port            uvm_analysis_port                     -     @2043            
+        checks_enable          integral                              1     'h1              
+        coverage_enable        integral                              1     'h1              
+      slave                    uvm_agent                             -     @2202            
+        ardrv                  uvm_driver #(REQ,RSP)                 -     @2879            
+          item_read_imp        uvm_analysis_port                     -     @2908            
+          rsp_port             uvm_analysis_port                     -     @2898            
+          seq_item_port        uvm_seq_item_pull_port                -     @2888            
+          m_num_sent           integral                              32    'h0              
+        arsqr                  axi_sequencer                         -     @2918            
+          rsp_export           uvm_analysis_export                   -     @2927            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @3045            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+        awdrv                  uvm_driver #(REQ,RSP)                 -     @2351            
+          item_read_imp        uvm_analysis_port                     -     @2380            
+          rsp_port             uvm_analysis_port                     -     @2370            
+          seq_item_port        uvm_seq_item_pull_port                -     @2360            
+          m_num_sent           integral                              32    'h0              
+        awsqr                  axi_sequencer                         -     @2390            
+          rsp_export           uvm_analysis_export                   -     @2399            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @2517            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+        bdrv                   uvm_driver #(REQ,RSP)                 -     @2703            
+          item_read_imp        uvm_analysis_port                     -     @2732            
+          rsp_port             uvm_analysis_port                     -     @2722            
+          seq_item_port        uvm_seq_item_pull_port                -     @2712            
+          m_num_sent           integral                              32    'h0              
+        bsqr                   axi_sequencer                         -     @2742            
+          rsp_export           uvm_analysis_export                   -     @2751            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @2869            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+        rdrv                   uvm_driver #(REQ,RSP)                 -     @3055            
+          item_read_imp        uvm_analysis_port                     -     @3084            
+          rsp_port             uvm_analysis_port                     -     @3074            
+          seq_item_port        uvm_seq_item_pull_port                -     @3064            
+          m_num_sent           integral                              32    'h0              
+        rsqr                   axi_sequencer                         -     @3094            
+          rsp_export           uvm_analysis_export                   -     @3103            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @3221            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+        wdrv                   uvm_driver #(REQ,RSP)                 -     @2527            
+          item_read_imp        uvm_analysis_port                     -     @2556            
+          rsp_port             uvm_analysis_port                     -     @2546            
+          seq_item_port        uvm_seq_item_pull_port                -     @2536            
+          m_num_sent           integral                              32    'h0              
+        wsqr                   axi_sequencer                         -     @2566            
+          rsp_export           uvm_analysis_export                   -     @2575            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @2693            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+      state                    axi_state                             -     @2103            
+        ar2r_imp               uvm_analysis_imp_ar2r                 -     @2172            
+        ar_imp                 uvm_analysis_imp_ar                   -     @2142            
+        aw2b_imp               uvm_analysis_imp_aw2b                 -     @2162            
+        aw_imp                 uvm_analysis_imp_aw                   -     @2112            
+        b_imp                  uvm_analysis_imp_b                    -     @2132            
+        item_rtr_port          uvm_analysis_port                     -     @2192            
+        item_wtr_port          uvm_analysis_port                     -     @2182            
+        r_imp                  uvm_analysis_imp_r                    -     @2152            
+        w_imp                  uvm_analysis_imp_w                    -     @2122            
+        avg_rate               integral                              32    'h0              
+        exp_rate               integral                              32    'h0              
+        win_size               integral                              32    'h0              
+        bqnum_for_slaseq       integral                              32    'h0              
+        rq_from_model_num      integral                              32    'h0              
+      vsqr                     axi_virtual_sequencer                 -     @2211            
+        rsp_export             uvm_analysis_export                   -     @2220            
+        seq_item_export        uvm_seq_item_pull_imp                 -     @2338            
+        arbitration_queue      array                                 0     -                
+        lock_queue             array                                 0     -                
+        num_last_reqs          integral                              32    'd1              
+        num_last_rsps          integral                              32    'd1              
+      cfg                      axi_cfg                               -     @407             
+        has_checker            integral                              1     'h1              
+        has_coverage           integral                              1     'h1              
+        id_num                 integral                              32    'h1              
+        reset_level            reset_level_enum                      32    RESET_LEVEL_LOW  
+        drv_type               drv_type_enum                         32    SLAVE            
+        write_latency_mode     latency_mode_enum                     32    TRANSACTION_FIRST
+        read_latency_mode      latency_mode_enum                     32    TRANSACTION_FIRST
+        clatency               axi_latency                           -     @442             
+          wr_latency           integral                              32    'h0              
+          rd_latency           integral                              32    'h0              
+    env_master_svr_S_AXIS_0    uvm_env                               -     @409             
+      m_agt                    uvm_agent                             -     @3297            
+        drv                    uvm_driver #(REQ,RSP)                 -     @3445            
+          rsp_port             uvm_analysis_port                     -     @3464            
+          seq_item_port        uvm_seq_item_pull_port                -     @3454            
+        mon                    uvm_monitor                           -     @3474            
+          item_collect_port    uvm_analysis_port                     -     @3485            
+        sqr                    uvm_sequencer                         -     @3308            
+          rsp_export           uvm_analysis_export                   -     @3317            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @3435            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+    env_master_svr_S_AXIS_1    uvm_env                               -     @422             
+      m_agt                    uvm_agent                             -     @3503            
+        drv                    uvm_driver #(REQ,RSP)                 -     @3651            
+          rsp_port             uvm_analysis_port                     -     @3670            
+          seq_item_port        uvm_seq_item_pull_port                -     @3660            
+        mon                    uvm_monitor                           -     @3680            
+          item_collect_port    uvm_analysis_port                     -     @3691            
+        sqr                    uvm_sequencer                         -     @3514            
+          rsp_export           uvm_analysis_export                   -     @3523            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @3641            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+    env_master_svr_S_AXIS_2    uvm_env                               -     @432             
+      m_agt                    uvm_agent                             -     @3709            
+        drv                    uvm_driver #(REQ,RSP)                 -     @3857            
+          rsp_port             uvm_analysis_port                     -     @3876            
+          seq_item_port        uvm_seq_item_pull_port                -     @3866            
+        mon                    uvm_monitor                           -     @3886            
+          item_collect_port    uvm_analysis_port                     -     @3897            
+        sqr                    uvm_sequencer                         -     @3720            
+          rsp_export           uvm_analysis_export                   -     @3729            
+          seq_item_export      uvm_seq_item_pull_imp                 -     @3847            
+          arbitration_queue    array                                 0     -                
+          lock_queue           array                                 0     -                
+          num_last_reqs        integral                              32    'd1              
+          num_last_rsps        integral                              32    'd1              
+    refm                       S2MM_Writer_reference_model           -     @506             
+      trans_num_idx            integral                              32    'h0              
+    subsys_mon                 S2MM_Writer_subsystem_monitor         -     @519             
+      control_rtr_imp          uvm_analysis_imp_axi_rtr_control      -     @588             
+      control_wtr_imp          uvm_analysis_imp_axi_wtr_control      -     @578             
+      s2mm_rtr_imp             uvm_analysis_imp_axi_rtr_s2mm         -     @568             
+      s2mm_wtr_imp             uvm_analysis_imp_axi_wtr_s2mm         -     @558             
+      scbd                     S2MM_Writer_scoreboard                -     @3920            
+        refm                   S2MM_Writer_reference_model           -     @506             
+          trans_num_idx        integral                              32    'h0              
+      svr_master_S_AXIS_0_imp  uvm_analysis_imp_svr_master_S_AXIS_0  -     @528             
+      svr_master_S_AXIS_1_imp  uvm_analysis_imp_svr_master_S_AXIS_1  -     @538             
+      svr_master_S_AXIS_2_imp  uvm_analysis_imp_svr_master_S_AXIS_2  -     @548             
+    env_master_svr_S_AXIS_0    uvm_env                               -     @409             
+    env_master_svr_S_AXIS_1    uvm_env                               -     @422             
+    env_master_svr_S_AXIS_2    uvm_env                               -     @432             
+    refm                       S2MM_Writer_reference_model           -     @506             
+    S2MM_Writer_virtual_sqr    S2MM_Writer_virtual_sequencer         -     @598             
+    S2MM_Writer_cfg            S2MM_Writer_config                    -     @400             
+      port_S_AXIS_0_cfg        svr_config                            -     @401             
+        svr_type               svr_inst_type                         32    SVR_MASTER       
+        prt_type               svr_protocol_type                     32    AXIS             
+        is_active              svr_active_passive_enum               1     SVR_ACTIVE       
+        reset_level            svr_reset_level_enum                  1     RESET_LEVEL_LOW  
+        spec_cfg               svr_spec_cfg_enum                     32    NORMAL           
+        clatency               svr_latency                           -     @402             
+          transfer_latency     integral                              32    'h0              
+      port_S_AXIS_1_cfg        svr_config                            -     @403             
+        svr_type               svr_inst_type                         32    SVR_MASTER       
+        prt_type               svr_protocol_type                     32    AXIS             
+        is_active              svr_active_passive_enum               1     SVR_ACTIVE       
+        reset_level            svr_reset_level_enum                  1     RESET_LEVEL_LOW  
+        spec_cfg               svr_spec_cfg_enum                     32    NORMAL           
+        clatency               svr_latency                           -     @404             
+          transfer_latency     integral                              32    'h0              
+      port_S_AXIS_2_cfg        svr_config                            -     @405             
+        svr_type               svr_inst_type                         32    SVR_MASTER       
+        prt_type               svr_protocol_type                     32    AXIS             
+        is_active              svr_active_passive_enum               1     SVR_ACTIVE       
+        reset_level            svr_reset_level_enum                  1     RESET_LEVEL_LOW  
+        spec_cfg               svr_spec_cfg_enum                     32    NORMAL           
+        clatency               svr_latency                           -     @406             
+          transfer_latency     integral                              32    'h0              
+      s2mm_cfg                 axi_cfg                               -     @407             
+        has_checker            integral                              1     'h1              
+        has_coverage           integral                              1     'h1              
+        id_num                 integral                              32    'h1              
+        reset_level            reset_level_enum                      32    RESET_LEVEL_LOW  
+        drv_type               drv_type_enum                         32    SLAVE            
+        write_latency_mode     latency_mode_enum                     32    TRANSACTION_FIRST
+        read_latency_mode      latency_mode_enum                     32    TRANSACTION_FIRST
+        clatency               axi_latency                           -     @442             
+          wr_latency           integral                              32    'h0              
+          rd_latency           integral                              32    'h0              
+      control_cfg              axi_cfg                               -     @408             
+        has_checker            integral                              1     'h1              
+        has_coverage           integral                              1     'h1              
+        id_num                 integral                              32    'h1              
+        reset_level            reset_level_enum                      32    RESET_LEVEL_LOW  
+        drv_type               drv_type_enum                         32    MASTER           
+        write_latency_mode     latency_mode_enum                     32    CHANNEL_FIRST    
+        read_latency_mode      latency_mode_enum                     32    CHANNEL_FIRST    
+        clatency               axi_latency                           -     @475             
+          wr_latency           integral                              32    'h0              
+          rd_latency           integral                              32    'h0              
+      check_ena                integral                              32    'h0              
+      cover_ena                integral                              32    'h0              
+--------------------------------------------------------------------------------------------
+
+UVM_INFO C:/Xilinx/2025.2/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv(20867) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 1 [0.00%] @ "106000"
+// RTL Simulation : 1 / 1 [100.00%] @ "61689000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 61706250 ps : File "C:/Xilinx/2025.2/Vivado/data/system_verilog/uvm_1.2/xlnx_uvm_package.sv" Line 18699
+run: Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 266.656 ; gain = 12.234
+## quit
+INFO: xsimkernel Simulation Memory Usage: 479908 KB (Peak: 479908 KB), Simulation CPU Usage: 7718 ms
+INFO: [Common 17-206] Exiting xsim at Tue Apr 14 00:03:29 2026...
+INFO: [COSIM 212-316] Starting C post checking ...
+TB PASS
+WARNING [HLS SIM]: hls::stream 'hls::stream<hls::axis<ap_uint<32>, 0ull, 0ull, 0ull, (unsigned char)56, false>, 0>2' contains leftover data, which may result in RTL simulation hanging.
+WARNING [HLS SIM]: hls::stream 'hls::stream<hls::axis<ap_uint<32>, 0ull, 0ull, 0ull, (unsigned char)56, false>, 0>1' contains leftover data, which may result in RTL simulation hanging.
+WARNING [HLS SIM]: hls::stream 'hls::stream<hls::axis<ap_uint<32>, 0ull, 0ull, 0ull, (unsigned char)56, false>, 0>0' contains leftover data, which may result in RTL simulation hanging.
+INFO [HLS SIM]: The maximum depth reached by any hls::stream() instance in the design is 8192
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
+INFO: [COSIM 212-211] II is measurable only when transaction number is greater than 1 in RTL simulation. Otherwise, they will be marked as all NA. If user wants to calculate them, please make sure there are at least 2 transactions in RTL simulation.
+INFO: [HLS 200-112] Total CPU user time: 2 seconds. Total CPU system time: 1 seconds. Total elapsed time: 366.045 seconds; peak allocated memory: 211.855 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 6m 18s

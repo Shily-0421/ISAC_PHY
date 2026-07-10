@@ -1,21 +1,20 @@
 {
   "0": {
-    "basicblocks": 9,
+    "basicblocks": 3,
     "calls": "",
     "control_depth": 0,
     "def_use_depth": 3,
     "file": "Frame_Packer.cpp",
-    "fileloc": 16,
-    "instructions": 386,
+    "fileloc": 12,
+    "instructions": 107,
     "loads": {
-      "L": 20
+      "L": 3
     },
-    "memory_accesses": 26,
+    "memory_accesses": 15,
     "name": "Frame_Packer",
     "stores": {
-      "L": 53,
-      "T": 6
+      "L": 10
     },
-    "total_instructions": 386
+    "total_instructions": 107
   }
 }

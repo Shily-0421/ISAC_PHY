@@ -50002,6 +50002,8 @@ private:
 
 
 
+
+
 typedef ap_axiu<16, 0, 0, 0> axis_data_t;
 
 __attribute__((sdx_kernel("CRC_Encoder", 0))) void CRC_Encoder (
@@ -50010,27 +50012,39 @@ __attribute__((sdx_kernel("CRC_Encoder", 0))) void CRC_Encoder (
 ) {
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=CRC_Encoder
-# 12 "CRC_Encoder.cpp"
+# 14 "CRC_Encoder.cpp"
 
 #pragma HLS INTERFACE mode=ap_ctrl_none port=return
 #pragma HLS INTERFACE mode=axis register_mode=both port=S_AXI register
 #pragma HLS INTERFACE mode=axis register_mode=both port=M_AXI register
 
-    static uint16_t cnt = 0;
+#pragma HLS PIPELINE II=1 style=flp
+
+    auto axis_out = [](axis_data_t in, ap_uint<1> last) -> axis_data_t {
+        axis_data_t out;
+        out.data = in.data;
+        out.keep = -1;
+        out.strb = -1;
+        out.last = last;
+        return out;
+    };
+
+    static uint32_t i = 0;
+#pragma HLS RESET variable=i
 
  static ap_uint<1> lfsr_q[16], lfsr_c[16];
 
-    if (cnt == 0) {
+    if (i == 0) {
 
         axis_data_t in;
         ap_uint<16> in_data;
 
         S_AXI.read(in);
-        M_AXI.write(in);
+        M_AXI.write(axis_out(in, 0));
 
         in_data = in.data;
 
-        VITIS_LOOP_31_1: for (uint8_t j = 0; j < 16; j++) {
+        VITIS_LOOP_45_1: for (uint8_t j = 0; j < 16; j++) {
 #pragma HLS UNROLL
             lfsr_q[j] = ap_uint<1>(1);
         }
@@ -50052,19 +50066,20 @@ __attribute__((sdx_kernel("CRC_Encoder", 0))) void CRC_Encoder (
         lfsr_c[14] = lfsr_q[2] ^ lfsr_q[6] ^ lfsr_q[9] ^ lfsr_q[10] ^ in_data[2] ^ in_data[6] ^ in_data[9] ^ in_data[10];
         lfsr_c[15] = lfsr_q[3] ^ lfsr_q[7] ^ lfsr_q[10] ^ lfsr_q[11] ^ in_data[3] ^ in_data[7] ^ in_data[10] ^ in_data[11];
 
-        cnt++;
+        i++;
+
     }
-    else if (cnt < 4096 / 4 - 1) {
+    else if (i < (709632 - 16) / 16) {
 
         axis_data_t in;
         ap_uint<16> in_data;
 
         S_AXI.read(in);
-        M_AXI.write(in);
+        M_AXI.write(axis_out(in, 0));
 
         in_data = in.data;
 
-        VITIS_LOOP_65_2: for (uint8_t j = 0; j < 16; j++) {
+        VITIS_LOOP_80_2: for (uint8_t j = 0; j < 16; j++) {
 #pragma HLS UNROLL
             lfsr_q[j] = lfsr_c[j];
         }
@@ -50086,7 +50101,7 @@ __attribute__((sdx_kernel("CRC_Encoder", 0))) void CRC_Encoder (
         lfsr_c[14] = lfsr_q[2] ^ lfsr_q[6] ^ lfsr_q[9] ^ lfsr_q[10] ^ in_data[2] ^ in_data[6] ^ in_data[9] ^ in_data[10];
         lfsr_c[15] = lfsr_q[3] ^ lfsr_q[7] ^ lfsr_q[10] ^ lfsr_q[11] ^ in_data[3] ^ in_data[7] ^ in_data[10] ^ in_data[11];
 
-        cnt++;
+        i++;
 
     }
     else {
@@ -50094,18 +50109,15 @@ __attribute__((sdx_kernel("CRC_Encoder", 0))) void CRC_Encoder (
         axis_data_t out;
         ap_uint<16> crc;
 
-        VITIS_LOOP_95_3: for (uint8_t i = 0; i < 16; i++) {
+        VITIS_LOOP_110_3: for (uint8_t j = 0; j < 16; j++) {
 #pragma HLS UNROLL
-            crc[i] = lfsr_c[i];
+            crc[j] = lfsr_c[j];
         }
         out.data = crc;
-        out.keep = -1;
-        out.strb = -1;
-        out.last = 1;
 
-        M_AXI.write(out);
+        M_AXI.write(axis_out(out, 1));
 
-        cnt = 0;
+        i = 0;
 
     }
 }

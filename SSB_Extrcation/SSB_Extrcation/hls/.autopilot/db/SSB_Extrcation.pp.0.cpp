@@ -50027,7 +50027,7 @@ __attribute__((sdx_kernel("SSB_Extrcation", 0))) void SSB_Extrcation(
     static uint8_t state = (unsigned(0));
 
     static uint16_t cnt_s1 = 0;
-    static uint16_t cnt_s2 = 0;
+    static uint32_t cnt_s2 = 0;
 
     switch (state) {
         case (unsigned(0)): {
@@ -50058,7 +50058,7 @@ __attribute__((sdx_kernel("SSB_Extrcation", 0))) void SSB_Extrcation(
         case (unsigned(2)): {
 
             M_AXIS.write(sync_to_complex(S_AXIS.read()));
-            if (cnt_s2 >= (7 + 8) * (4096 + 256) - 1) {
+            if (cnt_s2 >= (63 + 64) * (4096 + 256) - 1) {
                 cnt_s2 = 0;
                 state = (unsigned(0));
             }

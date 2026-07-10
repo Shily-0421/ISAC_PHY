@@ -49998,77 +49998,34 @@ private:
 
 }
 # 3 "Frame_Packer.cpp" 2
-# 14 "Frame_Packer.cpp"
+
+
+
+
+
+
+
 typedef ap_axis<16, 0, 0, 0> axis_bit_t;
 
 __attribute__((sdx_kernel("Frame_Packer", 0))) void Frame_Packer(
     hls::stream<axis_bit_t> &S_AXIS,
-    hls::stream<axis_bit_t> &M_AXIS,
-    ap_uint<16> &dbg_N_phy_frame,
-    ap_uint<16> &dbg_n_phy_frame,
-    ap_uint<16> &dbg_cnt
+    hls::stream<axis_bit_t> &M_AXIS
 ) {
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=Frame_Packer
-# 22 "Frame_Packer.cpp"
+# 15 "Frame_Packer.cpp"
 
 #pragma HLS INTERFACE mode=ap_ctrl_none port=return
 #pragma HLS INTERFACE mode=axis register_mode=both port=S_AXIS register
 #pragma HLS INTERFACE mode=axis register_mode=both port=M_AXIS register
-#pragma HLS INTERFACE mode=ap_none port=dbg_N_phy_frame register
-#pragma HLS INTERFACE mode=ap_none port=dbg_n_phy_frame register
-#pragma HLS INTERFACE mode=ap_none port=dbg_cnt register
-
-    auto axis_out = [](uint16_t i) -> axis_bit_t {
+# 47 "Frame_Packer.cpp"
+    VITIS_LOOP_47_1: for (uint32_t i = 0; i < 709632 / 16; i++) {
+#pragma HLS PIPELINE II=1 style=flp
+        axis_bit_t in = S_AXIS.read();
         axis_bit_t out;
-        out.data = i;
-        out.keep = -1;
-        out.strb = -1;
-        out.last = 0;
-        return out;
-    };
-
-    ap_uint<32> N_phy_frame;
-    axis_bit_t N_phy_frame_low, N_phy_frame_high;
-
-    S_AXIS.read(N_phy_frame_low);
-    S_AXIS.read(N_phy_frame_high);
-
-    N_phy_frame.range(15, 0) = N_phy_frame_low.data.range(15, 0);
-    N_phy_frame.range(31, 16) = N_phy_frame_high.data.range(15, 0);
-
-    dbg_N_phy_frame = N_phy_frame.range(15, 0);
-    dbg_n_phy_frame = 0;
-
-    dbg_cnt = 0;
-    M_AXIS.write(axis_out(0));
-
-    dbg_cnt = 1;
-    M_AXIS.write(N_phy_frame_low);
-
-    dbg_cnt = 2;
-    M_AXIS.write(N_phy_frame_high);
-    VITIS_LOOP_59_1: for (uint16_t i = 3; i < (114576 / 16); i++) {
-#pragma HLS PIPELINE II=1 style=flp
-
-        dbg_cnt = i;
-
-        M_AXIS.write(S_AXIS.read());
+        out.data = in.data;
+        out.last = (i == 709632 / 16 - 1) ? 1 : 0;
+        M_AXIS.write(out);
     }
-
-    VITIS_LOOP_67_2: for (uint32_t j = 1; j < N_phy_frame; j++) {
-
-        dbg_n_phy_frame = j;
-
-        M_AXIS.write(axis_out(j));
-        VITIS_LOOP_72_3: for (uint16_t i = 1; i < (114576 / 16); i++) {
-#pragma HLS PIPELINE II=1 style=flp
-
-            dbg_cnt = i;
-
-            M_AXIS.write(S_AXIS.read());
-        }
-    }
-
 
 }

@@ -4,7 +4,7 @@
 == Synthesis Summary Report of 'Packet_Counter'
 ================================================================
 + General Information: 
-    * Date:           Thu Jan 22 16:46:42 2026
+    * Date:           Wed Jul  8 15:57:18 2026
     * Version:        2025.2 (Build 6295257 on Nov 14 2025)
     * Project:        Packet_Counter
     * Solution:       hls (Vivado IP Flow Target)
@@ -13,12 +13,12 @@
     
 
 * Performance & Resource Estimates: 
-+------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+-----------+-----------+-----+
-|      Modules     | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |           |           |     |
-|      & Loops     | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP|     FF    |    LUT    | URAM|
-+------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+-----------+-----------+-----+
-|+ Packet_Counter  |     -|              -|         -|        1|     -|       yes|        2|  5.000|  0.32|     -|   -|  183 (~0%)|  116 (~0%)|    -|
-+------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+-----------+-----------+-----+
++------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
+|      Modules     | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |          |           |     |
+|      & Loops     | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP|    FF    |    LUT    | URAM|
++------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
+|+ Packet_Counter  |     -|              -|         -|        1|     -|       yes|        2|  5.000|  0.51|     -|   -|  43 (~0%)|  116 (~0%)|    -|
++------------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
     Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
 
 
@@ -29,8 +29,8 @@
 +-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
 | Interface | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TVALID |
 +-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
-| M_AXIS    | out       | both          | 128   | 16    | 1     | 1      | 16    | 1      |
-| S_AXIS    | in        | both          | 128   | 16    | 1     | 1      | 16    | 1      |
+| M_AXIS    | out       | both          | 16    | 2     | 1     | 1      | 2     | 1      |
+| S_AXIS    | in        | both          | 16    | 2     | 1     | 1      | 2     | 1      |
 +-----------+-----------+---------------+-------+-------+-------+--------+-------+--------+
 
 * TOP LEVEL CONTROL
@@ -47,12 +47,12 @@
 == SW I/O Information
 ================================================================
 * Top Function Arguments
-+----------+-----------+------------------------------------------------------------------------------+
-| Argument | Direction | Datatype                                                                     |
-+----------+-----------+------------------------------------------------------------------------------+
-| S_AXIS   | in        | stream<hls::axis<ap_int<128>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
-| M_AXIS   | out       | stream<hls::axis<ap_int<128>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
-+----------+-----------+------------------------------------------------------------------------------+
++----------+-----------+-----------------------------------------------------------------------------+
+| Argument | Direction | Datatype                                                                    |
++----------+-----------+-----------------------------------------------------------------------------+
+| S_AXIS   | in        | stream<hls::axis<ap_int<16>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
+| M_AXIS   | out       | stream<hls::axis<ap_int<16>, 0UL, 0UL, 0UL, (unsigned char)'8', false>, 0>& |
++----------+-----------+-----------------------------------------------------------------------------+
 
 * SW-to-HW Mapping
 +----------+--------------+-----------+
@@ -71,8 +71,8 @@
 +-------------------------+-----+--------+-------------+--------+----------+---------+
 | + Packet_Counter        | 0   |        |             |        |          |         |
 |   flag_fu_122_p2        |     |        | flag        | seteq  | auto     | 0       |
-|   add_ln44_fu_129_p2    |     |        | add_ln44    | add    | fabric   | 0       |
-|   select_ln40_fu_135_p3 |     |        | select_ln40 | select | auto_sel | 0       |
+|   add_ln45_fu_129_p2    |     |        | add_ln45    | add    | fabric   | 0       |
+|   select_ln41_fu_135_p3 |     |        | select_ln41 | select | auto_sel | 0       |
 +-------------------------+-----+--------+-------------+--------+----------+---------+
 
 
@@ -88,10 +88,10 @@
 +-----------+---------------------------------------------------+-------------------------------------------+
 | Type      | Options                                           | Location                                  |
 +-----------+---------------------------------------------------+-------------------------------------------+
-| INTERFACE | mode=ap_ctrl_none port=return                     | in packet_counter (Packet_Counter.cpp:19) |
-| INTERFACE | mode=axis register_mode=both port=S_AXIS register | in packet_counter (Packet_Counter.cpp:20) |
-| INTERFACE | mode=axis register_mode=both port=M_AXIS register | in packet_counter (Packet_Counter.cpp:21) |
-| PIPELINE  | ii=1 style=flp                                    | in packet_counter (Packet_Counter.cpp:22) |
+| INTERFACE | mode=ap_ctrl_none port=return                     | in packet_counter (Packet_Counter.cpp:20) |
+| INTERFACE | mode=axis register_mode=both port=S_AXIS register | in packet_counter (Packet_Counter.cpp:21) |
+| INTERFACE | mode=axis register_mode=both port=M_AXIS register | in packet_counter (Packet_Counter.cpp:22) |
+| PIPELINE  | ii=1 style=flp                                    | in packet_counter (Packet_Counter.cpp:23) |
 +-----------+---------------------------------------------------+-------------------------------------------+
 
 

@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'Pilot_Insertion'
 ================================================================
-* Date:           Thu Jan  8 22:09:01 2026
+* Date:           Sat Mar 28 17:15:10 2026
 
 * Version:        2025.2 (Build 6295257 on Nov 14 2025)
 * Project:        Pilot_Insertion
@@ -110,10 +110,10 @@ ST_1 : Operation 29 [1/1] (0.80ns)   --->   "%add_ln76 = add i12 %cnt_s1_load, i
 ST_1 : Operation 30 [1/1] (0.42ns)   --->   "%store_ln76 = store i12 %add_ln76, i12 %cnt_s1" [Pilot_Insertion.cpp:76]   --->   Operation 30 'store' 'store_ln76' <Predicate = (state_load == 1 & !out_last)> <Delay = 0.42>
 ST_1 : Operation 31 [1/1] (0.42ns)   --->   "%br_ln0 = br void %if.end8220"   --->   Operation 31 'br' 'br_ln0' <Predicate = (state_load == 1 & !out_last)> <Delay = 0.42>
 ST_1 : Operation 32 [1/1] (0.42ns)   --->   "%store_ln65 = store i12 0, i12 %cnt_s1" [Pilot_Insertion.cpp:65]   --->   Operation 32 'store' 'store_ln65' <Predicate = (state_load == 1 & out_last)> <Delay = 0.42>
-ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%cnt_loop_load = load i3 %cnt_loop" [Pilot_Insertion.cpp:66]   --->   Operation 33 'load' 'cnt_loop_load' <Predicate = (state_load == 1 & out_last)> <Delay = 0.00>
-ST_1 : Operation 34 [1/1] (0.67ns)   --->   "%icmp_ln66 = icmp_eq  i3 %cnt_loop_load, i3 7" [Pilot_Insertion.cpp:66]   --->   Operation 34 'icmp' 'icmp_ln66' <Predicate = (state_load == 1 & out_last)> <Delay = 0.67> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 35 [1/1] (0.67ns)   --->   "%add_ln71 = add i3 %cnt_loop_load, i3 1" [Pilot_Insertion.cpp:71]   --->   Operation 35 'add' 'add_ln71' <Predicate = (state_load == 1 & out_last)> <Delay = 0.67> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.67> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
-ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%store_ln71 = store i3 %add_ln71, i3 %cnt_loop" [Pilot_Insertion.cpp:71]   --->   Operation 36 'store' 'store_ln71' <Predicate = (state_load == 1 & out_last)> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%cnt_loop_load = load i6 %cnt_loop" [Pilot_Insertion.cpp:66]   --->   Operation 33 'load' 'cnt_loop_load' <Predicate = (state_load == 1 & out_last)> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.78ns)   --->   "%icmp_ln66 = icmp_eq  i6 %cnt_loop_load, i6 63" [Pilot_Insertion.cpp:66]   --->   Operation 34 'icmp' 'icmp_ln66' <Predicate = (state_load == 1 & out_last)> <Delay = 0.78> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 35 [1/1] (0.78ns)   --->   "%add_ln71 = add i6 %cnt_loop_load, i6 1" [Pilot_Insertion.cpp:71]   --->   Operation 35 'add' 'add_ln71' <Predicate = (state_load == 1 & out_last)> <Delay = 0.78> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 0.78> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%store_ln71 = store i6 %add_ln71, i6 %cnt_loop" [Pilot_Insertion.cpp:71]   --->   Operation 36 'store' 'store_ln71' <Predicate = (state_load == 1 & out_last)> <Delay = 0.00>
 ST_1 : Operation 37 [1/1] (0.42ns)   --->   "%br_ln74 = br void %if.end8220" [Pilot_Insertion.cpp:74]   --->   Operation 37 'br' 'br_ln74' <Predicate = (state_load == 1 & out_last)> <Delay = 0.42>
 ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%i = load i12 %cnt_s2" [Pilot_Insertion.cpp:87]   --->   Operation 38 'load' 'i' <Predicate = (state_load == 2)> <Delay = 0.00>
 ST_1 : Operation 39 [1/1] (0.80ns)   --->   "%complex_last = icmp_eq  i12 %i, i12 4095" [Pilot_Insertion.cpp:84->Pilot_Insertion.cpp:87]   --->   Operation 39 'icmp' 'complex_last' <Predicate = (state_load == 2)> <Delay = 0.80> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>

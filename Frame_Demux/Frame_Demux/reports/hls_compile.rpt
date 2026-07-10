@@ -4,7 +4,7 @@
 == Synthesis Summary Report of 'Frame_Demux'
 ================================================================
 + General Information: 
-    * Date:           Sat Jan 10 21:31:18 2026
+    * Date:           Sun Mar 29 15:57:39 2026
     * Version:        2025.2 (Build 6295257 on Nov 14 2025)
     * Project:        Frame_Demux
     * Solution:       hls (Vivado IP Flow Target)
@@ -17,7 +17,7 @@
 |    Modules    | Issue|               | Iteration|         | Trip |          |     Latency     |      |      |    |          |           |     |
 |    & Loops    | Type | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack| BRAM | DSP|    FF    |    LUT    | URAM|
 +---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
-|+ Frame_Demux  |     -|              -|         -|        1|     -|       yes|        2|  4.070|  0.21|     -|   -|  76 (~0%)|  186 (~0%)|    -|
+|+ Frame_Demux  |     -|              -|         -|        1|     -|       yes|        2|  4.070|  0.21|     -|   -|  79 (~0%)|  192 (~0%)|    -|
 +---------------+------+---------------+----------+---------+------+----------+---------+-------+------+------+----+----------+-----------+-----+
     Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
 

@@ -63,12 +63,12 @@
       </RtlPort>
   </CTypeInfo>
   <DesignConstraint>
-    <clk_period>2.035</clk_period>
+    <clk_period>2.5</clk_period>
   </DesignConstraint>
   <Machine>64</Machine>
   <modelParameters>
     <combinational>0</combinational>
-    <latency>5</latency>
+    <latency>4</latency>
     <II>1</II>
   </modelParameters>
 </AdditionalInfo>

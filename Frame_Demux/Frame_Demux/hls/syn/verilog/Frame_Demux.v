@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="Frame_Demux_Frame_Demux,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.285000,HLS_SYN_LAT=2,HLS_SYN_TPT=1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=76,HLS_SYN_LUT=186,HLS_VERSION=2025_2}" *)
+(* CORE_GENERATION_INFO="Frame_Demux_Frame_Demux,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.285000,HLS_SYN_LAT=2,HLS_SYN_TPT=1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=79,HLS_SYN_LUT=192,HLS_VERSION=2025_2}" *)
 
 (* DowngradeIPIdentifiedWarnings="yes" *)
 module Frame_Demux (
@@ -62,7 +62,7 @@ output  [0:0] M_AXIS_PILOT_TLAST;
  reg    ap_rst_n_inv;
 reg   [0:0] state;
 reg   [11:0] cnt_s1;
-reg   [2:0] cnt_loop;
+reg   [5:0] cnt_loop;
 reg   [11:0] cnt_s2;
 reg    S_AXIS_TDATA_blk_n;
 reg   [0:0] ap_CS_iter0_fsm;
@@ -91,7 +91,7 @@ wire   [0:0] ap_phi_reg_pp0_iter0_storemerge_reg_128;
 wire   [0:0] icmp_ln36_fu_198_p2;
 wire   [0:0] icmp_ln34_fu_164_p2;
 wire   [11:0] add_ln46_fu_170_p2;
-wire   [2:0] add_ln41_fu_192_p2;
+wire   [5:0] add_ln41_fu_192_p2;
 wire   [11:0] add_ln60_fu_215_p2;
 reg   [0:0] ap_NS_iter0_fsm;
 reg   [1:0] ap_NS_iter1_fsm;
@@ -147,7 +147,7 @@ wire    ap_ce_reg;
 initial begin
 #0 state = 1'd0;
 #0 cnt_s1 = 12'd0;
-#0 cnt_loop = 3'd0;
+#0 cnt_loop = 6'd0;
 #0 cnt_s2 = 12'd0;
 #0 ap_CS_iter0_fsm = 1'd1;
 #0 ap_CS_iter1_fsm = 2'd1;
@@ -534,7 +534,7 @@ assign M_AXIS_PILOT_TVALID = regslice_both_M_AXIS_PILOT_V_data_V_U_vld_out;
 
 assign S_AXIS_TREADY = regslice_both_S_AXIS_V_data_V_U_ack_in;
 
-assign add_ln41_fu_192_p2 = (cnt_loop + 3'd1);
+assign add_ln41_fu_192_p2 = (cnt_loop + 6'd1);
 
 assign add_ln46_fu_170_p2 = (cnt_s1 + 12'd1);
 
@@ -570,7 +570,7 @@ end
 
 assign icmp_ln34_fu_164_p2 = ((cnt_s1 == 12'd4095) ? 1'b1 : 1'b0);
 
-assign icmp_ln36_fu_198_p2 = ((cnt_loop != 3'd7) ? 1'b1 : 1'b0);
+assign icmp_ln36_fu_198_p2 = ((cnt_loop != 6'd63) ? 1'b1 : 1'b0);
 
 assign icmp_ln55_fu_221_p2 = ((cnt_s2 != 12'd4095) ? 1'b1 : 1'b0);
 

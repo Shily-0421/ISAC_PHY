@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'Peak_Detection'" level="0">
-<item name = "Date">Fri Jan  9 21:28:58 2026
+<item name = "Date">Thu Jul  2 14:55:07 2026
 </item>
 <item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
 <item name = "Project">Peak_Detection</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">2.04 ns, 1.939 ns, 0.55 ns</column>
+<column name="ap_clk">2.50 ns, 1.595 ns, 0.68 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">9, 9, 18.315 ns, 18.315 ns, 1, 1, yes(flp)</column>
+<column name="">9, 9, 22.500 ns, 22.500 ns, 1, 1, yes(flp)</column>
 </table>
 </item>
 <item name = "Detail">

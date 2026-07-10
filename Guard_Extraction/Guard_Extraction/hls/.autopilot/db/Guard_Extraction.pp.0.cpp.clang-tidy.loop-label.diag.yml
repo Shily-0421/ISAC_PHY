@@ -1,0 +1,88 @@
+---
+MainSourceFile:  'C:/Project/2025_ISAC/HLS_Repository/Guard_Extraction/Guard_Extraction/hls/.autopilot/db/Guard_Extraction.pp.0.cpp'
+Diagnostics:
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_676_1:  '
+      FilePath:        'C:\Xilinx\2025.2\Vitis\common\technology\autopilot\etc\ap_int_ref.h'
+      FileOffset:      676
+      Replacements:
+        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction\Guard_Extraction\hls\.autopilot\db\Guard_Extraction.pp.0.cpp'
+          Offset:          279857
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_676_1: '
+    Level:           Remark
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_690_1:  '
+      FilePath:        'C:\Xilinx\2025.2\Vitis\common\technology\autopilot\etc\ap_int_ref.h'
+      FileOffset:      690
+      Replacements:
+        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction\Guard_Extraction\hls\.autopilot\db\Guard_Extraction.pp.0.cpp'
+          Offset:          280328
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_690_1: '
+    Level:           Remark
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_704_1:  '
+      FilePath:        'C:\Xilinx\2025.2\Vitis\common\technology\autopilot\etc\ap_int_ref.h'
+      FileOffset:      704
+      Replacements:
+        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction\Guard_Extraction\hls\.autopilot\db\Guard_Extraction.pp.0.cpp'
+          Offset:          280800
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_704_1: '
+    Level:           Remark
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_1251_1:  '
+      FilePath:        'C:\Xilinx\2025.2\Vitis\common\technology\autopilot\etc\ap_fixed_base.h'
+      FileOffset:      1251
+      Replacements:
+        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction\Guard_Extraction\hls\.autopilot\db\Guard_Extraction.pp.0.cpp'
+          Offset:          625387
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_1251_1: '
+    Level:           Remark
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_29_1:  '
+      FilePath:        Guard_Extraction.cpp
+      FileOffset:      29
+      Replacements:
+        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction\Guard_Extraction\hls\.autopilot\db\Guard_Extraction.pp.0.cpp'
+          Offset:          2237580
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_29_1: '
+    Level:           Remark
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_33_2:  '
+      FilePath:        Guard_Extraction.cpp
+      FileOffset:      33
+      Replacements:
+        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction\Guard_Extraction\hls\.autopilot\db\Guard_Extraction.pp.0.cpp'
+          Offset:          2237721
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_33_2: '
+    Level:           Remark
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_37_3:  '
+      FilePath:        Guard_Extraction.cpp
+      FileOffset:      37
+      Replacements:
+        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction\Guard_Extraction\hls\.autopilot\db\Guard_Extraction.pp.0.cpp'
+          Offset:          2237871
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_37_3: '
+    Level:           Remark
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Guard_Extraction'
+...

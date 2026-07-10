@@ -398,9 +398,9 @@ entry:42 %real_3 = load i4 %QAM16_REAL_addr_3
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="54" bw="4" op_0_bw="15" op_1_bw="64" op_2_bw="64">
+<Node id="55" bw="4" op_0_bw="15" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-entry:43 %QAM16_IMAG_addr_3 = getelementptr i15 %QAM16_IMAG, i64 0, i64 %zext_ln54
+entry:44 %QAM16_IMAG_addr_3 = getelementptr i15 %QAM16_IMAG, i64 0, i64 %zext_ln54
 
 ]]></Node>
 <StgValue><ssdm name="QAM16_IMAG_addr_3"/></StgValue>
@@ -413,9 +413,9 @@ entry:43 %QAM16_IMAG_addr_3 = getelementptr i15 %QAM16_IMAG, i64 0, i64 %zext_ln
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="55" bw="15" op_0_bw="4">
+<Node id="56" bw="15" op_0_bw="4">
 <![CDATA[
-entry:44 %imag_3 = load i4 %QAM16_IMAG_addr_3
+entry:45 %imag_3 = load i4 %QAM16_IMAG_addr_3
 
 ]]></Node>
 <StgValue><ssdm name="imag_3"/></StgValue>
@@ -619,34 +619,34 @@ entry:42 %real_3 = load i4 %QAM16_REAL_addr_3
 <StgValue><ssdm name="real_3"/></StgValue>
 </operation>
 
-<operation id="44" st_id="3" stage="1" lat="2">
-<core>ROM</core>
-<MemPortIdVec>0 </MemPortIdVec>
-<condition id="-1">
-<or_exp><and_exp></and_exp></or_exp>
-</condition>
-
-<Node id="55" bw="15" op_0_bw="4">
-<![CDATA[
-entry:44 %imag_3 = load i4 %QAM16_IMAG_addr_3
-
-]]></Node>
-<StgValue><ssdm name="imag_3"/></StgValue>
-</operation>
-
-<operation id="45" st_id="3" stage="1" lat="1">
+<operation id="44" st_id="3" stage="1" lat="1">
 <core>NULL</core>
 <MemPortIdVec></MemPortIdVec>
 <condition id="-1">
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="56" bw="16" op_0_bw="15">
+<Node id="54" bw="16" op_0_bw="15">
 <![CDATA[
-entry:45 %sext_ln55 = sext i15 %imag_3
+entry:43 %sext_ln54 = sext i15 %real_3
 
 ]]></Node>
-<StgValue><ssdm name="sext_ln55"/></StgValue>
+<StgValue><ssdm name="sext_ln54"/></StgValue>
+</operation>
+
+<operation id="45" st_id="3" stage="1" lat="2">
+<core>ROM</core>
+<MemPortIdVec>0 </MemPortIdVec>
+<condition id="-1">
+<or_exp><and_exp></and_exp></or_exp>
+</condition>
+
+<Node id="56" bw="15" op_0_bw="4">
+<![CDATA[
+entry:45 %imag_3 = load i4 %QAM16_IMAG_addr_3
+
+]]></Node>
+<StgValue><ssdm name="imag_3"/></StgValue>
 </operation>
 
 <operation id="46" st_id="3" stage="1" lat="1">
@@ -658,7 +658,7 @@ entry:45 %sext_ln55 = sext i15 %imag_3
 
 <Node id="57" bw="127" op_0_bw="127" op_1_bw="15" op_2_bw="16" op_3_bw="16" op_4_bw="16" op_5_bw="16" op_6_bw="16" op_7_bw="16" op_8_bw="16">
 <![CDATA[
-entry:46 %combined_data = bitconcatenate i127 @_ssdm_op_BitConcatenate.i127.i15.i16.i16.i16.i16.i16.i16.i16, i15 %real_3, i16 %sext_ln55, i16 %sext_ln52, i16 %sext_ln53, i16 %sext_ln50, i16 %sext_ln51, i16 %sext_ln48, i16 %sext_ln49
+entry:46 %combined_data = bitconcatenate i127 @_ssdm_op_BitConcatenate.i127.i15.i16.i16.i16.i16.i16.i16.i16, i15 %imag_3, i16 %sext_ln54, i16 %sext_ln53, i16 %sext_ln52, i16 %sext_ln51, i16 %sext_ln50, i16 %sext_ln49, i16 %sext_ln48
 
 ]]></Node>
 <StgValue><ssdm name="combined_data"/></StgValue>
@@ -688,10 +688,10 @@ entry:47 %sext_ln59 = sext i127 %combined_data
 
 <Node id="59" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="16" op_3_bw="16" op_4_bw="1" op_5_bw="128" op_6_bw="16" op_7_bw="16" op_8_bw="1">
 <![CDATA[
-entry:48 %write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 0
+entry:48 %write_ln78 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 0
 
 ]]></Node>
-<StgValue><ssdm name="write_ln82"/></StgValue>
+<StgValue><ssdm name="write_ln78"/></StgValue>
 </operation>
 </state>
 
@@ -901,10 +901,10 @@ entry:12 %specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %M_AXIS_V
 
 <Node id="59" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="16" op_3_bw="16" op_4_bw="1" op_5_bw="128" op_6_bw="16" op_7_bw="16" op_8_bw="1">
 <![CDATA[
-entry:48 %write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 0
+entry:48 %write_ln78 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 %M_AXIS_V_last_V, i128 %sext_ln59, i16 65535, i16 65535, i1 0
 
 ]]></Node>
-<StgValue><ssdm name="write_ln82"/></StgValue>
+<StgValue><ssdm name="write_ln78"/></StgValue>
 </operation>
 
 <operation id="63" st_id="4" stage="1" lat="1">
@@ -916,10 +916,10 @@ entry:48 %write_ln82 = write void @_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i
 
 <Node id="60" bw="0" op_0_bw="0" op_1_bw="128" op_2_bw="16" op_3_bw="16" op_4_bw="1" op_5_bw="1" op_6_bw="1" op_7_bw="1" op_8_bw="0">
 <![CDATA[
-entry:49 %specaxissidechannel_ln84 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 0, i1 %M_AXIS_V_last_V, i1 0, i1 0, void @empty_2
+entry:49 %specaxissidechannel_ln80 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i128 %M_AXIS_V_data_V, i16 %M_AXIS_V_keep_V, i16 %M_AXIS_V_strb_V, i1 0, i1 %M_AXIS_V_last_V, i1 0, i1 0, void @empty_2
 
 ]]></Node>
-<StgValue><ssdm name="specaxissidechannel_ln84"/></StgValue>
+<StgValue><ssdm name="specaxissidechannel_ln80"/></StgValue>
 </operation>
 
 <operation id="64" st_id="4" stage="1" lat="1">
@@ -931,10 +931,10 @@ entry:49 %specaxissidechannel_ln84 = specaxissidechannel void @_ssdm_op_SpecAXIS
 
 <Node id="61" bw="0" op_0_bw="0" op_1_bw="16" op_2_bw="2" op_3_bw="2" op_4_bw="1" op_5_bw="1" op_6_bw="1" op_7_bw="1" op_8_bw="0">
 <![CDATA[
-entry:50 %specaxissidechannel_ln84 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 0, i1 %S_AXIS_V_last_V, i1 0, i1 0, void @empty_3
+entry:50 %specaxissidechannel_ln80 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i16 %S_AXIS_V_data_V, i2 %S_AXIS_V_keep_V, i2 %S_AXIS_V_strb_V, i1 0, i1 %S_AXIS_V_last_V, i1 0, i1 0, void @empty_3
 
 ]]></Node>
-<StgValue><ssdm name="specaxissidechannel_ln84"/></StgValue>
+<StgValue><ssdm name="specaxissidechannel_ln80"/></StgValue>
 </operation>
 
 <operation id="65" st_id="4" stage="1" lat="1">
@@ -946,10 +946,10 @@ entry:50 %specaxissidechannel_ln84 = specaxissidechannel void @_ssdm_op_SpecAXIS
 
 <Node id="62" bw="0">
 <![CDATA[
-entry:51 %ret_ln84 = ret
+entry:51 %ret_ln80 = ret
 
 ]]></Node>
-<StgValue><ssdm name="ret_ln84"/></StgValue>
+<StgValue><ssdm name="ret_ln80"/></StgValue>
 </operation>
 </state>
 </state_list>
@@ -1122,47 +1122,47 @@ entry:51 %ret_ln84 = ret
 </dataflow>
 <dataflow id="153" from="QAM16_REAL_addr_3" to="real_3" fromId="27" toId="43">
 </dataflow>
-<dataflow id="154" from="QAM16_IMAG_addr_3" to="imag_3" fromId="29" toId="44">
+<dataflow id="154" from="real_3" to="sext_ln54" fromId="43" toId="44">
 </dataflow>
-<dataflow id="155" from="imag_3" to="sext_ln55" fromId="44" toId="45">
+<dataflow id="155" from="QAM16_IMAG_addr_3" to="imag_3" fromId="29" toId="45">
 </dataflow>
 <dataflow id="157" from="_ssdm_op_BitConcatenate.i127.i15.i16.i16.i16.i16.i16.i16.i16" to="combined_data" fromId="156" toId="46">
 </dataflow>
-<dataflow id="158" from="real_3" to="combined_data" fromId="43" toId="46">
+<dataflow id="158" from="imag_3" to="combined_data" fromId="45" toId="46">
 </dataflow>
-<dataflow id="159" from="sext_ln55" to="combined_data" fromId="45" toId="46">
+<dataflow id="159" from="sext_ln54" to="combined_data" fromId="44" toId="46">
 </dataflow>
-<dataflow id="160" from="sext_ln52" to="combined_data" fromId="40" toId="46">
+<dataflow id="160" from="sext_ln53" to="combined_data" fromId="42" toId="46">
 </dataflow>
-<dataflow id="161" from="sext_ln53" to="combined_data" fromId="42" toId="46">
+<dataflow id="161" from="sext_ln52" to="combined_data" fromId="40" toId="46">
 </dataflow>
-<dataflow id="162" from="sext_ln50" to="combined_data" fromId="36" toId="46">
+<dataflow id="162" from="sext_ln51" to="combined_data" fromId="38" toId="46">
 </dataflow>
-<dataflow id="163" from="sext_ln51" to="combined_data" fromId="38" toId="46">
+<dataflow id="163" from="sext_ln50" to="combined_data" fromId="36" toId="46">
 </dataflow>
-<dataflow id="164" from="sext_ln48" to="combined_data" fromId="32" toId="46">
+<dataflow id="164" from="sext_ln49" to="combined_data" fromId="34" toId="46">
 </dataflow>
-<dataflow id="165" from="sext_ln49" to="combined_data" fromId="34" toId="46">
+<dataflow id="165" from="sext_ln48" to="combined_data" fromId="32" toId="46">
 </dataflow>
 <dataflow id="166" from="combined_data" to="sext_ln59" fromId="46" toId="47">
 </dataflow>
-<dataflow id="168" from="_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A" to="write_ln82" fromId="167" toId="48">
+<dataflow id="168" from="_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A" to="write_ln78" fromId="167" toId="48">
 </dataflow>
-<dataflow id="169" from="M_AXIS_V_data_V" to="write_ln82" fromId="77" toId="48">
+<dataflow id="169" from="M_AXIS_V_data_V" to="write_ln78" fromId="77" toId="48">
 </dataflow>
-<dataflow id="170" from="M_AXIS_V_keep_V" to="write_ln82" fromId="78" toId="48">
+<dataflow id="170" from="M_AXIS_V_keep_V" to="write_ln78" fromId="78" toId="48">
 </dataflow>
-<dataflow id="171" from="M_AXIS_V_strb_V" to="write_ln82" fromId="79" toId="48">
+<dataflow id="171" from="M_AXIS_V_strb_V" to="write_ln78" fromId="79" toId="48">
 </dataflow>
-<dataflow id="172" from="M_AXIS_V_last_V" to="write_ln82" fromId="80" toId="48">
+<dataflow id="172" from="M_AXIS_V_last_V" to="write_ln78" fromId="80" toId="48">
 </dataflow>
-<dataflow id="173" from="sext_ln59" to="write_ln82" fromId="47" toId="48">
+<dataflow id="173" from="sext_ln59" to="write_ln78" fromId="47" toId="48">
 </dataflow>
-<dataflow id="175" from="StgValue_174" to="write_ln82" fromId="174" toId="48">
+<dataflow id="175" from="StgValue_174" to="write_ln78" fromId="174" toId="48">
 </dataflow>
-<dataflow id="176" from="StgValue_174" to="write_ln82" fromId="174" toId="48">
+<dataflow id="176" from="StgValue_174" to="write_ln78" fromId="174" toId="48">
 </dataflow>
-<dataflow id="178" from="StgValue_177" to="write_ln82" fromId="177" toId="48">
+<dataflow id="178" from="StgValue_177" to="write_ln78" fromId="177" toId="48">
 </dataflow>
 <dataflow id="180" from="_ssdm_op_SpecPipeline" to="specpipeline_ln36" fromId="179" toId="49">
 </dataflow>
@@ -1352,59 +1352,59 @@ entry:51 %ret_ln84 = ret
 </dataflow>
 <dataflow id="285" from="M_AXIS_V_last_V" to="specbitsmap_ln0" fromId="80" toId="61">
 </dataflow>
-<dataflow id="286" from="_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A" to="write_ln82" fromId="167" toId="62">
+<dataflow id="286" from="_ssdm_op_Write.axis.volatile.i128P0A.i16P0A.i16P0A.i1P0A" to="write_ln78" fromId="167" toId="62">
 </dataflow>
-<dataflow id="287" from="M_AXIS_V_data_V" to="write_ln82" fromId="77" toId="62">
+<dataflow id="287" from="M_AXIS_V_data_V" to="write_ln78" fromId="77" toId="62">
 </dataflow>
-<dataflow id="288" from="M_AXIS_V_keep_V" to="write_ln82" fromId="78" toId="62">
+<dataflow id="288" from="M_AXIS_V_keep_V" to="write_ln78" fromId="78" toId="62">
 </dataflow>
-<dataflow id="289" from="M_AXIS_V_strb_V" to="write_ln82" fromId="79" toId="62">
+<dataflow id="289" from="M_AXIS_V_strb_V" to="write_ln78" fromId="79" toId="62">
 </dataflow>
-<dataflow id="290" from="M_AXIS_V_last_V" to="write_ln82" fromId="80" toId="62">
+<dataflow id="290" from="M_AXIS_V_last_V" to="write_ln78" fromId="80" toId="62">
 </dataflow>
-<dataflow id="291" from="sext_ln59" to="write_ln82" fromId="47" toId="62">
+<dataflow id="291" from="sext_ln59" to="write_ln78" fromId="47" toId="62">
 </dataflow>
-<dataflow id="292" from="StgValue_174" to="write_ln82" fromId="174" toId="62">
+<dataflow id="292" from="StgValue_174" to="write_ln78" fromId="174" toId="62">
 </dataflow>
-<dataflow id="293" from="StgValue_174" to="write_ln82" fromId="174" toId="62">
+<dataflow id="293" from="StgValue_174" to="write_ln78" fromId="174" toId="62">
 </dataflow>
-<dataflow id="294" from="StgValue_177" to="write_ln82" fromId="177" toId="62">
+<dataflow id="294" from="StgValue_177" to="write_ln78" fromId="177" toId="62">
 </dataflow>
-<dataflow id="296" from="_ssdm_op_SpecAXISSideChannel" to="specaxissidechannel_ln84" fromId="295" toId="63">
+<dataflow id="296" from="_ssdm_op_SpecAXISSideChannel" to="specaxissidechannel_ln80" fromId="295" toId="63">
 </dataflow>
-<dataflow id="297" from="M_AXIS_V_data_V" to="specaxissidechannel_ln84" fromId="77" toId="63">
+<dataflow id="297" from="M_AXIS_V_data_V" to="specaxissidechannel_ln80" fromId="77" toId="63">
 </dataflow>
-<dataflow id="298" from="M_AXIS_V_keep_V" to="specaxissidechannel_ln84" fromId="78" toId="63">
+<dataflow id="298" from="M_AXIS_V_keep_V" to="specaxissidechannel_ln80" fromId="78" toId="63">
 </dataflow>
-<dataflow id="299" from="M_AXIS_V_strb_V" to="specaxissidechannel_ln84" fromId="79" toId="63">
+<dataflow id="299" from="M_AXIS_V_strb_V" to="specaxissidechannel_ln80" fromId="79" toId="63">
 </dataflow>
-<dataflow id="301" from="StgValue_300" to="specaxissidechannel_ln84" fromId="300" toId="63">
+<dataflow id="301" from="StgValue_300" to="specaxissidechannel_ln80" fromId="300" toId="63">
 </dataflow>
-<dataflow id="302" from="M_AXIS_V_last_V" to="specaxissidechannel_ln84" fromId="80" toId="63">
+<dataflow id="302" from="M_AXIS_V_last_V" to="specaxissidechannel_ln80" fromId="80" toId="63">
 </dataflow>
-<dataflow id="303" from="StgValue_300" to="specaxissidechannel_ln84" fromId="300" toId="63">
+<dataflow id="303" from="StgValue_300" to="specaxissidechannel_ln80" fromId="300" toId="63">
 </dataflow>
-<dataflow id="304" from="StgValue_300" to="specaxissidechannel_ln84" fromId="300" toId="63">
+<dataflow id="304" from="StgValue_300" to="specaxissidechannel_ln80" fromId="300" toId="63">
 </dataflow>
-<dataflow id="306" from="empty_2" to="specaxissidechannel_ln84" fromId="305" toId="63">
+<dataflow id="306" from="empty_2" to="specaxissidechannel_ln80" fromId="305" toId="63">
 </dataflow>
-<dataflow id="307" from="_ssdm_op_SpecAXISSideChannel" to="specaxissidechannel_ln84" fromId="295" toId="64">
+<dataflow id="307" from="_ssdm_op_SpecAXISSideChannel" to="specaxissidechannel_ln80" fromId="295" toId="64">
 </dataflow>
-<dataflow id="308" from="S_AXIS_V_data_V" to="specaxissidechannel_ln84" fromId="73" toId="64">
+<dataflow id="308" from="S_AXIS_V_data_V" to="specaxissidechannel_ln80" fromId="73" toId="64">
 </dataflow>
-<dataflow id="309" from="S_AXIS_V_keep_V" to="specaxissidechannel_ln84" fromId="74" toId="64">
+<dataflow id="309" from="S_AXIS_V_keep_V" to="specaxissidechannel_ln80" fromId="74" toId="64">
 </dataflow>
-<dataflow id="310" from="S_AXIS_V_strb_V" to="specaxissidechannel_ln84" fromId="75" toId="64">
+<dataflow id="310" from="S_AXIS_V_strb_V" to="specaxissidechannel_ln80" fromId="75" toId="64">
 </dataflow>
-<dataflow id="311" from="StgValue_300" to="specaxissidechannel_ln84" fromId="300" toId="64">
+<dataflow id="311" from="StgValue_300" to="specaxissidechannel_ln80" fromId="300" toId="64">
 </dataflow>
-<dataflow id="312" from="S_AXIS_V_last_V" to="specaxissidechannel_ln84" fromId="76" toId="64">
+<dataflow id="312" from="S_AXIS_V_last_V" to="specaxissidechannel_ln80" fromId="76" toId="64">
 </dataflow>
-<dataflow id="313" from="StgValue_300" to="specaxissidechannel_ln84" fromId="300" toId="64">
+<dataflow id="313" from="StgValue_300" to="specaxissidechannel_ln80" fromId="300" toId="64">
 </dataflow>
-<dataflow id="314" from="StgValue_300" to="specaxissidechannel_ln84" fromId="300" toId="64">
+<dataflow id="314" from="StgValue_300" to="specaxissidechannel_ln80" fromId="300" toId="64">
 </dataflow>
-<dataflow id="316" from="empty_3" to="specaxissidechannel_ln84" fromId="315" toId="64">
+<dataflow id="316" from="empty_3" to="specaxissidechannel_ln80" fromId="315" toId="64">
 </dataflow>
 </dataflows>
 

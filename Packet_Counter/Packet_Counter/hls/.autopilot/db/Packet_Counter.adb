@@ -37,7 +37,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>128</bitwidth>
+            <bitwidth>16</bitwidth>
           </Value>
           <direction>0</direction>
           <if_type>0</if_type>
@@ -73,7 +73,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>16</bitwidth>
+            <bitwidth>2</bitwidth>
           </Value>
           <direction>0</direction>
           <if_type>0</if_type>
@@ -109,7 +109,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>16</bitwidth>
+            <bitwidth>2</bitwidth>
           </Value>
           <direction>0</direction>
           <if_type>0</if_type>
@@ -181,7 +181,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>128</bitwidth>
+            <bitwidth>16</bitwidth>
           </Value>
           <direction>1</direction>
           <if_type>0</if_type>
@@ -217,7 +217,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>16</bitwidth>
+            <bitwidth>2</bitwidth>
           </Value>
           <direction>1</direction>
           <if_type>0</if_type>
@@ -253,7 +253,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>16</bitwidth>
+            <bitwidth>2</bitwidth>
           </Value>
           <direction>1</direction>
           <if_type>0</if_type>
@@ -311,7 +311,7 @@
               <name>cnt_load</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>26</lineNumber>
+              <lineNumber>27</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -327,7 +327,7 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>26</second>
+                      <second>27</second>
                     </item>
                   </second>
                 </item>
@@ -367,7 +367,7 @@
               <name>flag</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>26</lineNumber>
+              <lineNumber>27</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -383,7 +383,7 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>26</second>
+                      <second>27</second>
                     </item>
                   </second>
                 </item>
@@ -424,7 +424,7 @@
               <name>tmp</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>28</lineNumber>
+              <lineNumber>29</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -440,7 +440,7 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>28</second>
+                      <second>29</second>
                     </item>
                   </second>
                 </item>
@@ -473,7 +473,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.64</m_delay>
+          <m_delay>0.45</m_delay>
           <m_topoIndex>1</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -482,10 +482,10 @@
             <Obj>
               <type>0</type>
               <id>28</id>
-              <name>br_ln28</name>
+              <name>br_ln29</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>28</lineNumber>
+              <lineNumber>29</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -501,7 +501,7 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>28</second>
+                      <second>29</second>
                     </item>
                   </second>
                 </item>
@@ -543,7 +543,7 @@
               <name>empty</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>31</lineNumber>
+              <lineNumber>32</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -559,7 +559,7 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>31</second>
+                      <second>32</second>
                     </item>
                   </second>
                 </item>
@@ -575,7 +575,7 @@
               <coreId>147</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>161</bitwidth>
+            <bitwidth>21</bitwidth>
           </Value>
           <oprand_edges>
             <count>6</count>
@@ -604,7 +604,7 @@
               <name>p_0</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>31</lineNumber>
+              <lineNumber>32</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -620,7 +620,7 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>31</second>
+                      <second>32</second>
                     </item>
                   </second>
                 </item>
@@ -636,7 +636,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>128</bitwidth>
+            <bitwidth>16</bitwidth>
           </Value>
           <oprand_edges>
             <count>1</count>
@@ -660,7 +660,7 @@
               <name>p_s</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>31</lineNumber>
+              <lineNumber>32</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -676,7 +676,7 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>31</second>
+                      <second>32</second>
                     </item>
                   </second>
                 </item>
@@ -692,7 +692,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>16</bitwidth>
+            <bitwidth>2</bitwidth>
           </Value>
           <oprand_edges>
             <count>1</count>
@@ -716,7 +716,7 @@
               <name>p_1</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>31</lineNumber>
+              <lineNumber>32</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -732,7 +732,7 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>31</second>
+                      <second>32</second>
                     </item>
                   </second>
                 </item>
@@ -748,7 +748,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>16</bitwidth>
+            <bitwidth>2</bitwidth>
           </Value>
           <oprand_edges>
             <count>1</count>
@@ -769,10 +769,10 @@
             <Obj>
               <type>0</type>
               <id>34</id>
-              <name>M_AXIS_V_data_V_write_ln38</name>
+              <name>M_AXIS_V_data_V_write_ln39</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>38</lineNumber>
+              <lineNumber>39</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -788,7 +788,7 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>38</second>
+                      <second>39</second>
                     </item>
                   </second>
                 </item>
@@ -824,7 +824,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.64</m_delay>
+          <m_delay>0.45</m_delay>
           <m_topoIndex>9</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -833,10 +833,10 @@
             <Obj>
               <type>0</type>
               <id>35</id>
-              <name>add_ln44</name>
+              <name>add_ln45</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>44</lineNumber>
+              <lineNumber>45</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -852,13 +852,13 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>44</second>
+                      <second>45</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>add_ln44_fu_129_p2</rtlName>
+              <rtlName>add_ln45_fu_129_p2</rtlName>
               <control>auto</control>
               <opType>add</opType>
               <implIndex>fabric</implIndex>
@@ -890,10 +890,10 @@
             <Obj>
               <type>0</type>
               <id>36</id>
-              <name>select_ln40</name>
+              <name>select_ln41</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>40</lineNumber>
+              <lineNumber>41</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -909,13 +909,13 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>40</second>
+                      <second>41</second>
                     </item>
                   </second>
                 </item>
               </inlineStackInfo>
               <originalName></originalName>
-              <rtlName>select_ln40_fu_135_p3</rtlName>
+              <rtlName>select_ln41_fu_135_p3</rtlName>
               <control>auto</control>
               <opType>select</opType>
               <implIndex>auto_sel</implIndex>
@@ -948,10 +948,10 @@
             <Obj>
               <type>0</type>
               <id>37</id>
-              <name>cnt_write_ln40</name>
+              <name>cnt_write_ln41</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>40</lineNumber>
+              <lineNumber>41</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -967,7 +967,7 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>40</second>
+                      <second>41</second>
                     </item>
                   </second>
                 </item>
@@ -1006,10 +1006,10 @@
             <Obj>
               <type>0</type>
               <id>38</id>
-              <name>br_ln47</name>
+              <name>br_ln48</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>47</lineNumber>
+              <lineNumber>48</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -1025,7 +1025,7 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>47</second>
+                      <second>48</second>
                     </item>
                   </second>
                 </item>
@@ -1062,10 +1062,10 @@
             <Obj>
               <type>0</type>
               <id>40</id>
-              <name>_ln49</name>
+              <name>_ln50</name>
               <fileName>Packet_Counter.cpp</fileName>
               <fileDirectory>../.</fileDirectory>
-              <lineNumber>49</lineNumber>
+              <lineNumber>50</lineNumber>
               <contextFuncName>Packet_Counter</contextFuncName>
               <contextNormFuncName>Packet_Counter</contextNormFuncName>
               <inlineStackInfo>
@@ -1081,7 +1081,7 @@
                         <first>Packet_Counter.cpp</first>
                         <second>Packet_Counter</second>
                       </first>
-                      <second>49</second>
+                      <second>50</second>
                     </item>
                   </second>
                 </item>
@@ -1145,7 +1145,7 @@
             <bitwidth>16</bitwidth>
           </Value>
           <const_type>0</const_type>
-          <content>895</content>
+          <content>14321</content>
         </item>
         <item class_id_reference="16" object_id="_24">
           <Value>
@@ -1932,7 +1932,7 @@
         <count>7</count>
         <item_version>0</item_version>
         <item>
-          <first>add_ln44_fu_129_p2 ( + ) </first>
+          <first>add_ln45_fu_129_p2 ( + ) </first>
           <second>
             <count>4</count>
             <item_version>0</item_version>
@@ -2034,7 +2034,7 @@
             </item>
             <item>
               <first>(1P1)</first>
-              <second>10</second>
+              <second>14</second>
             </item>
             <item>
               <first>FF</first>
@@ -2047,7 +2047,7 @@
           </second>
         </item>
         <item>
-          <first>select_ln40_fu_135_p3 ( select ) </first>
+          <first>select_ln41_fu_135_p3 ( select ) </first>
           <second>
             <count>5</count>
             <item_version>0</item_version>
@@ -2299,7 +2299,7 @@
             <item_version>0</item_version>
             <item>
               <first>(Bits)</first>
-              <second>128</second>
+              <second>16</second>
             </item>
             <item>
               <first>(Consts)</first>
@@ -2307,7 +2307,7 @@
             </item>
             <item>
               <first>FF</first>
-              <second>128</second>
+              <second>16</second>
             </item>
           </second>
         </item>
@@ -2318,7 +2318,7 @@
             <item_version>0</item_version>
             <item>
               <first>(Bits)</first>
-              <second>16</second>
+              <second>2</second>
             </item>
             <item>
               <first>(Consts)</first>
@@ -2326,7 +2326,7 @@
             </item>
             <item>
               <first>FF</first>
-              <second>16</second>
+              <second>2</second>
             </item>
           </second>
         </item>
@@ -2337,7 +2337,7 @@
             <item_version>0</item_version>
             <item>
               <first>(Bits)</first>
-              <second>16</second>
+              <second>2</second>
             </item>
             <item>
               <first>(Consts)</first>
@@ -2345,7 +2345,7 @@
             </item>
             <item>
               <first>FF</first>
-              <second>16</second>
+              <second>2</second>
             </item>
           </second>
         </item>
@@ -2456,7 +2456,7 @@
         <count>3</count>
         <item_version>0</item_version>
         <item class_id="40" tracking_level="0" version="0">
-          <first>add_ln44_fu_129_p2 ( + ) </first>
+          <first>add_ln45_fu_129_p2 ( + ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -2472,7 +2472,7 @@
           </second>
         </item>
         <item>
-          <first>select_ln40_fu_135_p3 ( select ) </first>
+          <first>select_ln41_fu_135_p3 ( select ) </first>
           <second>
             <count>1</count>
             <item_version>0</item_version>
@@ -2739,7 +2739,7 @@
       <count>6</count>
       <item_version>0</item_version>
       <item class_id="54" tracking_level="0" version="0">
-        <first>add_ln44_fu_129</first>
+        <first>add_ln45_fu_129</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -2779,7 +2779,7 @@
         </second>
       </item>
       <item>
-        <first>select_ln40_fu_135</first>
+        <first>select_ln41_fu_135</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>
@@ -2820,7 +2820,7 @@
         </second>
       </item>
       <item>
-        <first>store_ln40_store_fu_143</first>
+        <first>store_ln41_store_fu_143</first>
         <second>
           <count>1</count>
           <item_version>0</item_version>

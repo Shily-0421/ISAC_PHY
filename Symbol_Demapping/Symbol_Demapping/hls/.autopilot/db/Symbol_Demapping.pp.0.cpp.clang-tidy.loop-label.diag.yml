@@ -49,4 +49,16 @@ Diagnostics:
           ReplacementText: 'VITIS_LOOP_1251_1: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Symbol_Demapping'
+  - DiagnosticName:  xilinx-label-all-loops
+    DiagnosticMessage:
+      Message:         'Added loop label VITIS_LOOP_67_1:  '
+      FilePath:        Symbol_Demapping.cpp
+      FileOffset:      67
+      Replacements:
+        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Symbol_Demapping\Symbol_Demapping\hls\.autopilot\db\Symbol_Demapping.pp.0.cpp'
+          Offset:          2238261
+          Length:          0
+          ReplacementText: 'VITIS_LOOP_67_1: '
+    Level:           Remark
+    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Symbol_Demapping'
 ...

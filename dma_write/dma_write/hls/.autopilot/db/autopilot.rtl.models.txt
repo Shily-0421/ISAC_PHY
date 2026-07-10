@@ -1,8 +1,0 @@
-dma_write_gmem_m_axi
-dma_write_control_s_axi
-dma_write_regslice_both
-dma_write_regslice_both
-dma_write_regslice_both
-dma_write_regslice_both
-dma_write_flow_control_loop_pipe_no_ap_cont
-dma_write

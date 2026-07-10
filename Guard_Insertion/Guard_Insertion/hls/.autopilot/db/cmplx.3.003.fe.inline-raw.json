@@ -1,0 +1,20 @@
+{
+  "0": {
+    "basicblocks": 7,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 3,
+    "file": "Guard_Insertion.cpp",
+    "fileloc": 10,
+    "instructions": 151,
+    "loads": {
+      "L": 8
+    },
+    "memory_accesses": 27,
+    "name": "Guard_Insertion",
+    "stores": {
+      "L": 14
+    },
+    "total_instructions": 151
+  }
+}

@@ -6,7 +6,7 @@
 
 `timescale 1 ns / 1 ps 
 
-(* CORE_GENERATION_INFO="SSB_Insertion_SSB_Insertion,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.588000,HLS_SYN_LAT=4,HLS_SYN_TPT=1,HLS_SYN_MEM=14,HLS_SYN_DSP=0,HLS_SYN_FF=227,HLS_SYN_LUT=359,HLS_VERSION=2025_2}" *)
+(* CORE_GENERATION_INFO="SSB_Insertion_SSB_Insertion,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.035000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.597750,HLS_SYN_LAT=4,HLS_SYN_TPT=1,HLS_SYN_MEM=14,HLS_SYN_DSP=0,HLS_SYN_FF=228,HLS_SYN_LUT=361,HLS_VERSION=2025_2}" *)
 
 (* DowngradeIPIdentifiedWarnings="yes" *)
 module SSB_Insertion (
@@ -56,8 +56,8 @@ reg   [1:0] state;
 reg   [12:0] cnt_s1;
 wire   [12:0] SEQ_SSB_address0;
 wire   [31:0] SEQ_SSB_q0;
-reg   [15:0] cnt_s2;
-reg   [8:0] cnt_s3;
+reg   [19:0] cnt_s2;
+reg   [5:0] cnt_s3;
 reg    S_AXIS_TDATA_blk_n;
 reg   [0:0] ap_CS_iter0_fsm;
 wire    ap_CS_iter0_fsm_state1;
@@ -103,15 +103,15 @@ wire   [1:0] select_ln51_1_fu_267_p3;
 wire   [1:0] select_ln87_1_cast_fu_317_p3;
 wire   [0:0] tmp_nbreadreq_fu_122_p6;
 wire   [12:0] select_ln51_fu_259_p3;
-wire   [15:0] select_ln65_fu_215_p3;
-wire   [8:0] select_ln87_fu_303_p3;
+wire   [19:0] select_ln65_fu_215_p3;
+wire   [5:0] select_ln87_fu_303_p3;
 reg    SEQ_SSB_ce0_local;
 wire   [0:0] icmp_ln65_fu_203_p2;
-wire   [15:0] add_ln70_fu_209_p2;
+wire   [19:0] add_ln70_fu_209_p2;
 wire   [0:0] icmp_ln51_fu_247_p2;
 wire   [12:0] add_ln56_fu_253_p2;
 wire   [0:0] icmp_ln87_fu_291_p2;
-wire   [8:0] add_ln92_fu_297_p2;
+wire   [5:0] add_ln92_fu_297_p2;
 wire   [0:0] xor_ln87_fu_311_p2;
 reg   [0:0] ap_NS_iter0_fsm;
 reg   [1:0] ap_NS_iter1_fsm;
@@ -164,8 +164,8 @@ wire    ap_ce_reg;
 initial begin
 #0 state = 2'd0;
 #0 cnt_s1 = 13'd0;
-#0 cnt_s2 = 16'd0;
-#0 cnt_s3 = 9'd0;
+#0 cnt_s2 = 20'd0;
+#0 cnt_s3 = 6'd0;
 #0 ap_CS_iter0_fsm = 1'd1;
 #0 ap_CS_iter1_fsm = 2'd1;
 #0 ap_CS_iter2_fsm = 2'd1;
@@ -644,9 +644,9 @@ assign S_AXIS_TREADY = regslice_both_S_AXIS_V_data_V_U_ack_in;
 
 assign add_ln56_fu_253_p2 = (cnt_s1 + 13'd1);
 
-assign add_ln70_fu_209_p2 = (cnt_s2 + 16'd1);
+assign add_ln70_fu_209_p2 = (cnt_s2 + 20'd1);
 
-assign add_ln92_fu_297_p2 = (cnt_s3 + 9'd1);
+assign add_ln92_fu_297_p2 = (cnt_s3 + 6'd1);
 
 assign ap_CS_iter0_fsm_state1 = ap_CS_iter0_fsm[32'd0];
 
@@ -684,9 +684,9 @@ end
 
 assign icmp_ln51_fu_247_p2 = ((cnt_s1 > 13'd4350) ? 1'b1 : 1'b0);
 
-assign icmp_ln65_fu_203_p2 = ((cnt_s2 > 16'd65278) ? 1'b1 : 1'b0);
+assign icmp_ln65_fu_203_p2 = ((cnt_s2 > 20'd552702) ? 1'b1 : 1'b0);
 
-assign icmp_ln87_fu_291_p2 = ((cnt_s3 > 9'd349) ? 1'b1 : 1'b0);
+assign icmp_ln87_fu_291_p2 = ((cnt_s3 > 6'd41) ? 1'b1 : 1'b0);
 
 assign out_last_fu_347_p2 = ((cnt_s1_load_reg_376 == 13'd4351) ? 1'b1 : 1'b0);
 
@@ -696,11 +696,11 @@ assign select_ln51_fu_259_p3 = ((icmp_ln51_fu_247_p2[0:0] == 1'b1) ? 13'd0 : add
 
 assign select_ln65_1_fu_223_p3 = ((icmp_ln65_fu_203_p2[0:0] == 1'b1) ? 2'd3 : 2'd2);
 
-assign select_ln65_fu_215_p3 = ((icmp_ln65_fu_203_p2[0:0] == 1'b1) ? 16'd0 : add_ln70_fu_209_p2);
+assign select_ln65_fu_215_p3 = ((icmp_ln65_fu_203_p2[0:0] == 1'b1) ? 20'd0 : add_ln70_fu_209_p2);
 
 assign select_ln87_1_cast_fu_317_p3 = ((xor_ln87_fu_311_p2[0:0] == 1'b1) ? 2'd3 : 2'd0);
 
-assign select_ln87_fu_303_p3 = ((icmp_ln87_fu_291_p2[0:0] == 1'b1) ? 9'd0 : add_ln92_fu_297_p2);
+assign select_ln87_fu_303_p3 = ((icmp_ln87_fu_291_p2[0:0] == 1'b1) ? 6'd0 : add_ln92_fu_297_p2);
 
 assign state_load_load_fu_169_p1 = state;
 

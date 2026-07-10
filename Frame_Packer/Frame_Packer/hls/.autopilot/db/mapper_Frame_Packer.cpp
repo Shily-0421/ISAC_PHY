@@ -259,8 +259,8 @@ static AESL_RUNTIME_BC __xlx_M_AXIS_V_strb_V_V_size_Reader("../tv/stream_size/st
 unsigned int ap_apatb_M_AXIS_V_last_V_cap_bc;
 static AESL_RUNTIME_BC __xlx_M_AXIS_V_last_V_V_size_Reader("../tv/stream_size/stream_size_out_M_AXIS_V_last_V.dat");
 using hls::sim::Byte;
-extern "C" void Frame_Packer(volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *);
-extern "C" void apatb_Frame_Packer_hw(volatile void * __xlx_apatb_param_S_AXIS_V_data_V, volatile void * __xlx_apatb_param_S_AXIS_V_keep_V, volatile void * __xlx_apatb_param_S_AXIS_V_strb_V, volatile void * __xlx_apatb_param_S_AXIS_V_last_V, volatile void * __xlx_apatb_param_M_AXIS_V_data_V, volatile void * __xlx_apatb_param_M_AXIS_V_keep_V, volatile void * __xlx_apatb_param_M_AXIS_V_strb_V, volatile void * __xlx_apatb_param_M_AXIS_V_last_V, volatile void * __xlx_apatb_param_dbg_N_phy_frame, volatile void * __xlx_apatb_param_dbg_n_phy_frame_r, volatile void * __xlx_apatb_param_dbg_cnt) {
+extern "C" void Frame_Packer(volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *, volatile void *);
+extern "C" void apatb_Frame_Packer_hw(volatile void * __xlx_apatb_param_S_AXIS_V_data_V, volatile void * __xlx_apatb_param_S_AXIS_V_keep_V, volatile void * __xlx_apatb_param_S_AXIS_V_strb_V, volatile void * __xlx_apatb_param_S_AXIS_V_last_V, volatile void * __xlx_apatb_param_M_AXIS_V_data_V, volatile void * __xlx_apatb_param_M_AXIS_V_keep_V, volatile void * __xlx_apatb_param_M_AXIS_V_strb_V, volatile void * __xlx_apatb_param_M_AXIS_V_last_V) {
 using hls::sim::createStream;
 auto* sS_AXIS_V_data_V = createStream((hls::stream<short>*)__xlx_apatb_param_S_AXIS_V_data_V);
 auto* sS_AXIS_V_keep_V = createStream((hls::stream<char>*)__xlx_apatb_param_S_AXIS_V_keep_V);
@@ -283,7 +283,7 @@ auto* sM_AXIS_V_strb_V = createStream((hls::stream<char>*)__xlx_apatb_param_M_AX
   char* __xlx_M_AXIS_V_last_V_input_buffer= new char[ap_apatb_M_AXIS_V_last_V_cap_bc];
 auto* sM_AXIS_V_last_V = createStream((hls::stream<char>*)__xlx_apatb_param_M_AXIS_V_last_V);
   // DUT call
-  Frame_Packer(sS_AXIS_V_data_V->data<short>(), sS_AXIS_V_keep_V->data<char>(), sS_AXIS_V_strb_V->data<char>(), sS_AXIS_V_last_V->data<char>(), sM_AXIS_V_data_V->data<short>(), sM_AXIS_V_keep_V->data<char>(), sM_AXIS_V_strb_V->data<char>(), sM_AXIS_V_last_V->data<char>(), __xlx_apatb_param_dbg_N_phy_frame, __xlx_apatb_param_dbg_n_phy_frame_r, __xlx_apatb_param_dbg_cnt);
+  Frame_Packer(sS_AXIS_V_data_V->data<short>(), sS_AXIS_V_keep_V->data<char>(), sS_AXIS_V_strb_V->data<char>(), sS_AXIS_V_last_V->data<char>(), sM_AXIS_V_data_V->data<short>(), sM_AXIS_V_keep_V->data<char>(), sM_AXIS_V_strb_V->data<char>(), sM_AXIS_V_last_V->data<char>());
 sS_AXIS_V_data_V->transfer((hls::stream<short>*)__xlx_apatb_param_S_AXIS_V_data_V);
 sS_AXIS_V_keep_V->transfer((hls::stream<char>*)__xlx_apatb_param_S_AXIS_V_keep_V);
 sS_AXIS_V_strb_V->transfer((hls::stream<char>*)__xlx_apatb_param_S_AXIS_V_strb_V);

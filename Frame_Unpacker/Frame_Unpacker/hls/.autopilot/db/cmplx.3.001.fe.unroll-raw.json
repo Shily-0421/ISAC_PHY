@@ -1,38 +1,20 @@
 {
   "0": {
-    "basicblocks": 43,
-    "calls": "1 1 1 1 1 1",
-    "control_depth": 4,
-    "def_use_depth": 4,
-    "file": "Frame_Unpacker.cpp",
-    "fileloc": 91,
-    "instructions": 929,
-    "loads": {
-      "L": 82
-    },
-    "memory_accesses": 140,
-    "name": "Frame_Unpacker",
-    "stores": {
-      "L": 40
-    },
-    "total_instructions": 1039
-  },
-  "1": {
-    "basicblocks": 1,
+    "basicblocks": 5,
     "calls": "",
     "control_depth": 0,
-    "def_use_depth": 1,
+    "def_use_depth": 3,
     "file": "Frame_Unpacker.cpp",
-    "fileloc": 99,
-    "instructions": 6,
+    "fileloc": 24,
+    "instructions": 125,
     "loads": {
-      "L": 1
+      "L": 5
     },
-    "memory_accesses": 0,
-    "name": "operator()",
+    "memory_accesses": 15,
+    "name": "Frame_Unpacker",
     "stores": {
-      "L": 3
+      "L": 6
     },
-    "total_instructions": 10
+    "total_instructions": 134
   }
 }

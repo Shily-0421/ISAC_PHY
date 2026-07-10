@@ -567,9 +567,9 @@ if.then:0 %store_ln35 = store i12 0, i12 %cnt_s1
 </and_exp></or_exp>
 </condition>
 
-<Node id="56" bw="3" op_0_bw="3">
+<Node id="56" bw="6" op_0_bw="6">
 <![CDATA[
-if.then:1 %cnt_loop_load = load i3 %cnt_loop
+if.then:1 %cnt_loop_load = load i6 %cnt_loop
 
 ]]></Node>
 <StgValue><ssdm name="cnt_loop_load"/></StgValue>
@@ -584,9 +584,9 @@ if.then:1 %cnt_loop_load = load i3 %cnt_loop
 </and_exp></or_exp>
 </condition>
 
-<Node id="57" bw="3" op_0_bw="3" op_1_bw="3">
+<Node id="57" bw="6" op_0_bw="6" op_1_bw="6">
 <![CDATA[
-if.then:2 %add_ln41 = add i3 %cnt_loop_load, i3 1
+if.then:2 %add_ln41 = add i6 %cnt_loop_load, i6 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln41"/></StgValue>
@@ -601,9 +601,9 @@ if.then:2 %add_ln41 = add i3 %cnt_loop_load, i3 1
 </and_exp></or_exp>
 </condition>
 
-<Node id="58" bw="1" op_0_bw="3" op_1_bw="3">
+<Node id="58" bw="1" op_0_bw="6" op_1_bw="6">
 <![CDATA[
-if.then:3 %icmp_ln36 = icmp_ne  i3 %cnt_loop_load, i3 7
+if.then:3 %icmp_ln36 = icmp_ne  i6 %cnt_loop_load, i6 63
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln36"/></StgValue>
@@ -618,9 +618,9 @@ if.then:3 %icmp_ln36 = icmp_ne  i3 %cnt_loop_load, i3 7
 </and_exp></or_exp>
 </condition>
 
-<Node id="59" bw="0" op_0_bw="3" op_1_bw="3" op_2_bw="0">
+<Node id="59" bw="0" op_0_bw="6" op_1_bw="6" op_2_bw="0">
 <![CDATA[
-if.then:4 %store_ln41 = store i3 %add_ln41, i3 %cnt_loop
+if.then:4 %store_ln41 = store i6 %add_ln41, i6 %cnt_loop
 
 ]]></Node>
 <StgValue><ssdm name="store_ln41"/></StgValue>

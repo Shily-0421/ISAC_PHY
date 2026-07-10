@@ -18,18 +18,18 @@ C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CR
       ^
       VITIS_LOOP_1251_1: 
 C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:5801:7: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:50033:9: remark: Added loop label VITIS_LOOP_31_1:   [xilinx-label-all-loops]
+C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:50047:9: remark: Added loop label VITIS_LOOP_45_1:   [xilinx-label-all-loops]
         for (uint8_t j = 0; j < 16; j++) {
         ^
-        VITIS_LOOP_31_1: 
-C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:50033:9: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:50067:9: remark: Added loop label VITIS_LOOP_65_2:   [xilinx-label-all-loops]
+        VITIS_LOOP_45_1: 
+C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:50047:9: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:50082:9: remark: Added loop label VITIS_LOOP_80_2:   [xilinx-label-all-loops]
         for (uint8_t j = 0; j < 16; j++) {
         ^
-        VITIS_LOOP_65_2: 
-C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:50067:9: note: FIX-IT applied suggested code changes
-C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:50097:9: remark: Added loop label VITIS_LOOP_95_3:   [xilinx-label-all-loops]
-        for (uint8_t i = 0; i < 16; i++) {
+        VITIS_LOOP_80_2: 
+C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:50082:9: note: FIX-IT applied suggested code changes
+C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:50112:9: remark: Added loop label VITIS_LOOP_110_3:   [xilinx-label-all-loops]
+        for (uint8_t j = 0; j < 16; j++) {
         ^
-        VITIS_LOOP_95_3: 
-C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:50097:9: note: FIX-IT applied suggested code changes
+        VITIS_LOOP_110_3: 
+C:\Project\2025_ISAC\HLS_Repository\CRC_Encoder\CRC_Encoder\hls\.autopilot\db\CRC_Encoder.pp.0.cpp:50112:9: note: FIX-IT applied suggested code changes

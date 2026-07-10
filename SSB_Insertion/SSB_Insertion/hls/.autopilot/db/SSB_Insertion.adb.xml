@@ -392,9 +392,9 @@ sw.bb4362:4 %p_2 = extractvalue i41 %empty
 </and_exp></or_exp>
 </condition>
 
-<Node id="39" bw="16" op_0_bw="16">
+<Node id="39" bw="20" op_0_bw="20">
 <![CDATA[
-sw.bb4362:6 %cnt_s2_load = load i16 %cnt_s2
+sw.bb4362:6 %cnt_s2_load = load i20 %cnt_s2
 
 ]]></Node>
 <StgValue><ssdm name="cnt_s2_load"/></StgValue>
@@ -408,9 +408,9 @@ sw.bb4362:6 %cnt_s2_load = load i16 %cnt_s2
 </and_exp></or_exp>
 </condition>
 
-<Node id="40" bw="1" op_0_bw="16" op_1_bw="16">
+<Node id="40" bw="1" op_0_bw="20" op_1_bw="20">
 <![CDATA[
-sw.bb4362:7 %icmp_ln65 = icmp_ugt  i16 %cnt_s2_load, i16 65278
+sw.bb4362:7 %icmp_ln65 = icmp_ugt  i20 %cnt_s2_load, i20 552702
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln65"/></StgValue>
@@ -424,9 +424,9 @@ sw.bb4362:7 %icmp_ln65 = icmp_ugt  i16 %cnt_s2_load, i16 65278
 </and_exp></or_exp>
 </condition>
 
-<Node id="41" bw="16" op_0_bw="16" op_1_bw="16">
+<Node id="41" bw="20" op_0_bw="20" op_1_bw="20">
 <![CDATA[
-sw.bb4362:8 %add_ln70 = add i16 %cnt_s2_load, i16 1
+sw.bb4362:8 %add_ln70 = add i20 %cnt_s2_load, i20 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln70"/></StgValue>
@@ -440,9 +440,9 @@ sw.bb4362:8 %add_ln70 = add i16 %cnt_s2_load, i16 1
 </and_exp></or_exp>
 </condition>
 
-<Node id="42" bw="16" op_0_bw="1" op_1_bw="16" op_2_bw="16">
+<Node id="42" bw="20" op_0_bw="1" op_1_bw="20" op_2_bw="20">
 <![CDATA[
-sw.bb4362:9 %select_ln65 = select i1 %icmp_ln65, i16 0, i16 %add_ln70
+sw.bb4362:9 %select_ln65 = select i1 %icmp_ln65, i20 0, i20 %add_ln70
 
 ]]></Node>
 <StgValue><ssdm name="select_ln65"/></StgValue>
@@ -472,9 +472,9 @@ sw.bb4362:10 %select_ln65_1 = select i1 %icmp_ln65, i2 3, i2 2
 </and_exp></or_exp>
 </condition>
 
-<Node id="44" bw="0" op_0_bw="16" op_1_bw="16" op_2_bw="0">
+<Node id="44" bw="0" op_0_bw="20" op_1_bw="20" op_2_bw="0">
 <![CDATA[
-sw.bb4362:11 %store_ln65 = store i16 %select_ln65, i16 %cnt_s2
+sw.bb4362:11 %store_ln65 = store i20 %select_ln65, i20 %cnt_s2
 
 ]]></Node>
 <StgValue><ssdm name="store_ln65"/></StgValue>
@@ -616,9 +616,9 @@ sw.bb4352:11 %store_ln51 = store i2 %select_ln51_1, i2 %state
 </and_exp></or_exp>
 </condition>
 
-<Node id="63" bw="9" op_0_bw="9">
+<Node id="63" bw="6" op_0_bw="6">
 <![CDATA[
-sw.bb4371:1 %cnt_s3_load = load i9 %cnt_s3
+sw.bb4371:1 %cnt_s3_load = load i6 %cnt_s3
 
 ]]></Node>
 <StgValue><ssdm name="cnt_s3_load"/></StgValue>
@@ -632,9 +632,9 @@ sw.bb4371:1 %cnt_s3_load = load i9 %cnt_s3
 </and_exp></or_exp>
 </condition>
 
-<Node id="64" bw="1" op_0_bw="9" op_1_bw="9">
+<Node id="64" bw="1" op_0_bw="6" op_1_bw="6">
 <![CDATA[
-sw.bb4371:2 %icmp_ln87 = icmp_ugt  i9 %cnt_s3_load, i9 349
+sw.bb4371:2 %icmp_ln87 = icmp_ugt  i6 %cnt_s3_load, i6 41
 
 ]]></Node>
 <StgValue><ssdm name="icmp_ln87"/></StgValue>
@@ -648,9 +648,9 @@ sw.bb4371:2 %icmp_ln87 = icmp_ugt  i9 %cnt_s3_load, i9 349
 </and_exp></or_exp>
 </condition>
 
-<Node id="65" bw="9" op_0_bw="9" op_1_bw="9">
+<Node id="65" bw="6" op_0_bw="6" op_1_bw="6">
 <![CDATA[
-sw.bb4371:3 %add_ln92 = add i9 %cnt_s3_load, i9 1
+sw.bb4371:3 %add_ln92 = add i6 %cnt_s3_load, i6 1
 
 ]]></Node>
 <StgValue><ssdm name="add_ln92"/></StgValue>
@@ -664,9 +664,9 @@ sw.bb4371:3 %add_ln92 = add i9 %cnt_s3_load, i9 1
 </and_exp></or_exp>
 </condition>
 
-<Node id="66" bw="9" op_0_bw="1" op_1_bw="9" op_2_bw="9">
+<Node id="66" bw="6" op_0_bw="1" op_1_bw="6" op_2_bw="6">
 <![CDATA[
-sw.bb4371:4 %select_ln87 = select i1 %icmp_ln87, i9 0, i9 %add_ln92
+sw.bb4371:4 %select_ln87 = select i1 %icmp_ln87, i6 0, i6 %add_ln92
 
 ]]></Node>
 <StgValue><ssdm name="select_ln87"/></StgValue>
@@ -712,9 +712,9 @@ sw.bb4371:6 %select_ln87_1_cast = select i1 %xor_ln87, i2 3, i2 0
 </and_exp></or_exp>
 </condition>
 
-<Node id="69" bw="0" op_0_bw="9" op_1_bw="9" op_2_bw="0">
+<Node id="69" bw="0" op_0_bw="6" op_1_bw="6" op_2_bw="0">
 <![CDATA[
-sw.bb4371:7 %store_ln87 = store i9 %select_ln87, i9 %cnt_s3
+sw.bb4371:7 %store_ln87 = store i6 %select_ln87, i6 %cnt_s3
 
 ]]></Node>
 <StgValue><ssdm name="store_ln87"/></StgValue>

@@ -2,7 +2,9 @@
 #include <ap_axi_sdata.h>
 #include <cstdint>
 
-#define FFT_SIZE 4096
+#define CRC_SIZE 16
+#define BIT_WIDTH 16
+#define PHY_FRAME_LEN 709632 // 88704 Byte 44352 Word
 
 typedef ap_axiu<16, 0, 0, 0> axis_data_t;
 typedef ap_axiu<16, 2, 0, 0> axis_crc_t;
@@ -27,11 +29,11 @@ void CRC_Decoder (
         return out;
     };
 
-    static uint16_t cnt = 0;
+    static uint32_t i = 0;
 
 	static ap_uint<1> lfsr_q[16], lfsr_c[16];
 
-    if (cnt == 0) {
+    if (i == 0) {
 
         axis_data_t in;
         ap_uint<16> in_data;
@@ -63,9 +65,9 @@ void CRC_Decoder (
         lfsr_c[14] = lfsr_q[2] ^ lfsr_q[6] ^ lfsr_q[9] ^ lfsr_q[10] ^ in_data[2] ^ in_data[6] ^ in_data[9] ^ in_data[10];
         lfsr_c[15] = lfsr_q[3] ^ lfsr_q[7] ^ lfsr_q[10] ^ lfsr_q[11] ^ in_data[3] ^ in_data[7] ^ in_data[10] ^ in_data[11];
 
-        cnt++;
+        i++;
     }
-    else if (cnt < FFT_SIZE / 4 - 1) {
+    else if (i < (PHY_FRAME_LEN - CRC_SIZE) / BIT_WIDTH) {
 
         axis_data_t in;
         ap_uint<16> in_data;
@@ -97,7 +99,7 @@ void CRC_Decoder (
         lfsr_c[14] = lfsr_q[2] ^ lfsr_q[6] ^ lfsr_q[9] ^ lfsr_q[10] ^ in_data[2] ^ in_data[6] ^ in_data[9] ^ in_data[10];
         lfsr_c[15] = lfsr_q[3] ^ lfsr_q[7] ^ lfsr_q[10] ^ lfsr_q[11] ^ in_data[3] ^ in_data[7] ^ in_data[10] ^ in_data[11];
 
-        cnt++;
+        i++;
 
     }
     else {
@@ -120,7 +122,7 @@ void CRC_Decoder (
 
         M_AXI.write(data_to_crc(in, 1, crc_res)); // 0b10: CRC True, 0b11: CRC False
 
-        cnt = 0;
+        i = 0;
 
     }
 }

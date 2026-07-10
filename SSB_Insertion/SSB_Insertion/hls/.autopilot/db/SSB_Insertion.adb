@@ -810,7 +810,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>16</bitwidth>
+            <bitwidth>20</bitwidth>
           </Value>
           <oprand_edges>
             <count>1</count>
@@ -819,9 +819,9 @@
           </oprand_edges>
           <opcode>load</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isOnCriticalPath>1</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
-          <m_isStartOfPath>0</m_isStartOfPath>
+          <m_isStartOfPath>1</m_isStartOfPath>
           <m_delay>0.00</m_delay>
           <m_topoIndex>8</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
@@ -876,10 +876,10 @@
           </oprand_edges>
           <opcode>icmp</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isOnCriticalPath>1</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.85</m_delay>
+          <m_delay>0.89</m_delay>
           <m_topoIndex>9</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -923,7 +923,7 @@
               <coreId>1</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>16</bitwidth>
+            <bitwidth>20</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
@@ -936,7 +936,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.85</m_delay>
+          <m_delay>0.89</m_delay>
           <m_topoIndex>10</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -980,7 +980,7 @@
               <coreId>73</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>16</bitwidth>
+            <bitwidth>20</bitwidth>
           </Value>
           <oprand_edges>
             <count>3</count>
@@ -994,7 +994,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.35</m_delay>
+          <m_delay>0.36</m_delay>
           <m_topoIndex>11</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -1049,7 +1049,7 @@
           </oprand_edges>
           <opcode>select</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isOnCriticalPath>1</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.17</m_delay>
@@ -1165,7 +1165,7 @@
           </oprand_edges>
           <opcode>store</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>0</m_isOnCriticalPath>
+          <m_isOnCriticalPath>1</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.52</m_delay>
@@ -2067,7 +2067,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>9</bitwidth>
+            <bitwidth>6</bitwidth>
           </Value>
           <oprand_edges>
             <count>1</count>
@@ -2076,9 +2076,9 @@
           </oprand_edges>
           <opcode>load</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>1</m_isOnCriticalPath>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
-          <m_isStartOfPath>1</m_isStartOfPath>
+          <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
           <m_topoIndex>22</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
@@ -2133,10 +2133,10 @@
           </oprand_edges>
           <opcode>icmp</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>1</m_isOnCriticalPath>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.77</m_delay>
+          <m_delay>0.78</m_delay>
           <m_topoIndex>23</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -2180,7 +2180,7 @@
               <coreId>1</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>9</bitwidth>
+            <bitwidth>6</bitwidth>
           </Value>
           <oprand_edges>
             <count>2</count>
@@ -2193,7 +2193,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.77</m_delay>
+          <m_delay>0.78</m_delay>
           <m_topoIndex>24</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -2237,7 +2237,7 @@
               <coreId>73</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>9</bitwidth>
+            <bitwidth>6</bitwidth>
           </Value>
           <oprand_edges>
             <count>3</count>
@@ -2251,7 +2251,7 @@
           <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
-          <m_delay>0.39</m_delay>
+          <m_delay>0.38</m_delay>
           <m_topoIndex>25</m_topoIndex>
           <m_clusterGroupNumber>-1</m_clusterGroupNumber>
         </item>
@@ -2305,7 +2305,7 @@
           </oprand_edges>
           <opcode>xor</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>1</m_isOnCriticalPath>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.00</m_delay>
@@ -2363,7 +2363,7 @@
           </oprand_edges>
           <opcode>select</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>1</m_isOnCriticalPath>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.28</m_delay>
@@ -2479,7 +2479,7 @@
           </oprand_edges>
           <opcode>store</opcode>
           <m_Display>0</m_Display>
-          <m_isOnCriticalPath>1</m_isOnCriticalPath>
+          <m_isOnCriticalPath>0</m_isOnCriticalPath>
           <m_isLCDNode>0</m_isLCDNode>
           <m_isStartOfPath>0</m_isStartOfPath>
           <m_delay>0.52</m_delay>
@@ -3267,10 +3267,10 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>16</bitwidth>
+            <bitwidth>20</bitwidth>
           </Value>
           <const_type>0</const_type>
-          <content>65278</content>
+          <content>552702</content>
         </item>
         <item class_id_reference="16" object_id="_66">
           <Value>
@@ -3298,7 +3298,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>16</bitwidth>
+            <bitwidth>20</bitwidth>
           </Value>
           <const_type>0</const_type>
           <content>1</content>
@@ -3329,7 +3329,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>16</bitwidth>
+            <bitwidth>20</bitwidth>
           </Value>
           <const_type>0</const_type>
           <content>0</content>
@@ -3422,10 +3422,10 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>9</bitwidth>
+            <bitwidth>6</bitwidth>
           </Value>
           <const_type>0</const_type>
-          <content>349</content>
+          <content>41</content>
         </item>
         <item class_id_reference="16" object_id="_71">
           <Value>
@@ -3453,7 +3453,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>9</bitwidth>
+            <bitwidth>6</bitwidth>
           </Value>
           <const_type>0</const_type>
           <content>1</content>
@@ -3484,7 +3484,7 @@
               <coreId>4294967295</coreId>
               <rtlModuleName></rtlModuleName>
             </Obj>
-            <bitwidth>9</bitwidth>
+            <bitwidth>6</bitwidth>
           </Value>
           <const_type>0</const_type>
           <content>0</content>
@@ -5300,7 +5300,7 @@
             <item_version>0</item_version>
             <item>
               <first>(0P0)</first>
-              <second>16</second>
+              <second>20</second>
             </item>
             <item>
               <first>(1P1)</first>
@@ -5312,7 +5312,7 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>23</second>
+              <second>27</second>
             </item>
           </second>
         </item>
@@ -5323,7 +5323,7 @@
             <item_version>0</item_version>
             <item>
               <first>(0P0)</first>
-              <second>9</second>
+              <second>6</second>
             </item>
             <item>
               <first>(1P1)</first>
@@ -5335,7 +5335,7 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>16</second>
+              <second>13</second>
             </item>
           </second>
         </item>
@@ -5484,11 +5484,11 @@
             <item_version>0</item_version>
             <item>
               <first>(0P0)</first>
-              <second>16</second>
+              <second>20</second>
             </item>
             <item>
               <first>(1P1)</first>
-              <second>10</second>
+              <second>20</second>
             </item>
             <item>
               <first>FF</first>
@@ -5496,7 +5496,7 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>23</second>
+              <second>27</second>
             </item>
           </second>
         </item>
@@ -5507,11 +5507,11 @@
             <item_version>0</item_version>
             <item>
               <first>(0P0)</first>
-              <second>9</second>
+              <second>6</second>
             </item>
             <item>
               <first>(1P1)</first>
-              <second>9</second>
+              <second>6</second>
             </item>
             <item>
               <first>FF</first>
@@ -5519,7 +5519,7 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>16</second>
+              <second>13</second>
             </item>
           </second>
         </item>
@@ -5642,7 +5642,7 @@
             </item>
             <item>
               <first>(2P2)</first>
-              <second>16</second>
+              <second>20</second>
             </item>
             <item>
               <first>FF</first>
@@ -5650,7 +5650,7 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>16</second>
+              <second>19</second>
             </item>
           </second>
         </item>
@@ -5696,7 +5696,7 @@
             </item>
             <item>
               <first>(2P2)</first>
-              <second>9</second>
+              <second>6</second>
             </item>
             <item>
               <first>FF</first>
@@ -5704,7 +5704,7 @@
             </item>
             <item>
               <first>LUT</first>
-              <second>9</second>
+              <second>6</second>
             </item>
           </second>
         </item>
@@ -6238,7 +6238,7 @@
             <item_version>0</item_version>
             <item>
               <first>(Bits)</first>
-              <second>16</second>
+              <second>20</second>
             </item>
             <item>
               <first>(Consts)</first>
@@ -6246,7 +6246,7 @@
             </item>
             <item>
               <first>FF</first>
-              <second>16</second>
+              <second>20</second>
             </item>
           </second>
         </item>
@@ -6257,7 +6257,7 @@
             <item_version>0</item_version>
             <item>
               <first>(Bits)</first>
-              <second>9</second>
+              <second>6</second>
             </item>
             <item>
               <first>(Consts)</first>
@@ -6265,7 +6265,7 @@
             </item>
             <item>
               <first>FF</first>
-              <second>9</second>
+              <second>6</second>
             </item>
           </second>
         </item>

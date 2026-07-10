@@ -50043,7 +50043,7 @@ __attribute__((sdx_kernel("Pilot_Extraction", 0))) void Pilot_Extraction(
             M_AXIS.write(S_AXIS.read());
             if (cnt_s1 >= (4096 + 256) - 1) {
                 cnt_s1 = 0;
-                if (cnt_loop >= 8 - 1) {
+                if (cnt_loop >= 64 - 1) {
                     cnt_loop = 0;
                     state = (unsigned(3));
                 }
@@ -50075,7 +50075,7 @@ __attribute__((sdx_kernel("Pilot_Extraction", 0))) void Pilot_Extraction(
         case (unsigned(3)): {
 
             S_AXIS.read();
-            if (cnt_s3 >= 352 - 1 - 1) {
+            if (cnt_s3 >= 44 - 1 - 1) {
                 cnt_s3 = 0;
                 state = (unsigned(0));
             }

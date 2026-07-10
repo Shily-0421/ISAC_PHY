@@ -9,8 +9,8 @@
 <ProductFamily>zynquplusRFSOC</ProductFamily>
 <Part>xczu47dr-ffve1156-2-i</Part>
 <TopModelName>CRC_Decoder</TopModelName>
-<TargetClockPeriod>2.04</TargetClockPeriod>
-<ClockUncertainty>0.55</ClockUncertainty>
+<TargetClockPeriod>2.50</TargetClockPeriod>
+<ClockUncertainty>0.68</ClockUncertainty>
 <FlowTarget>vivado</FlowTarget>
 </UserAssignments>
 
@@ -25,9 +25,9 @@
 <Best-caseLatency>2</Best-caseLatency>
 <Average-caseLatency>2</Average-caseLatency>
 <Worst-caseLatency>2</Worst-caseLatency>
-<Best-caseRealTimeLatency>4.070 ns</Best-caseRealTimeLatency>
-<Average-caseRealTimeLatency>4.070 ns</Average-caseRealTimeLatency>
-<Worst-caseRealTimeLatency>4.070 ns</Worst-caseRealTimeLatency>
+<Best-caseRealTimeLatency>5.000 ns</Best-caseRealTimeLatency>
+<Average-caseRealTimeLatency>5.000 ns</Average-caseRealTimeLatency>
+<Worst-caseRealTimeLatency>5.000 ns</Worst-caseRealTimeLatency>
 <Interval-min>3</Interval-min>
 <Interval-max>3</Interval-max>
 <PerformancePragma>-</PerformancePragma>
@@ -35,14 +35,14 @@
 <SummaryOfViolations>
 <IssueType>-</IssueType>
 <ViolationType>-</ViolationType>
-<SourceLocation>CRC_Decoder.cpp:12</SourceLocation>
+<SourceLocation>CRC_Decoder.cpp:14</SourceLocation>
 </SummaryOfViolations>
 </PerformanceEstimates>
 
 <AreaEstimates>
 <Resources>
-<FF>95</FF>
-<LUT>753</LUT>
+<FF>107</FF>
+<LUT>771</LUT>
 <BRAM_18K>0</BRAM_18K>
 <DSP>0</DSP>
 <URAM>0</URAM>

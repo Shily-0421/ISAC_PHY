@@ -2,21 +2,6 @@
 <AdditionalInfo>
   <CTypeInfo>
       <RtlPort>
-        <name>dbg_cnt</name>
-        <type>Unsigned</type>
-        <fractionWidth>0</fractionWidth>
-      </RtlPort>
-      <RtlPort>
-        <name>dbg_N_phy_frame</name>
-        <type>Unsigned</type>
-        <fractionWidth>0</fractionWidth>
-      </RtlPort>
-      <RtlPort>
-        <name>dbg_n_phy_frame_r</name>
-        <type>Unsigned</type>
-        <fractionWidth>0</fractionWidth>
-      </RtlPort>
-      <RtlPort>
         <name>M_AXIS_TDATA</name>
         <type>Unsigned</type>
         <fractionWidth>0</fractionWidth>
@@ -83,7 +68,7 @@
   <Machine>64</Machine>
   <modelParameters>
     <combinational>0</combinational>
-    <latency>undef</latency>
-    <II>undef</II>
+    <latency>44354</latency>
+    <II>44352</II>
   </modelParameters>
 </AdditionalInfo>

@@ -1,0 +1,150 @@
+<profile>
+  <RunData>
+    <RUN_TYPE>impl</RUN_TYPE>
+    <VIVADO_VERSION>v.2025.2</VIVADO_VERSION>
+    <ROOT_MODULE_CELL>bd_0_i/hls_inst</ROOT_MODULE_CELL>
+  </RunData>
+  <TimingReport>
+    <TargetClockPeriod>2.500</TargetClockPeriod>
+    <AchievedClockPeriod>2.081</AchievedClockPeriod>
+    <CLOCK_NAME>ap_clk</CLOCK_NAME>
+    <CP_FINAL>2.081</CP_FINAL>
+    <CP_ROUTE>2.081</CP_ROUTE>
+    <CP_SYNTH>1.765</CP_SYNTH>
+    <CP_TARGET>2.500</CP_TARGET>
+    <SLACK_FINAL>0.419</SLACK_FINAL>
+    <SLACK_ROUTE>0.419</SLACK_ROUTE>
+    <SLACK_SYNTH>0.735</SLACK_SYNTH>
+    <TIMING_MET>TRUE</TIMING_MET>
+    <TNS_FINAL>0.000</TNS_FINAL>
+    <TNS_ROUTE>0.000</TNS_ROUTE>
+    <TNS_SYNTH>0.000</TNS_SYNTH>
+    <WNS_FINAL>0.419</WNS_FINAL>
+    <WNS_ROUTE>0.419</WNS_ROUTE>
+    <WNS_SYNTH>0.735</WNS_SYNTH>
+  </TimingReport>
+  <AreaReport>
+    <Resources>
+      <BRAM>0</BRAM>
+      <CLB>94</CLB>
+      <DSP>8</DSP>
+      <FF>886</FF>
+      <LATCH>0</LATCH>
+      <LUT>405</LUT>
+      <SRL>0</SRL>
+      <URAM>0</URAM>
+    </Resources>
+    <AvailableResources>
+      <BRAM>2160</BRAM>
+      <CLB>53160</CLB>
+      <DSP>4272</DSP>
+      <FF>850560</FF>
+      <LUT>425280</LUT>
+      <URAM>80</URAM>
+    </AvailableResources>
+  </AreaReport>
+  <RtlModules>
+    <RtlModule CELL="inst" DEPTH="0" IS_TOP="1" TYPE="function" MODULENAME="Peak_Detection" DISPNAME="inst" RTLNAME="Peak_Detection">
+      <SubModules count="7">mul_32s_32s_64_5_1_U1 mul_32s_32s_64_5_1_U2 regslice_both_M_AXIS_V_data_V_U regslice_both_M_AXIS_V_keep_V_U regslice_both_M_AXIS_V_user_V_U regslice_both_S_AXIS_V_data_V_U regslice_both_S_AXIS_V_last_V_U</SubModules>
+      <Resources LogicLUT="405"/>
+      <LocalResources LogicLUT="172"/>
+    </RtlModule>
+    <RtlModule CELL="inst/mul_32s_32s_64_5_1_U1" DEPTH="1" TYPE="resource" MODULENAME="mul_32s_32s_64_5_1" DISPNAME="mul_32s_32s_64_5_1_U1" RTLNAME="Peak_Detection_mul_32s_32s_64_5_1">
+      <Resources/>
+    </RtlModule>
+    <RtlModule CELL="inst/mul_32s_32s_64_5_1_U2" DEPTH="1" TYPE="resource" MODULENAME="mul_32s_32s_64_5_1" DISPNAME="mul_32s_32s_64_5_1_U2" RTLNAME="Peak_Detection_mul_32s_32s_64_5_1">
+      <Resources/>
+    </RtlModule>
+    <RtlModule CELL="inst/regslice_both_M_AXIS_V_data_V_U" DEPTH="1" TYPE="rtl" MODULENAME="regslice_both" DISPNAME="regslice_both_M_AXIS_V_data_V_U" RTLNAME="Peak_Detection_regslice_both">
+      <Resources LogicLUT="135"/>
+    </RtlModule>
+    <RtlModule CELL="inst/regslice_both_M_AXIS_V_keep_V_U" DEPTH="1" TYPE="rtl" MODULENAME="regslice_both" DISPNAME="regslice_both_M_AXIS_V_keep_V_U" RTLNAME="Peak_Detection_regslice_both"/>
+    <RtlModule CELL="inst/regslice_both_M_AXIS_V_user_V_U" DEPTH="1" TYPE="rtl" MODULENAME="regslice_both" DISPNAME="regslice_both_M_AXIS_V_user_V_U" RTLNAME="Peak_Detection_regslice_both"/>
+    <RtlModule CELL="inst/regslice_both_S_AXIS_V_data_V_U" DEPTH="1" TYPE="rtl" MODULENAME="regslice_both" DISPNAME="regslice_both_S_AXIS_V_data_V_U" RTLNAME="Peak_Detection_regslice_both">
+      <Resources LogicLUT="69"/>
+    </RtlModule>
+    <RtlModule CELL="inst/regslice_both_S_AXIS_V_last_V_U" DEPTH="1" TYPE="rtl" MODULENAME="regslice_both" DISPNAME="regslice_both_S_AXIS_V_last_V_U" RTLNAME="Peak_Detection_regslice_both"/>
+  </RtlModules>
+  <TimingPaths>
+    <TPATH DATAPATH_DELAY="1.917" DATAPATH_LOGIC_DELAY="0.367" DATAPATH_NET_DELAY="1.550" ENDPOINT_PIN="mul_32s_32s_64_5_1_U1/buff0_reg/DSP_A_B_DATA_INST/CEB2" LOGIC_LEVELS="3" MAX_FANOUT="144" SLACK="0.419" STARTPOINT_PIN="regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg/C">
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg" PRIMITIVE_TYPE="REGISTER.SDR.FDRE" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="40"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/FSM_onehot_ap_CS_iter8_fsm[1]_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT6" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/FSM_onehot_ap_CS_iter1_fsm[1]_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT4" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/buff0_reg_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT6" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="mul_32s_32s_64_5_1_U1/buff0_reg/DSP_A_B_DATA_INST" PRIMITIVE_TYPE="ARITHMETIC.DSP.DSP48E2" FILE_NAME="" LINE_NUMBER="" MODULE_INSTNAME="mul_32s_32s_64_5_1_U1" IS_FUNCINST="0"/>
+      <MODULE_INSTANCES>mul_32s_32s_64_5_1_U1</MODULE_INSTANCES>
+    </TPATH>
+    <TPATH DATAPATH_DELAY="1.802" DATAPATH_LOGIC_DELAY="0.367" DATAPATH_NET_DELAY="1.435" ENDPOINT_PIN="mul_32s_32s_64_5_1_U1/buff1_reg/DSP_OUTPUT_INST/CEP" LOGIC_LEVELS="3" MAX_FANOUT="144" SLACK="0.459" STARTPOINT_PIN="regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg/C">
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg" PRIMITIVE_TYPE="REGISTER.SDR.FDRE" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="40"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/FSM_onehot_ap_CS_iter8_fsm[1]_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT6" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/FSM_onehot_ap_CS_iter1_fsm[1]_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT4" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/buff0_reg_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT6" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="mul_32s_32s_64_5_1_U1/buff1_reg/DSP_OUTPUT_INST" PRIMITIVE_TYPE="ARITHMETIC.DSP.DSP48E2" FILE_NAME="" LINE_NUMBER="" MODULE_INSTNAME="mul_32s_32s_64_5_1_U1" IS_FUNCINST="0"/>
+      <MODULE_INSTANCES>mul_32s_32s_64_5_1_U1</MODULE_INSTANCES>
+    </TPATH>
+    <TPATH DATAPATH_DELAY="1.848" DATAPATH_LOGIC_DELAY="0.367" DATAPATH_NET_DELAY="1.481" ENDPOINT_PIN="mul_32s_32s_64_5_1_U1/buff1_reg/DSP_A_B_DATA_INST/CEA2" LOGIC_LEVELS="3" MAX_FANOUT="144" SLACK="0.472" STARTPOINT_PIN="regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg/C">
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg" PRIMITIVE_TYPE="REGISTER.SDR.FDRE" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="40"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/FSM_onehot_ap_CS_iter8_fsm[1]_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT6" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/FSM_onehot_ap_CS_iter1_fsm[1]_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT4" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/buff0_reg_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT6" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="mul_32s_32s_64_5_1_U1/buff1_reg/DSP_A_B_DATA_INST" PRIMITIVE_TYPE="ARITHMETIC.DSP.DSP48E2" FILE_NAME="" LINE_NUMBER="" MODULE_INSTNAME="mul_32s_32s_64_5_1_U1" IS_FUNCINST="0"/>
+      <MODULE_INSTANCES>mul_32s_32s_64_5_1_U1</MODULE_INSTANCES>
+    </TPATH>
+    <TPATH DATAPATH_DELAY="1.776" DATAPATH_LOGIC_DELAY="0.367" DATAPATH_NET_DELAY="1.409" ENDPOINT_PIN="mul_32s_32s_64_5_1_U1/buff0_reg/DSP_OUTPUT_INST/CEP" LOGIC_LEVELS="3" MAX_FANOUT="144" SLACK="0.485" STARTPOINT_PIN="regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg/C">
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg" PRIMITIVE_TYPE="REGISTER.SDR.FDRE" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="40"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/FSM_onehot_ap_CS_iter8_fsm[1]_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT6" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/FSM_onehot_ap_CS_iter1_fsm[1]_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT4" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/buff0_reg_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT6" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="mul_32s_32s_64_5_1_U1/buff0_reg/DSP_OUTPUT_INST" PRIMITIVE_TYPE="ARITHMETIC.DSP.DSP48E2" FILE_NAME="" LINE_NUMBER="" MODULE_INSTNAME="mul_32s_32s_64_5_1_U1" IS_FUNCINST="0"/>
+      <MODULE_INSTANCES>mul_32s_32s_64_5_1_U1</MODULE_INSTANCES>
+    </TPATH>
+    <TPATH DATAPATH_DELAY="1.843" DATAPATH_LOGIC_DELAY="0.367" DATAPATH_NET_DELAY="1.476" ENDPOINT_PIN="mul_32s_32s_64_5_1_U1/buff1_reg/DSP_A_B_DATA_INST/CEB2" LOGIC_LEVELS="3" MAX_FANOUT="144" SLACK="0.492" STARTPOINT_PIN="regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg/C">
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg" PRIMITIVE_TYPE="REGISTER.SDR.FDRE" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="40"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/FSM_onehot_ap_CS_iter8_fsm[1]_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT6" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/FSM_onehot_ap_CS_iter1_fsm[1]_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT4" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="regslice_both_M_AXIS_V_data_V_U/buff0_reg_i_2" PRIMITIVE_TYPE="CLB.LUT.LUT6" FILE_NAME="Peak_Detection_regslice_both.v" LINE_NUMBER="41"/>
+      <CELL NAME="mul_32s_32s_64_5_1_U1/buff1_reg/DSP_A_B_DATA_INST" PRIMITIVE_TYPE="ARITHMETIC.DSP.DSP48E2" FILE_NAME="" LINE_NUMBER="" MODULE_INSTNAME="mul_32s_32s_64_5_1_U1" IS_FUNCINST="0"/>
+      <MODULE_INSTANCES>mul_32s_32s_64_5_1_U1</MODULE_INSTANCES>
+    </TPATH>
+  </TimingPaths>
+  <VivadoReportFiles>
+    <ReportFile TYPE="design_analysis" PATH="verilog/report/Peak_Detection_design_analysis_routed.rpt"/>
+    <ReportFile TYPE="failfast" PATH="verilog/report/Peak_Detection_failfast_routed.rpt"/>
+    <ReportFile TYPE="power" PATH="verilog/report/Peak_Detection_power_routed.rpt"/>
+    <ReportFile TYPE="status" PATH="verilog/report/Peak_Detection_status_routed.rpt"/>
+    <ReportFile TYPE="timing" PATH="verilog/report/Peak_Detection_timing_routed.rpt"/>
+    <ReportFile TYPE="timing_paths" PATH="verilog/report/Peak_Detection_timing_paths_routed.rpt"/>
+    <ReportFile TYPE="utilization" PATH="verilog/report/Peak_Detection_utilization_routed.rpt"/>
+    <ReportFile TYPE="utilization_hierarchical" PATH="verilog/report/Peak_Detection_utilization_hierarchical_routed.rpt"/>
+  </VivadoReportFiles>
+  <GeneralInfo NAME="General Information">
+    <item NAME="Date" VALUE="Thu Jul 02 15:10:23 +0800 2026"/>
+    <item NAME="Version" VALUE="2025.2 (Build 6295257 on Nov 14 2025)"/>
+    <item NAME="Project" VALUE="Peak_Detection"/>
+    <item NAME="Solution" VALUE="hls (Vivado IP Flow Target)"/>
+    <item NAME="Product family" VALUE="zynquplusRFSOC"/>
+    <item NAME="Target device" VALUE="xczu47dr-ffve1156-2-i"/>
+  </GeneralInfo>
+  <RunOptions NAME="Run Constraints &amp; Options">
+    <General NAME="Design Constraints &amp; Options">
+      <item NAME="Place &amp; Route target clock" VALUE="2.5 ns"/>
+      <item NAME="C-Synthesis target clock" VALUE="2.5 ns"/>
+      <item NAME="C-Synthesis uncertainty" VALUE="27%"/>
+      <item NAME="config_export -ip_xdc_file" VALUE=""/>
+      <item NAME="config_export -ip_xdc_ooc_file" VALUE=""/>
+    </General>
+    <Syn NAME="RTL Synthesis Options">
+      <item NAME="config_export -vivado_synth_strategy" VALUE="default"/>
+      <item NAME="config_export -vivado_synth_design_args" VALUE="-directive sdx_optimization_effort_high"/>
+    </Syn>
+    <Impl NAME="Place &amp; Route Options">
+      <item NAME="config_export -vivado_impl_strategy" VALUE="default"/>
+      <item NAME="config_export -vivado_phys_opt" VALUE="auto"/>
+      <item NAME="config_export -vivado_pblock" VALUE=""/>
+    </Impl>
+    <Reporting NAME="Reporting Options">
+      <item NAME="config_export -vivado_report_level" VALUE="2"/>
+      <item NAME="config_export -vivado_max_timing_paths" VALUE="10"/>
+    </Reporting>
+  </RunOptions>
+</profile>

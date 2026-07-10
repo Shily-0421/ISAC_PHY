@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'CRC_Encoder'" level="0">
-<item name = "Date">Thu Mar 12 18:09:21 2026
+<item name = "Date">Fri Apr  3 22:04:32 2026
 </item>
 <item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
 <item name = "Project">CRC_Encoder</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">2.04 ns, 1.288 ns, 0.55 ns</column>
+<column name="ap_clk">2.50 ns, 1.367 ns, 0.68 ns</column>
 </table>
 </item>
 </section>
@@ -24,7 +24,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="8">, min, max, min, max, min, max, Type</keys>
-<column name="">1, 1, 2.035 ns, 2.035 ns, 2, 2, no</column>
+<column name="">2, 2, 5.000 ns, 5.000 ns, 1, 1, yes(flp)</column>
 </table>
 </item>
 <item name = "Detail">

@@ -200,7 +200,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>38a56734</spirit:value>
+            <spirit:value>4124b077</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -216,7 +216,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>0c68695e</spirit:value>
+            <spirit:value>75e9be1d</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -232,7 +232,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>926223ab</spirit:value>
+            <spirit:value>27de24b5</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -248,7 +248,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>b4fa1368</spirit:value>
+            <spirit:value>0cd80522</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -594,7 +594,7 @@
       <spirit:file>
         <spirit:name>hdl/vhdl/SSB_Insertion.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
-        <spirit:userFileType>CHECKSUM_03cde213</spirit:userFileType>
+        <spirit:userFileType>CHECKSUM_c1e2bd43</spirit:userFileType>
       </spirit:file>
     </spirit:fileSet>
     <spirit:fileSet>
@@ -684,8 +684,8 @@
       </xilinx:taxonomies>
       <xilinx:displayName>Ssb_insertion</xilinx:displayName>
       <xilinx:definitionSource>HLS</xilinx:definitionSource>
-      <xilinx:coreRevision>2114427599</xilinx:coreRevision>
-      <xilinx:coreCreationDateTime>2026-01-08T13:59:19Z</xilinx:coreCreationDateTime>
+      <xilinx:coreRevision>2114541082</xilinx:coreRevision>
+      <xilinx:coreCreationDateTime>2026-03-28T09:22:12Z</xilinx:coreCreationDateTime>
       <xilinx:sdxKernelAttributes>
         <xilinx:sdx_kernel>true</xilinx:sdx_kernel>
         <xilinx:sdx_kernel_type>hls</xilinx:sdx_kernel_type>
@@ -694,7 +694,7 @@
     <xilinx:packagingInfo>
       <xilinx:xilinxVersion>2025.2</xilinx:xilinxVersion>
       <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="272d9b1e"/>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="4f6ed988"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="6bde5a00"/>
       <xilinx:checksum xilinx:scope="ports" xilinx:value="2225b966"/>
       <xilinx:checksum xilinx:scope="parameters" xilinx:value="a14b9ad5"/>
     </xilinx:packagingInfo>

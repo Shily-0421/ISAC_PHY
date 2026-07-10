@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'Pilot_Insertion'" level="0">
-<item name = "Date">Thu Jan  8 22:09:03 2026
+<item name = "Date">Sat Mar 28 17:15:12 2026
 </item>
 <item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
 <item name = "Project">Pilot_Insertion</item>
@@ -47,12 +47,12 @@
 <item name = "Summary"><table name="" hasTotal="1">
 <keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
 <column name="DSP">-, -, -, -, -</column>
-<column name="Expression">-, -, 0, 150, -</column>
+<column name="Expression">-, -, 0, 156, -</column>
 <column name="FIFO">-, -, -, -, -</column>
 <column name="Instance">-, -, -, -, -</column>
 <column name="Memory">2, -, 0, 0, -</column>
 <column name="Multiplexer">-, -, 0, 199, -</column>
-<column name="Register">-, -, 207, -, -</column>
+<column name="Register">-, -, 210, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
 <specialColumn name="Utilization (%)">~0, 0, ~0, ~0, 0</specialColumn>
 </table>
@@ -79,7 +79,7 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln71_fu_235_p2">+, 0, 0, 10, 3, 1</column>
+<column name="add_ln71_fu_235_p2">+, 0, 0, 13, 6, 1</column>
 <column name="add_ln76_fu_207_p2">+, 0, 0, 19, 12, 1</column>
 <column name="add_ln94_fu_257_p2">+, 0, 0, 19, 12, 1</column>
 <column name="ap_block_state2_pp0_stage0_iter1">and, 0, 0, 2, 1, 1</column>
@@ -89,7 +89,7 @@
 <column name="ap_condition_359">and, 0, 0, 2, 1, 1</column>
 <column name="tmp_nbreadreq_fu_116_p6">and, 0, 0, 2, 1, 0</column>
 <column name="complex_last_fu_251_p2">icmp, 0, 0, 19, 12, 2</column>
-<column name="icmp_ln66_fu_229_p2">icmp, 0, 0, 10, 3, 2</column>
+<column name="icmp_ln66_fu_229_p2">icmp, 0, 0, 13, 6, 2</column>
 <column name="out_last_fu_201_p2">icmp, 0, 0, 19, 12, 2</column>
 <column name="ap_block_state5_pp0_stage0_iter4">or, 0, 0, 2, 1, 1</column>
 <column name="ap_block_state6_pp0_stage0_iter5">or, 0, 0, 2, 1, 1</column>
@@ -130,7 +130,7 @@
 <column name="ap_CS_iter4_fsm">2, 0, 2, 0</column>
 <column name="ap_CS_iter5_fsm">2, 0, 2, 0</column>
 <column name="ap_phi_reg_pp0_iter1_storemerge3_reg_174">2, 0, 2, 0</column>
-<column name="cnt_loop">3, 0, 3, 0</column>
+<column name="cnt_loop">6, 0, 6, 0</column>
 <column name="cnt_s1">12, 0, 12, 0</column>
 <column name="cnt_s1_load_reg_347">12, 0, 12, 0</column>
 <column name="cnt_s1_load_reg_347_pp0_iter1_reg">12, 0, 12, 0</column>

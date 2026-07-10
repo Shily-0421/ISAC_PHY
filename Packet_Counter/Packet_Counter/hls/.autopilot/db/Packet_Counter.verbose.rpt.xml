@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'Packet_Counter'" level="0">
-<item name = "Date">Thu Jan 22 16:46:42 2026
+<item name = "Date">Wed Jul  8 15:57:18 2026
 </item>
 <item name = "Version">2025.2 (Build 6295257 on Nov 14 2025)</item>
 <item name = "Project">Packet_Counter</item>
@@ -15,7 +15,7 @@
 <section name = "" level="1">
 <item name = "Summary"><table name="" hasTotal="0">
 <keys size="4">Clock, Target, Estimated, Uncertainty</keys>
-<column name="ap_clk">2.50 ns, 1.498 ns, 0.68 ns</column>
+<column name="ap_clk">2.50 ns, 1.306 ns, 0.68 ns</column>
 </table>
 </item>
 </section>
@@ -52,7 +52,7 @@
 <column name="Instance">-, -, -, -, -</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, 0, 46, -</column>
-<column name="Register">-, -, 183, -, -</column>
+<column name="Register">-, -, 43, -, -</column>
 <specialColumn name="Available">2160, 4272, 850560, 425280, 80</specialColumn>
 <specialColumn name="Utilization (%)">0, 0, ~0, ~0, 0</specialColumn>
 </table>
@@ -77,13 +77,13 @@
 </item>
 <item name = "Expression"><table name="" hasTotal="1">
 <keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
-<column name="add_ln44_fu_129_p2">+, 0, 0, 23, 16, 1</column>
+<column name="add_ln45_fu_129_p2">+, 0, 0, 23, 16, 1</column>
 <column name="ap_block_state1_pp0_stage0_iter0">and, 0, 0, 2, 1, 1</column>
 <column name="ap_block_state2_pp0_stage0_iter1">and, 0, 0, 2, 1, 1</column>
 <column name="tmp_nbreadreq_fu_64_p6">and, 0, 0, 2, 1, 0</column>
-<column name="flag_fu_122_p2">icmp, 0, 0, 23, 16, 10</column>
+<column name="flag_fu_122_p2">icmp, 0, 0, 23, 16, 14</column>
 <column name="ap_block_state3_pp0_stage0_iter2">or, 0, 0, 2, 1, 1</column>
-<column name="select_ln40_fu_135_p3">select, 0, 0, 16, 1, 1</column>
+<column name="select_ln41_fu_135_p3">select, 0, 0, 16, 1, 1</column>
 </table>
 </item>
 <item name = "Multiplexer"><table name="" hasTotal="1">
@@ -100,9 +100,9 @@
 <column name="ap_CS_iter1_fsm">2, 0, 2, 0</column>
 <column name="ap_CS_iter2_fsm">2, 0, 2, 0</column>
 <column name="cnt">16, 0, 16, 0</column>
-<column name="p_0_reg_153">128, 0, 128, 0</column>
-<column name="p_1_reg_163">16, 0, 16, 0</column>
-<column name="p_s_reg_158">16, 0, 16, 0</column>
+<column name="p_0_reg_153">16, 0, 16, 0</column>
+<column name="p_1_reg_163">2, 0, 2, 0</column>
+<column name="p_s_reg_158">2, 0, 2, 0</column>
 <column name="tmp_reg_149">1, 0, 1, 0</column>
 <column name="tmp_reg_149_pp0_iter1_reg">1, 0, 1, 0</column>
 </table>
@@ -116,18 +116,18 @@
 <keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
 <column name="ap_clk">in, 1, ap_ctrl_none, Packet_Counter, return value</column>
 <column name="ap_rst_n">in, 1, ap_ctrl_none, Packet_Counter, return value</column>
-<column name="S_AXIS_TDATA">in, 128, axis, S_AXIS_V_data_V, pointer</column>
+<column name="S_AXIS_TDATA">in, 16, axis, S_AXIS_V_data_V, pointer</column>
 <column name="S_AXIS_TVALID">in, 1, axis, S_AXIS_V_last_V, pointer</column>
 <column name="S_AXIS_TREADY">out, 1, axis, S_AXIS_V_last_V, pointer</column>
 <column name="S_AXIS_TLAST">in, 1, axis, S_AXIS_V_last_V, pointer</column>
-<column name="S_AXIS_TKEEP">in, 16, axis, S_AXIS_V_keep_V, pointer</column>
-<column name="S_AXIS_TSTRB">in, 16, axis, S_AXIS_V_strb_V, pointer</column>
-<column name="M_AXIS_TDATA">out, 128, axis, M_AXIS_V_data_V, pointer</column>
+<column name="S_AXIS_TKEEP">in, 2, axis, S_AXIS_V_keep_V, pointer</column>
+<column name="S_AXIS_TSTRB">in, 2, axis, S_AXIS_V_strb_V, pointer</column>
+<column name="M_AXIS_TDATA">out, 16, axis, M_AXIS_V_data_V, pointer</column>
 <column name="M_AXIS_TVALID">out, 1, axis, M_AXIS_V_last_V, pointer</column>
 <column name="M_AXIS_TREADY">in, 1, axis, M_AXIS_V_last_V, pointer</column>
 <column name="M_AXIS_TLAST">out, 1, axis, M_AXIS_V_last_V, pointer</column>
-<column name="M_AXIS_TKEEP">out, 16, axis, M_AXIS_V_keep_V, pointer</column>
-<column name="M_AXIS_TSTRB">out, 16, axis, M_AXIS_V_strb_V, pointer</column>
+<column name="M_AXIS_TKEEP">out, 2, axis, M_AXIS_V_keep_V, pointer</column>
+<column name="M_AXIS_TSTRB">out, 2, axis, M_AXIS_V_strb_V, pointer</column>
 </table>
 </item>
 </section>

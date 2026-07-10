@@ -9,10 +9,10 @@
 <ENTRY>
 {
  "type": "ET_CmdStep",
- "dateTimestamp": "01/09/26 21:28:41",
- "timestampMillis": "1767965321057",
+ "dateTimestamp": "07/02/26 14:54:49",
+ "timestampMillis": "1782975289849",
  "buildStep": {
-  "cmdId": "066d8a2d-eecb-4f47-a74a-5528ce74d8ba",
+  "cmdId": "2dc1d8e2-b115-4802-a908-325328d27fa6",
   "name": "v++",
   "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Detection\\Peak_Detection\\logs\\Peak_Detection.steps.log",
   "commandLine": "C:/Xilinx/2025.2/Vitis/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\\Project\\2025_ISAC\\HLS_Repository\\Peak_Detection\\hls_config.cfg --work_dir Peak_Detection ",
@@ -28,7 +28,7 @@
   "iniFiles": [
    {
     "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Detection\\hls_config.cfg",
-    "content": "part=xczu47dr-ffve1156-2-i\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nclock=491.52MHz\nsyn.top=Peak_Detection\ntb.file=tb.cpp\nsyn.file=Peak_Detection.cpp\nsyn.file=./iladata.h"
+    "content": "part=xczu47dr-ffve1156-2-i\n\n[hls]\nflow_target=vivado\npackage.output.format=ip_catalog\npackage.output.syn=false\nclock=400MHz\nsyn.top=Peak_Detection\ntb.file=tb.cpp\nsyn.file=Peak_Detection.cpp\nsyn.file=./iladata.h"
    }
   ],
   "cwd": "C:\\Project\\2025_ISAC\\HLS_Repository\\Peak_Detection"
@@ -38,10 +38,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "01/09/26 21:28:41",
- "timestampMillis": "1767965321058",
+ "dateTimestamp": "07/02/26 14:54:49",
+ "timestampMillis": "1782975289850",
  "status": {
-  "cmdId": "066d8a2d-eecb-4f47-a74a-5528ce74d8ba",
+  "cmdId": "2dc1d8e2-b115-4802-a908-325328d27fa6",
   "state": "CS_RUNNING"
  }
 }
@@ -49,8 +49,8 @@
 <ENTRY>
 {
  "type": "ET_FlowMetaData",
- "dateTimestamp": "01/09/26 21:28:43",
- "timestampMillis": "1767965323177",
+ "dateTimestamp": "07/02/26 14:54:52",
+ "timestampMillis": "1782975292729",
  "buildSummary": {
   "hardwarePlatform": "",
   "hardwareDsa": "",
@@ -86,10 +86,10 @@
 <ENTRY>
 {
  "type": "ET_SubCmdStep",
- "dateTimestamp": "01/09/26 21:28:43",
- "timestampMillis": "1767965323178",
+ "dateTimestamp": "07/02/26 14:54:52",
+ "timestampMillis": "1782975292729",
  "buildStep": {
-  "cmdId": "05cb5d6e-af6d-433b-b463-f08acf0579fc",
+  "cmdId": "85376bfd-7898-4ff4-877e-8c9b7b20be1e",
   "name": "",
   "logFile": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Detection\\Peak_Detection\\hls\\hls.log",
   "commandLine": "",
@@ -102,10 +102,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "01/09/26 21:28:43",
- "timestampMillis": "1767965323179",
+ "dateTimestamp": "07/02/26 14:54:52",
+ "timestampMillis": "1782975292730",
  "status": {
-  "cmdId": "05cb5d6e-af6d-433b-b463-f08acf0579fc",
+  "cmdId": "85376bfd-7898-4ff4-877e-8c9b7b20be1e",
   "state": "CS_RUNNING"
  }
 }
@@ -113,8 +113,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "01/09/26 21:28:43",
- "timestampMillis": "1767965323179",
+ "dateTimestamp": "07/02/26 14:54:52",
+ "timestampMillis": "1782975292730",
  "report": {
   "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Detection\\Peak_Detection\\hls\\hls_data.json",
   "name": "",
@@ -127,8 +127,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "01/09/26 21:28:43",
- "timestampMillis": "1767965323180",
+ "dateTimestamp": "07/02/26 14:54:52",
+ "timestampMillis": "1782975292730",
  "report": {
   "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Detection\\Peak_Detection\\hls\\syn\\report\\csynth.rpt",
   "name": "",
@@ -141,8 +141,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "01/09/26 21:28:43",
- "timestampMillis": "1767965323180",
+ "dateTimestamp": "07/02/26 14:54:52",
+ "timestampMillis": "1782975292731",
  "report": {
   "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Detection\\Peak_Detection\\hls\\syn\\report\\csynth.xml",
   "name": "",
@@ -155,8 +155,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "01/09/26 21:28:58",
- "timestampMillis": "1767965338847",
+ "dateTimestamp": "07/02/26 14:55:09",
+ "timestampMillis": "1782975309749",
  "report": {
   "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Detection\\Peak_Detection\\hls",
   "name": "",
@@ -169,8 +169,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "01/09/26 21:28:58",
- "timestampMillis": "1767965338848",
+ "dateTimestamp": "07/02/26 14:55:09",
+ "timestampMillis": "1782975309750",
  "report": {
   "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Detection\\Peak_Detection\\hls",
   "name": "",
@@ -183,8 +183,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "01/09/26 21:28:58",
- "timestampMillis": "1767965338848",
+ "dateTimestamp": "07/02/26 14:55:09",
+ "timestampMillis": "1782975309750",
  "report": {
   "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Detection\\Peak_Detection\\hls",
   "name": "",
@@ -197,10 +197,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "01/09/26 21:28:58",
- "timestampMillis": "1767965338849",
+ "dateTimestamp": "07/02/26 14:55:09",
+ "timestampMillis": "1782975309751",
  "status": {
-  "cmdId": "05cb5d6e-af6d-433b-b463-f08acf0579fc",
+  "cmdId": "85376bfd-7898-4ff4-877e-8c9b7b20be1e",
   "state": "CS_PASSED"
  }
 }
@@ -208,10 +208,10 @@
 <ENTRY>
 {
  "type": "ET_Status",
- "dateTimestamp": "01/09/26 21:28:58",
- "timestampMillis": "1767965338939",
+ "dateTimestamp": "07/02/26 14:55:09",
+ "timestampMillis": "1782975309841",
  "status": {
-  "cmdId": "066d8a2d-eecb-4f47-a74a-5528ce74d8ba",
+  "cmdId": "2dc1d8e2-b115-4802-a908-325328d27fa6",
   "state": "CS_PASSED"
  }
 }
@@ -219,8 +219,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "01/09/26 21:28:58",
- "timestampMillis": "1767965338953",
+ "dateTimestamp": "07/02/26 14:55:09",
+ "timestampMillis": "1782975309854",
  "report": {
   "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Detection\\Peak_Detection\\reports\\v++_compile_Peak_Detection_guidance.html",
   "name": "",
@@ -233,8 +233,8 @@
 <ENTRY>
 {
  "type": "ET_Report",
- "dateTimestamp": "01/09/26 21:28:58",
- "timestampMillis": "1767965338954",
+ "dateTimestamp": "07/02/26 14:55:09",
+ "timestampMillis": "1782975309855",
  "report": {
   "path": "C:/Project\\2025_ISAC\\HLS_Repository\\Peak_Detection\\Peak_Detection\\reports\\.db\\v++_compile_Peak_Detection_guidance.pb3",
   "name": "",

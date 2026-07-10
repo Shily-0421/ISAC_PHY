@@ -5,9 +5,11 @@ INFO: [HLS 200-10] Creating and opening component 'C:/Project/2025_ISAC/HLS_Repo
 INFO: [HLS 200-1505] Using default flow_target 'vivado'
 Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
 INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
-INFO: [HLS 200-1465] Applying config ini 'syn.file=SSB_Insertion.cpp' from hls_config.cfg(8)
+INFO: [HLS 200-1465] Applying config ini 'syn.file=SSB_Insertion.cpp' from hls_config.cfg(9)
 INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion/SSB_Insertion.cpp' to the project
-INFO: [HLS 200-1465] Applying config ini 'syn.top=SSB_Insertion' from hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./ssb_seq.hpp' from hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion/ssb_seq.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=SSB_Insertion' from hls_config.cfg(8)
 INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from hls_config.cfg(4)
 INFO: [HLS 200-1505] Using flow_target 'vivado'
 Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
@@ -17,10 +19,10 @@ INFO: [HLS 200-1465] Applying config ini 'clock=491.52MHz' from hls_config.cfg(7
 INFO: [SYN 201-201] Setting up clock 'default' with a period of 2.035ns.
 INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
 INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion/SSB_Insertion/vitis-comp.json
-INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 3.852 seconds; current allocated memory: 137.113 MB.
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.789 seconds; current allocated memory: 137.164 MB.
 INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
 INFO: [HLS 200-10] Analyzing design file 'SSB_Insertion.cpp' ... 
-INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 5.69 seconds; current allocated memory: 139.484 MB.
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 4.134 seconds; current allocated memory: 139.609 MB.
 INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
 INFO: [HLS 200-1995] There were 74,965 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion/SSB_Insertion/hls/syn/report/csynth_design_size.rpt:2)
 INFO: [HLS 200-1995] There were 238 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion/SSB_Insertion/hls/syn/report/csynth_design_size.rpt:2)
@@ -39,14 +41,14 @@ INFO: [HLS 200-1995] There were 232 instructions in the design after the 'Perfor
 INFO: [HLS 200-1995] There were 174 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion/SSB_Insertion/hls/syn/report/csynth_design_size.rpt:2)
 INFO: [HLS 200-1995] There were 101 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion/SSB_Insertion/hls/syn/report/csynth_design_size.rpt:2)
 INFO: [HLS 214-178] Inlining function 'hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>::axis()' into 'SSB_Insertion(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)' (SSB_Insertion.cpp:17:0)
-INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 9.508 seconds; current allocated memory: 141.238 MB.
-INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.001 seconds; current allocated memory: 141.238 MB.
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 8.168 seconds; current allocated memory: 141.355 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.001 seconds; current allocated memory: 141.355 MB.
 INFO: [HLS 200-10] Starting code transformations ...
-INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.066 seconds; current allocated memory: 146.344 MB.
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.021 seconds; current allocated memory: 146.449 MB.
 INFO: [HLS 200-10] Checking synthesizability ...
-INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.028 seconds; current allocated memory: 147.898 MB.
-INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.047 seconds; current allocated memory: 168.844 MB.
-INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.045 seconds; current allocated memory: 168.855 MB.
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.015 seconds; current allocated memory: 148.070 MB.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.034 seconds; current allocated memory: 168.562 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.031 seconds; current allocated memory: 168.652 MB.
 INFO: [HLS 200-10] Starting hardware synthesis ...
 INFO: [HLS 200-10] Synthesizing 'SSB_Insertion' ...
 INFO: [HLS 200-10] ----------------------------------------------------------------
@@ -54,27 +56,26 @@ INFO: [HLS 200-42] -- Implementing module 'SSB_Insertion'
 INFO: [HLS 200-10] ----------------------------------------------------------------
 INFO: [SCHED 204-11] Starting scheduling ...
 INFO: [SCHED 204-61] Pipelining function 'SSB_Insertion'.
-WARNING: [HLS 200-887] Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln87', SSB_Insertion.cpp:87) to 'store' operation ('state_write_ln87', SSB_Insertion.cpp:87) of variable 'select_ln87_1_cast', SSB_Insertion.cpp:87 2 bit on static variable 'state' (combination delay: 1.588 ns) to honor II or Latency constraint in region 'SSB_Insertion'.
+WARNING: [HLS 200-887] Cannot meet target clock period from 'icmp' operation 1 bit ('icmp_ln65', SSB_Insertion.cpp:65) to 'store' operation ('state_write_ln65', SSB_Insertion.cpp:65) of variable 'select_ln65_1', SSB_Insertion.cpp:65 2 bit on static variable 'state' (combination delay: 1.59775 ns) to honor II or Latency constraint in region 'SSB_Insertion'.
 Resolution: For help on HLS 200-887 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-887.html
 INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 5, function 'SSB_Insertion'
-WARNING: [HLS 200-871] Estimated clock period (1.588 ns) exceeds the target (target clock period: 2.035 ns, clock uncertainty: 0.549 ns, effective delay budget: 1.486 ns).
+WARNING: [HLS 200-871] Estimated clock period (1.598 ns) exceeds the target (target clock period: 2.035 ns, clock uncertainty: 0.549 ns, effective delay budget: 1.486 ns).
 Resolution: For help on HLS 200-871 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-871.html
 WARNING: [HLS 200-1016] The critical path in module 'SSB_Insertion' consists of the following:
-	'load' operation 9 bit ('cnt_s3_load', SSB_Insertion.cpp:87) on static variable 'cnt_s3' [63]  (0.000 ns)
-	'icmp' operation 1 bit ('icmp_ln87', SSB_Insertion.cpp:87) [64]  (0.776 ns)
-	'xor' operation 1 bit ('xor_ln87', SSB_Insertion.cpp:87) [67]  (0.000 ns)
-	'select' operation 2 bit ('select_ln87_1_cast', SSB_Insertion.cpp:87) [68]  (0.287 ns)
-	'store' operation ('state_write_ln87', SSB_Insertion.cpp:87) of variable 'select_ln87_1_cast', SSB_Insertion.cpp:87 2 bit on static variable 'state' [70]  (0.525 ns)
+	'load' operation 20 bit ('cnt_s2_load', SSB_Insertion.cpp:65) on static variable 'cnt_s2' [39]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln65', SSB_Insertion.cpp:65) [40]  (0.894 ns)
+	'select' operation 2 bit ('select_ln65_1', SSB_Insertion.cpp:65) [43]  (0.179 ns)
+	'store' operation ('state_write_ln65', SSB_Insertion.cpp:65) of variable 'select_ln65_1', SSB_Insertion.cpp:65 2 bit on static variable 'state' [45]  (0.525 ns)
 
 Resolution: For help on HLS 200-1016 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1016.html
 INFO: [SCHED 204-11] Finished scheduling.
-INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.187 seconds; current allocated memory: 168.855 MB.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.085 seconds; current allocated memory: 168.652 MB.
 INFO: [BIND 205-100] Starting micro-architecture generation ...
 INFO: [BIND 205-101] Performing variable lifetime analysis.
 INFO: [BIND 205-101] Exploring resource sharing.
 INFO: [BIND 205-101] Binding ...
 INFO: [BIND 205-100] Finished micro-architecture generation.
-INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.588 seconds; current allocated memory: 168.855 MB.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.017 seconds; current allocated memory: 168.652 MB.
 INFO: [HLS 200-10] ----------------------------------------------------------------
 INFO: [HLS 200-10] -- Generating RTL for module 'SSB_Insertion' 
 INFO: [HLS 200-10] ----------------------------------------------------------------
@@ -94,12 +95,12 @@ WARNING: [RTGEN 206-101] Register 'cnt_s2' is power-on initialization.
 WARNING: [RTGEN 206-101] Register 'cnt_s3' is power-on initialization.
 INFO: [RTGEN 206-100] Finished creating RTL model for 'SSB_Insertion'.
 INFO: [RTMG 210-279] Implementing memory 'SSB_Insertion_SEQ_SSB_ROM_1P_AUTO_1R' using auto ROMs.
-INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.096 seconds; current allocated memory: 171.492 MB.
-INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.24 seconds; current allocated memory: 174.969 MB.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.052 seconds; current allocated memory: 171.289 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.204 seconds; current allocated memory: 174.602 MB.
 INFO: [HLS 200-2225] Wrote inferred directives to file C:/Project/2025_ISAC/HLS_Repository/SSB_Insertion/SSB_Insertion/hls/syn/inferred_directives.ini
-INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.351 seconds; current allocated memory: 176.215 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.368 seconds; current allocated memory: 176.094 MB.
 INFO: [VHDL 208-304] Generating VHDL RTL for SSB_Insertion.
 INFO: [VLOG 209-307] Generating Verilog RTL for SSB_Insertion.
-INFO: [HLS 200-789] **** Estimated Fmax: 629.72 MHz
-INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 0 seconds. Total elapsed time: 21.725 seconds; peak allocated memory: 176.289 MB.
-INFO: [v++ 60-791] Total elapsed time: 0h 0m 26s
+INFO: [HLS 200-789] **** Estimated Fmax: 625.88 MHz
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 16.694 seconds; peak allocated memory: 176.164 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 20s

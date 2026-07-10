@@ -1,0 +1,20 @@
+{
+  "0": {
+    "basicblocks": 7,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 5,
+    "file": "Guard_Extraction.cpp",
+    "fileloc": 12,
+    "instructions": 223,
+    "loads": {
+      "L": 8
+    },
+    "memory_accesses": 21,
+    "name": "Guard_Extraction",
+    "stores": {
+      "L": 8
+    },
+    "total_instructions": 279
+  }
+}

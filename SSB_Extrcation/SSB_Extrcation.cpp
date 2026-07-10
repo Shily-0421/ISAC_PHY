@@ -4,8 +4,8 @@
 
 #define STATE(x) (unsigned(x))
 
-#define DATA_SLOT_NUM 7
-#define PILOT_SLOT_NUM 8
+#define DATA_SLOT_NUM 63
+#define PILOT_SLOT_NUM 64
 #define SAMPLE_PER_SLOT (4096 + 256)
 #define SYNC_DELAY 3600
 
@@ -33,7 +33,7 @@ void SSB_Extrcation(
     static uint8_t state = STATE(0);
 
     static uint16_t cnt_s1 = 0;
-    static uint16_t cnt_s2 = 0;
+    static uint32_t cnt_s2 = 0;
 
     switch (state) {
         case STATE(0): {

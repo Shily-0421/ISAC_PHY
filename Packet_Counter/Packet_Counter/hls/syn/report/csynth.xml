@@ -16,7 +16,7 @@
         <PipelineType>yes(flp)</PipelineType>
         <SummaryOfTimingAnalysis>
             <unit>ns</unit>
-            <EstimatedClockPeriod>1.498</EstimatedClockPeriod>
+            <EstimatedClockPeriod>1.306</EstimatedClockPeriod>
         </SummaryOfTimingAnalysis>
         <SummaryOfOverallLatency>
             <unit>clock cycles</unit>
@@ -35,12 +35,12 @@
         <SummaryOfViolations>
             <IssueType>-</IssueType>
             <ViolationType>-</ViolationType>
-            <SourceLocation>Packet_Counter.cpp:22</SourceLocation>
+            <SourceLocation>Packet_Counter.cpp:23</SourceLocation>
         </SummaryOfViolations>
     </PerformanceEstimates>
     <AreaEstimates>
         <Resources>
-            <FF>183</FF>
+            <FF>43</FF>
             <LUT>116</LUT>
             <BRAM_18K>0</BRAM_18K>
             <DSP>0</DSP>
@@ -85,7 +85,7 @@
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
             <Dir>in</Dir>
-            <Bits>128</Bits>
+            <Bits>16</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
         </RtlPorts>
@@ -133,7 +133,7 @@
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
             <Dir>in</Dir>
-            <Bits>16</Bits>
+            <Bits>2</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
         </RtlPorts>
@@ -145,7 +145,7 @@
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
             <Dir>in</Dir>
-            <Bits>16</Bits>
+            <Bits>2</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
         </RtlPorts>
@@ -157,7 +157,7 @@
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
             <Dir>out</Dir>
-            <Bits>128</Bits>
+            <Bits>16</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
         </RtlPorts>
@@ -205,7 +205,7 @@
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
             <Dir>out</Dir>
-            <Bits>16</Bits>
+            <Bits>2</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
         </RtlPorts>
@@ -217,7 +217,7 @@
             <IOProtocol>axis</IOProtocol>
             <IOConfig>register, both mode</IOConfig>
             <Dir>out</Dir>
-            <Bits>16</Bits>
+            <Bits>2</Bits>
             <Attribute>data</Attribute>
             <CType>int</CType>
         </RtlPorts>
@@ -225,7 +225,7 @@
     <RTLDesignHierarchy>
         <TopModule MAX_DEPTH="2">
             <ModuleName>Packet_Counter</ModuleName>
-            <BindInstances>flag_fu_122_p2 add_ln44_fu_129_p2 select_ln40_fu_135_p3</BindInstances>
+            <BindInstances>flag_fu_122_p2 add_ln45_fu_129_p2 select_ln41_fu_135_p3</BindInstances>
         </TopModule>
     </RTLDesignHierarchy>
     <ModuleInformation>
@@ -236,7 +236,7 @@
                     <TargetClockPeriod>2.50</TargetClockPeriod>
                     <ClockUncertainty>0.68</ClockUncertainty>
                     <TargetInitiationInterval>1</TargetInitiationInterval>
-                    <EstimatedClockPeriod>1.498</EstimatedClockPeriod>
+                    <EstimatedClockPeriod>1.306</EstimatedClockPeriod>
                 </SummaryOfTimingAnalysis>
                 <SummaryOfOverallLatency>
                     <Best-caseLatency>2</Best-caseLatency>
@@ -253,12 +253,12 @@
                 <SummaryOfViolations>
                     <IssueType>-</IssueType>
                     <ViolationType>-</ViolationType>
-                    <SourceLocation>Packet_Counter.cpp:22</SourceLocation>
+                    <SourceLocation>Packet_Counter.cpp:23</SourceLocation>
                 </SummaryOfViolations>
             </PerformanceEstimates>
             <AreaEstimates>
                 <Resources>
-                    <FF>183</FF>
+                    <FF>43</FF>
                     <AVAIL_FF>850560</AVAIL_FF>
                     <UTIL_FF>~0</UTIL_FF>
                     <LUT>116</LUT>
@@ -276,21 +276,21 @@
                 </Resources>
             </AreaEstimates>
             <BindNodes>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="flag_fu_122_p2" SOURCE="Packet_Counter.cpp:26" STORAGESUBTYPE="" URAM="0" VARIABLE="flag" VISIBLE="false"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="add_ln44_fu_129_p2" SOURCE="Packet_Counter.cpp:44" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln44" VISIBLE="true"/>
-                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln40_fu_135_p3" SOURCE="Packet_Counter.cpp:40" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln40" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="flag_fu_122_p2" SOURCE="Packet_Counter.cpp:27" STORAGESUBTYPE="" URAM="0" VARIABLE="flag" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="add_ln45_fu_129_p2" SOURCE="Packet_Counter.cpp:45" STORAGESUBTYPE="" URAM="0" VARIABLE="add_ln45" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln41_fu_135_p3" SOURCE="Packet_Counter.cpp:41" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln41" VISIBLE="false"/>
             </BindNodes>
         </Module>
     </ModuleInformation>
     <FIFOInformation/>
     <UserConfigCommands/>
     <Args>
-        <Arg ArgName="S_AXIS" index="0" direction="in" srcType="stream&lt;hls::axis&lt;ap_int&lt;128&gt;, 0UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="256">
+        <Arg ArgName="S_AXIS" index="0" direction="in" srcType="stream&lt;hls::axis&lt;ap_int&lt;16&gt;, 0UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="64">
             <hwRefs>
                 <hwRef type="interface" interface="S_AXIS" name="" usage="data" direction="in"/>
             </hwRefs>
         </Arg>
-        <Arg ArgName="M_AXIS" index="1" direction="out" srcType="stream&lt;hls::axis&lt;ap_int&lt;128&gt;, 0UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="256">
+        <Arg ArgName="M_AXIS" index="1" direction="out" srcType="stream&lt;hls::axis&lt;ap_int&lt;16&gt;, 0UL, 0UL, 0UL, (unsigned char)'8', false&gt;, 0&gt;&amp;" srcSize="64">
             <hwRefs>
                 <hwRef type="interface" interface="M_AXIS" name="" usage="data" direction="out"/>
             </hwRefs>
@@ -320,7 +320,7 @@
                 <port>ap_rst_n</port>
             </ports>
         </Interface>
-        <Interface InterfaceName="S_AXIS" type="axi4stream" busTypeName="axis" mode="slave" direction="in" dataWidth="128" portPrefix="S_AXIS_">
+        <Interface InterfaceName="S_AXIS" type="axi4stream" busTypeName="axis" mode="slave" direction="in" dataWidth="16" portPrefix="S_AXIS_">
             <ports>
                 <port>S_AXIS_TDATA</port>
                 <port>S_AXIS_TKEEP</port>
@@ -333,7 +333,7 @@
                 <constraint constraint_type="pragma interface" mode="axis" register_option="1" register_mode="both" argName="S_AXIS"/>
             </constraints>
         </Interface>
-        <Interface InterfaceName="M_AXIS" type="axi4stream" busTypeName="axis" mode="master" direction="out" dataWidth="128" portPrefix="M_AXIS_">
+        <Interface InterfaceName="M_AXIS" type="axi4stream" busTypeName="axis" mode="master" direction="out" dataWidth="16" portPrefix="M_AXIS_">
             <ports>
                 <port>M_AXIS_TDATA</port>
                 <port>M_AXIS_TKEEP</port>
@@ -352,8 +352,8 @@
             <item name="AXIS">
                 <table>
                     <keys size="9">Interface, Direction, Register Mode, TDATA, TKEEP, TLAST, TREADY, TSTRB, TVALID</keys>
-                    <column name="M_AXIS">out, both, 128, 16, 1, 1, 16, 1</column>
-                    <column name="S_AXIS">in, both, 128, 16, 1, 1, 16, 1</column>
+                    <column name="M_AXIS">out, both, 16, 2, 1, 1, 2, 1</column>
+                    <column name="S_AXIS">in, both, 16, 2, 1, 1, 2, 1</column>
                 </table>
             </item>
             <item name="TOP LEVEL CONTROL">
@@ -371,8 +371,8 @@
             <item name="Top Function Arguments">
                 <table>
                     <keys size="3">Argument, Direction, Datatype</keys>
-                    <column name="S_AXIS">in, stream&lt;hls::axis&lt;ap_int&lt;128&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
-                    <column name="M_AXIS">out, stream&lt;hls::axis&lt;ap_int&lt;128&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
+                    <column name="S_AXIS">in, stream&lt;hls::axis&lt;ap_int&lt;16&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
+                    <column name="M_AXIS">out, stream&lt;hls::axis&lt;ap_int&lt;16&gt; 0UL 0UL 0UL (unsigned char)'8' false&gt; 0&gt;&amp;</column>
                 </table>
             </item>
             <item name="SW-to-HW Mapping">
@@ -386,9 +386,9 @@
     </ReportSWInterface>
     <ResolutionUrl key="ZZZ">docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&amp;url=ug1448-hls-guidance&amp;resourceid=ZZZ.html</ResolutionUrl>
     <PragmaReport>
-        <Pragma type="interface" location="Packet_Counter.cpp:19" status="valid" parentFunction="packet_counter" variable="return" isDirective="0" options="mode=ap_ctrl_none port=return"/>
-        <Pragma type="interface" location="Packet_Counter.cpp:20" status="valid" parentFunction="packet_counter" variable="S_AXIS" isDirective="0" options="mode=axis register_mode=both port=S_AXIS register"/>
-        <Pragma type="interface" location="Packet_Counter.cpp:21" status="valid" parentFunction="packet_counter" variable="M_AXIS" isDirective="0" options="mode=axis register_mode=both port=M_AXIS register"/>
-        <Pragma type="pipeline" location="Packet_Counter.cpp:22" status="valid" parentFunction="packet_counter" variable="" isDirective="0" options="ii=1 style=flp"/>
+        <Pragma type="interface" location="Packet_Counter.cpp:20" status="valid" parentFunction="packet_counter" variable="return" isDirective="0" options="mode=ap_ctrl_none port=return"/>
+        <Pragma type="interface" location="Packet_Counter.cpp:21" status="valid" parentFunction="packet_counter" variable="S_AXIS" isDirective="0" options="mode=axis register_mode=both port=S_AXIS register"/>
+        <Pragma type="interface" location="Packet_Counter.cpp:22" status="valid" parentFunction="packet_counter" variable="M_AXIS" isDirective="0" options="mode=axis register_mode=both port=M_AXIS register"/>
+        <Pragma type="pipeline" location="Packet_Counter.cpp:23" status="valid" parentFunction="packet_counter" variable="" isDirective="0" options="ii=1 style=flp"/>
     </PragmaReport>
 </profile>

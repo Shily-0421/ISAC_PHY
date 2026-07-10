@@ -2,21 +2,21 @@
   "0": {
     "basicblocks": 7,
     "calls": "",
-    "control_depth": 0,
+    "control_depth": 2,
     "def_use_depth": 16,
     "file": "CRC_Encoder.cpp",
-    "fileloc": 9,
-    "instructions": 622,
+    "fileloc": 11,
+    "instructions": 703,
     "loads": {
       "G": 33,
-      "L": 8
+      "L": 20
     },
-    "memory_accesses": 0,
+    "memory_accesses": 170,
     "name": "CRC_Encoder",
     "stores": {
       "G": 67,
-      "L": 27
+      "L": 45
     },
-    "total_instructions": 622
+    "total_instructions": 703
   }
 }

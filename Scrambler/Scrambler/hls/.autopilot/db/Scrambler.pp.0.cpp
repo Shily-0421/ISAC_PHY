@@ -50001,7 +50001,7 @@ private:
 # 1 "C:/Xilinx/2025.2/Vitis/tps/mingw/8.3.0/win64.o/nt\\lib\\gcc\\x86_64-w64-mingw32\\8.3.0\\include\\c++\\cmath" 1 3
 # 40 "C:/Xilinx/2025.2/Vitis/tps/mingw/8.3.0/win64.o/nt\\lib\\gcc\\x86_64-w64-mingw32\\8.3.0\\include\\c++\\cmath" 3
 # 4 "Scrambler.cpp" 2
-# 14 "Scrambler.cpp"
+# 17 "Scrambler.cpp"
 typedef ap_axiu<16, 0, 0, 0> axis_data_t;
 
 __attribute__((sdx_kernel("Scrambler", 0))) void Scrambler(
@@ -50010,7 +50010,7 @@ __attribute__((sdx_kernel("Scrambler", 0))) void Scrambler(
 ) {
 #line 1 "directive"
 #pragma HLSDIRECTIVE TOP name=Scrambler
-# 19 "Scrambler.cpp"
+# 22 "Scrambler.cpp"
 
 #pragma HLS INTERFACE mode=ap_ctrl_none port=return
 #pragma HLS INTERFACE mode=axis register_mode=both port=S_AXIS register
@@ -50023,7 +50023,8 @@ __attribute__((sdx_kernel("Scrambler", 0))) void Scrambler(
 #pragma HLS ARRAY_PARTITION dim=1 type=complete variable=x2_q
 #pragma HLS ARRAY_PARTITION dim=1 type=complete variable=x2_c
 
-    VITIS_LOOP_31_1: for (uint32_t i = 0; i < 7 * ((4096 * 4) / 16); i ++) {
+
+    VITIS_LOOP_35_1: for (uint32_t i = 0; i < (63 * 3584 * 4) / 16; i ++) {
 #pragma HLS PIPELINE style=flp
 
         axis_data_t in, out;
@@ -50066,14 +50067,14 @@ __attribute__((sdx_kernel("Scrambler", 0))) void Scrambler(
             x2_q[15] = 0;
         }
   else {
-            VITIS_LOOP_74_2: for (uint8_t j = 0; j < 16; j ++) {
+            VITIS_LOOP_78_2: for (uint8_t j = 0; j < 16; j ++) {
 #pragma HLS UNROLL
                 x1_q[j] = x1_c[j];
                 x2_q[j] = x2_c[j];
             }
         }
 
-        VITIS_LOOP_81_3: for (uint8_t j = 0; j < 16; j ++) {
+        VITIS_LOOP_85_3: for (uint8_t j = 0; j < 16; j ++) {
 #pragma HLS UNROLL
             out.data.range(j, j) = in.data.range(j, j) ^ x1_q[j] ^ x2_q[j];
         }
@@ -50116,7 +50117,7 @@ __attribute__((sdx_kernel("Scrambler", 0))) void Scrambler(
 
         out.keep = in.keep;
         out.strb = in.strb;
-        out.last = in.last;
+        out.last = 0;
 
         M_AXIS.write(out);
     }

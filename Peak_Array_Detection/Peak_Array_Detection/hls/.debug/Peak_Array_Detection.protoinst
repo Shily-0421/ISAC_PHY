@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"Peak_Array_Detection": {
+			"proto_instances": {
+			}
+		}
+	}
+}

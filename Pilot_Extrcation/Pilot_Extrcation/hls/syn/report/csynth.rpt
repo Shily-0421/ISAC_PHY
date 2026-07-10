@@ -4,7 +4,7 @@
 == Synthesis Summary Report of 'Pilot_Extraction'
 ================================================================
 + General Information: 
-    * Date:           Thu Jan  8 23:50:42 2026
+    * Date:           Sun Mar 29 15:49:13 2026
     * Version:        2025.2 (Build 6295257 on Nov 14 2025)
     * Project:        Pilot_Extrcation
     * Solution:       hls (Vivado IP Flow Target)
@@ -17,7 +17,7 @@
 |       Modules      |  Issue |               | Iteration|         | Trip |          |     Latency     |       |      |    |           |           |     |
 |       & Loops      |  Type  | Violation Type|  Latency | Interval| Count| Pipelined| (cycles)|  (ns) | Slack | BRAM | DSP|     FF    |    LUT    | URAM|
 +--------------------+--------+---------------+----------+---------+------+----------+---------+-------+-------+------+----+-----------+-----------+-----+
-|+ Pilot_Extraction  |  Timing|              -|         -|        1|     -|       yes|        2|  4.070|  -0.31|     -|   -|  105 (~0%)|  328 (~0%)|    -|
+|+ Pilot_Extraction  |  Timing|              -|         -|        1|     -|       yes|        2|  4.070|  -0.42|     -|   -|  105 (~0%)|  325 (~0%)|    -|
 +--------------------+--------+---------------+----------+---------+------+----------+---------+-------+-------+------+----+-----------+-----------+-----+
     Name Prefix: '+' for module, 'o' for loop, '*' for dataflow
 
@@ -70,23 +70,23 @@
 | Name                           | DSP | Pragma | Variable           | Op     | Impl     | Latency |
 +--------------------------------+-----+--------+--------------------+--------+----------+---------+
 | + Pilot_Extraction             | 0   |        |                    |        |          |         |
-|   icmp_ln70_fu_164_p2          |     |        | icmp_ln70          | setgt  | auto     | 0       |
-|   add_ln75_fu_170_p2           |     |        | add_ln75           | add    | fabric   | 0       |
-|   select_ln70_fu_176_p3        |     |        | select_ln70        | select | auto_sel | 0       |
-|   select_ln70_1_fu_184_p3      |     |        | select_ln70_1      | select | auto_sel | 0       |
-|   icmp_ln50_fu_224_p2          |     |        | icmp_ln50          | setgt  | auto     | 0       |
-|   add_ln62_fu_230_p2           |     |        | add_ln62           | add    | fabric   | 0       |
-|   icmp_ln52_fu_252_p2          |     |        | icmp_ln52          | seteq  | auto     | 0       |
-|   add_ln57_fu_258_p2           |     |        | add_ln57           | add    | fabric   | 0       |
-|   select_ln52_fu_264_p3        |     |        | select_ln52        | select | auto_sel | 0       |
-|   icmp_ln84_fu_289_p2          |     |        | icmp_ln84          | setgt  | auto     | 0       |
-|   add_ln89_fu_295_p2           |     |        | add_ln89           | add    | fabric   | 0       |
-|   select_ln84_fu_301_p3        |     |        | select_ln84        | select | auto_sel | 0       |
-|   xor_ln84_fu_309_p2           |     |        | xor_ln84           | xor    | auto     | 0       |
-|   select_ln84_1_cast_fu_315_p3 |     |        | select_ln84_1_cast | select | auto_sel | 0       |
-|   icmp_ln36_fu_339_p2          |     |        | icmp_ln36          | setgt  | auto     | 0       |
-|   add_ln41_fu_345_p2           |     |        | add_ln41           | add    | fabric   | 0       |
-|   select_ln36_fu_351_p3        |     |        | select_ln36        | select | auto_sel | 0       |
+|   icmp_ln70_fu_162_p2          |     |        | icmp_ln70          | setgt  | auto     | 0       |
+|   add_ln75_fu_168_p2           |     |        | add_ln75           | add    | fabric   | 0       |
+|   select_ln70_fu_174_p3        |     |        | select_ln70        | select | auto_sel | 0       |
+|   select_ln70_1_fu_182_p3      |     |        | select_ln70_1      | select | auto_sel | 0       |
+|   icmp_ln50_fu_222_p2          |     |        | icmp_ln50          | setgt  | auto     | 0       |
+|   add_ln62_fu_228_p2           |     |        | add_ln62           | add    | fabric   | 0       |
+|   icmp_ln52_fu_250_p2          |     |        | icmp_ln52          | seteq  | auto     | 0       |
+|   add_ln57_fu_256_p2           |     |        | add_ln57           | add    | fabric   | 0       |
+|   select_ln52_fu_262_p3        |     |        | select_ln52        | select | auto_sel | 0       |
+|   icmp_ln84_fu_287_p2          |     |        | icmp_ln84          | setgt  | auto     | 0       |
+|   add_ln89_fu_293_p2           |     |        | add_ln89           | add    | fabric   | 0       |
+|   select_ln84_fu_299_p3        |     |        | select_ln84        | select | auto_sel | 0       |
+|   xor_ln84_fu_307_p2           |     |        | xor_ln84           | xor    | auto     | 0       |
+|   select_ln84_1_cast_fu_313_p3 |     |        | select_ln84_1_cast | select | auto_sel | 0       |
+|   icmp_ln36_fu_337_p2          |     |        | icmp_ln36          | setgt  | auto     | 0       |
+|   add_ln41_fu_343_p2           |     |        | add_ln41           | add    | fabric   | 0       |
+|   select_ln36_fu_349_p3        |     |        | select_ln36        | select | auto_sel | 0       |
 +--------------------------------+-----+--------+--------------------+--------+----------+---------+
 
 

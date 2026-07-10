@@ -100,13 +100,13 @@ architecture behav of Symbol_Mapping is
     signal QAM16_IMAG_ce2_local : STD_LOGIC;
     signal QAM16_IMAG_ce1_local : STD_LOGIC;
     signal QAM16_IMAG_ce0_local : STD_LOGIC;
-    signal sext_ln55_fu_279_p1 : STD_LOGIC_VECTOR (15 downto 0);
-    signal sext_ln52_fu_271_p1 : STD_LOGIC_VECTOR (15 downto 0);
+    signal sext_ln54_fu_279_p1 : STD_LOGIC_VECTOR (15 downto 0);
     signal sext_ln53_fu_275_p1 : STD_LOGIC_VECTOR (15 downto 0);
-    signal sext_ln50_fu_263_p1 : STD_LOGIC_VECTOR (15 downto 0);
+    signal sext_ln52_fu_271_p1 : STD_LOGIC_VECTOR (15 downto 0);
     signal sext_ln51_fu_267_p1 : STD_LOGIC_VECTOR (15 downto 0);
-    signal sext_ln48_fu_255_p1 : STD_LOGIC_VECTOR (15 downto 0);
+    signal sext_ln50_fu_263_p1 : STD_LOGIC_VECTOR (15 downto 0);
     signal sext_ln49_fu_259_p1 : STD_LOGIC_VECTOR (15 downto 0);
+    signal sext_ln48_fu_255_p1 : STD_LOGIC_VECTOR (15 downto 0);
     signal combined_data_fu_283_p9 : STD_LOGIC_VECTOR (126 downto 0);
     signal ap_NS_iter0_fsm : STD_LOGIC_VECTOR (0 downto 0);
     signal ap_NS_iter1_fsm : STD_LOGIC_VECTOR (1 downto 0);
@@ -695,7 +695,7 @@ begin
                 ap_rst_n_inv <= not(ap_rst_n);
     end process;
 
-    combined_data_fu_283_p9 <= (((((((QAM16_REAL_q0 & sext_ln55_fu_279_p1) & sext_ln52_fu_271_p1) & sext_ln53_fu_275_p1) & sext_ln50_fu_263_p1) & sext_ln51_fu_267_p1) & sext_ln48_fu_255_p1) & sext_ln49_fu_259_p1);
+    combined_data_fu_283_p9 <= (((((((QAM16_IMAG_q0 & sext_ln54_fu_279_p1) & sext_ln53_fu_275_p1) & sext_ln52_fu_271_p1) & sext_ln51_fu_267_p1) & sext_ln50_fu_263_p1) & sext_ln49_fu_259_p1) & sext_ln48_fu_255_p1);
         sext_ln48_fu_255_p1 <= std_logic_vector(IEEE.numeric_std.resize(signed(QAM16_REAL_q3),16));
 
         sext_ln49_fu_259_p1 <= std_logic_vector(IEEE.numeric_std.resize(signed(QAM16_IMAG_q3),16));
@@ -708,7 +708,7 @@ begin
 
         sext_ln53_fu_275_p1 <= std_logic_vector(IEEE.numeric_std.resize(signed(QAM16_IMAG_q1),16));
 
-        sext_ln55_fu_279_p1 <= std_logic_vector(IEEE.numeric_std.resize(signed(QAM16_IMAG_q0),16));
+        sext_ln54_fu_279_p1 <= std_logic_vector(IEEE.numeric_std.resize(signed(QAM16_REAL_q0),16));
 
     symbol_0_fu_207_p1 <= S_AXIS_TDATA_int_regslice(4 - 1 downto 0);
     zext_ln48_fu_235_p1 <= std_logic_vector(IEEE.numeric_std.resize(unsigned(symbol_0_reg_308),64));

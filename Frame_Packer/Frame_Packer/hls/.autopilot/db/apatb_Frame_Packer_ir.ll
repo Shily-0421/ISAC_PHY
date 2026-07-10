@@ -17,7 +17,7 @@ target triple = "fpga64-xilinx-none"
 %"struct.hls::axis_disabled_signal" = type { i8 }
 
 ; Function Attrs: noinline willreturn
-define void @apatb_Frame_Packer_ir(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias nonnull align 2 dereferenceable(8) %S_AXIS, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias nonnull align 2 dereferenceable(8) %M_AXIS, %"struct.ap_int<16>"* noalias nocapture nonnull align 2 dereferenceable(2) %dbg_N_phy_frame, %"struct.ap_int<16>"* noalias nocapture nonnull align 2 dereferenceable(2) %dbg_n_phy_frame, %"struct.ap_int<16>"* noalias nocapture nonnull align 2 dereferenceable(2) %dbg_cnt) local_unnamed_addr #0 {
+define void @apatb_Frame_Packer_ir(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias nonnull align 2 dereferenceable(8) %S_AXIS, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias nonnull align 2 dereferenceable(8) %M_AXIS) local_unnamed_addr #0 {
 entry:
   %S_AXIS_copy.data = alloca i16, align 512
   %S_AXIS_copy.keep = alloca i2, align 512
@@ -27,137 +27,36 @@ entry:
   %M_AXIS_copy.keep = alloca i2, align 512
   %M_AXIS_copy.strb = alloca i2, align 512
   %M_AXIS_copy.last = alloca i1, align 512
-  %dbg_N_phy_frame_copy = alloca i16, align 512
-  %dbg_n_phy_frame_copy = alloca i16, align 512
-  %dbg_cnt_copy = alloca i16, align 512
-  call fastcc void @copy_in(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* nonnull %S_AXIS, i16* nonnull align 512 %S_AXIS_copy.data, i2* nonnull align 512 %S_AXIS_copy.keep, i2* nonnull align 512 %S_AXIS_copy.strb, i1* nonnull align 512 %S_AXIS_copy.last, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* nonnull %M_AXIS, i16* nonnull align 512 %M_AXIS_copy.data, i2* nonnull align 512 %M_AXIS_copy.keep, i2* nonnull align 512 %M_AXIS_copy.strb, i1* nonnull align 512 %M_AXIS_copy.last, %"struct.ap_int<16>"* nonnull %dbg_N_phy_frame, i16* nonnull align 512 %dbg_N_phy_frame_copy, %"struct.ap_int<16>"* nonnull %dbg_n_phy_frame, i16* nonnull align 512 %dbg_n_phy_frame_copy, %"struct.ap_int<16>"* nonnull %dbg_cnt, i16* nonnull align 512 %dbg_cnt_copy)
-  call void @apatb_Frame_Packer_hw(i16* %S_AXIS_copy.data, i2* %S_AXIS_copy.keep, i2* %S_AXIS_copy.strb, i1* %S_AXIS_copy.last, i16* %M_AXIS_copy.data, i2* %M_AXIS_copy.keep, i2* %M_AXIS_copy.strb, i1* %M_AXIS_copy.last, i16* %dbg_N_phy_frame_copy, i16* %dbg_n_phy_frame_copy, i16* %dbg_cnt_copy)
-  call void @copy_back(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %S_AXIS, i16* %S_AXIS_copy.data, i2* %S_AXIS_copy.keep, i2* %S_AXIS_copy.strb, i1* %S_AXIS_copy.last, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %M_AXIS, i16* %M_AXIS_copy.data, i2* %M_AXIS_copy.keep, i2* %M_AXIS_copy.strb, i1* %M_AXIS_copy.last, %"struct.ap_int<16>"* %dbg_N_phy_frame, i16* %dbg_N_phy_frame_copy, %"struct.ap_int<16>"* %dbg_n_phy_frame, i16* %dbg_n_phy_frame_copy, %"struct.ap_int<16>"* %dbg_cnt, i16* %dbg_cnt_copy)
+  call fastcc void @copy_in(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* nonnull %S_AXIS, i16* nonnull align 512 %S_AXIS_copy.data, i2* nonnull align 512 %S_AXIS_copy.keep, i2* nonnull align 512 %S_AXIS_copy.strb, i1* nonnull align 512 %S_AXIS_copy.last, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* nonnull %M_AXIS, i16* nonnull align 512 %M_AXIS_copy.data, i2* nonnull align 512 %M_AXIS_copy.keep, i2* nonnull align 512 %M_AXIS_copy.strb, i1* nonnull align 512 %M_AXIS_copy.last)
+  call void @apatb_Frame_Packer_hw(i16* %S_AXIS_copy.data, i2* %S_AXIS_copy.keep, i2* %S_AXIS_copy.strb, i1* %S_AXIS_copy.last, i16* %M_AXIS_copy.data, i2* %M_AXIS_copy.keep, i2* %M_AXIS_copy.strb, i1* %M_AXIS_copy.last)
+  call void @copy_back(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %S_AXIS, i16* %S_AXIS_copy.data, i2* %S_AXIS_copy.keep, i2* %S_AXIS_copy.strb, i1* %S_AXIS_copy.last, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %M_AXIS, i16* %M_AXIS_copy.data, i2* %M_AXIS_copy.keep, i2* %M_AXIS_copy.strb, i1* %M_AXIS_copy.last)
   ret void
 }
 
 ; Function Attrs: argmemonly noinline willreturn
-define internal fastcc void @copy_in(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias "unpacked"="0", i16* noalias align 512 "unpacked"="1.0" %_V_data_V, i2* noalias align 512 "unpacked"="1.1" %_V_keep_V, i2* noalias align 512 "unpacked"="1.2" %_V_strb_V, i1* noalias align 512 "unpacked"="1.3" %_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias "unpacked"="2", i16* noalias align 512 "unpacked"="3.0" %_V_data_V1, i2* noalias align 512 "unpacked"="3.1" %_V_keep_V2, i2* noalias align 512 "unpacked"="3.2" %_V_strb_V3, i1* noalias align 512 "unpacked"="3.3" %_V_last_V4, %"struct.ap_int<16>"* noalias readonly "unpacked"="4", i16* noalias nocapture align 512 "unpacked"="5.0", %"struct.ap_int<16>"* noalias readonly "unpacked"="6", i16* noalias nocapture align 512 "unpacked"="7.0", %"struct.ap_int<16>"* noalias readonly "unpacked"="8", i16* noalias nocapture align 512 "unpacked"="9.0") unnamed_addr #1 {
+define internal fastcc void @copy_in(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias, i16* noalias align 512 "unpacked"="1.0" %_V_data_V, i2* noalias align 512 "unpacked"="1.1" %_V_keep_V, i2* noalias align 512 "unpacked"="1.2" %_V_strb_V, i1* noalias align 512 "unpacked"="1.3" %_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias, i16* noalias align 512 "unpacked"="3.0" %_V_data_V1, i2* noalias align 512 "unpacked"="3.1" %_V_keep_V2, i2* noalias align 512 "unpacked"="3.2" %_V_strb_V3, i1* noalias align 512 "unpacked"="3.3" %_V_last_V4) unnamed_addr #1 {
 entry:
-  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"(i16* align 512 %_V_data_V, i2* align 512 %_V_keep_V, i2* align 512 %_V_strb_V, i1* align 512 %_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %0)
-  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"(i16* align 512 %_V_data_V1, i2* align 512 %_V_keep_V2, i2* align 512 %_V_strb_V3, i1* align 512 %_V_last_V4, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %1)
-  call fastcc void @"onebyonecpy_hls.p0struct.ap_int<16>"(i16* align 512 %3, %"struct.ap_int<16>"* %2)
-  call fastcc void @"onebyonecpy_hls.p0struct.ap_int<16>"(i16* align 512 %5, %"struct.ap_int<16>"* %4)
-  call fastcc void @"onebyonecpy_hls.p0struct.ap_int<16>"(i16* align 512 %7, %"struct.ap_int<16>"* %6)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.44"(i16* align 512 %_V_data_V, i2* align 512 %_V_keep_V, i2* align 512 %_V_strb_V, i1* align 512 %_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %0)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.44"(i16* align 512 %_V_data_V1, i2* align 512 %_V_keep_V2, i2* align 512 %_V_strb_V3, i1* align 512 %_V_last_V4, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %1)
   ret void
 }
 
 ; Function Attrs: argmemonly noinline willreturn
-define internal fastcc void @copy_out(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias "unpacked"="0", i16* noalias align 512 "unpacked"="1.0" %_V_data_V, i2* noalias align 512 "unpacked"="1.1" %_V_keep_V, i2* noalias align 512 "unpacked"="1.2" %_V_strb_V, i1* noalias align 512 "unpacked"="1.3" %_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias "unpacked"="2", i16* noalias align 512 "unpacked"="3.0" %_V_data_V1, i2* noalias align 512 "unpacked"="3.1" %_V_keep_V2, i2* noalias align 512 "unpacked"="3.2" %_V_strb_V3, i1* noalias align 512 "unpacked"="3.3" %_V_last_V4, %"struct.ap_int<16>"* noalias "unpacked"="4", i16* noalias nocapture readonly align 512 "unpacked"="5.0", %"struct.ap_int<16>"* noalias "unpacked"="6", i16* noalias nocapture readonly align 512 "unpacked"="7.0", %"struct.ap_int<16>"* noalias "unpacked"="8", i16* noalias nocapture readonly align 512 "unpacked"="9.0") unnamed_addr #2 {
+define internal fastcc void @copy_out(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias, i16* noalias align 512 "unpacked"="1.0" %_V_data_V, i2* noalias align 512 "unpacked"="1.1" %_V_keep_V, i2* noalias align 512 "unpacked"="1.2" %_V_strb_V, i1* noalias align 512 "unpacked"="1.3" %_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias, i16* noalias align 512 "unpacked"="3.0" %_V_data_V1, i2* noalias align 512 "unpacked"="3.1" %_V_keep_V2, i2* noalias align 512 "unpacked"="3.2" %_V_strb_V3, i1* noalias align 512 "unpacked"="3.3" %_V_last_V4) unnamed_addr #2 {
 entry:
-  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.105"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %0, i16* align 512 %_V_data_V, i2* align 512 %_V_keep_V, i2* align 512 %_V_strb_V, i1* align 512 %_V_last_V)
-  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.105"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %1, i16* align 512 %_V_data_V1, i2* align 512 %_V_keep_V2, i2* align 512 %_V_strb_V3, i1* align 512 %_V_last_V4)
-  call fastcc void @"onebyonecpy_hls.p0struct.ap_int<16>.81"(%"struct.ap_int<16>"* %2, i16* align 512 %3)
-  call fastcc void @"onebyonecpy_hls.p0struct.ap_int<16>.81"(%"struct.ap_int<16>"* %4, i16* align 512 %5)
-  call fastcc void @"onebyonecpy_hls.p0struct.ap_int<16>.81"(%"struct.ap_int<16>"* %6, i16* align 512 %7)
-  ret void
-}
-
-; Function Attrs: argmemonly noinline norecurse willreturn
-define internal fastcc void @"onebyonecpy_hls.p0struct.ap_int<16>.81"(%"struct.ap_int<16>"* noalias "unpacked"="0" %dst, i16* noalias nocapture readonly align 512 "unpacked"="1.0" %src) unnamed_addr #3 {
-entry:
-  %0 = icmp eq %"struct.ap_int<16>"* %dst, null
-  br i1 %0, label %ret, label %copy
-
-copy:                                             ; preds = %entry
-  %dst.0.0.04 = getelementptr %"struct.ap_int<16>", %"struct.ap_int<16>"* %dst, i64 0, i32 0, i32 0, i32 0
-  %1 = load i16, i16* %src, align 512
-  store i16 %1, i16* %dst.0.0.04, align 2
-  br label %ret
-
-ret:                                              ; preds = %copy, %entry
-  ret void
-}
-
-; Function Attrs: argmemonly noinline norecurse willreturn
-define internal fastcc void @"onebyonecpy_hls.p0struct.ap_int<16>"(i16* noalias nocapture align 512 "unpacked"="0.0" %dst, %"struct.ap_int<16>"* noalias readonly "unpacked"="1" %src) unnamed_addr #3 {
-entry:
-  %0 = icmp eq %"struct.ap_int<16>"* %src, null
-  br i1 %0, label %ret, label %copy
-
-copy:                                             ; preds = %entry
-  %src.0.0.03 = getelementptr %"struct.ap_int<16>", %"struct.ap_int<16>"* %src, i64 0, i32 0, i32 0, i32 0
-  %1 = load i16, i16* %src.0.0.03, align 2
-  store i16 %1, i16* %dst, align 512
-  br label %ret
-
-ret:                                              ; preds = %copy, %entry
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %0, i16* align 512 %_V_data_V, i2* align 512 %_V_keep_V, i2* align 512 %_V_strb_V, i1* align 512 %_V_last_V)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %1, i16* align 512 %_V_data_V1, i2* align 512 %_V_keep_V2, i2* align 512 %_V_strb_V3, i1* align 512 %_V_last_V4)
   ret void
 }
 
 ; Function Attrs: argmemonly noinline willreturn
-define internal fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"(i16* noalias align 512 "unpacked"="0.0" %dst_V_data_V, i2* noalias align 512 "unpacked"="0.1" %dst_V_keep_V, i2* noalias align 512 "unpacked"="0.2" %dst_V_strb_V, i1* noalias align 512 "unpacked"="0.3" %dst_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias %src) unnamed_addr #4 {
-entry:
-  %0 = icmp eq %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %src, null
-  br i1 %0, label %ret, label %copy
-
-copy:                                             ; preds = %entry
-  call fastcc void @"streamcpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.100"(i16* align 512 %dst_V_data_V, i2* align 512 %dst_V_keep_V, i2* align 512 %dst_V_strb_V, i1* align 512 %dst_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* nonnull %src)
-  br label %ret
-
-ret:                                              ; preds = %copy, %entry
-  ret void
-}
-
-; Function Attrs: argmemonly noinline willreturn
-define internal fastcc void @"streamcpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.100"(i16* noalias nocapture align 512 "unpacked"="0.0" %_V_data_V, i2* noalias nocapture align 512 "unpacked"="0.1" %_V_keep_V, i2* noalias nocapture align 512 "unpacked"="0.2" %_V_strb_V, i1* noalias nocapture align 512 "unpacked"="0.3" %_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias nocapture) unnamed_addr #5 {
-entry:
-  %1 = alloca %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"
-  %2 = alloca i16
-  %3 = alloca i2
-  %4 = alloca i2
-  %5 = alloca i1
-  br label %empty
-
-empty:                                            ; preds = %push, %entry
-  %6 = bitcast %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %0 to i8*
-  %7 = call i1 @fpga_fifo_not_empty_8(i8* %6)
-  br i1 %7, label %push, label %ret
-
-push:                                             ; preds = %empty
-  %8 = bitcast %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %1 to i8*
-  %9 = bitcast %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %0 to i8*
-  call void @fpga_fifo_pop_8(i8* %8, i8* %9)
-  %10 = load volatile %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>", %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %1
-  %.fca.0.0.0.0.0.extract = extractvalue %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>" %10, 0, 0, 0, 0, 0
-  %.fca.0.1.0.0.0.extract = extractvalue %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>" %10, 0, 1, 0, 0, 0
-  %.fca.0.2.0.0.0.extract = extractvalue %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>" %10, 0, 2, 0, 0, 0
-  %.fca.0.4.0.0.0.extract = extractvalue %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>" %10, 0, 4, 0, 0, 0
-  store i16 %.fca.0.0.0.0.0.extract, i16* %2
-  %11 = bitcast i16* %2 to i8*
-  %12 = bitcast i16* %_V_data_V to i8*
-  call void @fpga_fifo_push_2(i8* %11, i8* %12)
-  store i2 %.fca.0.1.0.0.0.extract, i2* %4
-  %13 = bitcast i2* %4 to i8*
-  %14 = bitcast i2* %_V_keep_V to i8*
-  call void @fpga_fifo_push_1(i8* %13, i8* %14)
-  store i2 %.fca.0.2.0.0.0.extract, i2* %3
-  %15 = bitcast i2* %3 to i8*
-  %16 = bitcast i2* %_V_strb_V to i8*
-  call void @fpga_fifo_push_1(i8* %15, i8* %16)
-  store i1 %.fca.0.4.0.0.0.extract, i1* %5
-  %17 = bitcast i1* %5 to i8*
-  %18 = bitcast i1* %_V_last_V to i8*
-  call void @fpga_fifo_push_1(i8* %17, i8* %18)
-  br label %empty, !llvm.loop !6
-
-ret:                                              ; preds = %empty
-  ret void
-}
-
-; Function Attrs: argmemonly noinline willreturn
-define internal fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.105"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias %dst, i16* noalias align 512 "unpacked"="1.0" %src_V_data_V, i2* noalias align 512 "unpacked"="1.1" %src_V_keep_V, i2* noalias align 512 "unpacked"="1.2" %src_V_strb_V, i1* noalias align 512 "unpacked"="1.3" %src_V_last_V) unnamed_addr #4 {
+define internal fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias %dst, i16* noalias align 512 "unpacked"="1.0" %src_V_data_V, i2* noalias align 512 "unpacked"="1.1" %src_V_keep_V, i2* noalias align 512 "unpacked"="1.2" %src_V_strb_V, i1* noalias align 512 "unpacked"="1.3" %src_V_last_V) unnamed_addr #3 {
 entry:
   %0 = icmp eq %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %dst, null
   br i1 %0, label %ret, label %copy
 
 copy:                                             ; preds = %entry
-  call fastcc void @"streamcpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.108"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* nonnull %dst, i16* align 512 %src_V_data_V, i2* align 512 %src_V_keep_V, i2* align 512 %src_V_strb_V, i1* align 512 %src_V_last_V)
+  call fastcc void @"streamcpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.39"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* nonnull %dst, i16* align 512 %src_V_data_V, i2* align 512 %src_V_keep_V, i2* align 512 %src_V_strb_V, i1* align 512 %src_V_last_V)
   br label %ret
 
 ret:                                              ; preds = %copy, %entry
@@ -165,7 +64,7 @@ ret:                                              ; preds = %copy, %entry
 }
 
 ; Function Attrs: argmemonly noinline willreturn
-define internal fastcc void @"streamcpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.108"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias nocapture, i16* noalias nocapture align 512 "unpacked"="1.0" %_V_data_V, i2* noalias nocapture align 512 "unpacked"="1.1" %_V_keep_V, i2* noalias nocapture align 512 "unpacked"="1.2" %_V_strb_V, i1* noalias nocapture align 512 "unpacked"="1.3" %_V_last_V) unnamed_addr #5 {
+define internal fastcc void @"streamcpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.39"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias nocapture, i16* noalias nocapture align 512 "unpacked"="1.0" %_V_data_V, i2* noalias nocapture align 512 "unpacked"="1.1" %_V_keep_V, i2* noalias nocapture align 512 "unpacked"="1.2" %_V_strb_V, i1* noalias nocapture align 512 "unpacked"="1.3" %_V_last_V) unnamed_addr #4 {
 entry:
   %1 = alloca i16
   %2 = alloca i2
@@ -216,45 +115,93 @@ ret:                                              ; preds = %empty
   ret void
 }
 
+; Function Attrs: argmemonly noinline willreturn
+define internal fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.44"(i16* noalias align 512 "unpacked"="0.0" %dst_V_data_V, i2* noalias align 512 "unpacked"="0.1" %dst_V_keep_V, i2* noalias align 512 "unpacked"="0.2" %dst_V_strb_V, i1* noalias align 512 "unpacked"="0.3" %dst_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias %src) unnamed_addr #3 {
+entry:
+  %0 = icmp eq %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %src, null
+  br i1 %0, label %ret, label %copy
+
+copy:                                             ; preds = %entry
+  call fastcc void @"streamcpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.47"(i16* align 512 %dst_V_data_V, i2* align 512 %dst_V_keep_V, i2* align 512 %dst_V_strb_V, i1* align 512 %dst_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* nonnull %src)
+  br label %ret
+
+ret:                                              ; preds = %copy, %entry
+  ret void
+}
+
+; Function Attrs: argmemonly noinline willreturn
+define internal fastcc void @"streamcpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.47"(i16* noalias nocapture align 512 "unpacked"="0.0" %_V_data_V, i2* noalias nocapture align 512 "unpacked"="0.1" %_V_keep_V, i2* noalias nocapture align 512 "unpacked"="0.2" %_V_strb_V, i1* noalias nocapture align 512 "unpacked"="0.3" %_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias nocapture) unnamed_addr #4 {
+entry:
+  %1 = alloca %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"
+  %2 = alloca i16
+  %3 = alloca i2
+  %4 = alloca i2
+  %5 = alloca i1
+  br label %empty
+
+empty:                                            ; preds = %push, %entry
+  %6 = bitcast %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %0 to i8*
+  %7 = call i1 @fpga_fifo_not_empty_8(i8* %6)
+  br i1 %7, label %push, label %ret
+
+push:                                             ; preds = %empty
+  %8 = bitcast %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %1 to i8*
+  %9 = bitcast %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %0 to i8*
+  call void @fpga_fifo_pop_8(i8* %8, i8* %9)
+  %10 = load volatile %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>", %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %1
+  %.fca.0.0.0.0.0.extract = extractvalue %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>" %10, 0, 0, 0, 0, 0
+  %.fca.0.1.0.0.0.extract = extractvalue %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>" %10, 0, 1, 0, 0, 0
+  %.fca.0.2.0.0.0.extract = extractvalue %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>" %10, 0, 2, 0, 0, 0
+  %.fca.0.4.0.0.0.extract = extractvalue %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>" %10, 0, 4, 0, 0, 0
+  store i16 %.fca.0.0.0.0.0.extract, i16* %2
+  %11 = bitcast i16* %2 to i8*
+  %12 = bitcast i16* %_V_data_V to i8*
+  call void @fpga_fifo_push_2(i8* %11, i8* %12)
+  store i2 %.fca.0.1.0.0.0.extract, i2* %4
+  %13 = bitcast i2* %4 to i8*
+  %14 = bitcast i2* %_V_keep_V to i8*
+  call void @fpga_fifo_push_1(i8* %13, i8* %14)
+  store i2 %.fca.0.2.0.0.0.extract, i2* %3
+  %15 = bitcast i2* %3 to i8*
+  %16 = bitcast i2* %_V_strb_V to i8*
+  call void @fpga_fifo_push_1(i8* %15, i8* %16)
+  store i1 %.fca.0.4.0.0.0.extract, i1* %5
+  %17 = bitcast i1* %5 to i8*
+  %18 = bitcast i1* %_V_last_V to i8*
+  call void @fpga_fifo_push_1(i8* %17, i8* %18)
+  br label %empty, !llvm.loop !6
+
+ret:                                              ; preds = %empty
+  ret void
+}
+
 declare i8* @malloc(i64)
 
 declare void @free(i8*)
 
-declare void @apatb_Frame_Packer_hw(i16*, i2*, i2*, i1*, i16*, i2*, i2*, i1*, i16*, i16*, i16*)
+declare void @apatb_Frame_Packer_hw(i16*, i2*, i2*, i1*, i16*, i2*, i2*, i1*)
 
 ; Function Attrs: argmemonly noinline willreturn
-define internal fastcc void @copy_back(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias "unpacked"="0", i16* noalias align 512 "unpacked"="1.0" %_V_data_V, i2* noalias align 512 "unpacked"="1.1" %_V_keep_V, i2* noalias align 512 "unpacked"="1.2" %_V_strb_V, i1* noalias align 512 "unpacked"="1.3" %_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias "unpacked"="2", i16* noalias align 512 "unpacked"="3.0" %_V_data_V1, i2* noalias align 512 "unpacked"="3.1" %_V_keep_V2, i2* noalias align 512 "unpacked"="3.2" %_V_strb_V3, i1* noalias align 512 "unpacked"="3.3" %_V_last_V4, %"struct.ap_int<16>"* noalias "unpacked"="4", i16* noalias nocapture readonly align 512 "unpacked"="5.0", %"struct.ap_int<16>"* noalias "unpacked"="6", i16* noalias nocapture readonly align 512 "unpacked"="7.0", %"struct.ap_int<16>"* noalias "unpacked"="8", i16* noalias nocapture readonly align 512 "unpacked"="9.0") unnamed_addr #2 {
+define internal fastcc void @copy_back(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias, i16* noalias align 512 "unpacked"="1.0" %_V_data_V, i2* noalias align 512 "unpacked"="1.1" %_V_keep_V, i2* noalias align 512 "unpacked"="1.2" %_V_strb_V, i1* noalias align 512 "unpacked"="1.3" %_V_last_V, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias, i16* noalias align 512 "unpacked"="3.0" %_V_data_V1, i2* noalias align 512 "unpacked"="3.1" %_V_keep_V2, i2* noalias align 512 "unpacked"="3.2" %_V_strb_V3, i1* noalias align 512 "unpacked"="3.3" %_V_last_V4) unnamed_addr #2 {
 entry:
-  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.105"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %0, i16* align 512 %_V_data_V, i2* align 512 %_V_keep_V, i2* align 512 %_V_strb_V, i1* align 512 %_V_last_V)
-  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>.105"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %1, i16* align 512 %_V_data_V1, i2* align 512 %_V_keep_V2, i2* align 512 %_V_strb_V3, i1* align 512 %_V_last_V4)
-  call fastcc void @"onebyonecpy_hls.p0struct.ap_int<16>.81"(%"struct.ap_int<16>"* %2, i16* align 512 %3)
-  call fastcc void @"onebyonecpy_hls.p0struct.ap_int<16>.81"(%"struct.ap_int<16>"* %4, i16* align 512 %5)
-  call fastcc void @"onebyonecpy_hls.p0struct.ap_int<16>.81"(%"struct.ap_int<16>"* %6, i16* align 512 %7)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %0, i16* align 512 %_V_data_V, i2* align 512 %_V_keep_V, i2* align 512 %_V_strb_V, i1* align 512 %_V_last_V)
+  call fastcc void @"onebyonecpy_hls.p0class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %1, i16* align 512 %_V_data_V1, i2* align 512 %_V_keep_V2, i2* align 512 %_V_strb_V3, i1* align 512 %_V_last_V4)
   ret void
 }
 
-declare void @Frame_Packer_hw_stub(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias nonnull, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias nonnull, %"struct.ap_int<16>"* noalias nocapture nonnull, %"struct.ap_int<16>"* noalias nocapture nonnull, %"struct.ap_int<16>"* noalias nocapture nonnull)
+declare void @Frame_Packer_hw_stub(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias nonnull, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* noalias nonnull)
 
-define void @Frame_Packer_hw_stub_wrapper(i16*, i2*, i2*, i1*, i16*, i2*, i2*, i1*, i16*, i16*, i16*) #6 {
+define void @Frame_Packer_hw_stub_wrapper(i16*, i2*, i2*, i1*, i16*, i2*, i2*, i1*) #5 {
 entry:
-  %11 = call i8* @malloc(i64 8)
-  %12 = bitcast i8* %11 to %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"*
-  %13 = call i8* @malloc(i64 8)
-  %14 = bitcast i8* %13 to %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"*
-  %15 = call i8* @malloc(i64 2)
-  %16 = bitcast i8* %15 to %"struct.ap_int<16>"*
-  %17 = call i8* @malloc(i64 2)
-  %18 = bitcast i8* %17 to %"struct.ap_int<16>"*
-  %19 = call i8* @malloc(i64 2)
-  %20 = bitcast i8* %19 to %"struct.ap_int<16>"*
-  call void @copy_out(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %12, i16* %0, i2* %1, i2* %2, i1* %3, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %14, i16* %4, i2* %5, i2* %6, i1* %7, %"struct.ap_int<16>"* %16, i16* %8, %"struct.ap_int<16>"* %18, i16* %9, %"struct.ap_int<16>"* %20, i16* %10)
-  call void @Frame_Packer_hw_stub(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %12, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %14, %"struct.ap_int<16>"* %16, %"struct.ap_int<16>"* %18, %"struct.ap_int<16>"* %20)
-  call void @copy_in(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %12, i16* %0, i2* %1, i2* %2, i1* %3, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %14, i16* %4, i2* %5, i2* %6, i1* %7, %"struct.ap_int<16>"* %16, i16* %8, %"struct.ap_int<16>"* %18, i16* %9, %"struct.ap_int<16>"* %20, i16* %10)
-  call void @free(i8* %11)
-  call void @free(i8* %13)
-  call void @free(i8* %15)
-  call void @free(i8* %17)
-  call void @free(i8* %19)
+  %8 = call i8* @malloc(i64 8)
+  %9 = bitcast i8* %8 to %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"*
+  %10 = call i8* @malloc(i64 8)
+  %11 = bitcast i8* %10 to %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"*
+  call void @copy_out(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %9, i16* %0, i2* %1, i2* %2, i1* %3, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %11, i16* %4, i2* %5, i2* %6, i1* %7)
+  call void @Frame_Packer_hw_stub(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %9, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %11)
+  call void @copy_in(%"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %9, i16* %0, i2* %1, i2* %2, i1* %3, %"class.hls::stream<hls::axis<ap_int<16>, 0, 0, 0, '8', false>, 0>"* %11, i16* %4, i2* %5, i2* %6, i1* %7)
+  call void @free(i8* %8)
+  call void @free(i8* %10)
   ret void
 }
 
@@ -277,10 +224,9 @@ declare void @fpga_fifo_push_1(i8*, i8*)
 attributes #0 = { noinline willreturn "fpga.wrapper.func"="wrapper" }
 attributes #1 = { argmemonly noinline willreturn "fpga.wrapper.func"="copyin" }
 attributes #2 = { argmemonly noinline willreturn "fpga.wrapper.func"="copyout" }
-attributes #3 = { argmemonly noinline norecurse willreturn "fpga.wrapper.func"="onebyonecpy_hls" }
-attributes #4 = { argmemonly noinline willreturn "fpga.wrapper.func"="onebyonecpy_hls" }
-attributes #5 = { argmemonly noinline willreturn "fpga.wrapper.func"="streamcpy_hls" }
-attributes #6 = { "fpga.wrapper.func"="stub" }
+attributes #3 = { argmemonly noinline willreturn "fpga.wrapper.func"="onebyonecpy_hls" }
+attributes #4 = { argmemonly noinline willreturn "fpga.wrapper.func"="streamcpy_hls" }
+attributes #5 = { "fpga.wrapper.func"="stub" }
 
 !llvm.dbg.cu = !{}
 !llvm.ident = !{!0, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1, !1}

@@ -5,7 +5,7 @@
 
 #define STATE(x) (unsigned(x))
 
-#define DATA_SLOT_NUM 7
+#define DATA_SLOT_NUM 63
 #define N_SUBCARRIER 4096
 
 typedef ap_axiu<32, 0, 0, 0> axis_polar_t;
@@ -69,7 +69,7 @@ void Channel_Interpolator(
     static uint8_t state = STATE(0);
 
     static uint16_t cnt_s0 = 0;
-    static uint16_t cnt_s1 = 0;
+    static uint32_t cnt_s1 = 0;
 
     axis_polar_t in;
 

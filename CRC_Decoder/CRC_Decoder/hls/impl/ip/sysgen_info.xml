@@ -68,7 +68,7 @@
       </RtlPort>
   </CTypeInfo>
   <DesignConstraint>
-    <clk_period>2.035</clk_period>
+    <clk_period>2.5</clk_period>
   </DesignConstraint>
   <Machine>64</Machine>
   <modelParameters>

@@ -51,38 +51,14 @@ Diagnostics:
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Frame_Packer'
   - DiagnosticName:  xilinx-label-all-loops
     DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_59_1:  '
+      Message:         'Added loop label VITIS_LOOP_47_1:  '
       FilePath:        Frame_Packer.cpp
-      FileOffset:      59
+      FileOffset:      47
       Replacements:
         - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Frame_Packer\Frame_Packer\hls\.autopilot\db\Frame_Packer.pp.0.cpp'
-          Offset:          2238352
+          Offset:          2237370
           Length:          0
-          ReplacementText: 'VITIS_LOOP_59_1: '
-    Level:           Remark
-    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Frame_Packer'
-  - DiagnosticName:  xilinx-label-all-loops
-    DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_67_2:  '
-      FilePath:        Frame_Packer.cpp
-      FileOffset:      67
-      Replacements:
-        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Frame_Packer\Frame_Packer\hls\.autopilot\db\Frame_Packer.pp.0.cpp'
-          Offset:          2238506
-          Length:          0
-          ReplacementText: 'VITIS_LOOP_67_2: '
-    Level:           Remark
-    BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Frame_Packer'
-  - DiagnosticName:  xilinx-label-all-loops
-    DiagnosticMessage:
-      Message:         'Added loop label VITIS_LOOP_72_3:  '
-      FilePath:        Frame_Packer.cpp
-      FileOffset:      72
-      Replacements:
-        - FilePath:        'C:\Project\2025_ISAC\HLS_Repository\Frame_Packer\Frame_Packer\hls\.autopilot\db\Frame_Packer.pp.0.cpp'
-          Offset:          2238625
-          Length:          0
-          ReplacementText: 'VITIS_LOOP_72_3: '
+          ReplacementText: 'VITIS_LOOP_47_1: '
     Level:           Remark
     BuildDirectory:  'C:\Project\2025_ISAC\HLS_Repository\Frame_Packer'
 ...

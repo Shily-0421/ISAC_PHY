@@ -54409,7 +54409,7 @@ __attribute__((sdx_kernel("SSB_Insertion", 0))) void SSB_Insertion(
         case (unsigned(2)): {
 
             M_AXIS.write(S_AXIS.read());
-            if (cnt_s2 >= (4096 + 256) * (7 + 8) - 1) {
+            if (cnt_s2 >= (4096 + 256) * (63 + 64) - 1) {
                 cnt_s2 = 0;
                 state = (unsigned(3));
             }
@@ -54431,7 +54431,7 @@ __attribute__((sdx_kernel("SSB_Insertion", 0))) void SSB_Insertion(
                 return zeros;
             };
             M_AXIS.write(zeros());
-            if (cnt_s3 >= 352 - 1 - 1) {
+            if (cnt_s3 >= 44 - 1 - 1) {
                 cnt_s3 = 0;
                 state = (unsigned(0));
             }

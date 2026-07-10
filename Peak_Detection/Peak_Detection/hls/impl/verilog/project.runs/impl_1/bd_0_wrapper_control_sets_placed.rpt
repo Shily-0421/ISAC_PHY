@@ -1,0 +1,94 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Thu Jul  2 15:09:41 2026
+| Host         : N-bomb running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file bd_0_wrapper_control_sets_placed.rpt
+| Design       : bd_0_wrapper
+| Device       : xczu47dr
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    16 |
+|    Minimum number of control sets                        |    16 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    18 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    16 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     1 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     1 |
+| >= 16              |    14 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               9 |            4 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              37 |           10 |
+| Yes          | No                    | No                     |             826 |           88 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |              14 |            4 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------+------------------------------------------------------------------------------------------------+---------------------------------------------------------------------+------------------+----------------+--------------+
+| Clock Signal |                                          Enable Signal                                         |                           Set/Reset Signal                          | Slice Load Count | Bel Load Count | Bels / Slice |
++--------------+------------------------------------------------------------------------------------------------+---------------------------------------------------------------------+------------------+----------------+--------------+
+|  ap_clk      |                                                                                                |                                                                     |                4 |              9 |         2.25 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/E[0]                                      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg_2 |                4 |             14 |         3.50 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/FSM_sequential_state_reg[1]_0[0]          |                                                                     |                5 |             16 |         3.20 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg_1[0]                         |                                                                     |                5 |             16 |         3.20 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/in_last_reg_254_pp0_iter7_reg_reg[0]_1[0] |                                                                     |                5 |             16 |         3.20 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/ack_in_t_reg_0                            |                                                                     |                9 |             31 |         3.44 |
+|  ap_clk      |                                                                                                | ap_rst_n                                                            |               10 |             37 |         3.70 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/load_p2                                   |                                                                     |               14 |             64 |         4.57 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/load_p1_0                                 |                                                                     |               15 |             64 |         4.27 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/in_last_reg_254_pp0_iter6_reg_reg[0][0]   |                                                                     |               21 |             64 |         3.05 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_S_AXIS_V_data_V_U/load_p1                                   |                                                                     |               14 |             64 |         4.57 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_S_AXIS_V_data_V_U/load_p2                                   |                                                                     |               14 |             64 |         4.57 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/E[0]                                      |                                                                     |               11 |             67 |         6.09 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/CEP                                       |                                                                     |               17 |            102 |         6.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/ap_NS_iter6_fsm10_out                     |                                                                     |               30 |            129 |         4.30 |
+|  ap_clk      | bd_0_i/hls_inst/inst/regslice_both_M_AXIS_V_data_V_U/ap_condition_204                          |                                                                     |               17 |            129 |         7.59 |
++--------------+------------------------------------------------------------------------------------------------+---------------------------------------------------------------------+------------------+----------------+--------------+
+
+

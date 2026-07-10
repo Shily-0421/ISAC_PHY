@@ -14,7 +14,7 @@
 <TargetClockPeriod>2.04</TargetClockPeriod>
 <ClockUncertainty>0.55</ClockUncertainty>
 <TargetInitiationInterval>1</TargetInitiationInterval>
-<EstimatedClockPeriod>1.804</EstimatedClockPeriod>
+<EstimatedClockPeriod>1.912</EstimatedClockPeriod>
 </SummaryOfTimingAnalysis>
 <SummaryOfOverallLatency>
 <Best-caseLatency>2</Best-caseLatency>
@@ -39,7 +39,7 @@
 <FF>105</FF>
 <AVAIL_FF>850560</AVAIL_FF>
 <UTIL_FF>~0</UTIL_FF>
-<LUT>328</LUT>
+<LUT>325</LUT>
 <AVAIL_LUT>425280</AVAIL_LUT>
 <UTIL_LUT>~0</UTIL_LUT>
 <BRAM_18K>0</BRAM_18K>

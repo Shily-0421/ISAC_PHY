@@ -208,7 +208,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>3907f578</spirit:value>
+            <spirit:value>8bb8bc2a</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -224,7 +224,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>d2de5caa</spirit:value>
+            <spirit:value>a70f5a11</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -240,7 +240,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>711f4d45</spirit:value>
+            <spirit:value>95ac22b7</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -256,7 +256,7 @@
         <spirit:parameters>
           <spirit:parameter>
             <spirit:name>viewChecksum</spirit:name>
-            <spirit:value>a2b70972</spirit:value>
+            <spirit:value>c429de52</spirit:value>
           </spirit:parameter>
         </spirit:parameters>
       </spirit:view>
@@ -616,7 +616,7 @@
       <spirit:file>
         <spirit:name>hdl/vhdl/CRC_Decoder.vhd</spirit:name>
         <spirit:fileType>vhdlSource</spirit:fileType>
-        <spirit:userFileType>CHECKSUM_fbc3863d</spirit:userFileType>
+        <spirit:userFileType>CHECKSUM_ec23d831</spirit:userFileType>
       </spirit:file>
     </spirit:fileSet>
     <spirit:fileSet>
@@ -672,7 +672,7 @@
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>clk_period</spirit:name>
-      <spirit:value spirit:id="PARAM_VALUE.clk_period" spirit:order="1">2.035</spirit:value>
+      <spirit:value spirit:id="PARAM_VALUE.clk_period" spirit:order="1">2.5</spirit:value>
     </spirit:parameter>
     <spirit:parameter>
       <spirit:name>machine</spirit:name>
@@ -701,8 +701,8 @@
       </xilinx:taxonomies>
       <xilinx:displayName>Crc_decoder</xilinx:displayName>
       <xilinx:definitionSource>HLS</xilinx:definitionSource>
-      <xilinx:coreRevision>2114518411</xilinx:coreRevision>
-      <xilinx:coreCreationDateTime>2026-03-12T15:31:55Z</xilinx:coreCreationDateTime>
+      <xilinx:coreRevision>2114545269</xilinx:coreRevision>
+      <xilinx:coreCreationDateTime>2026-03-31T07:09:34Z</xilinx:coreCreationDateTime>
       <xilinx:sdxKernelAttributes>
         <xilinx:sdx_kernel>true</xilinx:sdx_kernel>
         <xilinx:sdx_kernel_type>hls</xilinx:sdx_kernel_type>
@@ -711,9 +711,9 @@
     <xilinx:packagingInfo>
       <xilinx:xilinxVersion>2025.2</xilinx:xilinxVersion>
       <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="5e981d85"/>
-      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="7d16a61b"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="70d721c9"/>
       <xilinx:checksum xilinx:scope="ports" xilinx:value="a0ced095"/>
-      <xilinx:checksum xilinx:scope="parameters" xilinx:value="38f44419"/>
+      <xilinx:checksum xilinx:scope="parameters" xilinx:value="6c3b1021"/>
     </xilinx:packagingInfo>
   </spirit:vendorExtensions>
 </spirit:component>

@@ -12,17 +12,17 @@ entity Packet_Counter is
 port (
     ap_clk : IN STD_LOGIC;
     ap_rst_n : IN STD_LOGIC;
-    S_AXIS_TDATA : IN STD_LOGIC_VECTOR (127 downto 0);
+    S_AXIS_TDATA : IN STD_LOGIC_VECTOR (15 downto 0);
     S_AXIS_TVALID : IN STD_LOGIC;
     S_AXIS_TREADY : OUT STD_LOGIC;
-    S_AXIS_TKEEP : IN STD_LOGIC_VECTOR (15 downto 0);
-    S_AXIS_TSTRB : IN STD_LOGIC_VECTOR (15 downto 0);
+    S_AXIS_TKEEP : IN STD_LOGIC_VECTOR (1 downto 0);
+    S_AXIS_TSTRB : IN STD_LOGIC_VECTOR (1 downto 0);
     S_AXIS_TLAST : IN STD_LOGIC_VECTOR (0 downto 0);
-    M_AXIS_TDATA : OUT STD_LOGIC_VECTOR (127 downto 0);
+    M_AXIS_TDATA : OUT STD_LOGIC_VECTOR (15 downto 0);
     M_AXIS_TVALID : OUT STD_LOGIC;
     M_AXIS_TREADY : IN STD_LOGIC;
-    M_AXIS_TKEEP : OUT STD_LOGIC_VECTOR (15 downto 0);
-    M_AXIS_TSTRB : OUT STD_LOGIC_VECTOR (15 downto 0);
+    M_AXIS_TKEEP : OUT STD_LOGIC_VECTOR (1 downto 0);
+    M_AXIS_TSTRB : OUT STD_LOGIC_VECTOR (1 downto 0);
     M_AXIS_TLAST : OUT STD_LOGIC_VECTOR (0 downto 0) );
 end;
 
@@ -32,7 +32,7 @@ architecture behav of Packet_Counter is
     attribute DowngradeIPIdentifiedWarnings of behav : architecture is "yes";
     attribute CORE_GENERATION_INFO : STRING;
     attribute CORE_GENERATION_INFO of behav : architecture is
-    "Packet_Counter_Packet_Counter,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.500000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.498000,HLS_SYN_LAT=2,HLS_SYN_TPT=1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=183,HLS_SYN_LUT=116,HLS_VERSION=2025_2}";
+    "Packet_Counter_Packet_Counter,hls_ip_2025_2,{HLS_INPUT_TYPE=cxx,HLS_INPUT_FLOAT=0,HLS_INPUT_FIXED=0,HLS_INPUT_PART=xczu47dr-ffve1156-2-i,HLS_INPUT_CLOCK=2.500000,HLS_INPUT_ARCH=pipeline,HLS_SYN_CLOCK=1.306000,HLS_SYN_LAT=2,HLS_SYN_TPT=1,HLS_SYN_MEM=0,HLS_SYN_DSP=0,HLS_SYN_FF=43,HLS_SYN_LUT=116,HLS_VERSION=2025_2}";
     constant ap_const_logic_1 : STD_LOGIC := '1';
     constant ap_const_logic_0 : STD_LOGIC := '0';
     constant ap_ST_iter0_fsm_state1 : STD_LOGIC_VECTOR (0 downto 0) := "1";
@@ -45,7 +45,7 @@ architecture behav of Packet_Counter is
     constant ap_const_lv32_0 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000000";
     constant ap_const_lv32_1 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000000001";
     constant ap_const_lv1_1 : STD_LOGIC_VECTOR (0 downto 0) := "1";
-    constant ap_const_lv16_37F : STD_LOGIC_VECTOR (15 downto 0) := "0000001101111111";
+    constant ap_const_lv16_37F1 : STD_LOGIC_VECTOR (15 downto 0) := "0011011111110001";
     constant ap_const_lv16_1 : STD_LOGIC_VECTOR (15 downto 0) := "0000000000000001";
     constant ap_const_boolean_0 : BOOLEAN := false;
 
@@ -66,12 +66,12 @@ architecture behav of Packet_Counter is
     signal ap_block_state2_pp0_stage0_iter1 : BOOLEAN;
     signal regslice_both_M_AXIS_V_data_V_U_apdone_blk : STD_LOGIC;
     signal ap_block_state3_pp0_stage0_iter2 : BOOLEAN;
-    signal p_0_reg_153 : STD_LOGIC_VECTOR (127 downto 0);
-    signal p_s_reg_158 : STD_LOGIC_VECTOR (15 downto 0);
-    signal p_1_reg_163 : STD_LOGIC_VECTOR (15 downto 0);
+    signal p_0_reg_153 : STD_LOGIC_VECTOR (15 downto 0);
+    signal p_s_reg_158 : STD_LOGIC_VECTOR (1 downto 0);
+    signal p_1_reg_163 : STD_LOGIC_VECTOR (1 downto 0);
     signal flag_fu_122_p2 : STD_LOGIC_VECTOR (0 downto 0);
-    signal select_ln40_fu_135_p3 : STD_LOGIC_VECTOR (15 downto 0);
-    signal add_ln44_fu_129_p2 : STD_LOGIC_VECTOR (15 downto 0);
+    signal select_ln41_fu_135_p3 : STD_LOGIC_VECTOR (15 downto 0);
+    signal add_ln45_fu_129_p2 : STD_LOGIC_VECTOR (15 downto 0);
     signal ap_NS_iter0_fsm : STD_LOGIC_VECTOR (0 downto 0);
     signal ap_NS_iter1_fsm : STD_LOGIC_VECTOR (1 downto 0);
     signal ap_NS_iter2_fsm : STD_LOGIC_VECTOR (1 downto 0);
@@ -79,16 +79,16 @@ architecture behav of Packet_Counter is
     signal ap_ST_iter1_fsm_state2_blk : STD_LOGIC;
     signal ap_ST_iter2_fsm_state3_blk : STD_LOGIC;
     signal regslice_both_S_AXIS_V_data_V_U_apdone_blk : STD_LOGIC;
-    signal S_AXIS_TDATA_int_regslice : STD_LOGIC_VECTOR (127 downto 0);
+    signal S_AXIS_TDATA_int_regslice : STD_LOGIC_VECTOR (15 downto 0);
     signal S_AXIS_TVALID_int_regslice : STD_LOGIC;
     signal S_AXIS_TREADY_int_regslice : STD_LOGIC;
     signal regslice_both_S_AXIS_V_data_V_U_ack_in : STD_LOGIC;
     signal regslice_both_S_AXIS_V_keep_V_U_apdone_blk : STD_LOGIC;
-    signal S_AXIS_TKEEP_int_regslice : STD_LOGIC_VECTOR (15 downto 0);
+    signal S_AXIS_TKEEP_int_regslice : STD_LOGIC_VECTOR (1 downto 0);
     signal regslice_both_S_AXIS_V_keep_V_U_vld_out : STD_LOGIC;
     signal regslice_both_S_AXIS_V_keep_V_U_ack_in : STD_LOGIC;
     signal regslice_both_S_AXIS_V_strb_V_U_apdone_blk : STD_LOGIC;
-    signal S_AXIS_TSTRB_int_regslice : STD_LOGIC_VECTOR (15 downto 0);
+    signal S_AXIS_TSTRB_int_regslice : STD_LOGIC_VECTOR (1 downto 0);
     signal regslice_both_S_AXIS_V_strb_V_U_vld_out : STD_LOGIC;
     signal regslice_both_S_AXIS_V_strb_V_U_ack_in : STD_LOGIC;
     signal regslice_both_S_AXIS_V_last_V_U_apdone_blk : STD_LOGIC;
@@ -129,7 +129,7 @@ architecture behav of Packet_Counter is
 begin
     regslice_both_S_AXIS_V_data_V_U : component Packet_Counter_regslice_both
     generic map (
-        DataWidth => 128)
+        DataWidth => 16)
     port map (
         ap_clk => ap_clk,
         ap_rst => ap_rst_n_inv,
@@ -143,7 +143,7 @@ begin
 
     regslice_both_S_AXIS_V_keep_V_U : component Packet_Counter_regslice_both
     generic map (
-        DataWidth => 16)
+        DataWidth => 2)
     port map (
         ap_clk => ap_clk,
         ap_rst => ap_rst_n_inv,
@@ -157,7 +157,7 @@ begin
 
     regslice_both_S_AXIS_V_strb_V_U : component Packet_Counter_regslice_both
     generic map (
-        DataWidth => 16)
+        DataWidth => 2)
     port map (
         ap_clk => ap_clk,
         ap_rst => ap_rst_n_inv,
@@ -185,7 +185,7 @@ begin
 
     regslice_both_M_AXIS_V_data_V_U : component Packet_Counter_regslice_both
     generic map (
-        DataWidth => 128)
+        DataWidth => 16)
     port map (
         ap_clk => ap_clk,
         ap_rst => ap_rst_n_inv,
@@ -199,7 +199,7 @@ begin
 
     regslice_both_M_AXIS_V_keep_V_U : component Packet_Counter_regslice_both
     generic map (
-        DataWidth => 16)
+        DataWidth => 2)
     port map (
         ap_clk => ap_clk,
         ap_rst => ap_rst_n_inv,
@@ -213,7 +213,7 @@ begin
 
     regslice_both_M_AXIS_V_strb_V_U : component Packet_Counter_regslice_both
     generic map (
-        DataWidth => 16)
+        DataWidth => 2)
     port map (
         ap_clk => ap_clk,
         ap_rst => ap_rst_n_inv,
@@ -282,7 +282,7 @@ begin
     begin
         if (ap_clk'event and ap_clk = '1') then
             if ((not(((ap_const_boolean_1 = ap_block_state2_pp0_stage0_iter1) or ((ap_const_logic_1 = ap_CS_iter2_fsm_state3) and (ap_const_boolean_1 = ap_block_state3_pp0_stage0_iter2)))) and (tmp_reg_149 = ap_const_lv1_1) and (ap_const_logic_1 = ap_CS_iter1_fsm_state2))) then
-                cnt <= select_ln40_fu_135_p3;
+                cnt <= select_ln41_fu_135_p3;
             end if;
         end if;
     end process;
@@ -401,7 +401,7 @@ begin
         end if; 
     end process;
 
-    add_ln44_fu_129_p2 <= std_logic_vector(unsigned(cnt) + unsigned(ap_const_lv16_1));
+    add_ln45_fu_129_p2 <= std_logic_vector(unsigned(cnt) + unsigned(ap_const_lv16_1));
     ap_CS_iter0_fsm_state1 <= ap_CS_iter0_fsm(0);
     ap_CS_iter1_fsm_state2 <= ap_CS_iter1_fsm(1);
     ap_CS_iter2_fsm_state3 <= ap_CS_iter2_fsm(1);
@@ -459,9 +459,9 @@ begin
                 ap_rst_n_inv <= not(ap_rst_n);
     end process;
 
-    flag_fu_122_p2 <= "1" when (cnt = ap_const_lv16_37F) else "0";
-    select_ln40_fu_135_p3 <= 
+    flag_fu_122_p2 <= "1" when (cnt = ap_const_lv16_37F1) else "0";
+    select_ln41_fu_135_p3 <= 
         ap_const_lv16_0 when (flag_fu_122_p2(0) = '1') else 
-        add_ln44_fu_129_p2;
+        add_ln45_fu_129_p2;
     tmp_nbreadreq_fu_64_p6 <= (0=>(S_AXIS_TVALID_int_regslice), others=>'-');
 end behav;

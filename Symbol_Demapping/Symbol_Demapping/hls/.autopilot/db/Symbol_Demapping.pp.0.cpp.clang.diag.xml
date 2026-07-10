@@ -167,6 +167,22 @@
       <key>level</key>
       <string>warning</string>
       <key>filename</key>
+      <string>Symbol_Demapping.cpp</string>
+      <key>line</key>
+      <integer>68</integer>
+      <key>column</key>
+      <integer>1</integer>
+      <key>message</key>
+      <string>HLS pragma dump _XLX_SEP_ PragmaIsValid=1_XLX_SEP_ PragmaType=unroll_XLX_SEP_ PragmaContext=hls_XLX_SEP_ PragmaFunction=LLR_Calculation_XLX_SEP_ PragmaOptions=_XLX_SEP_</string>
+      <key>ID</key>
+      <integer>6999</integer>
+      <key>WarningOption</key>
+      <string>dump-hls-pragmas</string>
+    </dict>
+    <dict>
+      <key>level</key>
+      <string>warning</string>
+      <key>filename</key>
       <string>directive</string>
       <key>line</key>
       <integer>1</integer>
@@ -185,7 +201,7 @@
       <key>filename</key>
       <string>Symbol_Demapping.cpp</string>
       <key>line</key>
-      <integer>15</integer>
+      <integer>94</integer>
       <key>column</key>
       <integer>1</integer>
       <key>message</key>
@@ -201,7 +217,7 @@
       <key>filename</key>
       <string>Symbol_Demapping.cpp</string>
       <key>line</key>
-      <integer>16</integer>
+      <integer>95</integer>
       <key>column</key>
       <integer>1</integer>
       <key>message</key>
@@ -217,7 +233,7 @@
       <key>filename</key>
       <string>Symbol_Demapping.cpp</string>
       <key>line</key>
-      <integer>17</integer>
+      <integer>96</integer>
       <key>column</key>
       <integer>1</integer>
       <key>message</key>
@@ -233,7 +249,7 @@
       <key>filename</key>
       <string>Symbol_Demapping.cpp</string>
       <key>line</key>
-      <integer>18</integer>
+      <integer>97</integer>
       <key>column</key>
       <integer>1</integer>
       <key>message</key>

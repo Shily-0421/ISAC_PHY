@@ -1,5 +1,0 @@
-<pragmas>
-<pragma file="PS_to_PL.cpp" line="0" pragmaType="fpga.handshake.mode" parentfunction="PS_to_PL" mode="ap_ctrl_none" name="ap_ctrl_none"/>
-<pragma file="PS_to_PL.cpp" line="8" pragmaType="interface" parentfunction="PS_to_PL" mode="s_axilite" port="S_AXI_LITE" bundle="" offset="-1" name="" clock="" impl="" register="0"/>
-<pragma file="PS_to_PL.cpp" line="9" pragmaType="interface" parentfunction="PS_to_PL" mode="ap_none" port="M_DATA" name="" register="0"/>
-</pragmas>

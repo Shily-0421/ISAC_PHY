@@ -1,9 +1,0 @@
-{
-	"version": "1.0",
-	"modules": {
-		"Cx_Mul": {
-			"proto_instances": {
-			}
-		}
-	}
-}

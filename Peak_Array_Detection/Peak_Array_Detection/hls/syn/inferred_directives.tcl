@@ -1,3 +1,0 @@
-# Inferred from performance & pipeline pragmas/directives
-set_directive_array_partition peak_array_detection/Peak_Array_Detection(hls::stream<hls::axis<ap_uint<64>, 32ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, unsigned int*)::time_index_array -dim=1 -type=complete Peak_Array_Detection(hls::stream<hls::axis<ap_uint<64>, 32ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, unsigned int*)::time_index_array
-set_directive_array_partition peak_array_detection/Peak_Array_Detection(hls::stream<hls::axis<ap_uint<64>, 32ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, unsigned int*)::abs_array -dim=1 -type=complete Peak_Array_Detection(hls::stream<hls::axis<ap_uint<64>, 32ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, unsigned int*)::abs_array

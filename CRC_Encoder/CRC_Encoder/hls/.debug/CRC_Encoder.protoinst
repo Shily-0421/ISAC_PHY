@@ -1,9 +1,0 @@
-{
-	"version": "1.0",
-	"modules": {
-		"CRC_Encoder": {
-			"proto_instances": {
-			}
-		}
-	}
-}

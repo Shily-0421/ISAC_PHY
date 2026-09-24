@@ -1,7 +1,0 @@
-INFO: [SIM 2] *************** CSIM start ***************
-   Compiling ../../../../tb.cpp in debug mode
-   Generating csim.exe
--0.00012207+1
-1.5708
-INFO: [SIM 1] CSim done with 0 errors.
-INFO: [SIM 3] *************** CSIM finish ***************

@@ -1,9 +1,0 @@
-{
-  "name": "S2MM_Writer",
-  "type": "HLS",
-  "configuration": {
-    "componentType": "HLS",
-    "configFiles": ["..\/hls_config.cfg"],
-    "work_dir": "."
-  }
-}

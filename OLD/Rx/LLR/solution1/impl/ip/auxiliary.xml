@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<xd:acceleratorMap xmlns:xd="http://www.xilinx.com/xidane" xd:functionName="LLR" xd:componentRef="LLR" xd:initiationInterval="3175" xd:clockPeriod="2.5" xd:sequential="true" xd:hostMachine="64" xd:reset="control">
-  <xd:arg xd:name="S_AXI" xd:originalName="S_AXI" xd:direction="in" xd:interfaceRef="S_AXI" xd:busTypeRef="axis" xd:dataWidth="32"/>
-  <xd:arg xd:name="M_AXI" xd:originalName="M_AXI" xd:direction="out" xd:interfaceRef="M_AXI" xd:busTypeRef="axis" xd:dataWidth="128"/>
-  <xd:latencyEstimates xd:best-case="3174" xd:worst-case="3174" xd:average-case="3174"/>
-  <xd:resourceEstimates xd:LUT="537" xd:FF="461" xd:BRAM="0" xd:DSP="0"/>
-</xd:acceleratorMap>

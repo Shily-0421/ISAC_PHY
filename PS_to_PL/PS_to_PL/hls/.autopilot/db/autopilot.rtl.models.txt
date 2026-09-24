@@ -1,2 +1,0 @@
-PS_to_PL_control_s_axi
-PS_to_PL

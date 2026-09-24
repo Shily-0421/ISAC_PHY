@@ -1,9 +1,0 @@
-{
-  "name": "PS_to_PL",
-  "type": "HLS",
-  "configuration": {
-    "componentType": "HLS",
-    "configFiles": ["..\/hls_config.cfg"],
-    "work_dir": "."
-  }
-}

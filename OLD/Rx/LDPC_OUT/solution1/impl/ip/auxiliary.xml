@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<xd:acceleratorMap xmlns:xd="http://www.xilinx.com/xidane" xd:functionName="LDPC_OUT" xd:componentRef="LDPC_OUT" xd:initiationInterval="803" xd:clockPeriod="2.5" xd:sequential="true" xd:hostMachine="64" xd:reset="control">
-  <xd:arg xd:name="S_AXI_0" xd:originalName="S_AXI_0" xd:direction="in" xd:interfaceRef="S_AXI_0" xd:busTypeRef="axis" xd:dataWidth="16"/>
-  <xd:arg xd:name="S_AXI_1" xd:originalName="S_AXI_1" xd:direction="in" xd:interfaceRef="S_AXI_1" xd:busTypeRef="axis" xd:dataWidth="16"/>
-  <xd:arg xd:name="M_AXI" xd:originalName="M_AXI" xd:direction="out" xd:interfaceRef="M_AXI" xd:busTypeRef="axis" xd:dataWidth="16"/>
-  <xd:latencyEstimates xd:best-case="802" xd:worst-case="802" xd:average-case="802"/>
-  <xd:resourceEstimates xd:LUT="309" xd:FF="75" xd:BRAM="0" xd:DSP="0"/>
-</xd:acceleratorMap>

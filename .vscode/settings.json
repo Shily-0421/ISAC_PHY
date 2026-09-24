@@ -1,5 +1,0 @@
-{
-    "trae.tab.enableRename": false,
-    "trae.tab.enableAutoImport": false,
-    "python-envs.defaultEnvManager": "ms-python.python:venv"
-}

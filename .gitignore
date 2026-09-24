@@ -1,21 +1,30 @@
-# Ignore build output directory
-/build
-/export
+# Keep HLS source and reproducible project settings.
+# Git must see module directories before it can include their files.
+/*
+!/.gitignore
+!/README.md
+!/readme.txt
+!/py_ldpc.py
+!/*/
 
-# Ignore object files and dependent files
-.o
-.d
+# Ignore module output, then include hand-written files at module root.
+/*/*
+!/*/*.c
+!/*/*.cpp
+!/*/*.h
+!/*/*.hpp
+!/*/*.py
+!/*/*.m
+!/*/*.tcl
+!/*/*.xdc
+!/*/*.md
+!/*/hls_config.cfg
 
-#Ignore logs folder and log files
-/logs
-.log
-
-#Ignore lock files
-.lock
-
-.bin
-.pdi
-.vitisWorkspace.json
-
-_ide/logs
-_ide/.wsdata
+# Workspace state, historical build trees, and exported IP only.
+/.venv/
+/.vscode/
+/_ide/
+/OLD/
+/Delay_R/
+/Multiplier_4/
+/PL_BLER/

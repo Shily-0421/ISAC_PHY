@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<xd:acceleratorMap xmlns:xd="http://www.xilinx.com/xidane" xd:functionName="Filler_variable" xd:componentRef="Filler_variable" xd:initiationInterval="980381" xd:clockPeriod="2.5" xd:sequential="true" xd:hostMachine="64" xd:reset="control">
-  <xd:arg xd:name="S_AXI_DATA" xd:originalName="S_AXI_DATA" xd:direction="in" xd:interfaceRef="S_AXI_DATA" xd:busTypeRef="axis" xd:dataWidth="32"/>
-  <xd:arg xd:name="M_AXI_DATA" xd:originalName="M_AXI_DATA" xd:direction="out" xd:interfaceRef="M_AXI_DATA" xd:busTypeRef="axis" xd:dataWidth="32"/>
-  <xd:arg xd:name="M_AXI_CONFIG" xd:originalName="M_AXI_CONFIG" xd:direction="out" xd:interfaceRef="M_AXI_CONFIG" xd:busTypeRef="axis" xd:dataWidth="24"/>
-  <xd:latencyEstimates xd:best-case="980380" xd:worst-case="980380" xd:average-case="980380"/>
-  <xd:resourceEstimates xd:LUT="563" xd:FF="89" xd:BRAM="0" xd:DSP="0"/>
-</xd:acceleratorMap>
